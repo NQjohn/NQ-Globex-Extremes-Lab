@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261124-005",
+  "status": "interrupted_partial_computational_cost",
+  "code_commit": "228f60e",
+  "holdout_price_rows_read": 0,
+  "completed_journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-005_globex_open_joint_clipped_mass_W1_journal.json",
+      "sha256": "52fb508316e80e2cfc6cf54347c04cc968a6e28b138051717179f639d231307d",
+      "rows": 1551
+    }
+  ],
+  "resume": "EXP-20261124-006"
+}

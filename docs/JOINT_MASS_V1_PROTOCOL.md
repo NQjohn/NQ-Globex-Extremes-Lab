@@ -28,3 +28,13 @@ appariées et IC par blocs de 10 séances, 2 000 répétitions, graine 271828.
 Résultats exploratoires : essais multiples non corrigés et risque de sélection
 sur la validation explicitement conservés. Pas de promotion en production.
 Le gain d'entraînement du rectangle exact ne garantit aucun gain de validation.
+
+## Incident de calcul et reprise 006
+
+005 a été interrompue après un premier journal complet (18h, joint_clipped_mass,
+W1) pour coût de calcul excessif. Le journal privé et son hash restent conservés,
+avec statut partiel ; ce n'est pas un lot de huit variantes terminé.
+006 reprend exactement les règles gelées, avec un balayage incrémental du
+rectangle optimal et le même départage des ex aequo. Un test compare l'optimum
+et les bornes à une recherche exhaustive ; le premier journal doit aussi être
+reproduit exactement avant toute interprétation des résultats de 006.

@@ -22,6 +22,27 @@ def test_joint_tick_cap_and_observed_censoring():
         assert low*4==round(low*4) and high*4==round(high*4)
 
 
+def test_joint_sweep_matches_exhaustive_grid_optimum():
+    rng=np.random.default_rng(441)
+    for _ in range(20):
+        points=rng.normal(size=(15,2))
+        cap=.75
+        h,l=joint_maximum_mass(points,cap)
+        actual=sum(h[0]<=a<=h[1] and l[0]<=b<=l[1] for a,b in points)
+        starts=[np.unique(np.ceil(points[:,j]/.25)*.25-cap) for j in [0,1]]
+        counts=[sum(hi<=a<=hi+cap and lo<=b<=lo+cap for a,b in points) for hi in starts[0] for lo in starts[1]]
+        assert actual==max(counts)
+        best=None; best_count=-1
+        for hi in starts[0]:
+            subset=points[(points[:,0]>=hi)&(points[:,0]<=hi+cap)]
+            if not len(subset): continue
+            lo,up=maximum_mass(subset[:,1],cap)
+            count=sum(lo<=b<=up for b in subset[:,1])
+            if count>best_count:
+                best_count=count; best=((float(hi),float(hi+cap)),(lo,up))
+        assert (h,l)==best
+
+
 def test_conditional_model_has_no_future_label_dependency():
     data,cal=fixture_data()
     examples,_,_=prepare_snapshots(data,cal)

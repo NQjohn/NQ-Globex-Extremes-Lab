@@ -31,19 +31,35 @@ def joint_maximum_mass(points,cap,observed=None):
         x[:,1]=np.minimum(x[:,1],observed[1])
     ticks=int(np.floor(cap/.25)); span=ticks*.25
     starts=np.unique(np.ceil(x[:,0]/.25)*.25-span)
-    best=None; best_count=-1
+    # Sweep H starts and increment contiguous candidate-L ranges. This is the
+    # same exact rectangle optimum without sorting the L subset for every H.
+    lowers=np.unique(np.ceil(x[:,1]/.25)*.25-span)
+    order=np.argsort(x[:,0],kind='stable'); x=x[order]
+    first=np.searchsorted(lowers,x[:,1]-span,side='left')
+    last=np.searchsorted(lowers,x[:,1],side='right')
+    origins=np.searchsorted(lowers,np.ceil(x[:,1]/.25)*.25-span)
+    counts=np.zeros(len(lowers),dtype=np.int64)
+    active_starts=np.zeros(len(lowers),dtype=np.int64)
+    left=right=0; best=None; best_count=-1
     for lo in starts:
-        inside=(x[:,0]>=lo)&(x[:,0]<=lo+span)
-        if int(inside.sum())<=best_count:
+        while right<len(x) and x[right,0]<=lo+span:
+            counts[first[right]:last[right]]+=1
+            active_starts[origins[right]]+=1
+            right+=1
+        while left<right and x[left,0]<lo:
+            counts[first[left]:last[left]]-=1
+            active_starts[origins[left]]-=1
+            left+=1
+        candidate_counts=np.where(active_starts>0,counts,-1)
+        j=int(np.argmax(candidate_counts)); count=int(candidate_counts[j])
+        if count<0:
             continue
-        if not inside.any():
-            lower,upper=maximum_mass(x[:,1],cap)
-            best=((float(lo),float(lo+span)),(lower,upper)); best_count=0
-            continue
-        lower,upper=maximum_mass(x[inside,1],cap)
-        count=int((inside&(x[:,1]>=lower)&(x[:,1]<=upper)).sum())
         if count>best_count:
-            best_count=count; best=((float(lo),float(lo+span)),(lower,upper))
+            best_count=count
+            lower=float(lowers[j])
+            best=((float(lo),float(lo+span)),(lower,lower+span))
+    if best is None:
+        return ((float(starts[0]),float(starts[0]+span)),(float(lowers[0]),float(lowers[0]+span)))
     return best
 
 
