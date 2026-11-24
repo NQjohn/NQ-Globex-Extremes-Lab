@@ -1,5 +1,10 @@
 # Kestrel — original distinct des reconstructions
 
+Audit v4 : réglages C8/C9 du layout vérifiés, barres natives 5s/15s reconstruites
+depuis Databento1s avant2025. Ablation des événements confirmés et facteurs
+GK/YZ/HAR, sans ajustement VXN indisponible ni revendication de parité B-ADJ.
+Voir LAYOUT_AUDIT_V4.md et le protocole d'ablations.
+
 Date : 2026-11-24. Dans la bibliothèque intégrée : Kestrel (rebuild), versions de
 recherche R18/R19/R20 Gold, Rose RSI2m7 et variantes C1..C10. Aucune assimilée à l'original.
 Source locale consultée : D:\Projets\Kestrel\source\kestrel.pine.

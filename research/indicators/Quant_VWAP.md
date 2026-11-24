@@ -1,5 +1,10 @@
 # Quant_VWAP — candidat réellement inspecté
 
+Audit v4 : paramètres actifs relus dans 🧊 ; port des moments HLC3 et des sweeps
+sur vraies barres1m, snapshots strictement fermés à18h/minuit. Aucune bougie
+d'ouverture terminée utilisée à18h. Les ablations ne certifient pas une parité
+numérique complète Pine/B-ADJ. Voir LAYOUT_AUDIT_V4.md.
+
 Date : 2026-11-24. Script personnel visible : **quant-vwap**, version UI **3 · Nov 15, 01:28**
 (année/fuseau de cet horodatage non explicités dans UI). Titre Pine : **Session Levels + VWAP Sweeps**,
 shorttitle **quant vwap**, Pine6. Auteur non indiqué dans code lu ; propriétaire connecté

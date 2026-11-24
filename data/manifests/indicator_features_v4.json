@@ -1,0 +1,77 @@
+{
+  "input": "data\\processed\\databento_primary_5s_2017_2024.parquet",
+  "input_sha256": "31d236f32e27107434a5fb8cdc848f1e3e0b0f0b88e61bf75c0f1bc49a6ada94",
+  "native_manifest": "data/manifests/native_preholdout_v4.json",
+  "output": "data\\processed\\indicator_examples_v4.json",
+  "output_sha256": "66fc985dcc7c23334004994c7a9287912f60602a7f41f31fb346b9354a797d23",
+  "rows": 4130,
+  "groups": {
+    "base": [
+      "log_atr_price",
+      "observed_high",
+      "observed_low"
+    ],
+    "quant": [
+      "quant_vwap",
+      "quant_sd",
+      "quant_z",
+      "quant_upper_sweeps",
+      "quant_lower_sweeps"
+    ],
+    "kestrel": [
+      "kestrel_gk",
+      "kestrel_yz",
+      "kestrel_har",
+      "kestrel_15s_long_count",
+      "kestrel_15s_long_distance",
+      "kestrel_15s_long_age",
+      "kestrel_15s_short_count",
+      "kestrel_15s_short_distance",
+      "kestrel_15s_short_age",
+      "kestrel_5s_long_count",
+      "kestrel_5s_long_distance",
+      "kestrel_5s_long_age",
+      "kestrel_5s_short_count",
+      "kestrel_5s_short_distance",
+      "kestrel_5s_short_age"
+    ],
+    "josh": [
+      "josh_long_count",
+      "josh_long_distance",
+      "josh_long_age",
+      "josh_long_eq_count",
+      "josh_short_count",
+      "josh_short_distance",
+      "josh_short_age",
+      "josh_short_eq_count"
+    ],
+    "lit_auto": [
+      "lit_poc",
+      "lit_top",
+      "lit_bottom"
+    ],
+    "market": [
+      "return_60",
+      "return_240",
+      "return_360",
+      "range_360",
+      "position_360",
+      "log_volume_360",
+      "prior_range",
+      "prior_body",
+      "weekday_sin",
+      "weekday_cos"
+    ]
+  },
+  "holdout_price_rows_read": 0,
+  "features_available_before_publication": true,
+  "source_reference_manifest": "research/indicators/reference_sources_v4.json",
+  "limitations": [
+    "unadjusted contracts, reset at roll; no TradingView numerical parity certification",
+    "manual LIT anchors unavailable: auto LIT is a separate challenger",
+    "Josh V36 closed-core reconstruction only; no provisional live labels",
+    "Kestrel daily volatility [2] on strict CME daily grid; VXN adjustment unavailable",
+    "18h uses prior completed values; no current opening tick or unclosed bar",
+    "retrospective vendor quality embargo; final boundary group still unread"
+  ]
+}

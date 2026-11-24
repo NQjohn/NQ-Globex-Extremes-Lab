@@ -1,5 +1,9 @@
 # LIT Sniper — identité non résolue
 
+Audit v4 : voir LAYOUT_AUDIT_V4.md. Le Refiner manuel ne dispose pas d'un
+journal d'ancres historiques ; son apport exact reste non mesurable. La variante
+lit_auto est un challenger causal distinct et ne valide pas ce LIT manuel.
+
 Date : 2026-11-24. Recherche exacte dans TradingView intégré : aucun indicateur correspondant.
 Recherche web exacte non concluante ; aucun résultat homonyme substitué.
 Auteur, version, URL de publication, code, paramètres, timeframes, variables, niveaux et

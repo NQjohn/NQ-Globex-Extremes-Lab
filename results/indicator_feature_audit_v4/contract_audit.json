@@ -1,0 +1,431 @@
+[
+  {
+    "contract": "NQH7",
+    "native_5s_bars": 423486,
+    "one_minute_bars": 63002,
+    "events": {
+      "josh_closed_v36": 15,
+      "kestrel_15s": 543,
+      "kestrel_5s": 15
+    },
+    "reset_at_roll": true,
+    "first": "2017-01-03 23:00:00+00:00",
+    "last": "2017-03-10 21:59:55+00:00"
+  },
+  {
+    "contract": "NQM7",
+    "native_5s_bars": 592274,
+    "one_minute_bars": 84514,
+    "events": {
+      "josh_closed_v36": 32,
+      "kestrel_15s": 716,
+      "kestrel_5s": 76
+    },
+    "reset_at_roll": true,
+    "first": "2017-03-12 22:00:00+00:00",
+    "last": "2017-06-09 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU7",
+    "native_5s_bars": 674388,
+    "one_minute_bars": 86716,
+    "events": {
+      "josh_closed_v36": 35,
+      "kestrel_15s": 994,
+      "kestrel_5s": 298
+    },
+    "reset_at_roll": true,
+    "first": "2017-06-11 22:00:00+00:00",
+    "last": "2017-09-08 20:59:50+00:00"
+  },
+  {
+    "contract": "NQZ7",
+    "native_5s_bars": 660034,
+    "one_minute_bars": 87160,
+    "events": {
+      "josh_closed_v36": 26,
+      "kestrel_15s": 869,
+      "kestrel_5s": 187
+    },
+    "reset_at_roll": true,
+    "first": "2017-09-10 22:00:00+00:00",
+    "last": "2017-12-08 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH8",
+    "native_5s_bars": 740058,
+    "one_minute_bars": 85017,
+    "events": {
+      "josh_closed_v36": 46,
+      "kestrel_15s": 1191,
+      "kestrel_5s": 628
+    },
+    "reset_at_roll": true,
+    "first": "2017-12-10 23:00:00+00:00",
+    "last": "2018-03-09 21:59:55+00:00"
+  },
+  {
+    "contract": "NQM8",
+    "native_5s_bars": 802401,
+    "one_minute_bars": 86859,
+    "events": {
+      "josh_closed_v36": 33,
+      "kestrel_15s": 1393,
+      "kestrel_5s": 899
+    },
+    "reset_at_roll": true,
+    "first": "2018-03-11 22:00:00+00:00",
+    "last": "2018-06-08 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU8",
+    "native_5s_bars": 882816,
+    "one_minute_bars": 94713,
+    "events": {
+      "josh_closed_v36": 53,
+      "kestrel_15s": 1389,
+      "kestrel_5s": 650
+    },
+    "reset_at_roll": true,
+    "first": "2018-06-10 22:00:00+00:00",
+    "last": "2018-09-14 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ8",
+    "native_5s_bars": 913793,
+    "one_minute_bars": 86885,
+    "events": {
+      "josh_closed_v36": 45,
+      "kestrel_15s": 2106,
+      "kestrel_5s": 1261
+    },
+    "reset_at_roll": true,
+    "first": "2018-09-16 22:00:00+00:00",
+    "last": "2018-12-14 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH9",
+    "native_5s_bars": 817413,
+    "one_minute_bars": 78318,
+    "events": {
+      "josh_closed_v36": 19,
+      "kestrel_15s": 1631,
+      "kestrel_5s": 862
+    },
+    "reset_at_roll": true,
+    "first": "2018-12-16 23:00:00+00:00",
+    "last": "2019-03-08 21:59:55+00:00"
+  },
+  {
+    "contract": "NQM9",
+    "native_5s_bars": 958021,
+    "one_minute_bars": 93922,
+    "events": {
+      "josh_closed_v36": 36,
+      "kestrel_15s": 1958,
+      "kestrel_5s": 1012
+    },
+    "reset_at_roll": true,
+    "first": "2019-03-10 22:00:00+00:00",
+    "last": "2019-06-14 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU9",
+    "native_5s_bars": 908436,
+    "one_minute_bars": 88025,
+    "events": {
+      "josh_closed_v36": 41,
+      "kestrel_15s": 1863,
+      "kestrel_5s": 827
+    },
+    "reset_at_roll": true,
+    "first": "2019-06-16 22:00:00+00:00",
+    "last": "2019-09-13 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ9",
+    "native_5s_bars": 887764,
+    "one_minute_bars": 88264,
+    "events": {
+      "josh_closed_v36": 49,
+      "kestrel_15s": 1529,
+      "kestrel_5s": 678
+    },
+    "reset_at_roll": true,
+    "first": "2019-09-15 22:00:00+00:00",
+    "last": "2019-12-13 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH0",
+    "native_5s_bars": 918050,
+    "one_minute_bars": 85519,
+    "events": {
+      "josh_closed_v36": 39,
+      "kestrel_15s": 2318,
+      "kestrel_5s": 1475
+    },
+    "reset_at_roll": true,
+    "first": "2019-12-15 23:00:00+00:00",
+    "last": "2020-03-16 20:59:55+00:00"
+  },
+  {
+    "contract": "NQM0",
+    "native_5s_bars": 960580,
+    "one_minute_bars": 86335,
+    "events": {
+      "josh_closed_v36": 34,
+      "kestrel_15s": 2465,
+      "kestrel_5s": 1584
+    },
+    "reset_at_roll": true,
+    "first": "2020-03-16 22:00:00+00:00",
+    "last": "2020-06-15 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU0",
+    "native_5s_bars": 950903,
+    "one_minute_bars": 88149,
+    "events": {
+      "josh_closed_v36": 36,
+      "kestrel_15s": 2152,
+      "kestrel_5s": 1535
+    },
+    "reset_at_roll": true,
+    "first": "2020-06-15 22:00:00+00:00",
+    "last": "2020-09-14 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ0",
+    "native_5s_bars": 956053,
+    "one_minute_bars": 88286,
+    "events": {
+      "josh_closed_v36": 37,
+      "kestrel_15s": 2002,
+      "kestrel_5s": 1585
+    },
+    "reset_at_roll": true,
+    "first": "2020-09-14 22:00:00+00:00",
+    "last": "2020-12-14 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH1",
+    "native_5s_bars": 918933,
+    "one_minute_bars": 85332,
+    "events": {
+      "josh_closed_v36": 47,
+      "kestrel_15s": 2058,
+      "kestrel_5s": 1545
+    },
+    "reset_at_roll": true,
+    "first": "2020-12-14 23:00:00+00:00",
+    "last": "2021-03-15 20:59:55+00:00"
+  },
+  {
+    "contract": "NQM1",
+    "native_5s_bars": 923874,
+    "one_minute_bars": 88027,
+    "events": {
+      "josh_closed_v36": 43,
+      "kestrel_15s": 1788,
+      "kestrel_5s": 1388
+    },
+    "reset_at_roll": true,
+    "first": "2021-03-15 22:00:00+00:00",
+    "last": "2021-06-14 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU1",
+    "native_5s_bars": 908233,
+    "one_minute_bars": 89072,
+    "events": {
+      "josh_closed_v36": 42,
+      "kestrel_15s": 1739,
+      "kestrel_5s": 1320
+    },
+    "reset_at_roll": true,
+    "first": "2021-06-14 22:00:00+00:00",
+    "last": "2021-09-13 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ1",
+    "native_5s_bars": 932497,
+    "one_minute_bars": 87849,
+    "events": {
+      "josh_closed_v36": 53,
+      "kestrel_15s": 2094,
+      "kestrel_5s": 1568
+    },
+    "reset_at_roll": true,
+    "first": "2021-09-13 22:00:00+00:00",
+    "last": "2021-12-10 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH2",
+    "native_5s_bars": 986310,
+    "one_minute_bars": 89214,
+    "events": {
+      "josh_closed_v36": 47,
+      "kestrel_15s": 2544,
+      "kestrel_5s": 1833
+    },
+    "reset_at_roll": true,
+    "first": "2021-12-12 23:00:00+00:00",
+    "last": "2022-03-14 20:59:55+00:00"
+  },
+  {
+    "contract": "NQM2",
+    "native_5s_bars": 959740,
+    "one_minute_bars": 88077,
+    "events": {
+      "josh_closed_v36": 38,
+      "kestrel_15s": 2407,
+      "kestrel_5s": 1728
+    },
+    "reset_at_roll": true,
+    "first": "2022-03-14 22:00:00+00:00",
+    "last": "2022-06-13 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU2",
+    "native_5s_bars": 964877,
+    "one_minute_bars": 88977,
+    "events": {
+      "josh_closed_v36": 42,
+      "kestrel_15s": 2352,
+      "kestrel_5s": 1693
+    },
+    "reset_at_roll": true,
+    "first": "2022-06-13 22:00:00+00:00",
+    "last": "2022-09-12 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ2",
+    "native_5s_bars": 987424,
+    "one_minute_bars": 89230,
+    "events": {
+      "josh_closed_v36": 45,
+      "kestrel_15s": 2504,
+      "kestrel_5s": 1888
+    },
+    "reset_at_roll": true,
+    "first": "2022-09-12 22:00:00+00:00",
+    "last": "2022-12-12 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH3",
+    "native_5s_bars": 922531,
+    "one_minute_bars": 86445,
+    "events": {
+      "josh_closed_v36": 40,
+      "kestrel_15s": 2153,
+      "kestrel_5s": 1710
+    },
+    "reset_at_roll": true,
+    "first": "2022-12-12 23:00:00+00:00",
+    "last": "2023-03-13 20:59:55+00:00"
+  },
+  {
+    "contract": "NQM3",
+    "native_5s_bars": 930486,
+    "one_minute_bars": 88979,
+    "events": {
+      "josh_closed_v36": 46,
+      "kestrel_15s": 2023,
+      "kestrel_5s": 1728
+    },
+    "reset_at_roll": true,
+    "first": "2023-03-13 22:00:00+00:00",
+    "last": "2023-06-12 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU3",
+    "native_5s_bars": 936765,
+    "one_minute_bars": 88740,
+    "events": {
+      "josh_closed_v36": 50,
+      "kestrel_15s": 2101,
+      "kestrel_5s": 1584
+    },
+    "reset_at_roll": true,
+    "first": "2023-06-12 22:00:00+00:00",
+    "last": "2023-09-11 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ3",
+    "native_5s_bars": 962848,
+    "one_minute_bars": 89230,
+    "events": {
+      "josh_closed_v36": 40,
+      "kestrel_15s": 2370,
+      "kestrel_5s": 1801
+    },
+    "reset_at_roll": true,
+    "first": "2023-09-11 22:00:00+00:00",
+    "last": "2023-12-11 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH4",
+    "native_5s_bars": 923128,
+    "one_minute_bars": 86450,
+    "events": {
+      "josh_closed_v36": 41,
+      "kestrel_15s": 2168,
+      "kestrel_5s": 1690
+    },
+    "reset_at_roll": true,
+    "first": "2023-12-11 23:00:00+00:00",
+    "last": "2024-03-11 20:59:55+00:00"
+  },
+  {
+    "contract": "NQM4",
+    "native_5s_bars": 992433,
+    "one_minute_bars": 94966,
+    "events": {
+      "josh_closed_v36": 43,
+      "kestrel_15s": 2216,
+      "kestrel_5s": 1850
+    },
+    "reset_at_roll": true,
+    "first": "2024-03-11 22:00:00+00:00",
+    "last": "2024-06-17 20:59:55+00:00"
+  },
+  {
+    "contract": "NQU4",
+    "native_5s_bars": 931863,
+    "one_minute_bars": 88725,
+    "events": {
+      "josh_closed_v36": 40,
+      "kestrel_15s": 2053,
+      "kestrel_5s": 1687
+    },
+    "reset_at_roll": true,
+    "first": "2024-06-17 22:00:00+00:00",
+    "last": "2024-09-16 20:59:55+00:00"
+  },
+  {
+    "contract": "NQZ4",
+    "native_5s_bars": 951860,
+    "one_minute_bars": 90610,
+    "events": {
+      "josh_closed_v36": 42,
+      "kestrel_15s": 1994,
+      "kestrel_5s": 1561
+    },
+    "reset_at_roll": true,
+    "first": "2024-09-16 22:00:00+00:00",
+    "last": "2024-12-17 21:59:55+00:00"
+  },
+  {
+    "contract": "NQH5",
+    "native_5s_bars": 104614,
+    "one_minute_bars": 10065,
+    "events": {
+      "josh_closed_v36": 6,
+      "kestrel_15s": 253,
+      "kestrel_5s": 222
+    },
+    "reset_at_roll": true,
+    "first": "2024-12-17 23:00:00+00:00",
+    "last": "2024-12-30 09:30:00+00:00"
+  }
+]

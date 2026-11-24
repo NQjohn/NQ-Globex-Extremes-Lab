@@ -1,0 +1,79 @@
+{
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/INDICATOR_ABLATION_V4_PROTOCOL.md",
+  "promote_to_production": false,
+  "experiment_id": "EXP-20261124-007",
+  "method": "neighbors",
+  "feature_sets": {
+    "base": [
+      "base"
+    ],
+    "quant": [
+      "base",
+      "quant"
+    ],
+    "kestrel": [
+      "base",
+      "kestrel"
+    ],
+    "josh": [
+      "base",
+      "josh"
+    ],
+    "lit_auto": [
+      "base",
+      "lit_auto"
+    ],
+    "all": [
+      "base",
+      "quant",
+      "kestrel",
+      "josh",
+      "lit_auto"
+    ],
+    "minus_quant": [
+      "base",
+      "kestrel",
+      "josh",
+      "lit_auto"
+    ],
+    "minus_kestrel": [
+      "base",
+      "quant",
+      "josh",
+      "lit_auto"
+    ],
+    "minus_josh": [
+      "base",
+      "quant",
+      "kestrel",
+      "lit_auto"
+    ],
+    "minus_lit_auto": [
+      "base",
+      "quant",
+      "kestrel",
+      "josh"
+    ],
+    "market": [
+      "base",
+      "market"
+    ],
+    "all_market": [
+      "base",
+      "quant",
+      "kestrel",
+      "josh",
+      "lit_auto",
+      "market"
+    ]
+  }
+}

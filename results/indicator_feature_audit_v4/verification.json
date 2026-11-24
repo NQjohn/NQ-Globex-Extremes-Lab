@@ -1,0 +1,9 @@
+{
+  "snapshot_rows": 4130,
+  "validation_labels_and_anchors_unchanged": true,
+  "native_reaggregated_bars_verified": 9493,
+  "sampled_sessions": 35,
+  "hash_checks": "passed",
+  "publication_fences": "passed",
+  "holdout_price_rows_read": 0
+}

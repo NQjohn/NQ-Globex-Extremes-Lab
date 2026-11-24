@@ -1,5 +1,10 @@
 # Josh_HOD_LOD — identité originale en attente
 
+Audit v4 : Josh_actif V36 récupéré par GitHub, blob80031d6d933e51aa33e799713fd6bc70564af7b7.
+Port statistique du cœur confirmé5m EX/EQ/delayed ; les niveaux retardés sont
+disponibles à confirmation seulement. Les apparitions provisoires restent exclues.
+Le script n'est pas présent sous son nom dans le modèle 🧊 ; copies My scripts constatées.
+
 Date : 2026-11-24. Recherche intégrée Josh : My scripts montre Josh - Direct (logique du depot)
 et Josh - Universel reclaim v0.8 corrige. Ce sont des reconstructions, pas une preuve d'identité.
 Auteur/version/URL de l'original demandé : non certifiés. Code original non consulté.
