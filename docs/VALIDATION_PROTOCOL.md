@@ -1,5 +1,14 @@
 # Protocole v1, enregistré avant nouveaux scores
 
+## Amendements 003–005
+
+Voir docs/RESIDUAL_AUDIT_V3_PROTOCOL.md (003/004, commit 51c21e7) et
+docs/JOINT_MASS_V1_PROTOCOL.md (005, commit 228f60e), enregistrés avant leurs scores.
+Les 1 551 séances et caps sont conservés. Les captures dégradées sont mises en
+quarantaine rétrospective, sans suppression au dénominateur. Distinguer le contrôle
+ATR strict du proxy à TR manquants ; aucun changement de largeur ni lecture finale.
+005 utilise exclusivement le train passé pour les rectangles et le voisinage.
+
 ## Amendement v2, EXP-20261124-002
 
 Le protocole v1 ci-dessous est conservé comme historique. Pour la relance v2,

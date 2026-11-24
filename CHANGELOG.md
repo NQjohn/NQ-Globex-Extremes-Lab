@@ -26,3 +26,11 @@ de validation, contre319/323précédemment.31tests passent. Expérience002préen
 - Vérification des 12 journaux privés, hashes, métriques, caps et pas de cotation.
 - Suite : 32 tests réussis ; aucune ligne de prix du test final décodée.
 
+# Audit résiduel et modèles conjoints — 24 novembre 2026
+
+- Réadmission des extrema invariants, embargo des dates de capture dégradées.
+- Contrôle ATR strict séparé du proxy avec âge périmé explicite.
+- Optimisation de la masse HOD/LOD conjointe et sensibilité de voisinage causal.
+- Lot 005 partiel conservé ; reprise 006 avec optimisation exacte du calcul.
+- 40 tests réussis ; caps inchangés et test final toujours fermé.
+

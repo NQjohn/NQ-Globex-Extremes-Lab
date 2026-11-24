@@ -38,3 +38,30 @@ IC95 par blocs [0,90 ; 4,06], sans correction pour essais multiples.
 Rapport : reports/CALENDAR_ROLLOVERS_BACKTEST_V2.md. Certification annuelle
 des horaires exceptionnels et données de marché ambiguës encore nécessaires.
 
+# Audit résiduel et continuation conjointe — expériences 003/004/005/006
+
+Résultats 006 : masse conjointe W1, 9,99 % à 18h et 15,80 % à minuit.
+Les huit journaux sont vérifiés (12 408 lignes, 12 380 publications), caps/ticks
+respectés, prix du test final jamais décodés. Le journal partiel 005 est reproduit
+à l'octet près. Les 32 variantes nouvelles terminées sont toutes conservées.
+
+Les 18 cibles v2 ont été auditées sans lecture finale. Cinq cas avec grille
+complète ont des extrema invariants aux imprimés hors grille et sont réadmis.
+Les avis Databento ajoutent dix séances en embargo : 23 cibles restent inconnues,
+toutes pénalisées au dénominateur de 1 551. Ne pas présenter cela comme une
+réduction du nombre total d'incidents. Les trous de mars 2020 et le cache de fin
+2024 ne sont pas remplis ; l'interruption Globex de février 2019 est corroborée
+par le TMPG mais pas convertie en statut NQ précis.
+
+003 conserve l'ATR strict (1 451 publications par horaire). 004 utilise un proxy
+Wilder sur TR valides avec conservation au plus 14 séances manquantes : 1 550
+publications à 18h et 1 545 à minuit. Âge périmé maximal observé : 5 ; 21 séances
+à 18h utilisent un état avec âge >0. Ce proxy reste distinct de l'ATR quotidien
+exact. Meilleurs scores 004 : 9,61 % à 18h et 11,67 % à minuit, W1.
+
+005, optimisation conjointe exacte et voisinage causal, interrompue pour coût
+de calcul après un journal complet ; conservée avec hash. 006 reprend les mêmes
+règles et départages avec un balayage incrémental testé contre recherche
+exhaustive. Protocoles gelés avant les scores, aucune recherche de largeur.
+Les 80 % restent un objectif non atteint. Voir le rapport v3 et les registres.
+

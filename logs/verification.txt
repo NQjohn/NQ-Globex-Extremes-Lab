@@ -11,3 +11,14 @@ Twelve backtests completed, final test excluded.
 verify_v2_outputs.py: 12 journals, 18612 rows, 17682 forecasts verified.
 Hash checks and independent metric recomputation passed.
 Width cap violations: 0. Tick violations: 0. Holdout price rows read: 0.
+
+2026-11-24 — audit résiduel 003/004 et reprise conjointe
+Full pytest: 40 passed in 9.18s, exit 0.
+003: 12 journals, 18612 rows, 17412 forecasts verified; hashes/metrics passed.
+004: 12 journals, 18612 rows, 18570 forecasts verified; hashes/metrics passed.
+Both: 0 width cap violations, 0 tick violations, 0 holdout price rows read.
+005 intentionally interrupted after one complete journal; retained with SHA256.
+006: 8 journals, 12408 rows, 12380 forecasts verified; hashes/metrics passed.
+006: 0 width cap violations, 0 tick violations, 0 holdout price rows read.
+005 partial journal exactly reproduced byte-for-byte by 006:
+52fb508316e80e2cfc6cf54347c04cc968a6e28b138051717179f639d231307d

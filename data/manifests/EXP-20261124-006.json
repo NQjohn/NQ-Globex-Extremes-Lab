@@ -1,0 +1,56 @@
+{
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "holdout_price_rows_read": 0,
+  "input_manifest": "data/manifests/databento_preholdout_v2.json",
+  "input_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-006_globex_open_joint_clipped_mass_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "52fb508316e80e2cfc6cf54347c04cc968a6e28b138051717179f639d231307d"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_globex_open_joint_clipped_mass_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "21ac44edb537d0c5f2a7c77914ba7a9912c577c30bbfe14b34afd0e43033adbf"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_globex_open_conditional_joint_mass_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "c82c24723870cbf259329bfc9a74f5eae71dcfac0e6dcee5a87e9990b46d0394"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_globex_open_conditional_joint_mass_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "c08638cde5330e2fbbff08aaafc5099970be320e788c7a99eb10ad870a2c132c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_midnight_joint_clipped_mass_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "60ec1929424bb043d095aebf24cdb7256a5fbaf76991683a9d390f8353d367f9"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_midnight_joint_clipped_mass_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "73b1e3b3438ba3bed19d05359f21092c8b94d55cd91219ef49eba233d50484b9"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_midnight_conditional_joint_mass_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "3cedeb51df51c5f7112c9a7e154c33ad37537ccfaf0d19adbd1f6e83eb5ea201"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-006_midnight_conditional_joint_mass_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "1e778de7141676419f00383a13d771179cb4e6d7222ad978ad4c66e39bd6e921"
+    }
+  ]
+}

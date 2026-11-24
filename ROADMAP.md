@@ -1,5 +1,15 @@
 # Feuille de route
 
+Audit résiduel v3 : cinq cibles avec extrema invariants réadmises ; avis de captures
+dégradées intégrés, 23 cibles encore en quarantaine. Contrôle ATR strict et proxy
+borné séparés ; modèles de masse conjointe et conditionnelle gelés avant scoring.
+La certification des halts NQ et des horaires exceptionnels reste ouverte.
+32 variantes nouvelles terminées : meilleurs joints W1 9,99 % (18h) et 15,80 %
+(minuit). La restauration des publications est presque complète avec le proxy ;
+la précision prédictive devient le verrou principal. Prochaines recherches :
+sorties point-in-time des quatre indicateurs de référence, régimes et modèles
+conditionnels, sans modifier les caps ni libérer le test final.
+
 Mise à jour du 24 novembre 2026 : reconstruction Databento, correction de la pause CME,
 rollovers causaux et douze backtests 18h/minuit terminés (EXP-20261124-002).
 Certification historique des fermetures exceptionnelles et résolution des 18 cibles

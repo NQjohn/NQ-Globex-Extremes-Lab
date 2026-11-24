@@ -1,0 +1,46 @@
+[
+  {
+    "author": "Databento",
+    "url": "https://databento.com/docs/schemas/ohlcv",
+    "publication_date": null,
+    "accessed": "2026-11-24",
+    "summary": "OHLCV timestamps are based on trade receive times; intervals without trades do not necessarily produce records.",
+    "hypothesis": "A missing OHLCV interval is not by itself proof of a missing capture; timestamp anomalies can move a source bar across a scheduled boundary.",
+    "limitations": "Does not certify this local file or identify the market state in any particular empty interval.",
+    "license": "Public documentation, no full-text redistribution",
+    "experiment": "003/004/005: preserve genuine gaps; extrema-invariance audit only"
+  },
+  {
+    "author": "Databento",
+    "url": "https://issues.databento.com/roadmap/glbxmdp3-ts-recv-earlier-than-ts-event-from-20200329-to-20200403",
+    "publication_date": null,
+    "accessed": "2026-11-24",
+    "summary": "D-8743 describes receive timestamps up to 14 ms earlier than event timestamps from 2020-03-29 open through 2020-04-03.",
+    "hypothesis": "Boundary bars in the local OHLCV cache may be consistent with this receive-clock issue.",
+    "limitations": "Consistency is not causation. No raw trade timestamps are available here to perform a correct shift.",
+    "license": "Public issue metadata, no full-text redistribution",
+    "experiment": "003: arithmetic extrema invariance, never timestamp rewriting"
+  },
+  {
+    "author": "Databento / Tessa Hollinger",
+    "url": "https://issues.databento.com/b/6vrl98vl/feature-ideas/glbxmdp3-degraded-dates-prior-to-2024-12-09-can-have-stuck-orders",
+    "publication_date": "2023-09-14",
+    "accessed": "2026-11-24",
+    "summary": "Indexed vendor notice lists nine historical degraded capture dates, including June 30 and July 1, 2020; a capture interruption is reported around 16:30 UTC on June 30.",
+    "hypothesis": "A full five-minute grid alone is insufficient evidence of capture completeness on dates with vendor degradation notices.",
+    "limitations": "The linked issue index repeats other notices; exact source-capture identity and repair version of the local file are unknown. Degraded dates are conservatively interpreted as UTC days.",
+    "license": "Public issue metadata, no full-text redistribution",
+    "experiment": "003/004/005: quarantine intersecting targets, retain all sessions in denominator"
+  },
+  {
+    "author": "Treasury Market Practices Group, hosted by Federal Reserve Bank of New York",
+    "url": "https://www.newyorkfed.org/medialibrary/Microsites/tmpg/files/Mar-2019-TMPG-Meeting-Minutes.pdf",
+    "publication_date": "2019-03-07",
+    "accessed": "2026-11-24",
+    "summary": "Meeting minutes footnote 3 corroborates a roughly three-hour all-asset Globex outage on February 26, 2019 and reopening at 22:45.",
+    "hypothesis": "The local February 27 session's common gap across NQ outrights is consistent with an exchange halt rather than a vendor-specific failure.",
+    "limitations": "The start time is approximate and this is not an exact NQ status-message log. It is insufficient to certify every five-minute interval.",
+    "license": "Public institutional minutes, no full-text redistribution",
+    "experiment": "Residual cause classification only; target remains quarantined"
+  }
+]

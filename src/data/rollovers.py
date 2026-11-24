@@ -46,7 +46,9 @@ def same_contract_tr(high, low, previous_close):
 class WilderState:
     """Update at session close, retain state across rolls with corrected TR.
 
-    Missing daily TR resets warmup; a roll alone does not.
+    Missing daily TR resets warmup by default; a roll alone does not.
+    Optional max_missing creates an explicitly stale valid-observation proxy,
+    distinct from exact daily ATR. No missing TR is imputed.
     """
     def __init__(self,period=14,max_missing=0):
         self.period=period; self.seed=[]; self.value=None

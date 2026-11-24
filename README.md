@@ -1,5 +1,14 @@
 # NQ-Globex-Extremes-Lab
 
+Audit résiduel et recherche conjointe : expériences 003/004/006 (005 partielle), décrites dans
+[le rapport v3](reports/RESIDUAL_AUDIT_AND_JOINT_MASS_V3.md).
+Cinq cibles initiales récupérées ; embargo fournisseur élargi, 23 cibles en quarantaine.
+Une sensibilité avec proxy de volatilité explicite restaure 1 550 publications à 18h
+et 1 545 à minuit ; elle ne constitue pas un ATR14 quotidien exact ni une réparation des prix.
+Caps W1/W2 inchangés et test final fermé. Les résultats 002 ci-dessous restent historiques.
+Meilleurs résultats exploratoires des relances : couverture conjointe W1 **9,99 % à 18h**
+et **15,80 % à minuit**. Les 80 % ne sont pas atteints.
+
 Dernière relance : EXP-20261124-002, validation 2019–2024 sur données Databento locales.
 Sur 1 551 séances, 1 474 prévisions à 18h et 1 473 à minuit ; meilleures couvertures
 conjointes exploratoires W1 : 8,38 % et 10,06 %. Test final >=2025 non décodé et non évalué.
