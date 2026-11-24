@@ -38,6 +38,8 @@ distances aux bandesVWAP/SD et confluence proche, ranges passés5/20.
 Un niveau de prix portant sur une période avec données inconnues ou plusieurs
 contrats non ajustés reste manquant ; aucun écart de rollover brut n'est présenté
 comme signal. Les ranges intrajournaliers en points restent comparables.
+Semaine et mois suivent les dates de séance du laboratoire ; aucune convention
+de période externe absente de la capture n'est prétendue reconstituée.
 
 La capture « Project Formula: Λ_σ(MD) » décrit des zones claires/sombres et des
 objectifs jour/semaine/mois, mais aucune équation calculable, règle temporelle ou
@@ -108,7 +110,20 @@ existants sans les modifier. Ni variables, modèles, réglages, cibles, largeur 
 départages ne changent. L'incident et les fichiers repris sont consignés dans
 results/EXTENSION_V7_SERIALIZATION_INCIDENT.json et les manifests finaux.
 
+Une seconde reprise technique conserve les12journaux18h de012 et déplace la
+limitation à un thread depuis chaque prédiction vers un contexte unique du lot.
+Le test compare à l'identique les distributions, poids et probabilités avant/après.
+Aucun paramètre statistique ne change ; empreintes des fichiers conservées dans
+results/EXTENSION_V7_THREADING_RESUME.json. Cette optimisation évite de répéter
+la découverte des bibliothèques de calcul à chaque séance.
+
 Sources techniques primaires consultées :
 https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.ExtraTreesRegressor.html
 https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html
 https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html
+
+Référence de recherche complémentaire : Nicolai Meinshausen, Quantile Regression
+Forests, JMLR7(35):983–999,2006, https://jmlr.org/papers/v7/meinshausen06a.html.
+L'estimation de distributions conditionnelles par feuilles inspire l'approche ;
+notre adaptation ExtraTrees/paires/rectangles ne reprend pas automatiquement les
+garanties théoriques ou résultats empiriques de cet article.

@@ -4,6 +4,7 @@ import sys,json,hashlib,subprocess
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import numpy as np
 import pandas as pd
+from threadpoolctl import threadpool_limits
 from src.models.extension_distributions import extension_neighbors,MonthlyDistribution,project_pairs,target_pairs,states
 from src.models.indicator_research import neighbor_samples
 from src.prediction.weighted_rectangle import weighted_rectangle
@@ -46,7 +47,7 @@ def main():
         for method in methods:
             for feature_name,selected_groups in cfg['feature_sets'].items():
                 columns=[k for g in selected_groups for k in groups[g]]
-                model=MonthlyDistribution(columns,method) if method not in ['anchor_neighbors','extension_neighbors'] else None
+                model=MonthlyDistribution(columns,method,manage_threads=False) if method not in ['anchor_neighbors','extension_neighbors'] else None
                 name=method+'__'+feature_name
                 existing={wm:ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json' for wm in cfg['width_models']}
                 resumed=all(p.exists() for p in existing.values())
@@ -99,6 +100,7 @@ def main():
     save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input=str(feature_path.relative_to(ROOT)),feature_input_sha256=digest(feature_path),
         feature_manifest='data/manifests/extension_features_v7.json',config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
     save_once(output,dict(experiment_id=exp,code_commit=commit,original_model_code_commit='7772e13',
+        threading_resume_incident='results/EXTENSION_V7_THREADING_RESUME.json' if exp.endswith('012') else None,
         resume_incident='results/EXTENSION_V7_SERIALIZATION_INCIDENT.json',config=cfg,results=results,
         state_definition={'0':'both already formed','1':'H extends, L formed','2':'H formed, L extends','3':'both extend'},
         limitations=['unknown targets and missing forecasts penalized globally','same partly certified calendar and stale-volatility proxy as previous studies',
@@ -108,4 +110,5 @@ def main():
     with (ROOT/'results/EXPERIMENT_REGISTRY.csv').open('a') as f:
         f.write(f'{exp},completed_extension_hurdle_research,{cfg_path},{commit},data/manifests/{exp}.json,results/{exp}.json,future_extensions_separated_no_final_no_width_change\n')
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    with threadpool_limits(limits=1):main()

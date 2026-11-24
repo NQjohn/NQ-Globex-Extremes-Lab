@@ -73,3 +73,16 @@ def test_formation_models_do_not_read_current_realized_extreme(kind):
     np.testing.assert_array_equal(y,yy);np.testing.assert_allclose(w,ww);np.testing.assert_allclose(p,pp)
     assert len(p)==4 and abs(p.sum()-1)<1e-10 and (p>=0).all()
     assert meta['training_latest_end']<=meta['model_fit_cutoff']<=now['cutoff']
+
+
+def test_one_global_thread_limit_is_numerically_identical_to_per_call_limit():
+    from threadpoolctl import threadpool_limits
+    past=training_rows();now=dict(mode='midnight',observed=(110.,90.),atr=10.,anchor=100.,
+        session='2022-09-01',cutoff=pd.Timestamp('2022-09-01T00:00Z'),features=dict(x=4.))
+    old=MonthlyDistribution(['x'],'hurdle_forest')
+    a=old.samples(past,now)
+    with threadpool_limits(limits=1):
+        new=MonthlyDistribution(['x'],'hurdle_forest',manage_threads=False)
+        b=new.samples(past,now)
+    for i in [0,1,2]:np.testing.assert_array_equal(a[i],b[i])
+    assert a[3]==b[3]

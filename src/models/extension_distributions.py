@@ -1,5 +1,6 @@
 """Paired extension distributions and explicit four-state hurdle mixtures."""
 import numpy as np
+from contextlib import nullcontext
 from sklearn.ensemble import ExtraTreesRegressor,HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 from threadpoolctl import threadpool_limits
@@ -52,7 +53,11 @@ def tree_model():
 
 
 class MonthlyDistribution:
-    def __init__(self,columns,kind):self.columns=columns;self.kind=kind;self.month=None
+    def __init__(self,columns,kind,manage_threads=True):
+        self.columns=columns;self.kind=kind;self.month=None;self.manage_threads=manage_threads
+
+    def thread_context(self):
+        return threadpool_limits(limits=1) if self.manage_threads else nullcontext()
 
     def _classifier_probs(self,x):
         if self.classifier is None:return np.tile(self.class_constant,(len(x),1))
@@ -76,7 +81,7 @@ class MonthlyDistribution:
             self.scaler[len(self.columns):]=1.
             self.meta=dict(training_samples=len(fit),calibration_samples=len(cal),
                 training_latest_end=max(p['end'] for p in history),model_fit_cutoff=current['cutoff'],fallback=False)
-            with threadpool_limits(limits=1):
+            with self.thread_context():
                 if self.kind!='hurdle_logit_neighbors':
                     self.forest=tree_model()
                     transformed=np.log1p(self.y) if mode=='midnight' else self.y
@@ -103,7 +108,7 @@ class MonthlyDistribution:
             self.month=month
         q=impute(matrix([current],self.columns),self.median)
         assert self.meta['training_latest_end']<=self.meta['model_fit_cutoff']<=current['cutoff']
-        with threadpool_limits(limits=1):
+        with self.thread_context():
             if self.kind=='residual_forest':
                 y=self.residuals+self.forest.predict(q)[0]
                 return y,np.ones(len(y))/len(y),None,self.meta

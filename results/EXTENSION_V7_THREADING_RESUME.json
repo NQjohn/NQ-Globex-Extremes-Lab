@@ -1,0 +1,54 @@
+{
+  "reason": "Replace repeated threadpool controller scans with one enclosing single-thread context; all model parameters unchanged",
+  "numeric_equivalence": "covered by explicit old-versus-new distribution test",
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__liquidity_W1_journal.json",
+      "sha256": "858955af1067102ee7ca2d595cb1731b7e5cbb1d117d0f0c7e57e0d4dcb09aad"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__liquidity_W2_journal.json",
+      "sha256": "7df9325c8bf7c03b4ec507e393fd8c358444718b881b326cd7bedd71928dbc88"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__market_W1_journal.json",
+      "sha256": "70fa93e717b83bd33db096646fa2674b4a910c060f9b386cbaf0da5234b12703"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__market_W2_journal.json",
+      "sha256": "f1b5d53405ba2bf0c33111ddf5d0367752b12493591c6d94c2a447f72f3f91d8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__path_W1_journal.json",
+      "sha256": "03d65ef564d6b151b943d977710531689625ca86373b707c48b7f18d4c9701dd"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__path_W2_journal.json",
+      "sha256": "c475b1a49eb2c38903e0e49c2198e15603e626f40e0f3c5b1d396b978be197b8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_residual_forest__liquidity_W1_journal.json",
+      "sha256": "e5958499badcae7b839cfa6a144b45f2d5553f44e9259517f385e34ac983923b"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_residual_forest__liquidity_W2_journal.json",
+      "sha256": "ccb5ec93c098c236678666ba6066dbf99650bb0f002f81e6f4204886ade84294"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_residual_forest__market_W1_journal.json",
+      "sha256": "2d43d0bf48b6fab1f347685847be6db6dc4cfd3f97f9f7c9c17bd0eb7cc67545"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_residual_forest__market_W2_journal.json",
+      "sha256": "e290299661fa8882f8bb5c5b76b9d601f1c019e5352d4dd9e2f0910fe0c4aec8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_residual_forest__path_W1_journal.json",
+      "sha256": "1282ca2b550d481da8c9d96a9bdf1c79d3767935883fbc93a5af1b5d857763b6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_residual_forest__path_W2_journal.json",
+      "sha256": "e5aa42233f8c9095f1a23875affd1ae5770657217d3dcab261491387d9dc7686"
+    }
+  ]
+}
