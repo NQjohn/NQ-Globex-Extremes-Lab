@@ -1,0 +1,43 @@
+{
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/EXTENSION_MODELS_V7_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_sets": {
+    "market": [
+      "base",
+      "market",
+      "external"
+    ],
+    "path": [
+      "base",
+      "market",
+      "external",
+      "path"
+    ],
+    "liquidity": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity"
+    ]
+  },
+  "experiment_id": "EXP-20261124-011",
+  "methods_by_mode": {
+    "globex_open": [
+      "extension_neighbors"
+    ],
+    "midnight": [
+      "anchor_neighbors",
+      "extension_neighbors"
+    ]
+  }
+}

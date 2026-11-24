@@ -1,0 +1,12 @@
+{
+  "input": "data\\processed\\indicator_examples_iv_v6.json",
+  "input_sha256": "fbed48197ac7b0e510536f1b4d90d5d46b1db9b9f866f459d3f6095e0799bb22",
+  "output": "data\\processed\\extension_examples_v7.json",
+  "output_sha256": "68e299186c7ebf14835e50d1ec586a4a512197b0fd643bfa6782e1ee8867d38b",
+  "bar_cache": "data/processed/databento_5m_all_contracts_2017_2024.parquet",
+  "bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "rows": 4130,
+  "holdout_price_rows_read": 0,
+  "policy": "5m closed paths only; 18h uses last completed session, midnight uses current prefix; prior period levels from ended records only",
+  "screenshot_claim": "Lambda_sigma(MD) conceptual framework; no computable equation or verified 95-percent HOD/LOD coverage supplied"
+}

@@ -1,0 +1,103 @@
+"""Frozen same-session evaluation of signed forecasts versus future extensions."""
+from pathlib import Path
+import sys,json,hashlib,subprocess
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import numpy as np
+import pandas as pd
+from src.models.extension_distributions import extension_neighbors,MonthlyDistribution,project_pairs,target_pairs,states
+from src.models.indicator_research import neighbor_samples
+from src.prediction.weighted_rectangle import weighted_rectangle
+from src.prediction.zones import width
+from src.prediction.store import save_once
+from src.evaluation.metrics import evaluate
+from src.cli import json_safe
+
+ROOT=Path(__file__).resolve().parents[1]
+def digest(p):
+    with Path(p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+
+def state_report(rows):
+    known=[r for r in rows if r.get('true_extension_state') is not None and r.get('state_probabilities') is not None]
+    if not known:return None
+    probs=np.asarray([r['state_probabilities'] for r in known]);truth=np.asarray([r['true_extension_state'] for r in known])
+    one=np.eye(4)[truth];clim=np.asarray([r['state_climatology'] for r in known])
+    return dict(sessions=len(known),brier_multiclass=float(np.mean(np.sum((probs-one)**2,axis=1))),
+        climatology_brier=float(np.mean(np.sum((clim-one)**2,axis=1))),
+        log_loss=float(-np.log(np.maximum(probs[np.arange(len(truth)),truth],1e-12)).mean()),
+        state_accuracy=float((probs.argmax(axis=1)==truth).mean()),
+        observed_counts=np.bincount(truth,minlength=4).tolist(),mean_predicted_probabilities=probs.mean(axis=0).tolist())
+
+def main():
+    cfg_path=sys.argv[1];cfg=json.loads((ROOT/cfg_path).read_text());exp=cfg['experiment_id']
+    output=ROOT/f'results/{exp}.json'
+    if output.exists():raise FileExistsError('Immutable experiment')
+    assert cfg['holdout_start']=='2025-01-01' and cfg['width_models']==['W1','W2']
+    feature_path=ROOT/'data/processed/extension_examples_v7.json'
+    data=json.loads(feature_path.read_text());groups=json.loads((ROOT/'configs/extension_feature_groups_v7.json').read_text())
+    for p in data:
+        assert p['session']<'2025-01-01'
+        for key in ['cutoff','end','feature_source_latest']:
+            if p.get(key) is not None:p[key]=pd.Timestamp(p[key])
+        assert p['feature_source_latest'] is None or p['feature_source_latest']<=p['cutoff']
+    commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
+    results=[];journals=[];leader=[]
+    for mode,methods in cfg['methods_by_mode'].items():
+        examples=[p for p in data if p['mode']==mode]
+        for method in methods:
+            for feature_name,selected_groups in cfg['feature_sets'].items():
+                columns=[k for g in selected_groups for k in groups[g]]
+                model=MonthlyDistribution(columns,method) if method not in ['anchor_neighbors','extension_neighbors'] else None
+                outputs={wm:[] for wm in cfg['width_models']}
+                for i,p in enumerate(examples):
+                    if p['session']<cfg['evaluation_start']:continue
+                    history=[r for r in examples[:i] if r['training_valid'] and r['end']<=p['cutoff']][-cfg['train_window']:]
+                    points=None;metadata={};reason=p.get('input_reason');prob=None;clim=None
+                    if p['valid'] and len(history)>=cfg['min_train']:
+                        if method=='anchor_neighbors':
+                            y,metadata=neighbor_samples(history,p,columns,cfg['min_train']);weights=np.ones(len(y))/len(y)
+                            points=project_pairs(y,p,extension=False)
+                            if mode=='midnight':
+                                h,l=p['observed'];extensions=np.column_stack([np.maximum(points[:,0]-h,0),np.maximum(l-points[:,1],0)])
+                                prob=np.bincount(states(extensions),weights=weights,minlength=4)
+                        else:
+                            y,weights,prob,metadata=model.samples(history,p,cfg['min_train']) if model else extension_neighbors(history,p,columns,cfg['min_train'])
+                            points=project_pairs(y,p)
+                        assert metadata['training_latest_end']<=p['cutoff']
+                        if mode=='midnight':clim=(np.bincount(states(target_pairs(history)),minlength=4)+1)/(len(history)+4)
+                    elif p['valid']:reason='insufficient_training_history'
+                    # Realized state is attached AFTER prediction, for scoring only.
+                    truth=int(states(target_pairs([p]))[0]) if mode=='midnight' and p['hod'] is not None and p['observed'] is not None else None
+                    for wm in outputs:
+                        row={k:v for k,v in p.items() if k!='features'}
+                        name=method+'__'+feature_name
+                        row.update(feature_set=name,model_family=method,feature_groups=selected_groups,hod_zone=None,lod_zone=None,
+                            reason=reason,state_probabilities=prob,state_climatology=clim,true_extension_state=truth,**metadata)
+                        if points is not None:
+                            cap=width(wm,p['anchor']);(hz,lz),mass=weighted_rectangle(points,weights,cap,p['observed'])
+                            row.update(hod_zone=hz,lod_zone=lz,width_cap=cap,predictive_rectangle_mass=mass,reason=None)
+                        outputs[wm].append(row)
+                for wm,rows in outputs.items():
+                    metrics=evaluate(rows);name=method+'__'+feature_name
+                    path=ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json'
+                    save_once(path,json_safe(rows));journals.append(dict(file=str(path.relative_to(ROOT)),sha256=digest(path),rows=len(rows)))
+                    by_year={str(y):evaluate([p for p in rows if p['session'].startswith(str(y))]) for y in range(2019,2025)}
+                    by_state={str(s):evaluate([p for p in rows if p.get('true_extension_state')==s]) for s in range(4)} if mode=='midnight' else None
+                    future=[{**p,'hod':p['future_hod'],'lod':p['future_lod']} for p in rows] if mode=='midnight' else []
+                    results.append(dict(mode=mode,model=name,method=method,features=feature_name,width_model=wm,metrics=metrics,
+                        by_year=by_year,by_realized_extension_state=by_state,formation_probability_metrics=state_report(rows),
+                        future_only_metrics=evaluate(future) if future else None))
+                    leader.append(dict(experiment_id=exp,mode=mode,model=name,width_model=wm,**{k:metrics[k] for k in
+                        ['sessions','valid_predictions','missing_predictions','unscorable_targets','joint_accuracy','hod_accuracy','lod_accuracy','mean_width']}))
+                    print(exp,mode,name,wm,metrics['valid_predictions'],'/',metrics['sessions'],'joint',round(metrics['joint_accuracy'],6),flush=True)
+    save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input=str(feature_path.relative_to(ROOT)),feature_input_sha256=digest(feature_path),
+        feature_manifest='data/manifests/extension_features_v7.json',config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
+    save_once(output,dict(experiment_id=exp,code_commit=commit,config=cfg,results=results,
+        state_definition={'0':'both already formed','1':'H extends, L formed','2':'H formed, L extends','3':'both extend'},
+        limitations=['unknown targets and missing forecasts penalized globally','same partly certified calendar and stale-volatility proxy as previous studies',
+        'public IV vintages and exact release times uncertified','image Lambda_sigma(MD) supplied no computable formula or verified success evidence',
+        'validation already consulted; multiple exploratory comparisons not corrected; final NQ holdout closed']))
+    pd.DataFrame(leader).to_csv(ROOT/f'results/{exp}_LEADERBOARD.csv',index=False)
+    with (ROOT/'results/EXPERIMENT_REGISTRY.csv').open('a') as f:
+        f.write(f'{exp},completed_extension_hurdle_research,{cfg_path},{commit},data/manifests/{exp}.json,results/{exp}.json,future_extensions_separated_no_final_no_width_change\n')
+
+if __name__=='__main__':main()

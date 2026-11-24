@@ -1,0 +1,10 @@
+{
+  "source": "user-provided screenshot",
+  "file": "data\\raw\\market_delivery_user_reference.png",
+  "sha256": "439f02671fee75a0e255052876cef4a876afb71f3b8151932127d9396850ee62",
+  "redistributed": false,
+  "title": "Project Formula: Lambda_sigma(MD)",
+  "observed_claim": "up to 95-percent execution rate",
+  "status": "not a verified joint HOD/LOD forecast hit rate; no computable formula supplied",
+  "testable_variables": "past known day/week/month extremes, volume-weighted deviations and causal confluence distances"
+}
