@@ -1,0 +1,10 @@
+{
+  "status": "real_computed_provisional_calendar_and_contract_audit_pending",
+  "method": "SMA of true range, 14 completed nominal Globex sessions",
+  "value": 1166.3214285714287,
+  "last_completed_session": "2026-11-23",
+  "observations": 14,
+  "market_context": "Continuous adjusted NQ1!; 23 hourly bars for each of last 15 nominal sessions; no actual contract mapping in CSV",
+  "manifest": "data/manifests/tradingview_launch.json",
+  "production_allowed": false
+}

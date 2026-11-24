@@ -1,0 +1,6 @@
+2026-11-24
+Command: rtk proxy python -m pytest -q
+Observed result: 22 passed in 1.89s (exit code 0).
+Tests are deterministic fixtures, not market-performance evidence.
+EXP-20261124-001 completed with exit code 0, twelve real-history comparisons.
+Initial remote verification: refs/heads/main = 87b7c482ab489035aaff552637432051ff492653.

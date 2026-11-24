@@ -1,0 +1,14 @@
+{
+  "calendar": "nominal_unverified",
+  "complete_nominal_sessions": 877,
+  "data_kind": "real_local_derived_not_synthetic",
+  "development_validation_sessions": 3779,
+  "file": "nq_5m.parquet",
+  "holdout_start": "2025-01-01",
+  "license": "redistribution_not_established_no_raw_upload",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3",
+  "python": "3.12.10",
+  "sha256": "684060abb991fa512f1bf4cd44ed529a2976838ea019eb6a08334638664594bd",
+  "source_method": "prior observed session maximum volume outright; no back adjustment; inherited derivative not independently rebuilt"
+}

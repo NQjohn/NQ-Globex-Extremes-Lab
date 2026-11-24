@@ -3,6 +3,9 @@
 Read docs/MISSION_ORIGINAL.md before changing scope. Default storage: D:\Projets.
 Prefix shell commands with rtk (see C:\Users\John\.codex\RTK.md).
 Use TradingView through the integrated browser only.
+Reference indicators are those designated by the user via the 🧊 layout/template;
+consult NQjohn/indicators_TV, NQjohn/Kestrel and NQjohn/josh_hod_lod first.
+Keep exact script versions and distinguish personal reference copies from historical originals.
 This is statistical HOD/LOD research, never an execution system.
 Primary metric: joint coverage on ALL eligible sessions, missing forecasts count as failures.
 80% is a target, never an assumed result. No fabricated data, ATR, indicator identity or performance.

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "tradingview_20261124_5m.csv",
+    "rows": 317,
+    "columns": [
+      "time",
+      "open",
+      "high",
+      "low",
+      "close"
+    ],
+    "start": "2026-11-23T11:50:00-05:00",
+    "end": "2026-11-24T15:10:00-05:00",
+    "sha256": "99b325af50c585e513839c0fa0106461f1c69d2d4d8167750c3a666af02fa0cc",
+    "source": "TradingView official integrated-browser CSV export",
+    "retrieved_on": "2026-11-24",
+    "symbol": "CME_MINI:NQ1!",
+    "adjustment": "B-ADJ enabled",
+    "minutes": 5,
+    "actual_contract_mapping": null,
+    "volume_available": false,
+    "redistribution": "unknown_not_uploaded"
+  },
+  {
+    "file": "tradingview_20261124_60m.csv",
+    "rows": 2231,
+    "columns": [
+      "time",
+      "open",
+      "high",
+      "low",
+      "close"
+    ],
+    "start": "2026-07-10T12:00:00-04:00",
+    "end": "2026-11-24T15:00:00-05:00",
+    "sha256": "7db1941e6cfbacdcc96a896c11ff065a228e4ad73d3c298bd96db917839a5153",
+    "source": "TradingView official integrated-browser CSV export",
+    "retrieved_on": "2026-11-24",
+    "symbol": "CME_MINI:NQ1!",
+    "adjustment": "B-ADJ enabled",
+    "minutes": 60,
+    "actual_contract_mapping": null,
+    "volume_available": false,
+    "redistribution": "unknown_not_uploaded"
+  }
+]

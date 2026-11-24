@@ -26,8 +26,11 @@ def load_bars(path, minutes=1):
         (df.high < df[["open", "close"]].max(axis=1)) |
         (df.high < df.low) | (df.volume < 0) | (df.low <= 0)).any():
         raise ValueError("Invalid OHLCV")
-    df["available_at"] = df.timestamp + pd.Timedelta(minutes=minutes)
+    df["bar_end"] = df.timestamp + pd.Timedelta(minutes=minutes)
+    df["available_at"] = df.bar_end
     if "received_at" in df:
+        if not df.received_at.astype(str).str.contains(r"Z$|[+-]\d\d:\d\d$", regex=True).all():
+            raise ValueError("Explicit received_at timezone required")
         received = pd.to_datetime(df.received_at, utc=True)
         df["available_at"] = pd.concat([df.available_at, received], axis=1).max(axis=1)
     return df.sort_values(["timestamp", "contract"]).reset_index(drop=True)
@@ -68,7 +71,8 @@ def assign_sessions(bars, schedule):
     out = bars.copy()
     out["session"] = None
     for row in schedule.itertuples():
-        mask = (out.timestamp >= row.start) & (out.available_at <= row.end)
+        physical_end = out.bar_end if "bar_end" in out else out.available_at
+        mask = (out.timestamp >= row.start) & (physical_end <= row.end)
         out.loc[mask, "session"] = str(row.session)
     return out
 

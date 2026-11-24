@@ -8,14 +8,43 @@
   "atr_reference_date": null,
   "atr_reference_manifest": null,
   "atr_reference_context": "Unavailable: no audited historical input yet",
-  "publication_modes": ["globex_open", "midnight"],
-  "width_models": ["W1", "W2", "W3", "W5"],
+  "publication_modes": [
+    "globex_open",
+    "midnight"
+  ],
+  "width_models": [
+    "W1",
+    "W2",
+    "W3",
+    "W5"
+  ],
   "w4_alias": "W3",
-  "timeframes_minutes": [1, 3, 5, 15, 30, 60, 240],
-  "aggregate_timeframes": ["daily", "weekly"],
+  "timeframes_minutes": [
+    1,
+    3,
+    5,
+    15,
+    30,
+    60,
+    240
+  ],
+  "aggregate_timeframes": [
+    "daily",
+    "weekly"
+  ],
   "min_train": 60,
   "final_test_sessions": 250,
   "bootstrap_block_sessions": 10,
   "seed": 271828,
-  "production_enabled": false
+  "production_enabled": false,
+  "atr_reference_candidate": {
+    "status": "real_computed_provisional_calendar_and_contract_audit_pending",
+    "method": "SMA of true range, 14 completed nominal Globex sessions",
+    "value": 1166.3214285714287,
+    "last_completed_session": "2026-11-23",
+    "observations": 14,
+    "market_context": "Continuous adjusted NQ1!; 23 hourly bars for each of last 15 nominal sessions; no actual contract mapping in CSV",
+    "manifest": "data/manifests/tradingview_launch.json",
+    "production_allowed": false
+  }
 }

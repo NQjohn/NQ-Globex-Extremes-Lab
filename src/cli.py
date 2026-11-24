@@ -2,10 +2,23 @@ import argparse
 import json
 from pathlib import Path
 import pandas as pd
+import math
 from src.data.pipeline import load_bars, load_schedule, daily_sessions
 from src.backtesting.walk_forward import build_examples, walk_forward
 from src.evaluation.metrics import evaluate
 from src.prediction.store import save_once
+
+
+def json_safe(value):
+    if isinstance(value, dict):
+        return {k: json_safe(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(v) for v in value]
+    if isinstance(value, float) and not math.isfinite(value):
+        return None
+    if isinstance(value, pd.Timestamp):
+        return value.isoformat()
+    return value
 
 
 def main():
@@ -39,7 +52,7 @@ def main():
             for kind in ["atr_half", "atr_median", "empirical_mass"]:
                 for wm in ["W1", "W2"]:
                     rows = walk_forward(examples, kind, wm, evaluation_start=args.evaluation_start)
-                    serial = json.loads(json.dumps(rows, default=str))
+                    serial = json_safe(rows)
                     payload["results"].append(dict(mode=mode, model=kind, width_model=wm,
                                                    metrics=evaluate(rows), predictions=serial))
     save_once(args.output, payload)

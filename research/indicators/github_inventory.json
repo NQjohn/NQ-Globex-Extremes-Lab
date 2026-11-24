@@ -1,0 +1,151 @@
+{
+  "repository": "NQjohn/indicators_TV",
+  "consulted_on": "2026-11-24",
+  "files": [
+    {
+      "path": "IMP_josh_request.pine",
+      "git_blob_sha": "fcc14f22705a27cd287cc40bdcc562428454eb01",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/IMP_josh_request.pine"
+    },
+    {
+      "path": "KESTREL.md",
+      "git_blob_sha": "e3f0dd134240851aa23a6b0d1adfda93ded520fe",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/KESTREL.md"
+    },
+    {
+      "path": "a_plus_eq_setups.pine",
+      "git_blob_sha": "344684f085064cb779841c561b1725dc5e1d4493",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/a_plus_eq_setups.pine"
+    },
+    {
+      "path": "algorithmic_tick_predictor.pine",
+      "git_blob_sha": "842acc5b04c1d1000f3a65e51360158c5ba5d613",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/algorithmic_tick_predictor.pine"
+    },
+    {
+      "path": "all_in_one.pine",
+      "git_blob_sha": "673e5936a998484cc6a0deb736838b7bb081c200",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/all_in_one.pine"
+    },
+    {
+      "path": "archive",
+      "git_blob_sha": "6d0d00428d1d858ea5fd8926fd67f2a5b24dd3e9",
+      "url": "https://github.com/NQjohn/indicators_TV/tree/main/archive"
+    },
+    {
+      "path": "checklist_minimal.pine",
+      "git_blob_sha": "69eac4d6751d3b0a321fdc0a08361a209bdd7fa6",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/checklist_minimal.pine"
+    },
+    {
+      "path": "cme_4pm_fixing_nodes.pine",
+      "git_blob_sha": "51877720cb05ecd230423c550a37b986e1b0b23e",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/cme_4pm_fixing_nodes.pine"
+    },
+    {
+      "path": "conf.pine",
+      "git_blob_sha": "ce93cc6702c76aa240ed7d0e521f552d02c40354",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/conf.pine"
+    },
+    {
+      "path": "hodlod_clock.pine",
+      "git_blob_sha": "1000b696d74f53cdd63416d5838cd2a3dc81cd4c",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/hodlod_clock.pine"
+    },
+    {
+      "path": "hodlod_levels.pine",
+      "git_blob_sha": "1a89bc94a2e80bdc2eb1444b87409ec990e69158",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/hodlod_levels.pine"
+    },
+    {
+      "path": "hodlod_zones_rebuild.pine",
+      "git_blob_sha": "a786f98fc99035501fda6db5b18787528cb1ecfe",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/hodlod_zones_rebuild.pine"
+    },
+    {
+      "path": "ict_opening_price_line_fixed.pine",
+      "git_blob_sha": "bb25349f8f03e49a15f85b5130fd2e4c1e708176",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/ict_opening_price_line_fixed.pine"
+    },
+    {
+      "path": "imp_levels.pine",
+      "git_blob_sha": "dae9bcd8656215c96795a4658a5db343f83c6d84",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/imp_levels.pine"
+    },
+    {
+      "path": "imp_tapda.pine",
+      "git_blob_sha": "8b421ade6e9a25d180f1a721a608af974b69d633",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/imp_tapda.pine"
+    },
+    {
+      "path": "interactive_lit_ob_micro_zone.pine",
+      "git_blob_sha": "9b92f279828bc8b1dedae480094025af59b8e3d9",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/interactive_lit_ob_micro_zone.pine"
+    },
+    {
+      "path": "kestrel.pine",
+      "git_blob_sha": "90854eb5477d7c2865518d35c512a8be8596df0d",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/kestrel.pine"
+    },
+    {
+      "path": "kestrel_c10_rejection_1s.pine",
+      "git_blob_sha": "9c08b586ed75e07b5f5974010f0dcf068869be50",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/kestrel_c10_rejection_1s.pine"
+    },
+    {
+      "path": "kestrel_c8_rejection_15s.pine",
+      "git_blob_sha": "fb991a85c09ad18e8beb1d115c6a8ee12b379310",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/kestrel_c8_rejection_15s.pine"
+    },
+    {
+      "path": "kestrel_c9_rejection_5s.pine",
+      "git_blob_sha": "53a3594c58607fccef0e2847ebab54cc3f5398da",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/kestrel_c9_rejection_5s.pine"
+    },
+    {
+      "path": "kestrel_pink_rsi2m7_mtf.pine",
+      "git_blob_sha": "9d1b9aca4eb157683f4eac2ccf631dc379715931",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/kestrel_pink_rsi2m7_mtf.pine"
+    },
+    {
+      "path": "pd_pw_hl_minimal.pine",
+      "git_blob_sha": "9553c4279ffa9b8077511f40d50a85fef6f133ee",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/pd_pw_hl_minimal.pine"
+    },
+    {
+      "path": "powell_trades_v11.pine",
+      "git_blob_sha": "1cd665dc79dde1de72b48ef0347339e095d3081a",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/powell_trades_v11.pine"
+    },
+    {
+      "path": "quant_vwap",
+      "git_blob_sha": "00c9d1e9714456ea2cfe9ece42039bd227864834",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/quant_vwap"
+    },
+    {
+      "path": "separator.pine",
+      "git_blob_sha": "6852d239266c9f9be8282a47d00bacd9db93b117",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/separator.pine"
+    },
+    {
+      "path": "session_levels_vwap_sweeps.pine",
+      "git_blob_sha": "938b90cf56a47b27488fc6c17251c9e9a08d9558",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/session_levels_vwap_sweeps.pine"
+    },
+    {
+      "path": "sessions_minimal.pine",
+      "git_blob_sha": "aca6c11efd0dfe0cf12f3957ad92db2b041ce10a",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/sessions_minimal.pine"
+    },
+    {
+      "path": "tapda.pine",
+      "git_blob_sha": "bc6e683860bf8eb0f43b4f6a42b89f78da4a10f6",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/tapda.pine"
+    },
+    {
+      "path": "vvhl_suite.pine",
+      "git_blob_sha": "5048987848911c33f26b6d7b2c4f6c737ada0dc8",
+      "url": "https://github.com/NQjohn/indicators_TV/blob/main/vvhl_suite.pine"
+    }
+  ]
+}

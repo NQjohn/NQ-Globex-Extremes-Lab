@@ -1,1 +1,2 @@
 experiment_id,status,config,code_commit,data_manifest,results,limitations
+EXP-20261124-001,completed_exploratory,configs/exploratory_v1.json,69d681905267fe20ac5c23bf9dca406bdf0769a5,data/manifests/EXP-20261124-001.json,results/EXP-20261124-001.json,unverified_calendar_no_production

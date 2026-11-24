@@ -9,6 +9,8 @@ from src.data.pipeline import session_bounds, load_bars, load_schedule
 from src.evaluation.metrics import evaluate, block_ci
 from src.models.baselines import maximum_mass
 from src.backtesting.walk_forward import build_examples, walk_forward
+from src.data.pipeline import assign_sessions
+from src.cli import json_safe
 
 
 def test_wilder_seed_and_recursion():
@@ -107,3 +109,18 @@ def test_unverified_calendar_rejected(tmp_path):
     pd.DataFrame([dict(session='2026-01-01',start='2026-01-01T00:00:00Z',end='2026-01-01T01:00:00Z',source_url='test',verified=False)]).to_csv(p,index=False)
     with pytest.raises(ValueError,match='Unverified'):
         load_schedule(p)
+
+
+def test_delayed_bar_stays_in_target_session(tmp_path):
+    p=tmp_path/'bars.csv'
+    pd.DataFrame([dict(timestamp='2026-11-23T21:55:00Z',received_at='2026-11-23T22:02:00Z',open=100,high=102,low=99,close=101,volume=2,contract='NQZ6')]).to_csv(p,index=False)
+    bars=load_bars(p,5)
+    schedule=pd.DataFrame([dict(session='2026-11-23',start=pd.Timestamp('2026-11-22T23:00:00Z'),end=pd.Timestamp('2026-11-23T22:00:00Z'))])
+    assert assign_sessions(bars,schedule).session.iloc[0]=='2026-11-23'
+    assert bars.available_at.iloc[0] > schedule.end.iloc[0]
+
+
+def test_missing_values_serialize_without_fake_numbers():
+    cleaned=json_safe({'atr':float('nan'),'time':pd.Timestamp('2026-11-23T22:00:00Z'),'x':(1,2)})
+    assert cleaned['atr'] is None
+    assert json.loads(json.dumps(cleaned,allow_nan=False))['x']==[1,2]
