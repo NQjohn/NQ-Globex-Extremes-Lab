@@ -99,6 +99,15 @@ Bootstrap blocs10,2000répétitions,graine271828 ; IC non corrigés des essais m
 Comparaisons appariées entre contrôles, modèles et ajouts de variables sur les mêmes jours.
 Les53tests précédents et les nouveaux tests de causalité doivent passer avant scoring.
 
+## Reprise technique sans changement statistique
+
+Les premiers lots ont été interrompus par l'export JSON des tableaux de probabilités
+NumPy àminuit. Les journaux18h terminés sous7772e13 sont conservés avec leurs hashes.
+La correction convertit ces probabilités en listes et reprend les journaux complets
+existants sans les modifier. Ni variables, modèles, réglages, cibles, largeur ou
+départages ne changent. L'incident et les fichiers repris sont consignés dans
+results/EXTENSION_V7_SERIALIZATION_INCIDENT.json et les manifests finaux.
+
 Sources techniques primaires consultées :
 https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.ExtraTreesRegressor.html
 https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html

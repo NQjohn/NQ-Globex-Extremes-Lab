@@ -47,8 +47,11 @@ def main():
             for feature_name,selected_groups in cfg['feature_sets'].items():
                 columns=[k for g in selected_groups for k in groups[g]]
                 model=MonthlyDistribution(columns,method) if method not in ['anchor_neighbors','extension_neighbors'] else None
-                outputs={wm:[] for wm in cfg['width_models']}
-                for i,p in enumerate(examples):
+                name=method+'__'+feature_name
+                existing={wm:ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json' for wm in cfg['width_models']}
+                resumed=all(p.exists() for p in existing.values())
+                outputs={wm:json.loads(existing[wm].read_text()) if resumed else [] for wm in cfg['width_models']}
+                for i,p in enumerate([] if resumed else examples):
                     if p['session']<cfg['evaluation_start']:continue
                     history=[r for r in examples[:i] if r['training_valid'] and r['end']<=p['cutoff']][-cfg['train_window']:]
                     points=None;metadata={};reason=p.get('input_reason');prob=None;clim=None
@@ -71,7 +74,8 @@ def main():
                         row={k:v for k,v in p.items() if k!='features'}
                         name=method+'__'+feature_name
                         row.update(feature_set=name,model_family=method,feature_groups=selected_groups,hod_zone=None,lod_zone=None,
-                            reason=reason,state_probabilities=prob,state_climatology=clim,true_extension_state=truth,**metadata)
+                            reason=reason,state_probabilities=prob.tolist() if prob is not None else None,
+                            state_climatology=clim.tolist() if clim is not None else None,true_extension_state=truth,**metadata)
                         if points is not None:
                             cap=width(wm,p['anchor']);(hz,lz),mass=weighted_rectangle(points,weights,cap,p['observed'])
                             row.update(hod_zone=hz,lod_zone=lz,width_cap=cap,predictive_rectangle_mass=mass,reason=None)
@@ -79,7 +83,10 @@ def main():
                 for wm,rows in outputs.items():
                     metrics=evaluate(rows);name=method+'__'+feature_name
                     path=ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json'
-                    save_once(path,json_safe(rows));journals.append(dict(file=str(path.relative_to(ROOT)),sha256=digest(path),rows=len(rows)))
+                    if path.exists():
+                        assert json.loads(path.read_text())==json_safe(rows),'Existing journal is immutable and must reproduce'
+                    else:save_once(path,json_safe(rows))
+                    journals.append(dict(file=str(path.relative_to(ROOT)),sha256=digest(path),rows=len(rows),resumed_unchanged=resumed))
                     by_year={str(y):evaluate([p for p in rows if p['session'].startswith(str(y))]) for y in range(2019,2025)}
                     by_state={str(s):evaluate([p for p in rows if p.get('true_extension_state')==s]) for s in range(4)} if mode=='midnight' else None
                     future=[{**p,'hod':p['future_hod'],'lod':p['future_lod']} for p in rows] if mode=='midnight' else []
@@ -91,7 +98,8 @@ def main():
                     print(exp,mode,name,wm,metrics['valid_predictions'],'/',metrics['sessions'],'joint',round(metrics['joint_accuracy'],6),flush=True)
     save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input=str(feature_path.relative_to(ROOT)),feature_input_sha256=digest(feature_path),
         feature_manifest='data/manifests/extension_features_v7.json',config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
-    save_once(output,dict(experiment_id=exp,code_commit=commit,config=cfg,results=results,
+    save_once(output,dict(experiment_id=exp,code_commit=commit,original_model_code_commit='7772e13',
+        resume_incident='results/EXTENSION_V7_SERIALIZATION_INCIDENT.json',config=cfg,results=results,
         state_definition={'0':'both already formed','1':'H extends, L formed','2':'H formed, L extends','3':'both extend'},
         limitations=['unknown targets and missing forecasts penalized globally','same partly certified calendar and stale-volatility proxy as previous studies',
         'public IV vintages and exact release times uncertified','image Lambda_sigma(MD) supplied no computable formula or verified success evidence',

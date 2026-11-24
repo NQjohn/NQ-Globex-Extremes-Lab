@@ -1,0 +1,39 @@
+{
+  "incident": "NumPy state probability array not JSON serializable on first midnight journal",
+  "original_model_commit": "7772e13",
+  "policy": "representation-only fix; preserve and resume completed journals; no statistical changes",
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-011_globex_open_extension_neighbors__liquidity_W1_journal.json",
+      "sha256": "446552eef0e44f2859015381242ed5557e25bda11130918b11971f3f795702a1"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-011_globex_open_extension_neighbors__liquidity_W2_journal.json",
+      "sha256": "0915bbea48873ac77714d705e4757047bb4c554e7ba90fceb7aa1e596c2310db"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-011_globex_open_extension_neighbors__market_W1_journal.json",
+      "sha256": "15c8eef3c4ad31cd5060cfdb377ef1ef87e34e3b148e5b72d48e366f1fb991a4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-011_globex_open_extension_neighbors__market_W2_journal.json",
+      "sha256": "f08f3c3e9d5c31b90766a79061a4234fe866119173291c7b987b7b8592732dfd"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-011_globex_open_extension_neighbors__path_W1_journal.json",
+      "sha256": "9182f93c76bc132786b1e1d6c62666e5203b669c625e1e9d07af0ff62a2a6982"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-011_globex_open_extension_neighbors__path_W2_journal.json",
+      "sha256": "8af84dae4f53666c390b49d0b12d3f4d4c447896d6269a3238c55658d1ac23d7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__market_W1_journal.json",
+      "sha256": "70fa93e717b83bd33db096646fa2674b4a910c060f9b386cbaf0da5234b12703"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__market_W2_journal.json",
+      "sha256": "f1b5d53405ba2bf0c33111ddf5d0367752b12493591c6d94c2a447f72f3f91d8"
+    }
+  ]
+}
