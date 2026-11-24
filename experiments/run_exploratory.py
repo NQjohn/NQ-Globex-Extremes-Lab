@@ -33,6 +33,7 @@ def prepare(config):
     # Reserve >=2025 before constructing features or accessing target distributions.
     data=data[data.td < pd.Timestamp(config['holdout_start'])].copy()
     data=data.rename(columns={'t':'timestamp','o':'open','h':'high','l':'low','c':'close','v':'volume','symbol':'contract'})
+    data['timestamp']=pd.to_datetime(data.timestamp,utc=True).astype('datetime64[ns, UTC]')
     data['available_at']=data.timestamp+pd.Timedelta(minutes=5)
     data['session']=data.td.dt.strftime('%Y-%m-%d')
     if data.duplicated(['timestamp','contract']).any():
@@ -59,6 +60,7 @@ def prepare(config):
     examples={}
     for mode in ['globex_open','midnight']:
         cutoffs=pd.DataFrame({'session':daily.session,'cutoff':daily.start if mode=='globex_open' else pd.to_datetime(daily.session+' 00:00').dt.tz_localize('America/New_York').dt.tz_convert('UTC')})
+        cutoffs['cutoff']=cutoffs.cutoff.astype('datetime64[ns, UTC]')
         matches=pd.merge_asof(cutoffs.sort_values('cutoff'),ordered[['available_at','close','contract']].rename(columns={'contract':'anchor_contract'}),left_on='cutoff',right_on='available_at',direction='backward').set_index('session')
         rows=[]
         for r in daily.itertuples():
