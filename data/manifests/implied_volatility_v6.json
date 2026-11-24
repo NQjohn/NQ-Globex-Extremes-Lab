@@ -1,0 +1,28 @@
+{
+  "source": "FRED / CBOE VXNCLS and VIXCLS",
+  "source_csv": "data\\raw\\fred_vxn_vix_2016_2024.csv",
+  "source_sha256": "dfed3df5d4c115ad2c5fa2e8854d7882976c7ab5cabe0e3f15e1582454871074",
+  "urls": [
+    "https://fred.stlouisfed.org/series/VXNCLS",
+    "https://fred.stlouisfed.org/series/VIXCLS"
+  ],
+  "downloaded_on": "2026-11-24",
+  "retained_dates": [
+    "2016-01-01",
+    "2024-12-31"
+  ],
+  "rows": 4130,
+  "rows_with_iv": 4130,
+  "output": "data\\processed\\indicator_examples_iv_v6.json",
+  "output_sha256": "fbed48197ac7b0e510536f1b4d90d5d46b1db9b9f866f459d3f6095e0799bb22",
+  "input": "data/processed/indicator_examples_v4.json",
+  "input_sha256": "66fc985dcc7c23334004994c7a9287912f60602a7f41f31fb346b9354a797d23",
+  "holdout_NQ_price_rows_read": 0,
+  "availability": "observation date + 2 business dates at 18h NY, conservative assumption not a vintage certificate",
+  "limitations": [
+    "FRED historical series may be revised; historical vintages and exact publication times not certified",
+    "server ignored date-range parameters; response dates filtered before numerical parsing, out-of-range rows not retained",
+    "CBOE copyrighted series: raw observations not redistributed; source cited",
+    "VXN multiplier inherited from Kestrel rebuild, not re-estimated on this validation"
+  ]
+}

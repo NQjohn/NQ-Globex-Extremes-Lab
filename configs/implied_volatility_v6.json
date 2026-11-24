@@ -1,0 +1,35 @@
+{
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/IMPLIED_VOLATILITY_V6_PROTOCOL.md",
+  "promote_to_production": false,
+  "experiment_id": "EXP-20261124-010",
+  "method": "neighbors",
+  "feature_sets": {
+    "market_iv": [
+      "base",
+      "market",
+      "external"
+    ],
+    "all_market_iv": [
+      "base",
+      "quant",
+      "kestrel",
+      "josh",
+      "lit_auto",
+      "market",
+      "external"
+    ]
+  },
+  "feature_input": "data/processed/indicator_examples_iv_v6.json",
+  "feature_groups": "configs/indicator_feature_groups_iv_v6.json",
+  "feature_manifest": "data/manifests/implied_volatility_v6.json",
+  "feasible_support": true
+}

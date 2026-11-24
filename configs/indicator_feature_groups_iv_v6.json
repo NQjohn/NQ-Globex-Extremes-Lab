@@ -1,0 +1,67 @@
+{
+  "base": [
+    "log_atr_price",
+    "observed_high",
+    "observed_low"
+  ],
+  "quant": [
+    "quant_vwap",
+    "quant_sd",
+    "quant_z",
+    "quant_upper_sweeps",
+    "quant_lower_sweeps"
+  ],
+  "kestrel": [
+    "kestrel_gk",
+    "kestrel_yz",
+    "kestrel_har",
+    "kestrel_15s_long_count",
+    "kestrel_15s_long_distance",
+    "kestrel_15s_long_age",
+    "kestrel_15s_short_count",
+    "kestrel_15s_short_distance",
+    "kestrel_15s_short_age",
+    "kestrel_5s_long_count",
+    "kestrel_5s_long_distance",
+    "kestrel_5s_long_age",
+    "kestrel_5s_short_count",
+    "kestrel_5s_short_distance",
+    "kestrel_5s_short_age"
+  ],
+  "josh": [
+    "josh_long_count",
+    "josh_long_distance",
+    "josh_long_age",
+    "josh_long_eq_count",
+    "josh_short_count",
+    "josh_short_distance",
+    "josh_short_age",
+    "josh_short_eq_count"
+  ],
+  "lit_auto": [
+    "lit_poc",
+    "lit_top",
+    "lit_bottom"
+  ],
+  "market": [
+    "return_60",
+    "return_240",
+    "return_360",
+    "range_360",
+    "position_360",
+    "log_volume_360",
+    "prior_range",
+    "prior_body",
+    "weekday_sin",
+    "weekday_cos"
+  ],
+  "external": [
+    "log_vxn",
+    "vxn_vix_ratio",
+    "vxn_change5",
+    "vxn_gk",
+    "vxn_yz",
+    "vxn_har",
+    "iv_age_days"
+  ]
+}

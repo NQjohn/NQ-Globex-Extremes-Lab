@@ -7,6 +7,7 @@ import pandas as pd
 from src.models.indicator_research import MonthlyBooster,neighbor_samples
 from src.models.baselines import joint_maximum_mass
 from src.prediction.zones import width
+from src.prediction.feasible_support import align_to_observed
 from src.prediction.store import save_once
 from src.evaluation.metrics import evaluate
 from src.cli import json_safe
@@ -22,8 +23,8 @@ def main():
     if output.exists():raise FileExistsError('Immutable results')
     assert cfg['holdout_start']=='2025-01-01' and cfg['evaluation_end']=='2024-12-31'
     assert cfg['width_models']==['W1','W2']
-    feature_path=ROOT/'data/processed/indicator_examples_v4.json'
-    rows=json.loads(feature_path.read_text());groups=json.loads((ROOT/'configs/indicator_feature_groups_v4.json').read_text())
+    feature_path=ROOT/cfg.get('feature_input','data/processed/indicator_examples_v4.json')
+    rows=json.loads(feature_path.read_text());groups=json.loads((ROOT/cfg.get('feature_groups','configs/indicator_feature_groups_v4.json')).read_text())
     for e in rows:
         assert e['session']<'2025-01-01'
         for k in ['cutoff','end','feature_source_latest']:
@@ -54,6 +55,7 @@ def main():
                         cap=width(wm,e['anchor'])
                         projected=e['anchor']+sample*e['atr']
                         h,l=joint_maximum_mass(projected,cap,e['observed'])
+                        if cfg.get('feasible_support',False):h,l=align_to_observed(h,l,e['observed'])
                         row.update(hod_zone=h,lod_zone=l,width_cap=cap,reason=None)
                     if e['observed'] is not None and e['hod'] is not None:
                         row['hod_already_formed']=e['hod']==e['observed'][0]
@@ -74,8 +76,8 @@ def main():
                 leader.append(dict(experiment_id=exp,mode=mode,model=name,method=cfg['method'],width_model=wm,
                     **{k:metrics[k] for k in ['sessions','valid_predictions','missing_predictions','unscorable_targets','joint_accuracy','hod_accuracy','lod_accuracy','mean_width']}))
                 print(exp,mode,name,wm,metrics['valid_predictions'],'/',metrics['sessions'],'joint',round(metrics['joint_accuracy'],6),flush=True)
-    save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input='data/processed/indicator_examples_v4.json',
-        feature_input_sha256=digest(feature_path),feature_manifest='data/manifests/indicator_features_v4.json',
+    save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input=str(feature_path.relative_to(ROOT)),
+        feature_input_sha256=digest(feature_path),feature_manifest=cfg.get('feature_manifest','data/manifests/indicator_features_v4.json'),
         config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
     save_once(output,dict(experiment_id=exp,code_commit=commit,config=cfg,results=records,
         limitations=['retrospective research versions, no numerical TradingView parity certification',
