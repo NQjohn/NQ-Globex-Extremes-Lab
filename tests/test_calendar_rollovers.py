@@ -96,6 +96,59 @@ def test_forecast_count_separate_from_unknown_target():
     assert result['joint_accuracy']==0
 
 
+def test_extra_bar_invariance_is_not_permission_to_ignore_new_extrema():
+    data,cal=fixture_data()
+    t=local_time('2024-03-05','17:00')
+    extra=dict(timestamp=t,available_at=t+pd.Timedelta(minutes=5),contract='NQH4',
+               open=100.,high=101.,low=99.,close=100.,volume=1)
+    altered=pd.concat([data,pd.DataFrame([extra])],ignore_index=True)
+    _,strict,_=prepare_snapshots(altered,cal)
+    _,robust,_=prepare_snapshots(altered,cal,quality_policy='extrema_invariant_v3')
+    assert not strict.iloc[-1].target_complete
+    assert robust.iloc[-1].target_complete
+    altered.loc[altered.timestamp==t,'high']=102.
+    _,changed,_=prepare_snapshots(altered,cal,quality_policy='extrema_invariant_v3')
+    assert not changed.iloc[-1].target_complete
+
+
+def test_bounded_missing_tr_is_explicit_stale_proxy_and_expires():
+    state=WilderState(3,max_missing=3)
+    for tr in [10,10,10]: state.update(tr)
+    for age in [1,2,3]:
+        state.update(float('nan'))
+        assert state.value==10 and state.missing_age==age
+    state.update(float('nan'))
+    assert state.value is None
+    for tr in [20,20,20]: state.update(tr)
+    assert state.value==20 and state.missing_age==0
+
+
+def test_vendor_embargo_does_not_erase_current_forecast_features():
+    data,cal=fixture_data()
+    # Same fixture prices relocated to a known degraded date and its warmup.
+    cal=build_calendar('2020-01-02','2020-02-28')
+    rows=[]
+    for day in cal.to_dict('records'):
+        if day['is_open']:
+            for t in expected_grid(day):
+                rows.append(dict(timestamp=t,available_at=t+pd.Timedelta(minutes=5),contract='NQH0',
+                                 open=100.,high=101.,low=99.,close=100.,volume=10))
+    ex,ledger,_=prepare_snapshots(pd.DataFrame(rows),cal,quality_policy='extrema_invariant_v3')
+    by=ledger.set_index('session')
+    assert by.loc['2020-02-27','vendor_degraded_date_embargo']
+    assert not by.loc['2020-02-27','target_complete']
+    assert next(r for r in ex['globex_open'] if r['session']=='2020-02-27')['valid']
+
+
+def test_bounded_proxy_still_causal_after_future_corruption():
+    data,cal=fixture_data()
+    cutoff=local_time('2024-03-05','00:00')
+    before,_,_=prepare_snapshots(data,cal,quality_policy='extrema_invariant_v3',max_missing_tr=14)
+    after,_,_=prepare_snapshots(data[data.timestamp<=cutoff],cal,quality_policy='extrema_invariant_v3',max_missing_tr=14)
+    for key in ['anchor','atr','valid','observed','volatility_missing_age']:
+        assert before['midnight'][-1][key]==after['midnight'][-1][key]
+
+
 def test_parquet_straddling_group_is_never_admitted(tmp_path):
     import pyarrow as pa
     import pyarrow.parquet as pq

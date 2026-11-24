@@ -1,0 +1,43 @@
+{
+  "experiment_id": "EXP-20261124-004",
+  "status": "research_calendar_reviewed_holiday_certification_partial",
+  "input": "data/processed/databento_5m_all_contracts_2017_2024.parquet",
+  "input_manifest": "data/manifests/databento_preholdout_v2.json",
+  "development_start": "2017-01-01",
+  "development_end": "2018-12-31",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "min_train": 60,
+  "train_window": 504,
+  "models": [
+    "atr_half",
+    "atr_median",
+    "empirical_mass"
+  ],
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "calendar": "src/data/cme_calendar.py + configs/cme_nq_calendar_2017_2024_v2.csv",
+  "calendar_library": "pandas-market-calendars==5.4.0 with documented rule corrections",
+  "contract_selection": "largest previous completed OPEN session volume, no return to older expiry, third-Friday expiry guard; frozen for session",
+  "atr": "Wilder proxy over valid TR observations; retain at most 14 consecutive missing TR sessions; explicit stale age; not exact daily ATR14",
+  "anchor": "A: prior same-contract completed close, fresh within 15min of prior session close; B: last closed 5m at midnight",
+  "target_quality": "full grid plus extrema-invariant extra records; vendor degraded UTC-day overlap quarantined",
+  "feature_quality": "independent of future target completeness; midnight requires complete closed-bar prefix",
+  "exclusions": "scheduled closed dates only, before viewing model scores",
+  "data_fill": "none; no invented bars or contracts",
+  "new_hyperparameter_search": false,
+  "promote_to_production": false,
+  "bootstrap": {
+    "method": "circular block",
+    "block": 10,
+    "repetitions": 2000,
+    "seed": 271828
+  },
+  "quality_policy": "extrema_invariant_v3",
+  "audit_protocol": "docs/RESIDUAL_AUDIT_V3_PROTOCOL.md",
+  "max_missing_tr": 14,
+  "audit_folder": "results/audit_residual_v3_bounded"
+}

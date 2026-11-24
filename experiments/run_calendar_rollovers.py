@@ -22,7 +22,8 @@ def sha(path):
 
 
 def main():
-    config=json.loads((ROOT/'configs/calendar_rollovers_v2.json').read_text())
+    config_path=sys.argv[1] if len(sys.argv)>1 else 'configs/calendar_rollovers_v2.json'
+    config=json.loads((ROOT/config_path).read_text())
     if config['evaluation_end']>='2025-01-01' or config['holdout_start']!='2025-01-01':
         raise ValueError('Final-test fence cannot be changed by this experiment')
     exp=config['experiment_id']; output=ROOT/f'results/{exp}.json'
@@ -30,7 +31,13 @@ def main():
         raise FileExistsError('Use new experiment id; results are immutable')
     commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     data=pd.read_parquet(ROOT/config['input'])
-    examples,ledger,rolls=prepare_snapshots(data,build_calendar(config['development_start'],config['evaluation_end']))
+    examples,ledger,rolls=prepare_snapshots(data,build_calendar(config['development_start'],config['evaluation_end']),
+        quality_policy=config.get('quality_policy','strict'),max_missing_tr=config.get('max_missing_tr',0))
+    audit_folder=ROOT/config.get('audit_folder','results/audit_calendar_rollovers_v2')
+    if 'quality_policy' in config:
+        audit_folder.mkdir(exist_ok=True)
+        ledger.to_csv(audit_folder/'session_audit.csv',index=False)
+        rolls.to_csv(audit_folder/'rollover_audit.csv',index=False)
     verified_sessions=set(ledger.loc[ledger.calendar_verified,'session'])
     results=[]; scores=[]; journals=[]
     for mode,ex in examples.items():
@@ -67,13 +74,13 @@ def main():
     save_once(ROOT/f'data/manifests/{exp}.json',dict(input_sha256=sha(ROOT/config['input']),input_manifest=config['input_manifest'],
         calendar_sha256=sha(ROOT/'configs/cme_nq_calendar_2017_2024_v2.csv'),journals=journals,holdout_price_rows_read=0))
     save_once(output,dict(experiment_id=exp,code_commit=commit,config=config,results=results,
-        availability_audit='results/audit_calendar_rollovers_v2/summary.json',
+        availability_audit=str(audit_folder.relative_to(ROOT)),
         limitations=['holiday exceptions reviewed but annual CME archives not fully certified','strict empty-bar gaps remain unproven feed incidents',
                      '2017-2018 development warmup only; no hyperparameter tuning','post-2024 prices never decoded or scored',
                      'baseline anchors use completed close, not opening tick; no production promotion']))
     pd.DataFrame(scores).sort_values('joint_accuracy',ascending=False).to_csv(ROOT/f'results/{exp}_LEADERBOARD.csv',index=False)
     with (ROOT/'results/EXPERIMENT_REGISTRY.csv').open('a',encoding='utf-8') as f:
-        f.write(f'{exp},completed_calendar_rollover_research,configs/calendar_rollovers_v2.json,{commit},data/manifests/{exp}.json,results/{exp}.json,partial_holiday_certification_no_production\n')
+        f.write(f'{exp},completed_calendar_rollover_research,{config_path},{commit},data/manifests/{exp}.json,results/{exp}.json,partial_holiday_certification_no_production\n')
 
 
 if __name__=='__main__':

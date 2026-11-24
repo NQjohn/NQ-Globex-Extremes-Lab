@@ -48,16 +48,21 @@ class WilderState:
 
     Missing daily TR resets warmup; a roll alone does not.
     """
-    def __init__(self,period=14):
+    def __init__(self,period=14,max_missing=0):
         self.period=period; self.seed=[]; self.value=None
+        self.max_missing=max_missing; self.missing_age=0
 
     def update(self,tr):
         if not math.isfinite(tr) or tr<0:
-            self.seed=[]; self.value=None
+            self.missing_age+=1
+            if self.missing_age>self.max_missing:
+                self.seed=[]; self.value=None
         elif self.value is None:
+            self.missing_age=0
             self.seed.append(float(tr))
             if len(self.seed)==self.period:
                 self.value=float(np.mean(self.seed))
         else:
+            self.missing_age=0
             self.value=(self.value*(self.period-1)+tr)/self.period
         return self.value

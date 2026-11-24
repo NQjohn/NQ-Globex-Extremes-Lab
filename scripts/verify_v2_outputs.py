@@ -18,7 +18,8 @@ def digest(path):
 
 
 def main():
-    manifest=json.loads((ROOT/'data/manifests/EXP-20261124-002.json').read_text())
+    exp=sys.argv[1] if len(sys.argv)>1 else 'EXP-20261124-002'
+    manifest=json.loads((ROOT/f'data/manifests/{exp}.json').read_text())
     source=json.loads((ROOT/'data/manifests/databento_preholdout_v2.json').read_text())
     raw=pq.ParquetFile(source['source'])
     col=raw.schema.names.index('ts_event')
@@ -30,7 +31,7 @@ def main():
     assert source['holdout_price_rows_read']==manifest['holdout_price_rows_read']==0
     assert digest(ROOT/'data/processed/databento_5m_all_contracts_2017_2024.parquet')==manifest['input_sha256']==source['cache_sha256']
     assert digest(ROOT/'configs/cme_nq_calendar_2017_2024_v2.csv')==manifest['calendar_sha256']
-    results=json.loads((ROOT/'results/EXP-20261124-002.json').read_text())
+    results=json.loads((ROOT/f'results/{exp}.json').read_text())
     lookup={(r['mode'],r['model'],r['width_model']):r for r in results['results']}
     forecasts=0; rows_count=0
     for item in manifest['journals']:

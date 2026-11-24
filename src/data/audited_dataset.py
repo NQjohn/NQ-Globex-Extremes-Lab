@@ -10,7 +10,9 @@ def finite(value):
     return value is not None and math.isfinite(float(value))
 
 
-def prepare_snapshots(data,calendar):
+def prepare_snapshots(data,calendar,quality_policy='strict',max_missing_tr=0):
+    if quality_policy not in {'strict','extrema_invariant_v3'}:
+        raise ValueError('Unknown quality policy')
     if (data.timestamp>=pd.Timestamp('2025-01-01T00:00:00Z')).any() or (calendar.session>='2025-01-01').any():
         raise ValueError('Final-test boundary violated')
     data=data.sort_values(['timestamp','contract']).copy()
@@ -26,7 +28,7 @@ def prepare_snapshots(data,calendar):
     previous_bars=empty
     previous_summary={}
     chosen=None
-    state=WilderState(14)
+    state=WilderState(14,max_missing=max_missing_tr)
     examples={m:[] for m in ['globex_open','midnight']}
     ledger=[]; rolls=[]
     for row in calendar.to_dict('records'):
@@ -43,7 +45,15 @@ def prepare_snapshots(data,calendar):
         actual=pd.DatetimeIndex(bars.timestamp)
         missing=len(full_grid.difference(actual))
         extra=int(((in_window.contract==chosen)&~in_window.timestamp.isin(full_grid)).sum()) if chosen else 0
-        complete=chosen is not None and missing==0 and len(bars)==len(full_grid) and extra==0
+        outside=in_window[(in_window.contract==chosen)&~in_window.timestamp.isin(full_grid)] if chosen else empty
+        invariant=bool(len(bars) and len(outside) and outside.high.max()<=bars.high.max() and outside.low.min()>=bars.low.min())
+        embargo=False
+        if quality_policy=='extrema_invariant_v3':
+            # Conservative UTC-day interpretation of the vendor's degraded-date list.
+            degraded=['2017-11-13','2019-01-15','2019-02-22','2019-03-13','2019-03-26',
+                      '2020-02-27','2020-02-28','2020-06-30','2020-07-01']
+            embargo=any(row['start']<pd.Timestamp(t,tz='UTC')+pd.Timedelta(days=1) and row['end']>pd.Timestamp(t,tz='UTC') for t in degraded)
+        complete=chosen is not None and missing==0 and len(bars)==len(full_grid) and (extra==0 or (quality_policy=='extrema_invariant_v3' and invariant)) and not embargo
         prior=previous_summary.get(chosen)
         prior_close=prior['close'] if prior and prior['close_fresh'] else None
         known_atr=state.value
@@ -52,6 +62,8 @@ def prepare_snapshots(data,calendar):
         daily_audit=dict(session=sid,contract=chosen,rollover=rollover,calendar_status=row['status'],
             calendar_verified=row['verified'],expected_bars=len(full_grid),observed_bars=len(bars),
             missing_slots=missing,outside_calendar_bars=extra,target_complete=complete,
+            outside_extrema_invariant=invariant,vendor_degraded_date_embargo=embargo,
+            volatility_missing_age=state.missing_age,volatility_policy='strict_Wilder14' if not max_missing_tr else 'bounded_missing_TR_Wilder_proxy',
             prior_same_contract_close_available=prior_close is not None,atr_available=finite(known_atr))
         for mode in examples:
             cutoff=row['start'] if mode=='globex_open' else local_time(sid,'00:00')
@@ -77,6 +89,7 @@ def prepare_snapshots(data,calendar):
             future=bars[bars.timestamp>=cutoff]
             examples[mode].append(dict(session=sid,cutoff=cutoff,end=row['end'],contract=chosen,
                 anchor=anchor,atr=known_atr,valid=valid,training_valid=valid and complete,input_reason=';'.join(reasons) if reasons else None,
+                volatility_missing_age=state.missing_age,volatility_policy='strict_Wilder14' if not max_missing_tr else 'bounded_missing_TR_Wilder_proxy',
                 hod=target_h,lod=target_l,observed=observed,
                 future_hod=float(future.high.max()) if complete and len(future) else None,
                 future_lod=float(future.low.min()) if complete and len(future) else None))
