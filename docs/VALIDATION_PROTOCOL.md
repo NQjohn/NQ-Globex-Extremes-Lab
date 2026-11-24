@@ -1,5 +1,21 @@
 # Protocole v1, enregistré avant nouveaux scores
 
+## Amendement v2, EXP-20261124-002
+
+Le protocole v1 ci-dessous est conservé comme historique. Pour la relance v2,
+`configs/calendar_rollovers_v2.json` et le calendrier ont été enregistrés dans le
+commit `31b6b40` avant calcul des scores. Développement 2017–2018, validation
+2019–2024, fenêtre passée de 504 exemples, minimum 60 ; mêmes trois baselines,
+W1/W2 et caps inchangés. ATR14 continu entre rollovers, TR calculé sur le même
+contrat, sélection du contrat par volume de la séance terminée précédente.
+Les 1 551 séances sont fixées par calendrier avant scoring ; prévisions absentes
+et cibles inconnues sont des échecs conservateurs au score global. La qualité
+future de la cible ne décide jamais de la publication d'une prévision.
+Les comparaisons appariées et leurs IC ne corrigent pas les essais multiples.
+Aucune ligne de prix >=2025 décodée ; groupe parquet chevauchant la frontière
+mis en quarantaine, avec pénalisation des données ainsi absentes fin 2024.
+Voir le rapport v2 pour les limites du calendrier historique et les résultats.
+
 Développement <=2018, validation chronologique 2019–2024, réserve finale >=2025.
 La commande stricte interdit d'évaluer la réserve ; sa libération sera une étape
 séparée après gel écrit du modèle. L'historique a été utilisé par d'autres projets :

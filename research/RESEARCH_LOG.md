@@ -24,3 +24,17 @@ du même contrat disponible la veille. Audit pré-score :1551séances,1533cibles
 features selon horaire ; aucune réparation de prix inventée. Calendrier des fêtes partiellement
 certifié ; tous incidents et première variante de l'audit conservés. Protocole002figé
 avant ses scores, W1/W2 et les trois familles inchangés, réserve2025+non évaluée.
+# Résultats de la relance EXP-20261124-002
+
+Douze variantes exécutées après enregistrement du protocole et de l'audit dans
+31b6b40. Validation 2019–2024 : 1 551 séances ; 1 474 publications à 18h,
+1 473 à minuit, soit 77 et 78 absences résiduelles. Les 18 cibles non certifiables
+restent pénalisées. Meilleurs scores conjoints globaux : ATR médian W1 à 18h
+8,38 % ; masse empirique W1 à minuit 10,06 %. Objectif 80 % non atteint.
+Douze journaux privés vérifiés par hash, métriques recalculées, zéro violation
+des caps/pas de cotation ; zéro ligne de prix du test final décodée.
+Comparaison appariée masse empirique W1 : minuit +2,45 points de pourcentage,
+IC95 par blocs [0,90 ; 4,06], sans correction pour essais multiples.
+Rapport : reports/CALENDAR_ROLLOVERS_BACKTEST_V2.md. Certification annuelle
+des horaires exceptionnels et données de marché ambiguës encore nécessaires.
+

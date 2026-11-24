@@ -19,3 +19,10 @@ Calendrier versionné avec suppression pause2021, DST et exceptions de jours fé
 TR intra-contrat et état Wilder conservé au rollover ; disponibilité séparée de qualité
 future des cibles. Audit sans scores :1474/1473snapshots admissibles sur1551séances
 de validation, contre319/323précédemment.31tests passent. Expérience002préenregistrée.
+# Relance calendrier et rollovers — 24 novembre 2026
+
+- EXP-20261124-002 : douze backtests 18h/minuit, validation 2019–2024 uniquement.
+- Rapport, comparaisons appariées, disponibilité annuelle et incidents résiduels.
+- Vérification des 12 journaux privés, hashes, métriques, caps et pas de cotation.
+- Suite : 32 tests réussis ; aucune ligne de prix du test final décodée.
+

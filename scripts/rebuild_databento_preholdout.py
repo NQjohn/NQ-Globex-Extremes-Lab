@@ -18,20 +18,26 @@ START=pd.Timestamp('2017-01-01T00:00:00Z')
 BOUNDARY=pd.Timestamp('2025-01-01T00:00:00Z')
 
 
-def main():
-    if DEST.exists():
-        raise FileExistsError('Existing cache is immutable; verify manifest or use a new filename')
-    raw=pq.ParquetFile(SOURCE)
+def select_preholdout_groups(raw,start=START,boundary=BOUNDARY):
+    """Return allowed groups and quarantined straddlers using metadata only."""
     idx=raw.schema.names.index('ts_event')
     selected=[]; straddling=[]
     for i in range(raw.num_row_groups):
         stat=raw.metadata.row_group(i).column(idx).statistics
         if stat is None or not stat.has_min_max:
             raise ValueError('Cannot prove row-group boundary without metadata')
-        if stat.min < BOUNDARY <= stat.max:
+        if stat.min < boundary <= stat.max:
             straddling.append(i)
-        if stat.max < BOUNDARY and stat.max >= START:
+        if stat.max < boundary and stat.max >= start:
             selected.append(i)
+    return selected,straddling
+
+
+def main():
+    if DEST.exists():
+        raise FileExistsError('Existing cache is immutable; verify manifest or use a new filename')
+    raw=pq.ParquetFile(SOURCE)
+    selected,straddling=select_preholdout_groups(raw)
     parts=[]; raw_rows=0; outright_rows=0
     for n,i in enumerate(selected):
         d=raw.read_row_group(i,columns=['ts_event','instrument_id','symbol','open','high','low','close','volume']).to_pandas()

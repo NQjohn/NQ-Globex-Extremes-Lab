@@ -1,5 +1,13 @@
 # NQ-Globex-Extremes-Lab
 
+Dernière relance : EXP-20261124-002, validation 2019–2024 sur données Databento locales.
+Sur 1 551 séances, 1 474 prévisions à 18h et 1 473 à minuit ; meilleures couvertures
+conjointes exploratoires W1 : 8,38 % et 10,06 %. Test final >=2025 non décodé et non évalué.
+Voir [le rapport détaillé](reports/CALENDAR_ROLLOVERS_BACKTEST_V2.md) et
+[l'audit du calendrier et des rollovers](docs/CALENDAR_ROLLOVER_AUDIT_V2.md).
+Les jours fériés historiques restent partiellement certifiés ; 18 cibles sont incertaines.
+Installer les dépendances de recherche avec `rtk proxy python -m pip install -e ".[dev,research]"`.
+
 Recherche de zones HOD/LOD fixes à 18h et minuit New York. Aucun ordre de trading.
 Cible : couverture **conjointe** hors échantillon >=80%, sous contrainte de largeur totale.
 Statut : expérimental. Aucun modèle de production, aucune performance garantie.

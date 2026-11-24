@@ -1,0 +1,80 @@
+[
+  {
+    "model": "atr_half",
+    "width_model": "W1",
+    "sessions": 1551,
+    "joint_18": 0.052869116698903935,
+    "joint_midnight": 0.048355899419729204,
+    "midnight_minus_18": -0.004513217279174726,
+    "ci95_difference": [
+      -0.017408123791102514,
+      0.008381689232753063
+    ],
+    "note": "paired circular blocks10; no multiple-comparison adjustment"
+  },
+  {
+    "model": "atr_half",
+    "width_model": "W2",
+    "sessions": 1551,
+    "joint_18": 0.009671179883945842,
+    "joint_midnight": 0.008381689232753063,
+    "midnight_minus_18": -0.0012894906511927789,
+    "ci95_difference": [
+      -0.007736943907156673,
+      0.0051579626047711154
+    ],
+    "note": "paired circular blocks10; no multiple-comparison adjustment"
+  },
+  {
+    "model": "atr_median",
+    "width_model": "W1",
+    "sessions": 1551,
+    "joint_18": 0.08381689232753063,
+    "joint_midnight": 0.09929078014184398,
+    "midnight_minus_18": 0.015473887814313346,
+    "ci95_difference": [
+      -0.0019342359767891683,
+      0.032237266279819474
+    ],
+    "note": "paired circular blocks10; no multiple-comparison adjustment"
+  },
+  {
+    "model": "atr_median",
+    "width_model": "W2",
+    "sessions": 1551,
+    "joint_18": 0.025145067698259187,
+    "joint_midnight": 0.018697614442295292,
+    "midnight_minus_18": -0.006447453255963894,
+    "ci95_difference": [
+      -0.015473887814313346,
+      0.0019342359767891683
+    ],
+    "note": "paired circular blocks10; no multiple-comparison adjustment"
+  },
+  {
+    "model": "empirical_mass",
+    "width_model": "W1",
+    "sessions": 1551,
+    "joint_18": 0.07607994842037395,
+    "joint_midnight": 0.10058027079303675,
+    "midnight_minus_18": 0.024500322372662798,
+    "ci95_difference": [
+      0.009026434558349452,
+      0.04061895551257253
+    ],
+    "note": "paired circular blocks10; no multiple-comparison adjustment"
+  },
+  {
+    "model": "empirical_mass",
+    "width_model": "W2",
+    "sessions": 1551,
+    "joint_18": 0.012894906511927788,
+    "joint_midnight": 0.026434558349451968,
+    "midnight_minus_18": 0.013539651837524178,
+    "ci95_difference": [
+      0.004513217279174726,
+      0.02321083172147002
+    ],
+    "note": "paired circular blocks10; no multiple-comparison adjustment"
+  }
+]

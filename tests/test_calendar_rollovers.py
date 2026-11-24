@@ -94,3 +94,18 @@ def test_forecast_count_separate_from_unknown_target():
     assert result['missing_predictions']==0
     assert result['unscorable_targets']==1
     assert result['joint_accuracy']==0
+
+
+def test_parquet_straddling_group_is_never_admitted(tmp_path):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    from scripts.rebuild_databento_preholdout import select_preholdout_groups
+    path=tmp_path/'boundary.parquet'
+    schema=pa.schema([('ts_event',pa.timestamp('ns',tz='UTC'))])
+    with pq.ParquetWriter(path,schema) as writer:
+        for dates in [['2024-12-29T00:00:00Z'],['2024-12-30T00:00:00Z','2025-01-01T00:00:00Z'],['2025-01-02T00:00:00Z']]:
+            writer.write_table(pa.Table.from_pandas(pd.DataFrame({'ts_event':pd.to_datetime(dates).astype('datetime64[ns, UTC]')}),schema=schema))
+    raw=pq.ParquetFile(path)
+    allowed,quarantined=select_preholdout_groups(raw)
+    assert allowed==[0] and quarantined==[1]
+    assert raw.read_row_groups(allowed).column('ts_event').to_pylist()[0].year==2024

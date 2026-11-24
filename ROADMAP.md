@@ -1,5 +1,10 @@
 # Feuille de route
 
+Mise à jour du 24 novembre 2026 : reconstruction Databento, correction de la pause CME,
+rollovers causaux et douze backtests 18h/minuit terminés (EXP-20261124-002).
+Certification historique des fermetures exceptionnelles et résolution des 18 cibles
+incertaines encore ouvertes. Objectif de couverture conjointe de 80 % non atteint.
+
 - [x] Accès GitHub : dépôt privé existant NQjohn/NQ-Globex-Extremes-Lab.
 - [x] Inspection TradingView via navigateur intégré ; exports officiels 5m et 1h.
 - [x] Scaffold, pipeline strict, ATR, caps, baselines, métriques, tests.
