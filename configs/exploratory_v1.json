@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-20261124-001",
+  "status": "exploratory_not_cme_validated",
+  "input": "D:/Projets/josh_hod_lod_forcing_it/data/nq_5m.parquet",
+  "development_end": "2018-12-31",
+  "evaluation_start": "2019-01-01",
+  "holdout_start": "2025-01-01",
+  "min_train": 60,
+  "train_window": 504,
+  "models": ["atr_half", "atr_median", "empirical_mass"],
+  "width_models": ["W1", "W2"],
+  "calendar": "nominal weekday 18:00-17:00 NY, NOT CME verified",
+  "complete_rule": "all 276 expected 5m slots, no duplicates, one contract; other days penalized",
+  "anchor": "last completed close before cutoff; no future opening bar",
+  "atr": "Wilder14 reset on raw contract change OR incomplete nominal day",
+  "probability_calibration": false,
+  "promote_to_production": false,
+  "bootstrap": {"method": "circular block", "block": 10, "repetitions": 2000, "seed": 271828}
+}
