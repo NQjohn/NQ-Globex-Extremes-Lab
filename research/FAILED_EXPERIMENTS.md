@@ -21,4 +21,3 @@ l'objectif. Le modèle direct des extrema déjà observés atteint15,47%jointW1.
 La correction de support améliore quelques cas sans dépasser le meilleur16,05%.
 Résultats complets, essais moins performants et détails par année conservés dans
 007/008/009/010 et les rapports ; aucune variante défavorable supprimée.
-

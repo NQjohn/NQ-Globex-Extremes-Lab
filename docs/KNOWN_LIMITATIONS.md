@@ -19,4 +19,3 @@
 - VXN/VIX FRED historiques, décalés de deux jours ouvrés ; vintages et publications
   historiques non certifiés. Les valeurs brutes restent locales et sont citées comme CBOE/FRED.
 -23cibles incertaines conservées au dénominateur ; test final NQ toujours fermé.
-
