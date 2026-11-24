@@ -15,3 +15,12 @@ Dernière vérification :22tests passent après correction de sérialisation des
 et conservation des barres retardées dans leur séance cible.
 L'utilisateur précise GitHub et modèle/layout 🧊 comme références ; inventaire distant
 et fiches enrichis, Quant_VWAP retrouvé et Refiner! v8 inspecté réellement dans le navigateur.
+
+2026-11-24, reprise calendrier/rollovers : source Databento brute locale retrouvée,
+reconstruction indépendante2017–2024sans décoder les groupes contenant2025+.
+31tests réussis ; pause historique273barres confirmée CME, rollTR corrigé avec clôture
+du même contrat disponible la veille. Audit pré-score :1551séances,1533cibles complètes,
+1474snapshots18h et1473minuit.18cibles restent non certifiables et78/77snapshots sans
+features selon horaire ; aucune réparation de prix inventée. Calendrier des fêtes partiellement
+certifié ; tous incidents et première variante de l'audit conservés. Protocole002figé
+avant ses scores, W1/W2 et les trois familles inchangés, réserve2025+non évaluée.

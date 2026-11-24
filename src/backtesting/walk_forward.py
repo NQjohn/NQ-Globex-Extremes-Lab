@@ -46,12 +46,12 @@ def walk_forward(examples, kind, width_model="W1", reference_atr=None, min_train
     for i, e in enumerate(examples):
         if e["session"] < evaluation_start:
             continue
-        eligible = [p for p in examples[:i] if p["valid"] and p["end"] <= e["cutoff"]]
+        eligible = [p for p in examples[:i] if p.get("training_valid", p["valid"]) and p["end"] <= e["cutoff"]]
         if train_window:
             eligible = eligible[-train_window:]
         row = {**e, "hod_zone": None, "lod_zone": None, "reason": None}
         if not e["valid"]:
-            row["reason"] = "invalid_input_or_incomplete_session"
+            row["reason"] = e.get("input_reason") or "invalid_input_or_incomplete_session"
         elif len(eligible) < min_train:
             row["reason"] = "insufficient_training_history"
         else:
