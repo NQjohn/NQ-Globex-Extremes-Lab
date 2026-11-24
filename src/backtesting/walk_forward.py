@@ -55,6 +55,22 @@ def walk_forward(examples, kind, width_model="W1", reference_atr=None, min_train
         elif len(eligible) < min_train:
             row["reason"] = "insufficient_training_history"
         else:
+            if kind=='conditional_joint_mass':
+                def conditioning(p):
+                    f=[np.log(p['atr']/p['anchor'])]
+                    if p['observed'] is not None:
+                        f.extend([(p['observed'][0]-p['anchor'])/p['atr'],(p['observed'][1]-p['anchor'])/p['atr']])
+                    return f
+                f=np.asarray([conditioning(p) for p in eligible])
+                q=np.asarray(conditioning(e))
+                spread=np.quantile(f,.75,axis=0)-np.quantile(f,.25,axis=0)
+                spread=np.maximum(spread,1e-6)
+                distances=np.sum(((f-q)/spread)**2,axis=1)
+                neighbors=max(min_train,int(np.ceil(len(eligible)/4)))
+                order=np.argsort(distances,kind='stable')[:neighbors]
+                eligible=[eligible[j] for j in order]
+            row['training_samples']=len(eligible)
+            row['training_latest_end']=max(p['end'] for p in eligible)
             history = np.array([[(p["hod"] - p["anchor"]) / p["atr"], (p["lod"] - p["anchor"]) / p["atr"]] for p in eligible])
             try:
                 cap = width(width_model, e["anchor"], e["atr"], reference_atr)

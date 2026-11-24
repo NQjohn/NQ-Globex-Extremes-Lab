@@ -47,6 +47,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 36,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -65,6 +68,9 @@
     ],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": [
       {
@@ -90,6 +96,9 @@
     ],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": [
       {
@@ -116,6 +125,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 4,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -135,6 +147,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 1,
+    "missing_slots_without_any_outright_print": 3,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -151,6 +166,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 1,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -267,6 +285,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 31,
+    "missing_slots_without_any_outright_print": 70,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -308,6 +329,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 10,
+    "missing_slots_without_any_outright_print": 16,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -367,6 +391,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 12,
+    "missing_slots_without_any_outright_print": 32,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -383,6 +410,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 1,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -399,6 +429,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 1,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -417,6 +450,9 @@
     ],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": [
       {
@@ -444,6 +480,9 @@
     ],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": [
       {
@@ -475,6 +514,9 @@
     ],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": [
       {
@@ -502,6 +544,9 @@
     ],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 0,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": [
       {
@@ -554,6 +599,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 24,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -718,6 +766,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 149,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": true,
     "outside_events": []
   },
@@ -1009,6 +1060,9 @@
     "outside_record_last_event": [],
     "admitted_as_complete_target": false,
     "omitted_from_global_denominator": false,
+    "missing_slots_with_other_outright_prints": 0,
+    "missing_slots_without_any_outright_print": 276,
+    "other_contract_activity_note": "Same vendor, not independent evidence of feed completeness; no substitution of contracts",
     "outside_extrema_invariant": false,
     "outside_events": []
   }

@@ -64,3 +64,11 @@ des dates. Les extrema invariants sont une preuve arithmétique limitée aux
 imprimés présents, pas une preuve d'absence de capture manquante dans un intervalle.
 L'objectif 80 % ne justifie ni changement de dénominateur, ni élargissement,
 ni arrêt sélectif d'expériences défavorables. Les résultats négatifs seront conservés.
+
+Les colonnes du cache `first_event`/`last_event` sont les premiers/derniers
+timestamps des barres OHLCV 1s sources, pas des timestamps de transactions
+individuelles. Sans messages trades ts_event/ts_recv, aucun déplacement de 14 ms
+ou 2,1 s ne peut être appliqué correctement ; le rapprochement fournisseur
+explique une possibilité, pas une réparation certaine. L'activité d'autres
+contrats du même fournisseur pendant les trous est un diagnostic, jamais une
+preuve indépendante ni une permission de substituer leurs prix au contrat choisi.

@@ -1,0 +1,80 @@
+{
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "holdout_price_rows_read": 0,
+  "input_manifest": "data/manifests/databento_preholdout_v2.json",
+  "input_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-004_globex_open_atr_half_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "edd1d3b0c16edf1fe385037c0f2deb83db2e44afefa3137a1742f413aae2f5c3"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_globex_open_atr_half_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "6ddca84df96caa80c6e63d73d019f88f59059385d4fe39ca2dc5ca53d48d3750"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_globex_open_atr_median_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "57de4fba76c5e6b05bc461d431f30ee70a2b7cd6254ea400fb24eea91fb341c0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_globex_open_atr_median_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "8d53ac708feae18c2bff633f85524f770af932c1e0b3dd9bfe2d12d4115f2fa6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_globex_open_empirical_mass_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "6f9e1337483df6ebd4756e9bfae3cdd2d06c11adc17a764206f91f8374099d63"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_globex_open_empirical_mass_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "ac38c410b161c970fd3bce71105be00ea5e9e47a478798551f34c706fb9b3bb4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_midnight_atr_half_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "65e23d651451a95f6fbaf0f1cc9ed5f38d7297e800686dccbf1894a796e5f1fd"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_midnight_atr_half_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "15d82055c3dc1ebc4ce461d893569284ce10776db77ac44909edf395d8520e46"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_midnight_atr_median_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "3237a77d99ed8d29a9ca4fa6196922d690f08b95c100441f05eb992d06a2ca44"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_midnight_atr_median_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "411077517a335dd62e000300e8f4e2ba2eac8f496a52723e79a555dd10a1b864"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_midnight_empirical_mass_W1_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "9d2a9c0cc976733dc2359d50e0cb41d09dbe777b2b90ea656db622c97295f4ac"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-004_midnight_empirical_mass_W2_journal.json",
+      "redistributed": false,
+      "rows": 1551,
+      "sha256": "0422bddc9641570c231b5dcd16abf81af0cb66dd35750c9056b9fef53c717560"
+    }
+  ]
+}

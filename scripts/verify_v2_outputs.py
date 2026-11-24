@@ -48,6 +48,8 @@ def main():
             cutoff=pd.Timestamp(r['cutoff'])
             assert cutoff<boundary
             assert cutoff.tz_convert('America/New_York').hour==expected_hour
+            if r.get('training_latest_end') is not None:
+                assert pd.Timestamp(r['training_latest_end'])<=cutoff
             if r['hod_zone'] is None:
                 assert r['lod_zone'] is None and r['reason']
                 continue
@@ -58,7 +60,7 @@ def main():
                 lo,hi=r[key]
                 assert 0<=hi-lo<=cap+1e-9
                 assert lo*4==round(lo*4) and hi*4==round(hi*4)
-        model=next(m for m in ['atr_half','atr_median','empirical_mass'] if f'_{m}_' in path.name)
+        model=next(m for m in results['config']['models'] if f'_{m}_' in path.name)
         actual=evaluate(rows); expected=lookup[(mode,model,wm)]['metrics']
         for key in ['sessions','valid_predictions','missing_predictions','unscorable_targets','fully_successful','joint_accuracy','hod_accuracy','lod_accuracy']:
             assert actual[key]==expected[key],(key,actual[key],expected[key])

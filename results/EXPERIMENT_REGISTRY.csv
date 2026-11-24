@@ -1,3 +1,5 @@
 experiment_id,status,config,code_commit,data_manifest,results,limitations
 EXP-20261124-001,completed_exploratory,configs/exploratory_v1.json,69d681905267fe20ac5c23bf9dca406bdf0769a5,data/manifests/EXP-20261124-001.json,results/EXP-20261124-001.json,unverified_calendar_no_production
 EXP-20261124-002,completed_calendar_rollover_research,configs/calendar_rollovers_v2.json,31b6b40c31647e69c8d470ce4ac1616d14b00266,data/manifests/EXP-20261124-002.json,results/EXP-20261124-002.json,partial_holiday_certification_no_production
+EXP-20261124-003,completed_calendar_rollover_research,configs/residual_v3_strict.json,51c21e749813b9327edbde37a27cb0d0afa02ea7,data/manifests/EXP-20261124-003.json,results/EXP-20261124-003.json,partial_holiday_certification_no_production
+EXP-20261124-004,completed_calendar_rollover_research,configs/residual_v3_bounded.json,51c21e749813b9327edbde37a27cb0d0afa02ea7,data/manifests/EXP-20261124-004.json,results/EXP-20261124-004.json,partial_holiday_certification_no_production
