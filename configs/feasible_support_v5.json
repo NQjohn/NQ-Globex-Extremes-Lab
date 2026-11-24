@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261124-009",
+  "protocol": "docs/FEASIBLE_SUPPORT_V5_PROTOCOL.md",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "width_models": ["W1", "W2"],
+  "modes": ["midnight"],
+  "source_experiments": ["EXP-20261124-006 joint_clipped_mass", "EXP-20261124-007 all", "EXP-20261124-008 all"],
+  "new_direct_model": "observed_only",
+  "variants": 34,
+  "preserve_old_journals": true,
+  "promote_to_production": false
+}
