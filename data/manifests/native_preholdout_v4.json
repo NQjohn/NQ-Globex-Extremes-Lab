@@ -945,5 +945,7 @@
   "contract_ledger": "results\\audit_residual_v3_bounded\\session_audit.csv",
   "contract_ledger_sha256": "3a548ea47a363567c5e7efa3c5dc8ac124bbf91c821d63714b17c19f89e90f64",
   "policy": "previous completed-session selected outright; no filling; raw unadjusted prices; reset indicator state at roll",
-  "boundary_note": "end 2024 truncated by deliberately unread straddling source group"
+  "boundary_note": "end 2024 truncated by deliberately unread straddling source group",
+  "source_sha256": "f76cb2c5a1c9e4034fc1c8a1f23a490cc8a41c244d298bc2483a091fa8b924b0",
+  "source_binary_hash_reverified": true
 }

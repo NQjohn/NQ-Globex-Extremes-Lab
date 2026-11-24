@@ -22,3 +22,17 @@ Both: 0 width cap violations, 0 tick violations, 0 holdout price rows read.
 006: 0 width cap violations, 0 tick violations, 0 holdout price rows read.
 005 partial journal exactly reproduced byte-for-byte by 006:
 52fb508316e80e2cfc6cf54347c04cc968a6e28b138051717179f639d231307d
+
+2026-11-24 — références, ablations et sources externes007–010
+pytest:53passed,1nonfatal physical-core-discovery warning,in13.00s,exit0.
+Native5s cache:28,284,993bars,88,883,458retainedsource1s rows; final boundary group unread.
+4,130snapshots;9,493five-minute bars independently reaggregated across35sessions.
+Original source binary SHA256 unchanged; hashing does not decode holdout records.
+007:48journals,74,448rows,74,280forecasts,hashes/metrics/caps/ticks passed.
+008:12journals,18,612rows,18,570forecasts,hashes/metrics/caps/ticks passed.
+009:34journals,52,734rows,52,530forecasts,hashes/metrics/caps/ticks passed.
+010:8journals,12,408rows,12,380forecasts,hashes/metrics/caps/ticks passed.
+Total102journals,158,202rows,157,760forecasts;zero cap/tick violations.
+007base exactly reproduces006conditional zones;009 loses zero compatible prior successes.
+External snapshot augmentation preserves all original labels,anchors,and existing factors.
+Final NQ price rows>=2025decoded or evaluated:0. No production activation.

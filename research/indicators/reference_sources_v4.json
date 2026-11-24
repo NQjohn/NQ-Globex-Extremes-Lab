@@ -4,62 +4,71 @@
     "path": "quant_vwap",
     "git_blob_sha": "00c9d1e9714456ea2cfe9ece42039bd227864834",
     "local_path": "data/raw/reference_sources/indicators_TV__quant_vwap",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "e686b68164a9ebbe3750f2eaaeb93cbdf0c9b5e1dddca4ab7ce778b0111b72e0"
   },
   {
     "repository": "NQjohn/indicators_TV",
     "path": "interactive_lit_ob_micro_zone.pine",
     "git_blob_sha": "9b92f279828bc8b1dedae480094025af59b8e3d9",
     "local_path": "data/raw/reference_sources/indicators_TV__interactive_lit_ob_micro_zone.pine",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "69c573eb31d2f64e9f67008885b32861fde7bb1d13c255904d150d8158b4a09d"
   },
   {
     "repository": "NQjohn/indicators_TV",
     "path": "kestrel_c8_rejection_15s.pine",
     "git_blob_sha": "fb991a85c09ad18e8beb1d115c6a8ee12b379310",
     "local_path": "data/raw/reference_sources/indicators_TV__kestrel_c8_rejection_15s.pine",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "3db102978d630940f26201d3aa1d5491271654dc92c9f5b6147c5a32991b7c41"
   },
   {
     "repository": "NQjohn/indicators_TV",
     "path": "kestrel_c9_rejection_5s.pine",
     "git_blob_sha": "53a3594c58607fccef0e2847ebab54cc3f5398da",
     "local_path": "data/raw/reference_sources/indicators_TV__kestrel_c9_rejection_5s.pine",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "6422ce2616c5767d8c8690f08d64fa8b30d16077df3faec9802aa6e40523415f"
   },
   {
     "repository": "NQjohn/indicators_TV",
     "path": "imp_levels.pine",
     "git_blob_sha": "dae9bcd8656215c96795a4658a5db343f83c6d84",
     "local_path": "data/raw/reference_sources/indicators_TV__imp_levels.pine",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "332089141204ddc30e39fe631e02f7ca33583d6ee51bdb1a854b3901df6e179d"
   },
   {
     "repository": "NQjohn/josh_hod_lod",
     "path": "src/Josh_actif.pine",
     "git_blob_sha": "80031d6d933e51aa33e799713fd6bc70564af7b7",
     "local_path": "data/raw/reference_sources/josh_hod_lod__src__Josh_actif.pine",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "6f174dc43ec043487ed3924ba651b2f4bcb07300d7ce8979bfd51c368c677282"
   },
   {
     "repository": "NQjohn/Kestrel",
     "path": "README.md",
     "git_blob_sha": "c191678a50188bdae76c8011a05fcb3a506f5255",
     "local_path": "data/raw/reference_sources/Kestrel__README.md",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "3eb6334696f6c6b8132e0698bee47755045d89d7a0938ce5e1eca1dac6ffac32"
   },
   {
     "repository": "NQjohn/josh_hod_lod",
     "path": "README.md",
     "git_blob_sha": "24546f590921ee7cee50c73e32bf0c8c9267d378",
     "local_path": "data/raw/reference_sources/josh_hod_lod__README.md",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "ee12a4b97a0511cc91a83ac590dc6a821a22e8f9c5b19bbfdf52248d95d6eed8"
   },
   {
     "repository": "NQjohn/indicators_TV",
     "path": "kestrel.pine",
     "git_blob_sha": "90854eb5477d7c2865518d35c512a8be8596df0d",
     "local_path": "data/raw/reference_sources/indicators_TV__kestrel.pine",
-    "redistributed": false
+    "redistributed": false,
+    "local_sha256": "32a873e8ddbd794b92b87b2cc6df10b7a265e93a5a3680645a5e9a17077d1b52"
   }
 ]

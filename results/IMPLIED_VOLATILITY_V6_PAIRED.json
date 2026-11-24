@@ -1,0 +1,98 @@
+[
+  {
+    "mode": "globex_open",
+    "model": "market_iv",
+    "width_model": "W1",
+    "source_experiment": "EXP-20261124-007",
+    "source_model": "market",
+    "joint_delta": 0.006447453255963894,
+    "ci95": [
+      -0.004513217279174726,
+      0.017408123791102514
+    ]
+  },
+  {
+    "mode": "globex_open",
+    "model": "market_iv",
+    "width_model": "W2",
+    "source_experiment": "EXP-20261124-007",
+    "source_model": "market",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.006447453255963894,
+      0.008381689232753063
+    ]
+  },
+  {
+    "mode": "globex_open",
+    "model": "all_market_iv",
+    "width_model": "W1",
+    "source_experiment": "EXP-20261124-007",
+    "source_model": "all_market",
+    "joint_delta": -0.014829142488716958,
+    "ci95": [
+      -0.027079303675048357,
+      -0.0038684719535783366
+    ]
+  },
+  {
+    "mode": "globex_open",
+    "model": "all_market_iv",
+    "width_model": "W2",
+    "source_experiment": "EXP-20261124-007",
+    "source_model": "all_market",
+    "joint_delta": 0.003223726627981947,
+    "ci95": [
+      -0.003223726627981947,
+      0.010315925209542231
+    ]
+  },
+  {
+    "mode": "midnight",
+    "model": "market_iv",
+    "width_model": "W1",
+    "source_experiment": "EXP-20261124-009",
+    "source_model": "007_market",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.013539651837524178,
+      0.014184397163120567
+    ]
+  },
+  {
+    "mode": "midnight",
+    "model": "market_iv",
+    "width_model": "W2",
+    "source_experiment": "EXP-20261124-009",
+    "source_model": "007_market",
+    "joint_delta": -0.0012894906511927789,
+    "ci95": [
+      -0.012250161186331399,
+      0.009026434558349452
+    ]
+  },
+  {
+    "mode": "midnight",
+    "model": "all_market_iv",
+    "width_model": "W1",
+    "source_experiment": "EXP-20261124-009",
+    "source_model": "007_all_market",
+    "joint_delta": 0.0038684719535783366,
+    "ci95": [
+      -0.0070921985815602835,
+      0.015473887814313346
+    ]
+  },
+  {
+    "mode": "midnight",
+    "model": "all_market_iv",
+    "width_model": "W2",
+    "source_experiment": "EXP-20261124-009",
+    "source_model": "007_all_market",
+    "joint_delta": 0.0,
+    "ci95": [
+      -0.008381689232753063,
+      0.009026434558349452
+    ]
+  }
+]

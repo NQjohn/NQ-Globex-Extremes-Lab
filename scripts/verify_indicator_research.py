@@ -60,7 +60,9 @@ def experiment_checks(exp):
     for item in manifest['journals']:
         assert digest(item['file'])==item['sha256']
         rows=read(item['file']);assert len(rows)==item['rows']==1551
-        first=rows[0];mode=first['mode'];model=first['feature_set'];wm=Path(item['file']).stem.split('_')[-2]
+        first=rows[0]
+        mode=first.get('mode') or ('midnight' if '_midnight_' in item['file'] else 'globex_open')
+        model=first['feature_set'];wm=Path(item['file']).stem.split('_')[-2]
         for e in rows:
             count+=1;cut=pd.Timestamp(e['cutoff'])
             assert e['session']<'2025-01-01' and cut<pd.Timestamp('2025-01-01T00:00Z')

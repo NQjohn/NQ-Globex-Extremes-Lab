@@ -1,0 +1,90 @@
+[
+  {
+    "mode": "globex_open",
+    "experiment_id": "EXP-20261124-007",
+    "model": "quant",
+    "width_model": "W1",
+    "metrics": {
+      "error_percentiles": [
+        31.75,
+        176.5,
+        258.625,
+        415.14999999999964
+      ],
+      "fully_failed": 922,
+      "fully_successful": 163,
+      "hod_accuracy": 0.2546744036105738,
+      "hod_ci95": [
+        0.2256608639587363,
+        0.28433268858800775
+      ],
+      "joint_accuracy": 0.10509348807221147,
+      "joint_ci95": [
+        0.08252740167633785,
+        0.1270148291424887
+      ],
+      "lod_accuracy": 0.2559638942617666,
+      "lod_ci95": [
+        0.22693423597678916,
+        0.2856221792392005
+      ],
+      "max_width": 50.0,
+      "mean_miss_distance": 87.89741607773851,
+      "mean_width": 50.0,
+      "mean_width_by_atr": 0.23642614418627544,
+      "mean_width_by_price": 0.004192883659332942,
+      "median_error": 31.75,
+      "median_width": 50.0,
+      "missing_predictions": 1,
+      "partially_successful": 466,
+      "sessions": 1551,
+      "unscorable_targets": 23,
+      "valid_predictions": 1550
+    },
+    "previous_best_006": 0.09993552546744036
+  },
+  {
+    "mode": "midnight",
+    "experiment_id": "EXP-20261124-007",
+    "model": "minus_josh",
+    "width_model": "W1",
+    "metrics": {
+      "error_percentiles": [
+        18.125,
+        157.625,
+        216.1875,
+        389.9499999999998
+      ],
+      "fully_failed": 596,
+      "fully_successful": 249,
+      "hod_accuracy": 0.3803997421018698,
+      "hod_ci95": [
+        0.3468729851708575,
+        0.41328175370728565
+      ],
+      "joint_accuracy": 0.16054158607350097,
+      "joint_ci95": [
+        0.12959381044487428,
+        0.19277885235332043
+      ],
+      "lod_accuracy": 0.39587362991618313,
+      "lod_ci95": [
+        0.3597678916827853,
+        0.43068987749838816
+      ],
+      "max_width": 50.0,
+      "mean_miss_distance": 89.20977321814254,
+      "mean_width": 50.0,
+      "mean_width_by_atr": 0.23643217332180871,
+      "mean_width_by_price": 0.0041853042213636695,
+      "median_error": 18.125,
+      "median_width": 50.0,
+      "missing_predictions": 6,
+      "partially_successful": 706,
+      "sessions": 1551,
+      "unscorable_targets": 23,
+      "valid_predictions": 1545
+    },
+    "previous_best_006": 0.1579626047711154
+  }
+]

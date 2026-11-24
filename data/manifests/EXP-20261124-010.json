@@ -1,0 +1,49 @@
+{
+  "config_sha256": "8e155f6aa6a8b94160746d63cdf3da99de18fdaf5f7653f9cd89ce9b7dcc0ffb",
+  "feature_input": "data\\processed\\indicator_examples_iv_v6.json",
+  "feature_input_sha256": "fbed48197ac7b0e510536f1b4d90d5d46b1db9b9f866f459d3f6095e0799bb22",
+  "feature_manifest": "data/manifests/implied_volatility_v6.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-010_globex_open_market_iv_W1_journal.json",
+      "rows": 1551,
+      "sha256": "195c842cdc7a65da8ad918f6833b28ca05747235f1515495340406a2ed40e5eb"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_globex_open_market_iv_W2_journal.json",
+      "rows": 1551,
+      "sha256": "14ea0ecc49314a43757c8f19a43a08a91d892929c23948b968a9540d8a096148"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_globex_open_all_market_iv_W1_journal.json",
+      "rows": 1551,
+      "sha256": "9ba8e2425deafa8b41827412683a5c5cd6df1ca5d668e9e8d030b401930b8169"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_globex_open_all_market_iv_W2_journal.json",
+      "rows": 1551,
+      "sha256": "16094e03f9ec82b09d5ac9d3f9303389a972153e649c8a23a2ca0a40eec6b36d"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_midnight_market_iv_W1_journal.json",
+      "rows": 1551,
+      "sha256": "cd8e36f281dd10d26138b8902cdb3b93442445f088a903a22a4fac80a3ddaec8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_midnight_market_iv_W2_journal.json",
+      "rows": 1551,
+      "sha256": "7a2ee2c9f733b7e2cf542981b897755afd36394f3af693802929f41d8e52b6d7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_midnight_all_market_iv_W1_journal.json",
+      "rows": 1551,
+      "sha256": "8b30a0bbe50347ff939864681f2a783ca9e42b832c8d84ea325f7395585087e1"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-010_midnight_all_market_iv_W2_journal.json",
+      "rows": 1551,
+      "sha256": "a77534e3f1402e4228eebc8ed957d5ea9d1866ed4f294c3800817ae6f63afdbc"
+    }
+  ]
+}

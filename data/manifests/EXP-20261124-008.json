@@ -1,0 +1,69 @@
+{
+  "config_sha256": "9abb08378c2371a33ab0eaf201d3af54eaaf9e12139a1d013197e9faf22e7e7e",
+  "feature_input": "data/processed/indicator_examples_v4.json",
+  "feature_input_sha256": "66fc985dcc7c23334004994c7a9287912f60602a7f41f31fb346b9354a797d23",
+  "feature_manifest": "data/manifests/indicator_features_v4.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261124-008_globex_open_base_W1_journal.json",
+      "rows": 1551,
+      "sha256": "95193f49240d4e0a39eaee4ae6c0a53d4e08f17c2cfb04dab32457da4f75a177"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_globex_open_base_W2_journal.json",
+      "rows": 1551,
+      "sha256": "6a7f7fbf4f237df8e2239f8801a0d893240db2b59f56e1aea24e60a065911343"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_globex_open_market_W1_journal.json",
+      "rows": 1551,
+      "sha256": "ca1023491bd7b7e02f25bba8f52846b607c2797cfd63b9b5d6f16d81db235788"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_globex_open_market_W2_journal.json",
+      "rows": 1551,
+      "sha256": "af01409f5c17389e5cc6c55f9c48c29e52d63ae32d1bbaeb185e8acb576f33d7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_globex_open_all_market_W1_journal.json",
+      "rows": 1551,
+      "sha256": "639eac7f48afd655894d29f2bbfa0638c2b9e3623f69df2a81295970ba5e2973"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_globex_open_all_market_W2_journal.json",
+      "rows": 1551,
+      "sha256": "579a6db918f27454548b83ab391e55d428ce14dd8efe040aa9ffababd5da8b8f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_midnight_base_W1_journal.json",
+      "rows": 1551,
+      "sha256": "6456ed16ec723cb928ae2b7a8520199a018cdd2a0f80f8041bca129762b004c3"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_midnight_base_W2_journal.json",
+      "rows": 1551,
+      "sha256": "d801507ed7a5aad5ff80fcef9c6b3fa7a8d1c0fa0f410835f8d0abef0bebaa77"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_midnight_market_W1_journal.json",
+      "rows": 1551,
+      "sha256": "59cab07869823d6df755c4727ed2198a268a3f6fdee689ae7e6f93c8e8d19f03"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_midnight_market_W2_journal.json",
+      "rows": 1551,
+      "sha256": "0e9915d2e6485bf0082f5aba87109129014e2ece04e0d0bb89ac6de4b8ffa7fe"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_midnight_all_market_W1_journal.json",
+      "rows": 1551,
+      "sha256": "9a26dc6b7008501df7f0e285a77c81d7dac82234111f6eb6198fe6e0434a075f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261124-008_midnight_all_market_W2_journal.json",
+      "rows": 1551,
+      "sha256": "5172b50a917e89ecf65eaf416296bbfd7285ce3bec8c4b24d81c15861c4d526e"
+    }
+  ]
+}

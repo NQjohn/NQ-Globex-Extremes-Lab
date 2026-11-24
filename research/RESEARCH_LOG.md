@@ -65,3 +65,34 @@ règles et départages avec un balayage incrémental testé contre recherche
 exhaustive. Protocoles gelés avant les scores, aucune recherche de largeur.
 Les 80 % restent un objectif non atteint. Voir le rapport v3 et les registres.
 
+# Étude des références et continuation vers80% —007/008/009/010
+
+Inspection du modèle 🧊 via navigateur intégré, sources GitHub réellement lues,
+blobs versionnés. RéglagesQuant/C8/C9/Refiner/IMP inspectés et annulés sans modifier
+les scripts. Josh V36 confirmé porté comme reconstruction de recherche ; LIT
+manuel non mesurable sans ancres historiques, challengerauto séparé.
+
+Reconstruction de28 284 993barres5s depuis88 883 458lignes1s sélectionnées causalement.
+Réserve finale NQ>=2025 non décodée ; source binaire inchangée vérifiée parSHA256.
+4 130snapshots causaux ; 9 493barres5m réagrégées concordent ; ancres/labels006inchangés.
+Un tri stable a été imposé avant l'agrégation native, lot partiel de construction
+interrompu et exclu. Un test avec timestampsmicrosecondes a détecté une comparaison
+de résolutions ; normalisation explicite enns, données réelles déjàns et contrôlées.
+
+00748variantes d'ablations ;00812boostings avec calibration séparée ;00934politiques
+sur support connu et contrôle observed_only ;0108variantesIVexternes. Protocoles
+gelés dans a1195b7,dbccd69,87b080c avant leurs scores. Tous les résultats conservés.
+FRED ignorait les bornes de dates : filtrage par champdate avant parsing numérique,
+conservation2016–2024seulement. IVretardée de deux jours ouvrés à18hNY, sans vintagecertifié.
+
+Meilleurs joints W1 :10,51%à18h (Quant avec voisinage),16,05%àminuit (tout moinsJosh).
+Meilleurs W2 :2,32%à18h et5,16%àminuit. Gains individuels W1 non établis par IC95.
+Le boosting, les caractéristiques de marché, le support possible et VXN/VIX
+n'établissent pas80%. Même hypothèse optimiste où23cas ouverts deviennent tous
+des succès :17,54%pour le meilleur journal fixe de minuit ; ce n'est pas une borne
+sur de futurs modèles réentraînés. La mission de performance reste ouverte.
+
+53tests passent ;102journaux/158 202lignes/157 760publications vérifiés, hashes et
+métriques recalculés, zéro dépassement de cap/tick. Contrôle007reproduit006exactement ;
+009ne perd aucun ancien succès compatible. Voir reports/RESEARCH_BATCH_V6.md.
+

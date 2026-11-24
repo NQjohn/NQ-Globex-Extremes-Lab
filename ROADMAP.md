@@ -1,5 +1,13 @@
 # Feuille de route
 
+Étude007–010 terminée : inspection réelle des références GitHub/🧊, reconstruction
+native5s/15s/1m,48ablations,12boostings,34placements sur support et8variantesVXN/VIX.
+Meilleurs joints W1 :10,51%à18h et16,05%àminuit ;80%non atteints. Les apports
+individuels testés ne sont pas établis par les IC. LIT manuel reste non mesurable
+sans journal d'ancres. Parité numérique Pine/B-ADJ et vintagesIV non certifiés.
+Prochain verrou : information prédictive conditionnelle sur les extrêmes encore
+à former et disponibilité historique des sources, sans relâcher les caps ni le test final.
+
 Audit résiduel v3 : cinq cibles avec extrema invariants réadmises ; avis de captures
 dégradées intégrés, 23 cibles encore en quarantaine. Contrôle ATR strict et proxy
 borné séparés ; modèles de masse conjointe et conditionnelle gelés avant scoring.

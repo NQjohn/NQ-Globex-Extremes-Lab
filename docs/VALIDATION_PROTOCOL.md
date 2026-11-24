@@ -1,5 +1,19 @@
 # Protocole v1, enregistré avant nouveaux scores
 
+## Expériences007–010
+
+007/008 : protocole INDICATOR_ABLATION_V4_PROTOCOL.md, commit a1195b7 avant scores.
+009 : FEASIBLE_SUPPORT_V5_PROTOCOL.md, commit dbccd69 avant transformation/scoring.
+010 : IMPLIED_VOLATILITY_V6_PROTOCOL.md, commit87b080c avant scores.
+Toutes conservent1 551séances,23cibles inconnues pénalisées,W1/W2 inchangés.
+Les anciens journaux ne sont jamais remplacés. La traduction des zones009 est
+une nouvelle règle de publication connue au cutoff, pas un déplacement des
+anciennes prévisions après publication. Aucun label futur dans la transformation.
+Le contrôle007 reproduit exactement006conditional. Les102variantes comprennent
+des transformations de prévisions corrélées : pas102études indépendantes.
+Les facteurs de recherche hérités et les historiques FRED révisables gardent
+leurs limites de provenance. Aucun test final NQ>=2025 libéré ou décodé.
+
 ## Amendements 003–005
 
 Voir docs/RESIDUAL_AUDIT_V3_PROTOCOL.md (003/004, commit 51c21e7) et

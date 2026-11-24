@@ -1,5 +1,14 @@
 # NQ-Globex-Extremes-Lab
 
+Dernière étude : **102 variantes** de références, ablations, boosting, placement
+sur le support possible et volatilité implicite externe. Meilleurs joints W1 :
+**10,51 % à 18h** et **16,05 % à minuit**, sur 1 551 séances 2019–2024.
+**Objectif de 80 % non atteint** ; aucun gain individuel robuste des facteurs testés.
+LIT manuel non mesurable faute d'historique d'ancres ; autoLIT est un challenger distinct.
+Test final NQ fermé et caps inchangés. Voir [le bilan](reports/RESEARCH_BATCH_V6.md).
+
+Les sections suivantes décrivent les étapes précédentes conservées pour traçabilité.
+
 Audit résiduel et recherche conjointe : expériences 003/004/006 (005 partielle), décrites dans
 [le rapport v3](reports/RESIDUAL_AUDIT_AND_JOINT_MASS_V3.md).
 Cinq cibles initiales récupérées ; embargo fournisseur élargi, 23 cibles en quarantaine.

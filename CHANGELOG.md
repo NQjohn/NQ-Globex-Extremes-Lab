@@ -34,3 +34,11 @@ de validation, contre319/323précédemment.31tests passent. Expérience002préen
 - Lot 005 partiel conservé ; reprise 006 avec optimisation exacte du calcul.
 - 40 tests réussis ; caps inchangés et test final toujours fermé.
 
+# Références, ablations et autres pistes —24novembre2026
+
+- Inspection réelle du layout🧊 et des dépôts, sources privées et blobs tracés.
+- Barres natives5s, ports confirmés, facteurs causaux et challengerLIT distinct.
+-102variantes007–010 : ablations, boosting, support possible, VXN/VIXretardés.
+- Meilleurs joints W1 :10,51%à18h et16,05%àminuit ;80%non atteints.
+-53tests et158 202lignes de journaux vérifiés ; caps et réserve finale préservés.
+
