@@ -247,3 +247,5 @@ H-v35-policy: partitioning for best-action coverage may allocate capacity more d
 H-v36-temporal : des filtres supervises peuvent exploiter une adjacence horaire que les resumes aplatis et distances DTW fixes ne valorisent pas. Le controle permute conserve les24valeurs et les722parametres ; il change le voisinage des filtres, sans retirer information. Pas de recherche architecture/seed/penalite sur validation. Comparaison a Scott multifactorielle, aucune performance supposee.
 
 H-v35-policy resultat043 : aucun gain robuste du meilleur gain decisionnel face au controle L2. Le menu fini et arret strictement positif restent des limites documentees ; pas de retuning sous043 ni de conclusion universelle sur toutes les politiques de couverture.
+
+H-v36-temporal resultat044 : pas de gain robuste de chrono face a permutation, aucune nouvelle reference. Limite du budget :167/288 ajustements finis ne declarent pas de succes et atteignent200 iterations. La representation, le petit echantillon et optimisation limitee interdisent une conclusion universelle ; aucun retuning sous044.

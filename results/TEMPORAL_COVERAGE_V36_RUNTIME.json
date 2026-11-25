@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261125-044",
+  "freeze": "8df39b50976e4a60249e8f73ca9486508af9eefc",
+  "evaluations": 6,
+  "controls": 2,
+  "tests_before_scores": 251,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "temporal_forecasts_recomputed": 6180,
+  "finite_fits": 288,
+  "optimizer_success_fits": 121,
+  "nonconverged_usable_fits": 167,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot044 : filtres temporels supervises, aucun nouveau maximum.
+251 tests,9306 lignes auditees,6180 sorties reconstruites ;167/288 fits limites a200 iterations.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport044](reports/MIDNIGHT_TEMPORAL_COVERAGE_V36.md).
+
 Dernier lot043 : objectif direct de couverture, aucun nouveau maximum.
 241 tests,9306 lignes auditees,6180 decisions et36864 arbres reconstruits.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

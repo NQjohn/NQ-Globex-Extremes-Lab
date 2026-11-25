@@ -1,0 +1,29 @@
+{
+  "experiment_id": "EXP-20261125-044",
+  "baseline022_controls_verified": 2,
+  "temporal_forecasts_recomputed": 6180,
+  "active_cnn_forecasts_verified": 6180,
+  "exact022_fallback_forecasts_verified": 0,
+  "monthly_cap_specific_fits_recomputed": 288,
+  "finite_parameter_fits": 288,
+  "optimizer_reported_success_fits": 121,
+  "optimizer_nonconverged_usable_fits": 167,
+  "optimizer_status_counts": {
+    "1": 167,
+    "0": 121
+  },
+  "fallback_reason_counts": {},
+  "optimizer_iterations_min": 118,
+  "optimizer_iterations_max": 200,
+  "maximum_action_score_absolute_error": 2.220446049250313e-16,
+  "maximum_training_objective_absolute_error": 1.7763568394002505e-15,
+  "manual_forward_argmax_roundoff_ties": 0,
+  "shared_frozen_fit_implementation": true,
+  "separate_support_scaling_rewards_forward_and_rendering": true,
+  "external_validation": false,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "freeze": "8df39b50976e4a60249e8f73ca9486508af9eefc",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "completed_experiment_sha256": "d42cf57ce23e5b53d8bc552b5ffa2761840611e61ddeac8a9bf7d39f9b15e8c2"
+}
