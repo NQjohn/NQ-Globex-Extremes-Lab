@@ -53,6 +53,7 @@ CONFIGS = {
     'EXP-20261125-039': 'configs/midnight_history_policy_v31.json',
     'EXP-20261125-040': 'configs/midnight_sequence_analogue_v32.json',
     'EXP-20261125-041': 'configs/midnight_reference_context_v33.json',
+    'EXP-20261125-042': 'configs/midnight_future_transport_v34.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -525,6 +526,14 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('042'):
+                kind=row['model_family'].removeprefix('future_')
+                assert row['future_transport_method']==kind
+                if kind!='baseline':
+                    assert row['future_transport']==kind
+                    assert row['future_labels_from_closed_sessions_only'] is True
+                    assert row['future_support_count']==row['training_samples']
+                    assert row['future_partition_target']==('log1p_future_excursions' if kind=='learned' else 'log1p_original_extensions')
             if exp.endswith('041'):
                 assert row['reference_context']==row['model_family'].removeprefix('reference_')
                 assert row['reference_input_policy']=='archived_Quant1m_Kestrel_native5s15s_v4'
@@ -802,8 +811,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'archived reference baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('042') and model=='future_baseline__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'future transport baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

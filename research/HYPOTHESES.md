@@ -237,3 +237,5 @@ ni de changement post-score du band/K/canaux sous040.
 H-v33-reference: existing Quant/Kestrel research inputs may add information to full022 Scott context. Baseline removes20 columns, blank masks their values, references retains them. Matched references-vs-blank comparison separates input content from dimension/randomness changes. No Josh/manual LIT, no new data, no assumed gain.228 tests before scores.
 
 H-v33-reference resultat041 : ajout archive Quant/Kestrel non soutenu par gain robuste face au blank ; aucun nouveau maximum, IC incluent zero. Ne pas conclure a inutilite universelle des indicateurs ou parite du port. Aucune ablation de famille apres scores sous041.
+
+H-v34-future: baseline final extensions embed historical prefix censoring. Same-date future excursion pairs transported through current barriers may retain useful information. Transport-vs-baseline isolates representation plus Scott atoms/bandwidth effects; learned-vs-transport isolates partition targets. Six fixed evaluations, no post-score tuning or presupposed gain.

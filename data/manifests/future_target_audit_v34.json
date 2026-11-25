@@ -1,0 +1,8 @@
+{
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "midnight_snapshots": 2065,
+  "closed_training_valid_labels": 2019,
+  "future_to_full_identity_max_error": 4.440892098500626e-16,
+  "final_test_rows_read": 0
+}
