@@ -50,3 +50,9 @@ les comparaisons restent exploratoires. Les unions de succès calculées après 
 sont des diagnostics non causaux, jamais des performances atteignables annoncées.
 Ces échecs ne prouvent pas que 30 % est impossible. Aucun réglage après score
 n’est réintroduit dans les mêmes identifiants d’expérience.
+
+H-v11-honest/transport : séparation estimation/partition et transport des résidus
+chronologiques, échelles ATR/points/racine. EXP-021 : aucun des six modèles
+ne bat les références ; meilleure couverture W1 16,57 %, W2 4,32 %.
+H-v12-smooth : lisser les masses conditionnelles discrètes en gardant les atomes
+zéro ; EXP-022 gelé avant scores (0806399), évaluation en cours.

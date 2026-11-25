@@ -20,13 +20,13 @@ def hits(rows):
         and r['lod_zone'][0]<=r['lod']<=r['lod_zone'][1]) for r in rows])
 
 
-def main():
-    run=read(f'results/{EXP}.json'); audit=read(f'results/{EXP}_VERIFICATION.json')
+def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual transport — v11'):
+    run=read(f'results/{exp}.json'); audit=read(f'results/{exp}_VERIFICATION.json')
     refs={'W1':('EXP-20261125-013','leaf_forest__deviations'),
           'W2':('EXP-20261124-009','007_base')}
     refrows={wm:read(f'data/processed/{e}_midnight_{m}_{wm}_journal.json') for wm,(e,m) in refs.items()}
-    lines=['# Honest density and residual transport — v11','',
-        '25 novembre 2026. Six méthodes figées avant scores, 12 évaluations, gel '+run['code_commit']+'.',
+    lines=['# '+title,'',
+        f'25 novembre 2026. {len(run["config"]["methods_by_mode"]["midnight"])} méthodes figées avant scores, {len(run["results"])} évaluations, gel '+run['code_commit']+'.',
         'Toutes les 1551 séances 2019–2024 ; absences et 23 cibles inconnues comptent comme échecs.',
         'W1=50 points ; W2=50×ancre/27000 ; ticks 0,25. Test final 2025+ fermé.',
         'Même validation déjà consultée : résultats exploratoires, aucune activation en production.','',
@@ -35,7 +35,7 @@ def main():
     comparisons=[]
     for r in run['results']:
         wm=r['width_model']; m=r['metrics']
-        rows=read(f'data/processed/{EXP}_midnight_{r["model"]}_{wm}_journal.json')
+        rows=read(f'data/processed/{exp}_midnight_{r["model"]}_{wm}_journal.json')
         assert [(x['session'],x['hod'],x['lod']) for x in rows]==[(x['session'],x['hod'],x['lod']) for x in refrows[wm]]
         delta=hits(rows)-hits(refrows[wm]); ci=block_ci(delta)
         comparisons.append(dict(model=r['model'],width_model=wm,delta=float(delta.mean()),ci95=ci))
@@ -56,10 +56,10 @@ def main():
         'Le calendrier partiellement certifié, le proxy ATR et les vintages externes restent des limites héritées.',
         'Les scénarios transportés sont des prévisions estimées, pas de nouvelles données de marché.',
         f'Audit : {audit["rows_verified"]} lignes et {audit["forecasts_verified"]} prévisions, métriques annuelles/états/futur recalculées ; caps, ticks, horodatages et hashes vérifiés.']
-    (ROOT/'reports/MIDNIGHT_HONEST_V11.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-    summary=dict(experiment_id=EXP,freeze=run['code_commit'],best=best,comparisons=comparisons,
+    (ROOT/f'reports/{stem}.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+    summary=dict(experiment_id=exp,freeze=run['code_commit'],best=best,comparisons=comparisons,
         verification=audit,target30_observed=reached,final_test_opened=False,production_allowed=False)
-    (ROOT/'results/MIDNIGHT_HONEST_V11_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n')
+    (ROOT/f'results/{stem}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(json.dumps([dict(model=r['model'],width_model=r['width_model'],joint=r['metrics']['joint_accuracy']) for r in best]))
 
 

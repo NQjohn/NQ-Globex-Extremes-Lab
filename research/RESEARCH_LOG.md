@@ -199,3 +199,14 @@ les comparaisons restent exploratoires. Les unions de succès calculées après 
 sont des diagnostics non causaux, jamais des performances atteignables annoncées.
 Ces échecs ne prouvent pas que 30 % est impossible. Aucun réglage après score
 n’est réintroduit dans les mêmes identifiants d’expérience.
+
+## 25 novembre 2026 — expérience 021, densités honnêtes et transport
+
+Protocole gelé au commit 116d9b6 avant les scores. Six méthodes, 12 résultats,
+1551 séances par méthode, mêmes caps W1/W2, test final fermé. Meilleur lot :
+transport_sqrt_points, W1 16,56995 %, W2 4,31979 %, sous les références
+17,98839 % / 5,15796 %. Aucun gain ni promotion ; objectif 30 % non atteint.
+Audit indépendant : 18612 lignes, 18540 prévisions, métriques et hashes recalculés,
+aucune violation. 152 tests réussis après ajout du protocole 022 de lissage,
+gelé séparément au commit 0806399 avant ses propres scores.
+Rapport : reports/MIDNIGHT_HONEST_V11.md. Les résultats négatifs sont conservés.

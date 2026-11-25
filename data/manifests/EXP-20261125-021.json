@@ -1,0 +1,82 @@
+{
+  "config_sha256": "0514f3b66466e5b19b44192f743c1a859a32ebf0fb543196cc5b0ff352f56704",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_honest_atr__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "8958046ce49a3da707f81abbf064cd02844932e182a03886427325930ed4d3ba"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_honest_atr__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "45f8124fbc843e027f704a7415be7455ed83b15a769ae84c9b671dbc31ca1dab"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_honest_points__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4e0889cd33fc61cd4b0d745ae24acf996d6f89f3e9a47a25b9d640c5c72cafd9"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_honest_points__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ba5a9860d770ad494bb35ce68970fb43b5190334e9522eb09c8c4efb5001cfc8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_honest_sqrt_points__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d1ecfe256016b4191893b1603ce1a89ecd46c9df988f3dfac6e8638ddbdd5639"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_honest_sqrt_points__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "f8bdbcceac1f23aea7284953c3a756f0ae04ad7a6cba5255ad7648f1ea96961e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_transport_atr__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "81f3b6733313ca2cb01b56ceabed79a5eddacb8505d29dc88d3bbc15f867676e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_transport_atr__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d198377d40d22d21d53913fcded0850669ee57ddbd9d47505acb25928e48570c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_transport_points__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5017af156b835cfed00658307f3e9562d65d5e0561105a30ecdee7c036269d07"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_transport_points__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a52c233f6a912ec195e015f9349b6f125c4d88b203c8279a1535fdac0e4c58d7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_transport_sqrt_points__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ab132a8c2afaa19c46a7945a85cf1e359abcc64bf99de4d740e50a92d4ee69e1"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-021_midnight_transport_sqrt_points__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "042907893266dde369fb009f81d067b388f1e9204c6d9d554b390646ce9843a6"
+    }
+  ],
+  "model_source_manifests": []
+}
