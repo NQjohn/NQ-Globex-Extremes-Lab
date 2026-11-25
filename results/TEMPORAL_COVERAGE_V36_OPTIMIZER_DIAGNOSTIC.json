@@ -1,0 +1,42 @@
+{
+  "experiment_id": "EXP-20261125-044",
+  "freeze": "8df39b50976e4a60249e8f73ca9486508af9eefc",
+  "fits": 288,
+  "finite_fits": 288,
+  "iteration_limit_fits": 167,
+  "optimizer_reported_success_fits": 121,
+  "groups": [
+    {
+      "method": "chronological",
+      "width_model": "W1",
+      "fits": 72,
+      "iteration_limit_fits": 65
+    },
+    {
+      "method": "chronological",
+      "width_model": "W2",
+      "fits": 72,
+      "iteration_limit_fits": 14
+    },
+    {
+      "method": "permuted",
+      "width_model": "W1",
+      "fits": 72,
+      "iteration_limit_fits": 65
+    },
+    {
+      "method": "permuted",
+      "width_model": "W2",
+      "fits": 72,
+      "iteration_limit_fits": 23
+    }
+  ],
+  "optimizer_message_counts": {
+    "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT": 167,
+    "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 121
+  },
+  "completed_experiment_sha256": "d42cf57ce23e5b53d8bc552b5ffa2761840611e61ddeac8a9bf7d39f9b15e8c2",
+  "models_refitted": 0,
+  "new_predictive_scores_calculated": false,
+  "final_test_opened": false
+}

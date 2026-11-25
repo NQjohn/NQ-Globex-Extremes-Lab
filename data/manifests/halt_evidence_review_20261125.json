@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-25",
+  "scope": "pre2025_NQ_quality_metadata_only",
+  "classification_purpose": "unique_reporting_only_not_source_quality_reclassification",
+  "classification_priority": [
+    "protected_preholdout_boundary",
+    "vendor_degraded_date_embargo",
+    "unresolved_March2020_limit_halt_or_capture",
+    "possible_February2019_exchange_incident"
+  ],
+  "unique_category_counts": {
+    "protected_preholdout_boundary": 2,
+    "vendor_degraded_date_embargo": 12,
+    "unresolved_March2020_limit_halt_or_capture": 8,
+    "possible_February2019_exchange_incident": 1
+  },
+  "unknown_target_count": 23,
+  "all_unknown_calendar_status_regular": true,
+  "march_metadata": {
+    "sessions": 8,
+    "missing_five_minute_slots": 182,
+    "slot_starts_before_0930_NY": 175,
+    "slot_starts_at_or_after_0930_NY": 7,
+    "slots_with_other_outright_activity_same_supplier": 55,
+    "later_slots_compatible_with_documented_cash_MWCB_windows": 7,
+    "exact_contract_status_or_complete_capture_proven": false
+  },
+  "documented_cash_events_ET": [
+    {
+      "date": "2020-03-09",
+      "trigger": "09:34:13",
+      "earliest_rule_based_cash_reopen_not_actual": "09:49:13",
+      "reopening_bound_derivation": "trigger_plus_15_minutes",
+      "reopening_bound_is_observed_resumed_trade": false,
+      "source_also_explicitly_states_reopening_to_begin_at_this_time": true
+    },
+    {
+      "date": "2020-03-12",
+      "trigger": "09:35:44",
+      "earliest_rule_based_cash_reopen_not_actual": "09:50:44",
+      "reopening_bound_derivation": "trigger_plus_15_minutes",
+      "reopening_bound_is_observed_resumed_trade": false,
+      "source_also_explicitly_states_reopening_to_begin_at_this_time": true
+    },
+    {
+      "date": "2020-03-16",
+      "trigger": "09:30:01",
+      "cash_halt_minutes": 15
+    },
+    {
+      "date": "2020-03-18",
+      "trigger": "12:56:17",
+      "cash_reopening_begin": "13:11:17"
+    }
+  ],
+  "cash_status_is_exact_NQ_status": false,
+  "modern_rule_application_to_March2020_allowed": false,
+  "source_input_kind": "real_Databento_OHLCV1s_local",
+  "local_source_sha256": {
+    "results/audit_residual_v3_bounded/session_audit.csv": "3a548ea47a363567c5e7efa3c5dc8ac124bbf91c821d63714b17c19f89e90f64",
+    "results/audit_residual_v3/cases.json": "f895da42fc9f9c268dac66833b28df27a748a3ee71e60ea74241e22679a8cd4d",
+    "data/manifests/databento_preholdout_v2.json": "a2e2f8ae60d95381766c3e64d12b0219f9f75e5baaa8ac82144c39a26099f51d",
+    "docs/RESIDUAL_AUDIT_V3_PROTOCOL.md": "81108492743844c7abd9175ae027f486b5f37d43658d182243b83f8476cd1cbc"
+  },
+  "primary_sources": [
+    {
+      "title": "SEC NYSE release34-88413",
+      "document_date": "2020-03-18",
+      "url": "https://www.sec.gov/files/rules/sro/nyse/2020/34-88413.pdf",
+      "pages": [
+        5
+      ],
+      "scope": "cash_MWCB_events_not_exact_NQ_status",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "title": "NYSE SR-NYSE-2021-40",
+      "document_date": "2021-07-02",
+      "url": "https://www.nyse.com/publicdocs/nyse/markets/nyse/rule-filings/filings/2021/SR-NYSE-2021-40.pdf",
+      "pages": [
+        8,
+        10,
+        11
+      ],
+      "scope": "cash_events_and_approximate_CME_manual_halt_delay_not_contract_capture_ledger",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "title": "CME SER8661",
+      "document_date": "2020-09-25",
+      "effective_trade_date": "2020-10-12",
+      "url": "https://www.cmegroup.com/notices/ser/2020/09/SER-8661.pdf",
+      "pages": [
+        1
+      ],
+      "scope": "later_rule_change_not_March2020_event_record",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "title": "CME SER8567",
+      "document_date": "2020-03-19",
+      "effective_trade_date": "2020-04-03",
+      "url": "https://www.cmegroup.com/notices/ser/2020/03/SER-8566/SER-8567.pdf",
+      "pages": [
+        1
+      ],
+      "scope": "NQ_chapter359_included_rule_change_not_actual_halt_event",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    }
+  ],
+  "limitations": [
+    "Cash event windows are temporal concordance, not contract-level NQ status or capture-integrity certification",
+    "175 pre0930 slot starts are not explained merely by daytime cash halts",
+    "Other-contract activity from the same supplier is not independent integrity evidence",
+    "Exact primary February2019 NQ incident record not established in this bounded review",
+    "No contract-level SecurityStatus ledger or supplier correction certificate established by inspected metadata",
+    "Protected December2024 frontier not investigated via final-test prices"
+  ],
+  "calendar_flags_changed": false,
+  "target_quality_flags_changed": false,
+  "targets_newly_admitted": 0,
+  "validation_cohort_sessions": 1551,
+  "cohort_changed": false,
+  "unknown_targets_remain_failures": true,
+  "new_predictive_scores_calculated": false,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false
+}
