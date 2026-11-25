@@ -1,0 +1,66 @@
+{
+  "version": "v8-original-announced-schedules-only",
+  "consulted": "2026-11-25",
+  "policy": "Original advance schedules, not subsequently realized release dates. Unknown years are missing, never no-event. No surprises, release values or unscheduled meetings.",
+  "bls": {
+    "2018": {
+      "source": "https://trumpwhitehouse.archives.gov/sites/whitehouse.gov/files/omb/reports/pei_schedule_release_dates_2018_all_v2.pdf",
+      "source_publication_evidence": "https://trumpwhitehouse.archives.gov/omb/legislative/omb-reports/ (September 30, 2017)",
+      "conservative_known_at": "2018-01-01T00:00:00-05:00",
+      "NFP": [5,2,9,6,4,1,6,3,7,5,2,7],
+      "PPI": [11,15,14,10,9,13,11,9,12,10,9,11],
+      "CPI": [12,14,13,11,10,12,12,10,13,11,14,12]
+    },
+    "2020": {
+      "source": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2019/09/pfei_schedule_release_dates_2020.pdf",
+      "source_publication_evidence": "Archived annual schedule in September 2019 directory, used conservatively from 2020 only",
+      "conservative_known_at": "2020-01-01T00:00:00-05:00",
+      "NFP": [10,7,6,3,8,5,2,7,4,2,6,4],
+      "PPI": [15,19,12,9,13,11,10,11,10,14,13,11],
+      "CPI": [14,13,11,10,12,10,14,12,11,13,12,10]
+    },
+    "2023": {
+      "source": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/09/pfei_schedule_release_dates_2023.pdf",
+      "source_publication_evidence": "Archived annual schedule in September 2022 directory, used conservatively from 2023 only",
+      "conservative_known_at": "2023-01-01T00:00:00-05:00",
+      "NFP": [6,3,10,7,5,2,7,4,1,6,3,8],
+      "PPI": [18,16,15,13,11,14,13,11,14,11,15,13],
+      "CPI": [12,14,14,12,10,13,12,10,13,12,14,12]
+    },
+    "2024": {
+      "source": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/09/pfei_schedule_release_dates_2024.pdf",
+      "source_publication_evidence": "Archived annual schedule in September 2023 directory, used conservatively from 2024 only",
+      "conservative_known_at": "2024-01-01T00:00:00-05:00",
+      "NFP": [5,2,8,5,3,7,5,2,6,4,1,6],
+      "PPI": [12,16,14,11,14,13,12,13,12,11,14,12],
+      "CPI": [11,13,12,10,15,12,11,14,11,10,13,11]
+    }
+  },
+  "fomc": {
+    "2019": {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180525a.htm",
+      "conservative_known_at": "2018-05-26T00:00:00-04:00",
+      "decision_dates": ["01-30","03-20","05-01","06-19","07-31","09-18","10-30","12-11"]
+    },
+    "2021": {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200702a.htm",
+      "conservative_known_at": "2020-07-03T00:00:00-04:00",
+      "decision_dates": ["01-27","03-17","04-28","06-16","07-28","09-22","11-03","12-15"]
+    },
+    "2022": {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210604a.htm",
+      "conservative_known_at": "2021-06-05T00:00:00-04:00",
+      "decision_dates": ["01-26","03-16","05-04","06-15","07-27","09-21","11-02","12-14"]
+    },
+    "2023": {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220624a.htm",
+      "conservative_known_at": "2022-06-25T00:00:00-04:00",
+      "decision_dates": ["02-01","03-22","05-03","06-14","07-26","09-20","11-01","12-13"]
+    },
+    "2024": {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230623a.htm",
+      "conservative_known_at": "2023-06-24T00:00:00-04:00",
+      "decision_dates": ["01-31","03-20","05-01","06-12","07-31","09-18","11-07","12-18"]
+    }
+  }
+}

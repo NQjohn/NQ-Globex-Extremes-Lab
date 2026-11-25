@@ -135,3 +135,14 @@ passée ; cela n'équivaut pas à une couverture HOD/LOD de 80 %.
 dépassement de cap/tick/cutoff ; réserve finale fermée. La mission de performance
 reste ouverte. Rapport : reports/EXTENSION_MODELS_V7.md.
 
+# 25 novembre 2026 — préparation mathématiques / calendrier v8
+
+Demande utilisateur intégrée dans `docs/MARKET_MATH_V8_PROTOCOL.md`.
+4130 snapshots pré-2025 enrichis, 9 nouveaux tests de causalité/contrat/modèle.
+Expérience013 préenregistrée :36 résultats, contrôles v7 inchangés, ajouts séparés
+et conjoints, comparaison normalisationEWMA / Brownien / mélange t4.
+Sources primaires GJR, HAR, Parkinson, calendriers OMB archivés et communiqués Fed.
+Calendriers macro incomplets : années inconnues explicites ; pas de surprises
+ou dates réalisées supposées disponibles. Réserve finale et caps préservés.
+Résultats non encore consultés à cette étape ; commit de gel avant lancement.
+

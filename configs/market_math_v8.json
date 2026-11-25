@@ -1,0 +1,57 @@
+{
+  "experiment_id": "EXP-20261125-013",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": ["W1", "W2"],
+  "protocol": "docs/MARKET_MATH_V8_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {},
+  "feature_sets_by_mode": {
+    "globex_open": {
+      "control": ["base","market","external","path"],
+      "vol_math": ["base","market","external","path","vol_math"],
+      "deviations": ["base","market","external","path","deviations"],
+      "clock": ["base","market","external","path","clock"],
+      "calendar": ["base","market","external","path","calendar"],
+      "all_math": ["base","market","external","path","vol_math","deviations","clock","calendar"]
+    },
+    "midnight": {
+      "control": ["base","market","external","path","liquidity"],
+      "vol_math": ["base","market","external","path","liquidity","vol_math"],
+      "deviations": ["base","market","external","path","liquidity","deviations"],
+      "clock": ["base","market","external","path","liquidity","clock"],
+      "calendar": ["base","market","external","path","liquidity","calendar"],
+      "all_math": ["base","market","external","path","liquidity","vol_math","deviations","clock","calendar"]
+    }
+  },
+  "methods_by_mode": {
+    "globex_open": ["leaf_forest","scale_neighbors","brownian_grid","brownian_t4"],
+    "midnight": ["leaf_forest","scale_neighbors","brownian_grid","brownian_t4"]
+  },
+  "features_for_method": {
+    "leaf_forest": ["control","vol_math","deviations","clock","calendar","all_math"],
+    "scale_neighbors": ["all_math"],
+    "brownian_grid": ["all_math"],
+    "brownian_t4": ["all_math"]
+  },
+  "limitations": [
+    "Validation 2019-2024 already consulted; multiple comparisons exploratory, final test closed",
+    "Same 1551 eligible sessions, missing forecasts and 23 uncertifiable targets penalized",
+    "Calendar v2 partly certified and historical ATR proxy retained, no width relaxation",
+    "CPI/NFP/PPI schedule vintages cover only 2018,2020,2023,2024; other years unknown, not zero",
+    "FOMC flags represent original announced schedules, not emergency meetings or later schedule revisions",
+    "VIX/VXN conservatively lagged but exact historical vintages uncertified",
+    "Alpha feature is characteristic-function tail diagnostic, not alpha-stable MLE",
+    "Manipulation leg is an explicit causal 60m-price-move proxy, no institutional mechanism assumed",
+    "Brownian reflection diagnostics assume zero drift, no jumps; simulations are finite-grid predictive distributions, not market data",
+    "At18h the arithmetic Brownian baselines start at prior close and do not model opening gaps",
+    "No live model activation and TradingView display remains unchanged"
+  ]
+}

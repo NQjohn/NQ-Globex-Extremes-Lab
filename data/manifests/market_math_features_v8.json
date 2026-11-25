@@ -1,0 +1,25 @@
+{
+  "input": "data\\processed\\extension_examples_v7.json",
+  "input_sha256": "68e299186c7ebf14835e50d1ec586a4a512197b0fd643bfa6782e1ee8867d38b",
+  "output": "data\\processed\\market_math_examples_v8.json",
+  "output_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "bar_cache": "data\\processed\\databento_5m_all_contracts_2017_2024.parquet",
+  "bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "macro_config_sha256": "eb60b0321b86c0b6f6fe4b0a47ba40a0e3ae960bea9748fde5480c6b4e8b528f",
+  "rows": 4130,
+  "holdout_price_rows_read": 0,
+  "bls_years": [
+    "2018",
+    "2020",
+    "2023",
+    "2024"
+  ],
+  "fomc_years": [
+    "2019",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "policy": "closed same-contract 5m increments; daily only certified ended sessions; scheduled macro flags with conservative known_at; unknown years missing"
+}

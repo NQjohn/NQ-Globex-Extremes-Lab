@@ -145,3 +145,26 @@ Les résumés ne sont pas des preuves de performance NQ. SSRN : notice seulement
 - Intérêt : Horaires
 - Expériences : Confronter chaque régime historique au calendrier produit
 - Résultats : non testé sauf export S003 ; voir registre des expériences
+# Complément mathématiques et calendriers — consultation 2026-11-25
+
+- GJR, Glosten/Jagannathan/Runkle1993 :
+  https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1540-6261.1993.tb05128.x
+  Hypothèse de réaction asymétrique de variance ; QMLE pas garantie de couverture.
+- Corsi2009, HAR :
+  https://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/References/Corsi2009JFinEtrics_LMmodelRealizedVola.pdf
+  Horizons1/5/22 ; adaptation HAR-RANGE explicitement distincte.
+- Parkinson1980, publication originale hébergée CME :
+  https://www.cmegroup.com/trading/fx/files/michael_parkinson.pdf
+  Estimateur log(H/L) ; hypothèses de diffusion, gaps/jumps limitent sa portée.
+- BLS, principe de diffusion du calendrier à l'avance :
+  https://www.bls.gov/about-bls/dissemination.htm
+- OMB, calendriers annuels préannoncés : sources exactes dans
+  `configs/macro_schedules_v8.json`, années2018/2020/2023/2024, non révisées ici
+  par dates finales. Documents officiels américains, extraction des seules dates.
+- Fed, communiqués de calendriers préannoncés2019/2021/2022/2023/2024 :
+  sources et dates de connaissance conservatrices dans la même configuration.
+  Réunions d'urgence et révisions ultérieures non présumées prévisibles.
+- SciPy, documentation levy_stable :
+  https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.levy_stable.html
+  Diagnostic de queue retenu dans v8 ; aucun MLE α-stable prétendu effectué.
+

@@ -12,6 +12,7 @@ from src.prediction.zones import width
 from src.prediction.store import save_once
 from src.evaluation.metrics import evaluate
 from src.cli import json_safe
+from src.models.market_math import MathDistribution
 
 ROOT=Path(__file__).resolve().parents[1]
 def digest(p):
@@ -33,8 +34,8 @@ def main():
     output=ROOT/f'results/{exp}.json'
     if output.exists():raise FileExistsError('Immutable experiment')
     assert cfg['holdout_start']=='2025-01-01' and cfg['width_models']==['W1','W2']
-    feature_path=ROOT/'data/processed/extension_examples_v7.json'
-    data=json.loads(feature_path.read_text());groups=json.loads((ROOT/'configs/extension_feature_groups_v7.json').read_text())
+    feature_path=ROOT/cfg.get('feature_input','data/processed/extension_examples_v7.json')
+    data=json.loads(feature_path.read_text());groups=json.loads((ROOT/cfg.get('feature_groups_file','configs/extension_feature_groups_v7.json')).read_text())
     for p in data:
         assert p['session']<'2025-01-01'
         for key in ['cutoff','end','feature_source_latest']:
@@ -45,9 +46,11 @@ def main():
     for mode,methods in cfg['methods_by_mode'].items():
         examples=[p for p in data if p['mode']==mode]
         for method in methods:
-            for feature_name,selected_groups in cfg['feature_sets'].items():
+            for feature_name,selected_groups in cfg.get('feature_sets_by_mode',{}).get(mode,cfg['feature_sets']).items():
+                if feature_name not in cfg.get('features_for_method',{}).get(method,[feature_name]):continue
                 columns=[k for g in selected_groups for k in groups[g]]
-                model=MonthlyDistribution(columns,method,manage_threads=False) if method not in ['anchor_neighbors','extension_neighbors'] else None
+                if method in ['scale_neighbors','brownian_grid','brownian_t4']:model=MathDistribution(method)
+                else:model=MonthlyDistribution(columns,method,manage_threads=False) if method not in ['anchor_neighbors','extension_neighbors'] else None
                 name=method+'__'+feature_name
                 existing={wm:ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json' for wm in cfg['width_models']}
                 resumed=all(p.exists() for p in existing.values())
@@ -98,14 +101,14 @@ def main():
                         ['sessions','valid_predictions','missing_predictions','unscorable_targets','joint_accuracy','hod_accuracy','lod_accuracy','mean_width']}))
                     print(exp,mode,name,wm,metrics['valid_predictions'],'/',metrics['sessions'],'joint',round(metrics['joint_accuracy'],6),flush=True)
     save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input=str(feature_path.relative_to(ROOT)),feature_input_sha256=digest(feature_path),
-        feature_manifest='data/manifests/extension_features_v7.json',config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
+        feature_manifest=cfg.get('feature_manifest','data/manifests/extension_features_v7.json'),config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
     save_once(output,dict(experiment_id=exp,code_commit=commit,original_model_code_commit='7772e13',
         threading_resume_incident='results/EXTENSION_V7_THREADING_RESUME.json' if exp.endswith('012') else None,
-        resume_incident='results/EXTENSION_V7_SERIALIZATION_INCIDENT.json',config=cfg,results=results,
+        resume_incident=cfg.get('resume_incident','results/EXTENSION_V7_SERIALIZATION_INCIDENT.json'),config=cfg,results=results,
         state_definition={'0':'both already formed','1':'H extends, L formed','2':'H formed, L extends','3':'both extend'},
-        limitations=['unknown targets and missing forecasts penalized globally','same partly certified calendar and stale-volatility proxy as previous studies',
+        limitations=cfg.get('limitations',['unknown targets and missing forecasts penalized globally','same partly certified calendar and stale-volatility proxy as previous studies',
         'public IV vintages and exact release times uncertified','image Lambda_sigma(MD) supplied no computable formula or verified success evidence',
-        'validation already consulted; multiple exploratory comparisons not corrected; final NQ holdout closed']))
+        'validation already consulted; multiple exploratory comparisons not corrected; final NQ holdout closed'])))
     pd.DataFrame(leader).to_csv(ROOT/f'results/{exp}_LEADERBOARD.csv',index=False)
     with (ROOT/'results/EXPERIMENT_REGISTRY.csv').open('a') as f:
         f.write(f'{exp},completed_extension_hurdle_research,{cfg_path},{commit},data/manifests/{exp}.json,results/{exp}.json,future_extensions_separated_no_final_no_width_change\n')
