@@ -1,0 +1,72 @@
+{
+  "experiment_id": "EXP-20261125-040",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_SEQUENCE_ANALOGUE_V32_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/hourly_prefix_examples_v13.json",
+  "feature_groups_file": "configs/hourly_prefix_feature_groups_v13.json",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "sequence_baseline",
+      "sequence_aligned",
+      "sequence_warped"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Same immutable hourlyv13 inputs, no new observations or hourly re-extraction policy",
+    "DTW band1hour, aligned band0, four fixed channels and original paired target support",
+    "Incomplete current sequence or fewer60closed complete candidates uses exact baseline fallback without date removal",
+    "Time warping repeats alignment indices, not market observations; volume is observed OHLCV not aggressor flow",
+    "Aligned versus warped isolates geometry; baseline also differs in cadence and density family"
+  ],
+  "model_factories": {
+    "sequence_baseline": {
+      "module": "src.models.sequence_analogue_v32",
+      "class": "SequenceAnalogueRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "sequence_aligned": {
+      "module": "src.models.sequence_analogue_v32",
+      "class": "SequenceAnalogueRectangle",
+      "kwargs": {
+        "kind": "aligned"
+      }
+    },
+    "sequence_warped": {
+      "module": "src.models.sequence_analogue_v32",
+      "class": "SequenceAnalogueRectangle",
+      "kwargs": {
+        "kind": "warped"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

@@ -686,3 +686,15 @@ climatologies, sources/caps/ticks/fences/années/états/futur/hashes vérifiés.
 Pas de nouveau maximum ni de preuve générale contre tout historique ancien :
 modèle/capacité fixe et non-stationnarité restent des facteurs. Rapportv31,
 références022W1/031W2,30 %non atteints, final fermé, aucune activation.
+
+EXP-040 pré-score : analogues de séquence horaire via distance alignée et
+DTW limité à1heure. Même cache horairev13, hash original vérifié,1545séquences
+complètes de24canaux/valeurs choisis sur1551éligibles. Quatre canaux×sixheures,
+IQR sur passé clos complet, K=max(60,ceil(n/4)), sélection indépendante des
+labels. Band0aligné,band1DTW, coûts/6sans normalisation par longueur variable.
+Répéter un indice d'alignement ne crée pas de barres. Cibles lues seulement
+après choix des dates closes ; Scott inchangé. Référence forest022 maintenue
+à chaque date pour garantir repli exact sans suppression d'évaluation.
+Six évaluations,4contrôles,225tests dont identité de distance, décalage connu,
+poison courant direct et labels historiques n'affectant pas la sélection,
+contrôle/repli/caps/fences. Protocolev32 figé avant scores, final fermé.

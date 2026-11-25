@@ -221,3 +221,9 @@ H-v31-history résultat039 : non soutenue.26succès netsW1 perdus avec IC du
 delta entièrement négatif,3W2perdus avec IC incluant0. Davantage de support
 effectif mais couverture inférieure, sous hyperparamètres fixés. Pas de
 retuning de longueur/capacité sous039, ni de rejet universel des fenêtres croissantes.
+
+H-v32-sequence : similarité élastique du chemin observé peut choisir des
+analogues différents de résumés aplatis et de l'alignement strict.040figé,
+band1heure et4canaux du cachev13, contrôle aligné même cadence/scaling/K,
+baseline exact022, aucun nouveau prix ni création d'observations.
+225tests passent avant scores ; aucune amélioration présumée.

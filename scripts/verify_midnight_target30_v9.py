@@ -51,6 +51,7 @@ CONFIGS = {
     'EXP-20261125-037': 'configs/midnight_conditional_mixture_v29.json',
     'EXP-20261125-038': 'configs/midnight_robust_split_v30.json',
     'EXP-20261125-039': 'configs/midnight_history_policy_v31.json',
+    'EXP-20261125-040': 'configs/midnight_sequence_analogue_v32.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -431,6 +432,12 @@ def main(exp):
     expected_sessions = [r['session'] for r in eligible]
     snapshots = {r['session']: r for r in eligible}
     history_cache={}
+    sequence_history_cache={}
+    if exp.endswith('040'):
+        from src.models.sequence_analogue_v32 import sequence,distances
+        sequence_rows=[dict(r,end=timestamp(r['end'])) for r in read(manifest['feature_input']) if r['mode']=='midnight' and r['training_valid']]
+        for r in sequence_rows:r['_sequence']=sequence(r)
+        sequence_references={wm:{r['session']:r for r in read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')} for wm in ['W1','W2']}
     if exp.endswith('039'):
         all_source=read(manifest['feature_input'])
         assert cfg['train_window']==100000 and len(all_source)<100000
@@ -469,6 +476,7 @@ def main(exp):
     assert len(lookup) == len(run['results']) == len(manifest['journals'])
     seen = set()
     count = published = state_count = copied = direct_null_mass = 0
+    sequence_support_forecasts=0
     controls = []
     for item in manifest['journals']:
         assert sha(item['file']) == item['sha256'], ('journal digest', item['file'])
@@ -512,6 +520,52 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('040'):
+                kind=row['model_family'].removeprefix('sequence_');assert row['sequence_method']==kind
+                if kind!='baseline':
+                    if cut.value not in sequence_history_cache:
+                        past=[r for r in sequence_rows if r['end']<=cut][-504:]
+                        complete=[r for r in past if np.isfinite(r['_sequence']).all()]
+                        x=np.asarray([r['_sequence'] for r in complete]);q=sequence(source)
+                        sequence_history_cache[cut.value]=(complete,x,q)
+                    complete,x,q=sequence_history_cache[cut.value]
+                    assert row['sequence_complete_candidates']==len(complete)
+                    known=bool(np.isfinite(q).all());assert row['sequence_query_complete']==known
+                    missing=not known or len(complete)<60
+                    assert row['sequence_fallback']==missing
+                    if missing:
+                        ref=sequence_references[wm][sid]
+                        for field in ['hod_zone','lod_zone','state_probabilities','predictive_rectangle_mass']:
+                            same_field(ref,row,field,(context,'exact sequence fallback'))
+                    else:
+                        raw=x.reshape(-1,4);spread=np.quantile(raw,.75,axis=0)-np.quantile(raw,.25,axis=0)
+                        scale=np.where(spread>1e-6,spread,1.)
+                        band=0 if kind=='aligned' else 1;d=distances(x,q,scale,band)
+                        n=max(60,int(np.ceil(len(complete)/4)));ids=np.argsort(d,kind='stable')[:n]
+                        assert row['sequence_selected_sessions']==[complete[i]['session'] for i in ids]
+                        assert row['sequence_selected_count']==row['training_samples']==n
+                        assert np.array_equal(row['sequence_channel_scale'],scale)
+                        assert timestamp(row['training_latest_end'])==max(r['end'] for r in complete)<=cut
+                        assert timestamp(row['model_fit_cutoff'])==cut and not row['fallback']
+                        assert row['sequence_band']==band and row['sequence_feature_scaling_samples']==len(complete)
+                        assert row['sequence_nearest_distance']==float(d[ids[0]])
+                        assert row['sequence_selected_max_distance']==float(d[ids[-1]])
+                        from scipy.special import ndtr
+                        paired=np.asarray([[(complete[i]['hod']-complete[i]['observed'][0])/complete[i]['atr'],
+                            (complete[i]['observed'][1]-complete[i]['lod'])/complete[i]['atr']] for i in ids])
+                        weight=np.ones(n)/n
+                        label=(paired[:,0]>1e-9).astype(int)+2*(paired[:,1]>1e-9).astype(int)
+                        expected_prob=np.bincount(label,weights=weight,minlength=4)
+                        assert np.allclose(row['state_probabilities'],expected_prob,atol=1e-10,rtol=0)
+                        neff=1/np.sum(weight*weight);mean=np.sum(paired*weight[:,None],axis=0)
+                        bandwidth=np.maximum(np.sqrt(np.sum(weight[:,None]*(paired-mean)**2,axis=0))*neff**(-1/6),.25/row['atr'])
+                        hz,lz=row['hod_zone'],row['lod_zone'];h,l=row['observed']
+                        start=np.array([(hz[0]-h)/row['atr'],(l-lz[1])/row['atr']]);span=(hz[1]-hz[0])/row['atr']
+                        marginal=(ndtr((start+span-paired)/bandwidth)-ndtr((start-paired)/bandwidth))/np.maximum(ndtr(paired/bandwidth),1e-15)
+                        marginal=np.where(paired<=1e-9,start<=1e-9,np.clip(marginal,0,1))
+                        expected_mass=float(np.sum(weight*marginal[:,0]*marginal[:,1]))
+                        assert abs(row['predictive_rectangle_mass']-expected_mass)<1e-10
+                        sequence_support_forecasts+=1
             if exp.endswith('039'):
                 policy=row['model_family'].removeprefix('history_')
                 assert row['history_policy']==policy
@@ -725,8 +779,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'rolling history control parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('040') and model=='sequence_baseline__deviations':
+            previous=sequence_references[wm]
+            for new in rows:
+                old=previous[new['session']]
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'sequence baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
@@ -750,6 +811,7 @@ def main(exp):
         future_only_metrics_recomputed=True, sha256='passed', legacy_features_unchanged=True,
         width_violations=0, tick_violations=0, publication_fence_violations=0,
         target_contradictions=0, holdout_price_rows_read=0)
+    if exp.endswith('040'):verification['sequence_support_and_mass_forecasts_recomputed']=sequence_support_forecasts
     path(f'results/{exp}_VERIFICATION.json').write_text(json.dumps(verification, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(verification, indent=2))
 

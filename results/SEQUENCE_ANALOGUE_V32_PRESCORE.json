@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261125-040",
+  "tests_before_scores": 225,
+  "new_tests": 4,
+  "evaluations_planned": 6,
+  "controls": 4,
+  "sequence_hours": 6,
+  "channels": ["close_z", "range", "rv", "volume_share"],
+  "dtw_band_hours": 1,
+  "nearest_rule": "max60_ceiling_complete_candidates_div4",
+  "eligible_sessions": 1551,
+  "eligible_complete_selected_channel_sequences": 1545,
+  "source_hourly_cache_hash_verified": true,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}
