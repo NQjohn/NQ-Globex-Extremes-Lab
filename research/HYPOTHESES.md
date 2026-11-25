@@ -147,3 +147,8 @@ H-v25-cross préenregistrée033 : deux actifs retenus avant scores selon
 disponibilité, baseline/blank/availability/prices pour isoler les effets de
 dimension et de présence des données. GER40 écarté du modèle car1contexte
 exploitable seulement. Aucun score033 calculé au gel,200tests passent.
+
+H-v25-cross résultat033 : non soutenue sur cette représentation/méthode et
+cette période partielle. Prix sous blank et références, faible différenceW1
+vs availability avec IC incluant0. Pas de conclusion universelle sur les
+relations entre actifs ; ne pas rechercher un seuil de disponibilité après scores.

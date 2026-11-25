@@ -1,0 +1,58 @@
+{
+  "config_sha256": "6574b677ebc9d97e8760edf98ab8f2b1fb56cb386048fd5e77684e16b78060ae",
+  "feature_input": "data\\processed\\cross_asset_examples_v25.json",
+  "feature_input_sha256": "a19aeca98aa8944d033767d7eaec459dc5dd6cfa9067583b8ce0687f30791674",
+  "feature_manifest": "data/manifests/cross_asset_features_v25.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_baseline__fixed_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "098f2fc914d72ff2530f32ae6d27661e300217f3649b5c99832928139f8a9f9e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_baseline__fixed_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "864e83dbc1fe7a16621ff84d673239cc115e4fc5111abfa2b7777e4004c27e6f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_blank__fixed_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "034ac56192e8f7e22ac8e9bc25b46d408b7fd6d8a61ac2d7f86fdb9562817cf2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_blank__fixed_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9d8d1aa8f061eb0f06bac628290e0f8599db06f50a8fe30de6ee7f12e0b5b28c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_availability__fixed_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "cdc6dcbcf2b3c3a93be618c7a2bea4396b3b6ce7606f79f979401f7b86ccae74"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_availability__fixed_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "64f75190ceb47088376b7af0c363f9354182db1a7f150079372655eb98e6bd55"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_prices__fixed_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c63c74e2f42f3627250e60ab2bce0c020c2166087982b9947b9fb2fb690262a6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-033_midnight_cross_prices__fixed_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "f12a28be4267f302d771f3776d4af48e2778e32199cd4f5a3d02140f8e184651"
+    }
+  ],
+  "model_source_manifests": []
+}

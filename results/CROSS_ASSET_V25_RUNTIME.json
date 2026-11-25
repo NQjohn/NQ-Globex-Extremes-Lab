@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261125-033",
+  "freeze": "3d69addcb8c0025fef17d48a35357a749f855e00",
+  "evaluations": 8,
+  "controls": 6,
+  "tests_before_scores": 200,
+  "rows_verified": 12408,
+  "forecasts_verified": 12360,
+  "source_feature_rows_reconstructed": 4130,
+  "external_ohlc_pre2025_rows": 1350570,
+  "early_no_source_sessions_per_cap": 1190,
+  "price_context_sessions": 358,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

@@ -1,6 +1,16 @@
 # Model card — modèles de recherche
 
-Dernier lot032 : horloge de variance restante, seule17,7305 %W1 /4,1908 %W2,
+Dernier lot033 : EURUSD/or CFD pré-minuit, couverture partielle2023–2024.
+Prix complets276/1551 W1 (17,7950 %),72/1551 W2 (4,6422 %), sous022 et031.
+Vs blank :W1 -0,5803pp[-1,0961;-0,0645],W2 -0,2579pp[-0,6447;+0,0645].
+Vs disponibilité seuleW1 +0,1290pp[-0,1934;+0,4513], pas un gain établi.
+Baseline exact022 sur3102lignes ;1190séances avant sources ont parité
+entre les trois designs augmentés.358dates avec prix externes,1193sans.
+200tests passent,12408lignes/12360prévisions vérifiées, caps et test fermés.
+Références18,7621 %W1 /5,9317 %W2 conservées,30 %non atteints, pas d'activation.
+Rapportv25, spreads/volume exclus, délai60s supposé et reçus non certifiés.
+
+Historique032 : horloge de variance restante, seule17,7305 %W1 /4,1908 %W2,
 ajustée par variance préfixe17,7950 %/5,2869 %. Aucun nouveau maximum.
 ContrôleATR exact022 sur3102lignes, zones/masses/probabilités comprises.
 UpdatedW2 vs contrôle +0,3868pp[-0,8382;+1,6119], vs031 -0,6447pp

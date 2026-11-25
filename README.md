@@ -1,8 +1,10 @@
 # NQ-Globex-Extremes-Lab
 
-Source en préparation : contexte inter-marchés CFD EURUSD/or/GER40,
-historique partiel2023–2024 identifié par horodatages ; aucun nouveau score.
-[Audit des sourcesv25](reports/CROSS_ASSET_V25_SOURCE_AUDIT.md).
+Dernier lot033 : contexte EURUSD/or, huit évaluations avec contrôles.
+Prix complets :17,79 %W1 /4,64 %W2, sans nouveau maximum.
+Meilleurs conservés : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+200tests passent,12408lignes auditées ; test2025+ fermé, caps inchangés.
+[Rapport033](reports/MIDNIGHT_CROSS_ASSET_V25.md).
 
 Dernier lot : 032, normalisation par horloge de variance, sans nouveau maximum.
 Deux variantes et un contrôle exact : six évaluations, 196 tests réussis,

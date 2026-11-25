@@ -269,3 +269,13 @@ UpdatedW2 +0,39pp vs contrôle[-0,84;+1,61] mais -0,64pp vs031
 [-2,13;+0,84]. Pas de gain robuste et pas de nouveau maximum. Aucune
 correction de sélection des IC, validation réutilisée. Facteurs connus à
 publication et caps d'origine indépendamment vérifiés, pas d'activation.
+
+033 : ajout de prix EURUSD/or pré-minuit non soutenu sur ces données et
+cette méthode. Prix276/1551 W1 (17,7950 %),72/1551 W2 (4,6422 %), sous
+blank285/76 et baseline291/76. Prix vs blankW1 -0,5803pp[-1,0961;-0,0645],
+W2 -0,2579pp[-0,6447;+0,0645]. Petit écartW1 vs disponibilité seule
++0,1290pp[-0,1934;+0,4513] ne prouve pas un apport utile. Couverture externe
+358dates seulement, tous1551dénominateurs conservés, aucune généralisation
+à d'autres marchés/historiques. Blank vs baseline montre aussi un effet de
+structure des colonnes ; ne pas attribuer celui-ci aux données externes.
+30 %non atteints, références022W1/031W2 conservées, test final fermé.

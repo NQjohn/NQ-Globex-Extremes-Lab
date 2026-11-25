@@ -535,3 +535,17 @@ disponibilité seule, prix complets. Pas de suppression de dates sans contexte.
 200tests passent, nouvelle invariance des prix masqués et des labels courants,
 parité synthétique du baseline et des designs augmentés avant sources.
 EXP-033 figé avant scores ; test final fermé, caps inchangés, aucune activation.
+
+033 terminé : baseline291/1551 W1,76/1551 W2 (exact022),blank285/76,
+availability274/76,prices276/72. Prix17,7950 %W1 /4,6422 %W2 ; vs blank
+-0,5803pp[-1,0961;-0,0645] /-0,2579pp[-0,6447;+0,0645]. Prix vs availability
+W1 +0,1290pp[-0,1934;+0,4513],W2 -0,2579pp : hypothèse non soutenue.
+1190séances avant première source ont parité augmentée exacte,358avec
+contexte de prix et1193sans. Les3absences ultérieures peuvent conserver
+des variables externes passées dans l'apprentissage : pas une ère homogène.
+Audit12408lignes/12360prévisions, reconstruction4130features et1,350,570OHLC
+sources pré2025, années/états/futur/caps/ticks/fences/hashes validés.200tests
+passaient avant scores. Aucun modèle/paramètre changé après3d69add ; seul
+vérificateur renforcé (fermeture du handle source et contrôle du kind).
+Rapportv25 et journaux conservés, références022W1/031W2 inchangées.
+30 %non atteints, finalNQ fermé, aucune activation, aucune donnée brute publiée.

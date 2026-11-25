@@ -131,3 +131,13 @@ certifiées, future hypothèse de délai60s à déclarer. Le champ spread utilis
 un fallback de profil global : exclu, avec volume. Des CFD EURUSD/or/GER40 ne
 prouvent aucune information prédictive NQ ; audit de temps seul, pas de score.
 Aucun fichier NAS100/NQ final ni colonne de prix n'a été décodé par cet audit.
+
+033 : OHLC pré2025 des trois sources externes ensuite extraits séparément,
+sans spread/volume. GER40 exclu du modèle faute de disponibilité à minuit.
+EURUSD/or apportent358dates avec contexte, pas toute2019–2024 ; prix sous
+blank et références. Un effet de dimension apparaît même avec colonnes vides,
+contrôlé séparément ; availability seul n'apporte pas non plus de gain.
+1190séances avant sources ont parité exacte des designs augmentés ; les
+absences ultérieures ne suppriment pas les variables externes de l'historique.
+Conclusions exploratoires, pas preuve d'absence universelle de relation entre
+actifs.30 %non atteints,200tests,12408lignes auditées, aucune activation.

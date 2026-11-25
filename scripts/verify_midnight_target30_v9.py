@@ -336,7 +336,8 @@ def verify_cross_features(manifest,fm):
         source=next(v for v in inventory['records'] if v['path']==r['source'])
         # Raw external prices are logically filtered before returning to Python.
         assert sha(r['cache'])==r['cache_sha256'] and r['rows']==source['between_2017_2024']
-        assert hashlib.file_digest(open(r['source'],'rb'),'sha256').hexdigest()==r['source_sha256']==source['sha256']
+        with open(r['source'],'rb') as source_file:source_digest=hashlib.file_digest(source_file,'sha256').hexdigest()
+        assert source_digest==r['source_sha256']==source['sha256']
         expected=pd.read_parquet(r['source'],columns=['open','high','low','close'],filters=[
             (source['timestamp_column'],'>=',pd.Timestamp('2017-01-01T00:00Z')),
             (source['timestamp_column'],'<',pd.Timestamp('2025-01-01T00:00Z'))])
@@ -490,6 +491,8 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('033'):
+                assert row['cross_context_kind']==row['model_family'].removeprefix('cross_')
             if exp.endswith('032'):
                 kind={'clock_atr':'atr','clock_prior':'clock','clock_updated':'updated'}[row['model_family']]
                 f=source['features'];sigma=f.get('clock_expected_sigma');missing=False
