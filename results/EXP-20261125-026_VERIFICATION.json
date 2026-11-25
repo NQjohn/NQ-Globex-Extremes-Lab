@@ -1,0 +1,23 @@
+{
+  "experiment_id": "EXP-20261125-026",
+  "journals": 4,
+  "rows_verified": 6204,
+  "forecasts_verified": 6180,
+  "feature_rows_verified": 4130,
+  "eligible_sessions_per_journal": 1551,
+  "realized_states_verified": 6112,
+  "controls": [],
+  "immutable_expert_sources_verified": 0,
+  "selected_expert_copies_verified": 0,
+  "direct_forecasts_with_no_probability_mass": 0,
+  "metric_and_state_recomputation": "passed",
+  "annual_and_state_metrics_recomputed": true,
+  "future_only_metrics_recomputed": true,
+  "sha256": "passed",
+  "legacy_features_unchanged": true,
+  "width_violations": 0,
+  "tick_violations": 0,
+  "publication_fence_violations": 0,
+  "target_contradictions": 0,
+  "holdout_price_rows_read": 0
+}

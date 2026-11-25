@@ -302,3 +302,34 @@ historiques exacts non certifiés. Nouvelle config versionnée, ancienne intacte
 identiques, capsinchangés et final2025+ fermé. Deuxestimateurs fixes, quatre
 évaluations prévues ; aucun score026 encore calculé.
 Voir docs/MIDNIGHT_ADVANCE_CALENDAR_V16_PROTOCOL.md.
+
+## 25 novembre2026 — bilan026, calendriers annoncés
+
+Quatre résultats gelés au3e61b71 sur les mêmes1551séances. Meilleur du lot :
+Scott+calendrier18,11734 %W1 (281/1551) et4,44874 %W2 (69/1551),
+sous02218,76209 % /5,48034 %. Écartsvs022 : -0,6447ppW1
+IC95[-1,48;+0,19] ; -1,0316ppW2[-2,19;+0,13]. Forêt non lissée :
+16,63443 %/3,803997 %. Aucun gain,30 %non atteints, aucune promotion.
+215jours BLS annoncés et1336autres jours connus restent dans la population.
+Scott ne gagne pas sur les jours BLS :15,35 %W1 vs16,74 %avec022.
+Ces cohortes sont secondaires ; aucun choix rétrospectif du modèle par cohorte.
+167tests réussis avant scores ;4130features recalculées ;6204lignes et6180
+prévisions auditées, métriques annuelles/états/futur/hashes/caps/ticks/fences
+vérifiés. Testfinal fermé,23cibles inconnues et6absences pénalisées.
+Disponibilité des éditions étayée par citations primaires antérieures, octets
+historiques exacts non certifiés. Rapport :reports/MIDNIGHT_ADVANCE_CALENDAR_V16.md.
+
+Piste suivante : cache natif5s2017–2024 confirmé via métadonnées uniquement,
+28284993lignes/1901groupes,413588806octets. Hypothèse future sur dynamiques
+plus fines, sans les confondre avec un vrai delta agressif ou un carnet.
+Trois fichiers Nahom/orderflow externes sont apparus pendant026 ; aucun
+changement à ces fichiers ni inclusion dans le commit du bilan026.
+# 25 novembre 2026 — piste utilisateur Nahom et order flow
+
+Distinction actée : Nahom confirmé par utilisateur, Josh seulement plausible.
+Codes et blobs consultés ; ports Powell/ATP et primitives delta/microprice ajoutés.
+ATP courant termine à01hNY : exclu de la publication de minuit. Huit évaluations
+ATP retardé préconfigurées exécutées sur données réelles préholdout ; meilleure
+joint descriptive W1 3,55 %, W2 0,64 %. Aucun score de flow inventé ;2025+ fermé.
+Rapport complet : reports/NAHOM_ORDER_FLOW_V17.md.
+

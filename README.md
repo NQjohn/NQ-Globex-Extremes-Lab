@@ -1,5 +1,10 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot026 : quatre évaluations de calendriers annoncés, sans gain.
+Meilleurs conservés18,76 %W1 /5,48 %W2 ;30 %non atteints.167tests passent.
+Rapport :reports/MIDNIGHT_ADVANCE_CALENDAR_V16.md.
+
+
 Dernier lot :025, quatre évaluations supplémentaires sans gain.
 Meilleurs conservés18,76 %W1 /5,48 %W2 ;30 %non atteints.163tests passent.
 Rapport :reports/MIDNIGHT_DISTRIBUTION_FOREST_V15.md.

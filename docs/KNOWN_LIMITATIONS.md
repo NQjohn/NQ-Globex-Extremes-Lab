@@ -85,3 +85,8 @@ validation réutilisée,30 %non atteints. Calendriers OMB2019/2021/2022
 candidats désormais récupérés et transcrits ; aucune disponibilité publique
 historique certifiée ni utilisation dans les features à ce stade. Les limites
 macro des scores antérieurs restent donc inchangées.
+
+026 rétablit des éditions macro2019/2021/2022 étayées par citations primaires
+Census datées avant ces années. Les octets historiques exacts restent non
+certifiés. L’ajout des dates ne gagne pas :18,12 %W1 /4,45 %W2.
+Meilleurs022conservés,30 %non atteints ; testfinal fermé, caps inchangés.

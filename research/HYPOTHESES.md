@@ -84,3 +84,8 @@ de leur disponibilité, protocole futur à figer avant scores.
 H-v16-calendar : éditions annoncées étayées par citations primaires datées ;
 EXP-026 préenregistré pour tester10variables de dates avec forêt/Scott
 inchangés. Résidu de vintage exact explicitement conservé.
+
+H-v16-calendar : non soutenue par026 ; quatre résultats sous022.
+Les dates ajoutent une information disponible, sans preuve de gain conjoint.
+H-next-native : tester des statistiques5s causales absentes des agrégats5m ;
+aucun résultat ni protocole figé à ce stade, aucune assimilation au vrai orderflow.

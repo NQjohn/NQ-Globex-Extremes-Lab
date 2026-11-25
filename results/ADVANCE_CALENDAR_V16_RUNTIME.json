@@ -1,0 +1,18 @@
+{
+  "experiment_id": "EXP-20261125-026",
+  "freeze": "3e61b71",
+  "evaluations": 4,
+  "tests_before_scores": 167,
+  "rows_verified": 6204,
+  "forecasts_verified": 6180,
+  "feature_rows_recomputed": 4130,
+  "cohorts": {
+    "scheduled_BLS_today": 215,
+    "other_known_day": 1336
+  },
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false,
+  "exact_historical_pdf_bytes_certified": false
+}

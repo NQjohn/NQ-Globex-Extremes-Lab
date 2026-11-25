@@ -1,0 +1,34 @@
+{
+  "config_sha256": "84021dd882ae0e348be6130340f2cd248aeaca7a97b6a78d68531263c64da5ec",
+  "feature_input": "data\\processed\\advance_calendar_examples_v16.json",
+  "feature_input_sha256": "55f1dd958d8c37cd6cbb6735e545a445aba34aaaa92738b0a23585378265467a",
+  "feature_manifest": "data/manifests/advance_calendar_features_v16.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-026_midnight_leaf_forest__advance_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "680596f3e2673d07c65ddfcada833f367a01c9ab46c81633300caa6503555e74"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-026_midnight_leaf_forest__advance_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7ab324921815d342a709c8d9189127b80623043821e8d45e0e0061418c12dfd7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-026_midnight_smooth_scott__advance_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d54fd3ee9732d1180db05589546618c03d9eecccfddd7126fe54ed4b89774ff5"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-026_midnight_smooth_scott__advance_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a23776f6b1dcf5e41de5f91eadbf3dcd48d6503dc07375a4454b03792d63a357"
+    }
+  ],
+  "model_source_manifests": []
+}

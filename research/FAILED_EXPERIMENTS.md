@@ -130,3 +130,32 @@ hashés et pages travail vérifiées visuellement,108dates valides. Aucun prix
 ouvert. Métadonnées anciennes insuffisantes pour certifier une disponibilité
 publique ponctuelle : config désactivée, sans known-at inventé. Ces dates ne
 sont utilisées dans aucun score. Voir research/sources/OMB_ADVANCE_SCHEDULES_V16.md.
+
+## 25 novembre2026 — bilan026, calendriers annoncés
+
+Quatre résultats gelés au3e61b71 sur les mêmes1551séances. Meilleur du lot :
+Scott+calendrier18,11734 %W1 (281/1551) et4,44874 %W2 (69/1551),
+sous02218,76209 % /5,48034 %. Écartsvs022 : -0,6447ppW1
+IC95[-1,48;+0,19] ; -1,0316ppW2[-2,19;+0,13]. Forêt non lissée :
+16,63443 %/3,803997 %. Aucun gain,30 %non atteints, aucune promotion.
+215jours BLS annoncés et1336autres jours connus restent dans la population.
+Scott ne gagne pas sur les jours BLS :15,35 %W1 vs16,74 %avec022.
+Ces cohortes sont secondaires ; aucun choix rétrospectif du modèle par cohorte.
+167tests réussis avant scores ;4130features recalculées ;6204lignes et6180
+prévisions auditées, métriques annuelles/états/futur/hashes/caps/ticks/fences
+vérifiés. Testfinal fermé,23cibles inconnues et6absences pénalisées.
+Disponibilité des éditions étayée par citations primaires antérieures, octets
+historiques exacts non certifiés. Rapport :reports/MIDNIGHT_ADVANCE_CALENDAR_V16.md.
+
+Piste suivante : cache natif5s2017–2024 confirmé via métadonnées uniquement,
+28284993lignes/1901groupes,413588806octets. Hypothèse future sur dynamiques
+plus fines, sans les confondre avec un vrai delta agressif ou un carnet.
+Trois fichiers Nahom/orderflow externes sont apparus pendant026 ; aucun
+changement à ces fichiers ni inclusion dans le commit du bilan026.
+# 25 novembre 2026 — NAHOM-V17
+
+ATP retardé seul : 8 évaluations sans optimisation, 1551 séances par horaire.
+Joint W1 1,5R 3,55 %, 2R 2,71 % ; W2 0,64 %. Pas de promotion.
+Adaptation causale à18h/minuit, pas test de la méthode originale ni du flow.
+Voir reports/NAHOM_ORDER_FLOW_V17.md et results/NAHOM_V17.json.
+
