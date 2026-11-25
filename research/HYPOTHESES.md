@@ -239,3 +239,5 @@ H-v33-reference: existing Quant/Kestrel research inputs may add information to f
 H-v33-reference resultat041 : ajout archive Quant/Kestrel non soutenu par gain robuste face au blank ; aucun nouveau maximum, IC incluent zero. Ne pas conclure a inutilite universelle des indicateurs ou parite du port. Aucune ablation de famille apres scores sous041.
 
 H-v34-future: baseline final extensions embed historical prefix censoring. Same-date future excursion pairs transported through current barriers may retain useful information. Transport-vs-baseline isolates representation plus Scott atoms/bandwidth effects; learned-vs-transport isolates partition targets. Six fixed evaluations, no post-score tuning or presupposed gain.
+
+H-v34-future resultat042 : hypothese non soutenue par gain robuste ; transport seul sous baseline, apprendre U,D perd encore W1. Le contraste learned-vs-baseline est negatif avec IC95 excluant0W1. Pas de conclusion universelle sur toute modelisation de futur. Pas de retuning sous042.

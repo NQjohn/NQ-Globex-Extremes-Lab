@@ -1,0 +1,36 @@
+{
+  "experiment_id": "EXP-20261125-042",
+  "journals": 6,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "feature_rows_verified": 4130,
+  "eligible_sessions_per_journal": 1551,
+  "realized_states_verified": 9168,
+  "controls": [
+    {
+      "model": "future_baseline__deviations",
+      "width_model": "W1",
+      "reference": "EXP-20261125-022",
+      "parity": "exact_zones_probabilities_climatology_and_mass"
+    },
+    {
+      "model": "future_baseline__deviations",
+      "width_model": "W2",
+      "reference": "EXP-20261125-022",
+      "parity": "exact_zones_probabilities_climatology_and_mass"
+    }
+  ],
+  "immutable_expert_sources_verified": 0,
+  "selected_expert_copies_verified": 0,
+  "direct_forecasts_with_no_probability_mass": 0,
+  "metric_and_state_recomputation": "passed",
+  "annual_and_state_metrics_recomputed": true,
+  "future_only_metrics_recomputed": true,
+  "sha256": "passed",
+  "legacy_features_unchanged": true,
+  "width_violations": 0,
+  "tick_violations": 0,
+  "publication_fence_violations": 0,
+  "target_contradictions": 0,
+  "holdout_price_rows_read": 0
+}

@@ -1,0 +1,24 @@
+{
+  "experiment_id": "EXP-20261125-042",
+  "baseline022_controls_verified": 2,
+  "future_support_and_mass_forecasts_recomputed": 6180,
+  "forecasts_by_kind": {
+    "transport": 3090,
+    "learned": 3090
+  },
+  "transport_original_weight_queries_verified": 1545,
+  "monthly_support_fits_per_model": 72,
+  "fallback_queries": 0,
+  "maximum_projection_absolute_error": 0.0,
+  "maximum_mass_absolute_error": 4.440892098500626e-16,
+  "independent_support_projection_and_cdf_reconstruction": true,
+  "learned_weights_reused_from_frozen_sampler": true,
+  "external_validation": false,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "freeze": "a5f4f502897aca174c9b9d583c5a4e5078ca9a12",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "completed_experiment_sha256": "419b93e0bf6e85bc78e3d5b18c388a5e7df5d1f32c3ba5db29dd706630564d72",
+  "closed_future_target_identities_recomputed": 2019,
+  "future_to_full_identity_max_error": 4.440892098500626e-16
+}
