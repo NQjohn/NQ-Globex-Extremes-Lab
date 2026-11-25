@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP-20261125-035",
+  "tests_before_scores": 207,
+  "new_tests": 4,
+  "evaluations_planned": 4,
+  "controls": 2,
+  "target_dimensions": 2,
+  "new_coordinates": ["log1p_total_extension", "signed_balance_zero_if_no_extension"],
+  "original_support_preserved": true,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}

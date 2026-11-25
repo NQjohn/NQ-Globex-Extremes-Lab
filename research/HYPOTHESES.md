@@ -162,3 +162,9 @@ H-v26-selector résultat034 : masse effectivement accrue et vérifiée, mais
 aucun gain de couverture robuste ni nouveau maximum. Rejeter l'idée que
 ce raffinement local fixe suffit à résoudre l'écart ; aucune preuve de
 maximum global, ni impossibilité de tous les autres placements.
+
+H-v27-range-balance : distinguer taille de l'extension totale et direction
+d'allocation aide les partitions conditionnelles sans modifier le support.
+EXP-035 préenregistré :2coordonnées fixes, deux méthodes×W1/W2, mêmes
+features et Scott. Pas de nouvelle information, seulement une représentation.
+207tests passent avant scores ; aucun résultat035 encore calculé.

@@ -46,6 +46,7 @@ CONFIGS = {
     'EXP-20261125-032': 'configs/midnight_variance_clock_v24.json',
     'EXP-20261125-033': 'configs/midnight_cross_asset_v25.json',
     'EXP-20261125-034': 'configs/midnight_refined_rectangle_v26.json',
+    'EXP-20261125-035': 'configs/midnight_range_balance_v27.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -492,6 +493,9 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('035'):
+                assert row['partition_coordinates']==row['model_family'].removeprefix('partition_')
+                if not row['fallback']:assert row['partition_dimensions']==2
             if exp.endswith('033'):
                 assert row['cross_context_kind']==row['model_family'].removeprefix('cross_')
             if exp.endswith('032'):
@@ -625,8 +629,15 @@ def main(exp):
                     assert new['selector_global_optimum_certified'] is False
             if result['method']=='selector_control':
                 controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
+        if exp.endswith('035') and model=='partition_sides__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'side coordinate control'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034')):
+    if exp.endswith(('015','032','033','034','035')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

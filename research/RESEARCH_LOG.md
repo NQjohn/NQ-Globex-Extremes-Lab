@@ -570,3 +570,12 @@ gain moyen1,903e-5. Journaux6204lignes/6180prévisions, caps/ticks/fences,
 probabilités inchangées et métriques années/états/futur vérifiés.
 203tests passaient avant scores ; aucun modèle/paramètre changé après4ab0659.
 Rapportv26, références022W1/031W2 conservées,30 %non atteints, final fermé.
+
+EXP-035 pré-score : hypothèse amplitude totale + répartition H/L pour les
+partitions de forêt. Deux coordonnées fixes log1p(H+L), (H-L)/(H+L), balance0
+si total0, sans échelle supplémentaire. Retour des paires historiques
+ORIGINALES et des masses par feuilles ; pas de prédictions centrales
+inversées ni de données fabriquées. Contrôle log1pH/log1pL exact022,
+même contexte/Scott/hyperparamètres, quatre évaluations.207tests passent,
+dont identité des coordonnées, support original, contrôle exact, warmup,
+poison courant et gardes. Protocolev27 figé avant scores, final fermé.
