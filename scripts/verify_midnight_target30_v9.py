@@ -34,6 +34,7 @@ CONFIGS = {
     'EXP-20261125-020': None,
     'EXP-20261125-021': 'configs/midnight_honest_v11.json',
     'EXP-20261125-022': 'configs/midnight_smooth_v12.json',
+    'EXP-20261125-023': 'configs/midnight_hourly_v13.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -110,6 +111,8 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest']) == 'data/manifests/hourly_prefix_features_v13.json':
+        return verify_hourly_features(manifest, fm)
     assert normalized(manifest['feature_manifest']) == 'data/manifests/market_math_features_v8.json'
     assert normalized(fm['output']) == normalized(manifest['feature_input'])
     assert sha(fm['input']) == fm['input_sha256']
@@ -138,6 +141,48 @@ def verify_features(manifest):
     assert len(eligible) == 1551
     assert len({p['session'] for p in eligible}) == 1551
     return fm, eligible
+
+
+def verify_hourly_features(manifest, fm):
+    from src.features.hourly_prefix_v13 import hourly_prefix, COLUMNS
+    from src.cli import json_safe
+    assert normalized(fm['parent_feature_manifest']) == 'data/manifests/market_math_features_v8.json'
+    assert sha(fm['parent_feature_manifest']) == fm['parent_manifest_sha256']
+    parent=read(fm['parent_feature_manifest'])
+    verify_features(dict(feature_manifest=fm['parent_feature_manifest'],
+        feature_input=fm['input'],feature_input_sha256=fm['input_sha256'],holdout_price_rows_read=0))
+    assert sha(fm['input']) == fm['input_sha256'] == parent['output_sha256']
+    assert normalized(fm['output']) == normalized(manifest['feature_input'])
+    assert sha(fm['output']) == fm['output_sha256'] == manifest['feature_input_sha256']
+    assert fm['holdout_price_rows_read'] == manifest['holdout_price_rows_read'] == 0
+    assert sha(fm['bar_cache']) == fm['bar_cache_sha256'] == parent['bar_cache_sha256']
+    assert sha(fm['feature_groups']) == fm['feature_groups_sha256']
+    assert read(fm['feature_groups'])['hourly_prefix'] == fm['new_columns'] == COLUMNS
+    old,new=read(fm['input']),read(fm['output'])
+    assert len(old)==len(new)==fm['rows']==4130
+    bars=pd.read_parquet(path(fm['bar_cache']))
+    assert bars.timestamp.max()<FINAL
+    by_contract={c:g for c,g in bars.groupby('contract',sort=False)}
+    complete=0
+    for a,b in zip(old,new):
+        assert a['session']==b['session']<'2025-01-01'
+        for key in a:
+            if key not in ('features','feature_source_latest'):same_field(a,b,key,('hourly lineage',b['session']))
+        for key,value in a['features'].items():assert b['features'][key]==value
+        assert set(b['features'])==set(a['features'])|set(COLUMNS)
+        recomputed,stamp=hourly_prefix(by_contract.get(b['contract'],bars.iloc[:0]),b)
+        expected=json_safe(recomputed)
+        assert {k:b['features'][k] for k in COLUMNS}==expected, ('hourly recomputation',b['session'])
+        complete+=int(all(v is not None for v in expected.values()))
+        latest=[timestamp(a['feature_source_latest'])] if a.get('feature_source_latest') else []
+        if stamp is not None:latest.append(stamp)
+        if latest:assert timestamp(b['feature_source_latest'])==max(latest)
+        else:assert b.get('feature_source_latest') is None
+        check_fences(b,timestamp(b['cutoff']),('hourly feature',b['session']))
+    assert complete==fm['midnight_complete_snapshots']
+    eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
+    assert len(eligible)==len({p['session'] for p in eligible})==1551
+    return fm,eligible
 
 
 def source_libraries(manifest):

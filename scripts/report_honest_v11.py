@@ -20,7 +20,7 @@ def hits(rows):
         and r['lod_zone'][0]<=r['lod']<=r['lod_zone'][1]) for r in rows])
 
 
-def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual transport — v11'):
+def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual transport — v11',additional_references=None):
     run=read(f'results/{exp}.json'); audit=read(f'results/{exp}_VERIFICATION.json')
     refs={'W1':('EXP-20261125-013','leaf_forest__deviations'),
           'W2':('EXP-20261124-009','007_base')}
@@ -33,14 +33,27 @@ def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual t
         '| Méthode | Cap | Publications | HOD % | LOD % | Joint % | IC95 joint % | Δ joint pp [IC95] |',
         '|---|---|---:|---:|---:|---:|---|---|']
     comparisons=[]
+    additional=[]
     for r in run['results']:
         wm=r['width_model']; m=r['metrics']
         rows=read(f'data/processed/{exp}_midnight_{r["model"]}_{wm}_journal.json')
         assert [(x['session'],x['hod'],x['lod']) for x in rows]==[(x['session'],x['hod'],x['lod']) for x in refrows[wm]]
         delta=hits(rows)-hits(refrows[wm]); ci=block_ci(delta)
         comparisons.append(dict(model=r['model'],width_model=wm,delta=float(delta.mean()),ci95=ci))
+        if additional_references:
+            ae,am=additional_references[wm]
+            ar=read(f'data/processed/{ae}_midnight_{am}_{wm}_journal.json')
+            assert [(x['session'],x['hod'],x['lod']) for x in rows]==[(x['session'],x['hod'],x['lod']) for x in ar]
+            ad=hits(rows)-hits(ar)
+            additional.append(dict(model=r['model'],width_model=wm,reference_experiment=ae,
+                reference_model=am,delta=float(ad.mean()),ci95=block_ci(ad)))
         lo,hi=m['joint_ci95']
         lines.append(f'| {r["model"]} | {wm} | {m["valid_predictions"]}/1551 | {100*m["hod_accuracy"]:.2f} | {100*m["lod_accuracy"]:.2f} | {100*m["joint_accuracy"]:.2f} | [{100*lo:.2f}; {100*hi:.2f}] | {100*delta.mean():+.2f} [{100*ci[0]:+.2f}; {100*ci[1]:+.2f}] |')
+    if additional:
+        lines+=['','## Comparaison aux meilleurs précédents 022','',
+            '| Méthode | Cap | Δ joint pp | IC95 pp |','|---|---|---:|---|']
+        for a in additional:
+            lines.append(f'| {a["model"]} | {a["width_model"]} | {100*a["delta"]:+.2f} | [{100*a["ci95"][0]:+.2f}; {100*a["ci95"][1]:+.2f}] |')
     best=[]
     for wm in refs:
         r=max((x for x in run['results'] if x['width_model']==wm),key=lambda x:x['metrics']['joint_accuracy']); best.append(r)
@@ -58,7 +71,7 @@ def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual t
         f'Audit : {audit["rows_verified"]} lignes et {audit["forecasts_verified"]} prévisions, métriques annuelles/états/futur recalculées ; caps, ticks, horodatages et hashes vérifiés.']
     (ROOT/f'reports/{stem}.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     summary=dict(experiment_id=exp,freeze=run['code_commit'],best=best,comparisons=comparisons,
-        verification=audit,target30_observed=reached,final_test_opened=False,production_allowed=False)
+        additional_reference_comparisons=additional,verification=audit,target30_observed=reached,final_test_opened=False,production_allowed=False)
     (ROOT/f'results/{stem}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(json.dumps([dict(model=r['model'],width_model=r['width_model'],joint=r['metrics']['joint_accuracy']) for r in best]))
 

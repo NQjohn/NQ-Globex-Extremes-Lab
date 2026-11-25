@@ -228,3 +228,13 @@ quatre évaluations. Audit 6204 lignes, 6180 prévisions, aucun défaut de
 cap/tick/horodatage/hash. La normalisation des noyaux respecte le support
 positif et conserve la masse des extensions nulles. Les gains ne sont pas
 statistiquement établis ; W1 2024 reste 6,56 %, contre 7,72 % auparavant.
+
+## 25 novembre 2026 — gel 023, séquence horaire causale
+
+Hypothèse nouvelle : les agrégats perdent l’ordre de la trajectoire 18h–minuit.
+48 variables (8 × 6 heures), contrat exact, disponibilité avant cutoff et
+12 bougies closes uniques par heure sinon valeurs manquantes. Deux contextes,
+forêt et Scott inchangés : huit évaluations prévues. 155 tests passent et
+4130 instantanés recalculés avant scores, mêmes 1551 séances, 23 cibles
+inconnues pénalisées, test final fermé. Aucun score de 023 encore calculé.
+Voir docs/MIDNIGHT_HOURLY_V13_PROTOCOL.md.

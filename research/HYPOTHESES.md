@@ -59,3 +59,7 @@ zéro ; EXP-022 gelé avant scores (0806399), évaluation en cours.
 
 H-v12-smooth : score ponctuel favorable (18,76 % W1 / 5,48 % W2),
 mais IC des écarts englobant zéro ; hypothèse non confirmée, cible30 non atteinte.
+
+H-v13-hourly : décomposer les six heures connues dans leur ordre améliore
+les distributions jointes au-delà des agrégats de chemin. EXP-023 préenregistré,
+paramètres forest/Scott inchangés ; deux contextes pour mesurer ajout et dilution.

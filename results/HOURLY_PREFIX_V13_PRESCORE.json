@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261125-023",
+  "tests_before_scores": 155,
+  "feature_rows_recomputed": 4130,
+  "eligible_sessions": 1551,
+  "complete_hour_counts": [
+    1548,
+    1548,
+    1548,
+    1548,
+    1547,
+    1548
+  ],
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "results_not_yet_calculated": true
+}
