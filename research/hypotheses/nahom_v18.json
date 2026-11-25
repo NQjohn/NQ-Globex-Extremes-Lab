@@ -1,0 +1,16 @@
+{
+  "id": "NAHOM-CONFLUENCE-V18-20261125",
+  "source_priority": {"Nahom": "confirmed use by user testimony", "Josh": "secondary unproven clue"},
+  "source_versions": {
+    "algorithmic_tick_predictor.pine": "842acc5b04c1d1000f3a65e51360158c5ba5d613",
+    "powell_trades_v11.pine": "1cd665dc79dde1de72b48ef0347339e095d3081a"
+  },
+  "hypothesis": "Prepublication same-side Powell levels near completed ATP projections improve frozen joint HOD/LOD coverage and point precision",
+  "verdict": "No robust improvement in this fixed geometric family; no model promoted",
+  "evidence": "reports/NAHOM_CONFLUENCE_V18.md",
+  "negative_results": "20 geometric evaluations retained, including abstention failures; zero control joint successes within 3 points of both centers",
+  "reaction_metric": "First observed approach contact, 10-point reaction within 30 minutes, 5-second OHLC uncertainty bounds; not execution drawdown",
+  "data_blocker": "No audited local aggressor trades or MBP-10; key and authenticated quotes pending; 150 USD budget discussed, no paid download made",
+  "proprietary_source_redistributed": false,
+  "holdout_2025_plus_opened": false
+}

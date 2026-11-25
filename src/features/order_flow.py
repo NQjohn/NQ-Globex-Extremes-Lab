@@ -6,6 +6,17 @@ Inputs are already filtered by contract/session and receive-time cutoff.
 from math import isfinite
 
 
+def databento_aggressor(side):
+    """Databento side denotes initiating side: B buyer, A seller, N unknown.
+
+    Do not confuse this with the opposite, resting side of an executed quote.
+    https://databento.com/docs/schemas/trades
+    """
+    if side not in {'B', 'A', 'N'}:
+        raise ValueError('Unknown Databento side encoding')
+    return {'B': 1, 'A': -1, 'N': 0}[side]
+
+
 def trade_flow(trades):
     """Each (size, aggressor) uses +1 buyer, -1 seller, 0 unknown.
 

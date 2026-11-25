@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 from src.features.nahom import atp_levels, powell_events
-from src.features.order_flow import book_features, trade_flow
+from src.features.order_flow import book_features, trade_flow, databento_aggressor
 
 
 def test_atp_cutoff_and_single_bar():
@@ -27,6 +27,8 @@ def test_powell_prefix_invariance_and_strict_body():
 
 
 def test_true_delta_and_unknown():
+    assert [databento_aggressor(s) for s in ['B', 'A', 'N']] == [1, -1, 0]
+    with pytest.raises(ValueError): databento_aggressor('X')
     assert trade_flow([(4, 1), (3, -1)])['delta'] == 1
     assert trade_flow([(4, 1), (3, 0)])['delta'] is None
     with pytest.raises(ValueError): trade_flow([(-1, 1)])

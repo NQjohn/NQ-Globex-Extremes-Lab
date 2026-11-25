@@ -1,0 +1,72 @@
+{
+  "verified_forecast_rows": 31020,
+  "verified_reaction_rows": 12408,
+  "evaluations": 20,
+  "input_hashes_verified": true,
+  "metric_reconciliation": true,
+  "final_test_rows_read": 0,
+  "code_sha256": {
+    "src/models/nahom_confluence.py": "487ed713e202d39235b36e4059c5e0354e496cfcfbbc50421642c884d9951cf1",
+    "src/evaluation/level_precision.py": "7b4046c5004ff9920763f3d7a834a8860ec306749236ef5fef6167ca3d2407e1",
+    "scripts/replay_nahom_confluence_v18.py": "fbe56aa0a4a2ce1170a2efdee51b4e2c3b3a17eeacaf13657d39962115ee35fc",
+    "scripts/verify_nahom_v18.py": "15a16e156d3e872eb14af63d5fb896a016d6d562e6bce759b2bb045edae0d61f"
+  },
+  "details": {
+    "globex_open": {
+      "snap_minus_control_joint": 0.0019342359767891683,
+      "paired_block_ci95": [
+        -0.003223726627981947,
+        0.0070921985815602835
+      ],
+      "successful_control_sessions": 55,
+      "successful_session_absolute_center_errors": {
+        "hod": [
+          11.25,
+          22.5,
+          24.75
+        ],
+        "lod": [
+          12.5,
+          22.75,
+          23.5
+        ]
+      },
+      "successful_session_reaction_statuses": {
+        "reaction_observed": 34,
+        "no_approach_touch": 48,
+        "contact_bar_order_ambiguous": 4,
+        "no_reaction_in_horizon": 22,
+        "censored_at_session_end": 2
+      }
+    },
+    "midnight": {
+      "snap_minus_control_joint": 0.0,
+      "paired_block_ci95": [
+        -0.005802707930367505,
+        0.005802707930367505
+      ],
+      "successful_control_sessions": 55,
+      "successful_session_absolute_center_errors": {
+        "hod": [
+          11.25,
+          22.5,
+          24.75
+        ],
+        "lod": [
+          12.5,
+          22.75,
+          23.5
+        ]
+      },
+      "successful_session_reaction_statuses": {
+        "reaction_observed": 32,
+        "no_approach_touch": 57,
+        "contact_bar_order_ambiguous": 4,
+        "no_reaction_in_horizon": 14,
+        "censored_at_session_end": 2,
+        "gap_contact_order_ambiguous": 1
+      }
+    }
+  },
+  "initial_run": "NAHOM_CONFLUENCE_V18_INITIAL.json retained; initial contact-gap ordering could overstate post-contact adversity. Audited run isolates these cases; geometric journals identical."
+}
