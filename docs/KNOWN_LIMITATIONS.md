@@ -77,3 +77,11 @@ les comparaisons restent exploratoires. Les unions de succès calculées après 
 sont des diagnostics non causaux, jamais des performances atteignables annoncées.
 Ces échecs ne prouvent pas que 30 % est impossible. Aucun réglage après score
 n’est réintroduit dans les mêmes identifiants d’expérience.
+
+## Mise à jour025/v16
+
+025 ne dépasse pas022 : meilleurs conservés18,76 %W1 /5,48 %W2,
+validation réutilisée,30 %non atteints. Calendriers OMB2019/2021/2022
+candidats désormais récupérés et transcrits ; aucune disponibilité publique
+historique certifiée ni utilisation dans les features à ce stade. Les limites
+macro des scores antérieurs restent donc inchangées.

@@ -273,3 +273,20 @@ caps historiques exacts. Arbres, contexte déviations504, support empirique
 et lissageScott inchangés. Quatre évaluations prévues. 163tests passent avant
 scores ; test025 non calculé au gel, final2025+ fermé, caps inchangés.
 Protocole :docs/MIDNIGHT_DISTRIBUTION_FOREST_V15_PROTOCOL.md.
+
+## 25 novembre2026 — bilan025, objectifs distributionnels
+
+Quatre évaluations figées au33999de, mêmes1551séances. Fourier/Scott :
+18,69761 %W1 et4,70664 %W2 ; couverture/Scott :17,15023 % et4,44874 %.
+Aucun gain sur022 (18,76209 % /5,48034 %). FourierW1 manque une réussite
+par rapport à022 ; Δ -0,0645pp, IC95[-1,10;+0,90]. La grille couverture
+perd1,6119pp W1, IC95[-2,84;-0,39]. Aucun modèle promu,30 %non atteints.
+163tests passent ;6204lignes/6180prévisions auditées, métriques/états/futur
+et hashes recalculés ; aucun défaut de largeur/tick/cutoff. Testfinal fermé.
+Rapport :reports/MIDNIGHT_DISTRIBUTION_FOREST_V15.md.
+
+Sources candidates supplémentaires : calendriers OMB2019/2021/2022 récupérés,
+hashés et pages travail vérifiées visuellement,108dates valides. Aucun prix
+ouvert. Métadonnées anciennes insuffisantes pour certifier une disponibilité
+publique ponctuelle : config désactivée, sans known-at inventé. Ces dates ne
+sont utilisées dans aucun score. Voir research/sources/OMB_ADVANCE_SCHEDULES_V16.md.

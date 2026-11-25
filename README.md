@@ -1,5 +1,10 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot :025, quatre évaluations supplémentaires sans gain.
+Meilleurs conservés18,76 %W1 /5,48 %W2 ;30 %non atteints.163tests passent.
+Rapport :reports/MIDNIGHT_DISTRIBUTION_FOREST_V15.md.
+
+
 Dernière recherche : 023/024, douze évaluations supplémentaires sans gain.
 Références conservées : 18,76 % W1 et 5,48 % W2 ; 30 % non atteints.
 159 tests réussis ; test final fermé et caps inchangés. Voir

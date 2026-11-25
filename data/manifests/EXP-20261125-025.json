@@ -1,0 +1,34 @@
+{
+  "config_sha256": "48a3e469d572a4de87b421a9c3e004eb5cff5bf154f628107566f216503cfda1",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-025_midnight_distribution_fourier__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "dea56a35836619ac007765a421269ee4c9b8216fb583d23ef722f44faa655855"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-025_midnight_distribution_fourier__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a5f7023d85ce834e9520aa5acd4f7f47bde8bb0892aa4145dfa3eeabe74f29a7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-025_midnight_distribution_coverage__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7bb41908442cb73be749d806b04fd7b6f75213acef05200113986e96b2682800"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-025_midnight_distribution_coverage__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0c76910fb89abdfe42cc8466ea301d2a105fe4132c27681478a5704dd2b5ef1c"
+    }
+  ],
+  "model_source_manifests": []
+}

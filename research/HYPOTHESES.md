@@ -75,3 +75,8 @@ protocoles, résultats, caches privés et manifestes ; aucun réglage rétroacti
 H-v15-distribution : des partitions apprises sur une représentation de la
 distribution jointe ou de la couverture dépassent celles apprises sur la
 moyenne log des extensions. EXP-025 : deux objectifs fixes, Scott inchangé.
+
+H-v15-distribution : non soutenue par025 ; Fourier presque à égalitéW1,
+couverture plus faible. H-v16-calendar candidate : remplacer les années macro
+inconnues par calendriers annoncés uniquement après certification historique
+de leur disponibilité, protocole futur à figer avant scores.

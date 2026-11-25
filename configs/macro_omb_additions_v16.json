@@ -1,0 +1,33 @@
+{
+  "version": "candidate-omb-v16",
+  "status": "not_enabled_pending_historical_publication_verification",
+  "policy": "Advance edition schedules only; dates transcribed and visually checked. PDF creation/modification dates and historical URL paths do not alone prove public availability. No feature or forecast uses this candidate config yet.",
+  "source_manifest": "data/manifests/public_omb_v16.json",
+  "years": {
+    "2019": {
+      "source": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/09/pfei_schedule_releasedates_2019.pdf",
+      "page": 3,
+      "NFP": [4,1,8,5,3,7,5,2,6,4,1,6],
+      "PPI": [15,14,13,11,9,11,12,9,11,8,14,12],
+      "CPI": [11,13,12,10,10,12,11,13,12,10,13,11]
+    },
+    "2021": {
+      "source": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/09/pfei_schedule_release_dates_2021.pdf",
+      "page": 3,
+      "NFP": [8,5,5,2,7,4,2,6,3,8,5,3],
+      "PPI": [15,17,12,9,13,15,14,12,10,14,9,14],
+      "CPI": [13,10,10,13,12,10,13,11,14,13,10,10]
+    },
+    "2022": {
+      "source": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2021/09/pfei_schedule_release_dates_2022.pdf",
+      "page": 4,
+      "NFP": [7,4,4,1,6,3,8,5,2,7,4,2],
+      "PPI": [13,15,15,13,12,14,14,11,14,12,15,9],
+      "CPI": [12,10,10,12,11,10,13,10,13,13,10,13]
+    }
+  },
+  "retrieved_date": "2026-11-25",
+  "verified_by": "rendered full labor pages checked against extracted text; no retrospective realized release calendar substituted",
+  "publication_timestamp_certified": false,
+  "used_in_forecasts": false
+}

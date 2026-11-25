@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "year": 2019,
+      "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/09/pfei_schedule_releasedates_2019.pdf",
+      "file": "data\\raw\\public_omb_v16\\omb_advance_2019.pdf",
+      "sha256": "53cf62915b240ab4daee731ee0bebf48587124709e0c514b2e1bcf49ddd5c42e",
+      "metadata": {
+        "format": "PDF 1.6",
+        "title": "Release Dates",
+        "author": "OMB",
+        "subject": "SCHEDULE OF RELEASE DATES FOR PRINCIPAL FEDERAL ECONOMIC INDICATORS FOR 2019",
+        "keywords": "",
+        "creator": "PScript5.dll Version 5.2.2",
+        "producer": "Acrobat Distiller 17.0 (Windows)",
+        "creationDate": "D:20180924121604-04'00'",
+        "modDate": "D:20180926100531-04'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "labor_pages": [],
+      "retrieved_date": "2026-11-25",
+      "used_in_forecasts": false
+    },
+    {
+      "year": 2021,
+      "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/09/pfei_schedule_release_dates_2021.pdf",
+      "file": "data\\raw\\public_omb_v16\\omb_advance_2021.pdf",
+      "sha256": "f26ef237fc9ce0ab0e6d72f5ceabe6fc3dbd3a11707e177d2771104acb7a1d72",
+      "metadata": {
+        "format": "PDF 1.6",
+        "title": "pfei_schedule_release_dates_cy2021_v18Sep2020.xlsx",
+        "author": "KLLeslie",
+        "subject": "\u2022\tSchedule of Release Dates for Principal Federal Economic Indicators for 2021",
+        "keywords": "",
+        "creator": "PScript5.dll Version 5.2.2",
+        "producer": "Adobe Acrobat Pro 2017 17 Paper Capture Plug-in",
+        "creationDate": "D:20200918153730-04'00'",
+        "modDate": "D:20200930101407-04'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "labor_pages": [
+        {
+          "page": 3,
+          "render": "tmp\\pdfs\\omb_v16\\omb_2021_labor.png"
+        }
+      ],
+      "retrieved_date": "2026-11-25",
+      "used_in_forecasts": false
+    },
+    {
+      "year": 2022,
+      "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2021/09/pfei_schedule_release_dates_2022.pdf",
+      "file": "data\\raw\\public_omb_v16\\omb_advance_2022.pdf",
+      "sha256": "9eee0f10aeb3c2727ace0d090755b9f5261f3c86d18e3ce4a1e01f5b6e68e0c2",
+      "metadata": {
+        "format": "PDF 1.6",
+        "title": "Schedule of Release Dates 2022",
+        "author": "OMB_K",
+        "subject": "Principal Federal Economic Indicators 2022",
+        "keywords": "",
+        "creator": "Acrobat PDFMaker 21 for Excel",
+        "producer": "Adobe Acrobat Pro 2017 17 Paper Capture Plug-in",
+        "creationDate": "D:20210915153527-04'00'",
+        "modDate": "D:20210930141219-04'00'",
+        "trapped": "",
+        "encryption": null
+      },
+      "labor_pages": [
+        {
+          "page": 4,
+          "render": "tmp\\pdfs\\omb_v16\\omb_2022_labor.png"
+        }
+      ],
+      "retrieved_date": "2026-11-25",
+      "used_in_forecasts": false
+    }
+  ],
+  "holdout_price_rows_read": 0
+}

@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP-20261125-025",
+  "freeze": "33999de",
+  "evaluations": 4,
+  "tests_total": 163,
+  "rows_verified": 6204,
+  "forecasts_verified": 6180,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

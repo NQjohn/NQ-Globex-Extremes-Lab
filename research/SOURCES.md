@@ -168,3 +168,8 @@ Les résumés ne sont pas des preuves de performance NQ. SSRN : notice seulement
   https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.levy_stable.html
   Diagnostic de queue retenu dans v8 ; aucun MLE α-stable prétendu effectué.
 
+
+2026-11-25 — OMB advance schedules2019/2021/2022 : sources primaires,
+manifestes/hashs/QA et limites dans research/sources/OMB_ADVANCE_SCHEDULES_V16.md.
+108dates candidates transcrites ; disponibilité publique non encore certifiée,
+aucune utilisation prédictive.
