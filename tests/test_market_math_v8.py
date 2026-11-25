@@ -4,7 +4,7 @@ import pandas as pd
 import pytest
 from src.features.market_math import (closed_path,log_increments,daily_vol_features,
     calendar_features,fit_gjr,gjr_recursion,deviation_features)
-from src.models.market_math import MathDistribution
+from src.models.market_math import MathDistribution,ScaledLeafDistribution
 
 
 def bars():
@@ -84,3 +84,18 @@ def test_predictive_samples_do_not_read_current_truth(kind):
     b=model.samples(history,changed)
     np.testing.assert_array_equal(a[0],b[0]);np.testing.assert_array_equal(a[1],b[1])
     assert (a[0]>=0).all() and np.isclose(a[1].sum(),1) and np.isclose(a[2].sum(),1)
+
+
+@pytest.mark.parametrize('scale',['ewma94','gjr_sigma','har_range','mad20'])
+def test_target_scaling_back_to_original_units(scale):
+    cut=pd.Timestamp('2024-01-02T05:00Z')
+    current=dict(mode='midnight',session='2024-01-02',cutoff=cut,
+        anchor=16000.,atr=100.,observed=[16020.,15980.],hod=99999.,lod=1.,features={scale:.5})
+    history=[{**current,'end':cut-pd.Timedelta(days=i),'hod':16070.,'lod':15930.} for i in range(61,0,-1)]
+    model=ScaledLeafDistribution([scale],scale)
+    y,w,_,meta=model.samples(history,current)
+    # With identical scales, the unit conversion must cancel exactly.
+    np.testing.assert_allclose(y,.5)
+    assert np.isclose(w.sum(),1) and meta['target_scale_factor']==.5
+    changed={**current,'hod':-1e8,'lod':1e8}
+    np.testing.assert_array_equal(y,model.samples(history,changed)[0])

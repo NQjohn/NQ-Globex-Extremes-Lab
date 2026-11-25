@@ -1,0 +1,15 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows",
+  "packages": {
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "numba": "0.67.0",
+    "threadpoolctl": "3.6.0",
+    "pyarrow": "24.0.0"
+  },
+  "threads": "threadpool_limits(1), ExtraTrees n_jobs=1",
+  "experiment_id": "EXP-20261125-013"
+}

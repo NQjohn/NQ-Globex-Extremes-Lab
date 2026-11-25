@@ -1,6 +1,6 @@
 """Frozen experimental scale forecasts; simulated paths are predictions, not data."""
 import numpy as np
-from src.models.extension_distributions import target_pairs,states
+from src.models.extension_distributions import target_pairs,states,MonthlyDistribution
 
 
 def scale_value(row,key):
@@ -48,3 +48,23 @@ class MathDistribution:
             model_fit_cutoff=current['cutoff'],calibration_samples=0,fallback=fallback,
             simulated_predictive_paths=self.kind!='scale_neighbors',scale_policy=self.kind)
         return y,weight,prob,metadata
+
+
+class ScaledLeafDistribution:
+    """Use causal volatility to normalize targets, leaving the width cap alone."""
+    def __init__(self,columns,key,manage_threads=True):
+        if key not in ['ewma94','gjr_sigma','har_range','mad20']:raise ValueError('Unknown frozen target scale')
+        self.key=key
+        self.model=MonthlyDistribution(columns,'leaf_forest',manage_threads=manage_threads)
+
+    def samples(self,history,current,min_train=60):
+        factor,missing=scale_value(current,self.key)
+        scales=[scale_value(p,self.key) for p in history]
+        scaled=[{**p,'atr':p['atr']*s[0]} for p,s in zip(history,scales)]
+        query={**current,'atr':current['atr']*factor}
+        y,w,prob,metadata=self.model.samples(scaled,query,min_train)
+        # Runner projects in the ORIGINAL ATR units; convert back explicitly.
+        meta=dict(metadata,target_scale=self.key,target_scale_factor=factor,
+            target_scale_missing_train=sum(s[1] for s in scales),
+            fallback=metadata['fallback'] or missing)
+        return y*factor,w,prob,meta

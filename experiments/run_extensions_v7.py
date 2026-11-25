@@ -12,7 +12,7 @@ from src.prediction.zones import width
 from src.prediction.store import save_once
 from src.evaluation.metrics import evaluate
 from src.cli import json_safe
-from src.models.market_math import MathDistribution
+from src.models.market_math import MathDistribution,ScaledLeafDistribution
 
 ROOT=Path(__file__).resolve().parents[1]
 def digest(p):
@@ -49,7 +49,8 @@ def main():
             for feature_name,selected_groups in cfg.get('feature_sets_by_mode',{}).get(mode,cfg['feature_sets']).items():
                 if feature_name not in cfg.get('features_for_method',{}).get(method,[feature_name]):continue
                 columns=[k for g in selected_groups for k in groups[g]]
-                if method in ['scale_neighbors','brownian_grid','brownian_t4']:model=MathDistribution(method)
+                if method.startswith('scaled_leaf_'):model=ScaledLeafDistribution(columns,method.removeprefix('scaled_leaf_'),manage_threads=False)
+                elif method in ['scale_neighbors','brownian_grid','brownian_t4']:model=MathDistribution(method)
                 else:model=MonthlyDistribution(columns,method,manage_threads=False) if method not in ['anchor_neighbors','extension_neighbors'] else None
                 name=method+'__'+feature_name
                 existing={wm:ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json' for wm in cfg['width_models']}
