@@ -127,3 +127,8 @@ Current/future truth poison tests passent; aucune performance encore calculee.
 H-v23-residual résultat031 : rejet utile pourW1 (les deux méthodes en baisse),
 gain ponctuel conditionnelW2 de6séances (+0,3868pp), IC95 inclut0.
 Pas de preuve robuste de calibration améliorée ni de30 %atteints.
+
+H-v24-clock-scale : la variance restante prédite à minuit et sa mise à jour
+par variance préfixe normalisent mieux les extensions que l'ATR quotidien.
+EXP-032 préenregistré, contrôleATR et deux facteurs fixes, sans retuning.
+Horloge issue de séances closes, ratio issu uniquement du préfixe connu.

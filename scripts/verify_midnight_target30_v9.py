@@ -43,6 +43,7 @@ CONFIGS = {
     'EXP-20261125-029': 'configs/midnight_powell_geometry_v20.json',
     'EXP-20261125-030': 'configs/midnight_density_pool_v21.json',
     'EXP-20261125-031': 'configs/midnight_forecast_residual_v23.json',
+    'EXP-20261125-032': 'configs/midnight_variance_clock_v24.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -439,6 +440,19 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('032'):
+                kind={'clock_atr':'atr','clock_prior':'clock','clock_updated':'updated'}[row['model_family']]
+                f=source['features'];sigma=f.get('clock_expected_sigma');missing=False
+                if kind=='atr':factor=1.
+                elif sigma is None or not np.isfinite(sigma) or sigma<=0:factor=1.;missing=True
+                else:
+                    if kind=='updated':
+                        ratio=f.get('clock_prefix_ratio')
+                        if ratio is None or not np.isfinite(ratio) or ratio<0:ratio=1.;missing=True
+                        sigma*=np.sqrt((1.+min(4.,max(.25,ratio)))/2.)
+                    factor=min(4.,max(.05,sigma))
+                assert row['variance_clock_scale']==kind
+                assert row['variance_clock_factor']==factor and row['variance_clock_missing_current']==missing
             if exp.endswith('030'):
                 rule=row['model_family'].removeprefix('pool_')
                 assert row['density_pool']==rule
@@ -525,8 +539,15 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities']:
                     same_field(old, new, field, (exp, wm, 'control parity'))
             controls.append(dict(model=model, width_model=wm, reference='EXP-20261125-013', parity='exact_zones_and_probabilities'))
+        if exp.endswith('032') and model=='clock_atr__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'ATR Scott control parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith('015'):
+    if exp.endswith(('015','032')):
         assert len(controls) == 2
     assert count==1551*len(manifest['journals'])
     verification = dict(experiment_id=exp, journals=len(manifest['journals']), rows_verified=count,

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261125-032",
+  "tests_before_scores": 196,
+  "new_tests": 5,
+  "evaluations_planned": 6,
+  "controls": 2,
+  "new_evaluations": 4,
+  "prior_variance_blend": 0.5,
+  "prefix_ratio_clip": [0.25, 4.0],
+  "scale_clip": [0.05, 4.0],
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}

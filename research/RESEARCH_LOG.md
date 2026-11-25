@@ -493,3 +493,11 @@ Audit6204lignes/6180prévisions,3sources immuables, métriques annuelles,
 du compteur de lignes dans le seul vérificateur après gel, aucun changement
 de modèle, paramètres ou journaux. Rapportv23 et manifests archivés.
 30 %non atteints, test final fermé, aucune activation.
+
+EXP-032 pré-score : normalisation des extensions par variance restante
+estimée, avec ou sans mise à jour par surprise de variance pré-minuit.
+Diffère de014 (échelles quotidiennes) : horloge intradayv8, contexte022 et
+Scott inchangés, contrôleATR exact. Trois méthodes fixes, six évaluations
+dont deux contrôles. Blend variance50/50, clips ratio[.25,4]/facteur[.05,4]
+figés avant scores.196tests passent dont5nouveaux. Aucun résultat032
+calculé au gel, test final fermé, caps inchangés. Protocolev24.
