@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot041 : contexte Quant/Kestrel archive, aucun nouveau maximum.
+228 tests,9306 lignes auditees,9 sources et16392 groupes natifs verifies.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport041](reports/MIDNIGHT_REFERENCE_CONTEXT_V33.md).
+
 Dernier lot040 : analogues horaires alignés/DTW, aucun nouveau maximum.
 225tests réussis,9306lignes auditées,6180sélections et masses reconstruites.
 Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

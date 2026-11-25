@@ -332,3 +332,5 @@ pas de gain robuste. Aucun repli, sélections de123–126paires closes, pas
 d'observation créée par DTW.225tests,9306lignes,6180sélections/probabilités/
 masses recalculées. Différence d'inputs/cadence vsbaseline explicitée,
 30 %non atteints, final fermé, pas de retuning post-score sous040.
+
+041 termine : baseline exact022291/76 succes W1/W2 ; blank289/73 ; references Quant/Kestrel280/80 (18.0529 %/5.1580 %). References-vs-blank delta -0.5803pp IC95[-1.4829;+0.3868]W1 et +0.4513pp[-0.3868;+1.2895]W2 : aucun gain robuste ni nouveau maximum.228 tests avant scores ;9306 lignes/9270 previsions auditees, controles exacts zones/probabilites/climatologie/masses, caps/ticks/fences/annees/etats/futur/hashes verifies. Neuf copies source et16392 groupes natifs rejoues. Pas de correction de port justifiee ni de parite Pine/receipts certifiee. References022W1/031W2 conservees,30 %non atteints, final ferme, aucune activation. Rapport MIDNIGHT_REFERENCE_CONTEXT_V33.
