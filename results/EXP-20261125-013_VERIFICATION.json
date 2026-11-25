@@ -1,0 +1,36 @@
+{
+  "experiment_id": "EXP-20261125-013",
+  "journals": 36,
+  "rows_verified": 55836,
+  "forecasts_verified": 55710,
+  "feature_rows_verified": 4130,
+  "legacy_features_unchanged": true,
+  "controls": [
+    [
+      "globex_open",
+      "W1",
+      "identical_forecasts"
+    ],
+    [
+      "globex_open",
+      "W2",
+      "identical_forecasts"
+    ],
+    [
+      "midnight",
+      "W1",
+      "identical_forecasts"
+    ],
+    [
+      "midnight",
+      "W2",
+      "identical_forecasts"
+    ]
+  ],
+  "metric_and_state_recomputation": "passed",
+  "sha256": "passed",
+  "width_violations": 0,
+  "tick_violations": 0,
+  "publication_fence_violations": 0,
+  "holdout_price_rows_read": 0
+}

@@ -15,6 +15,9 @@ def sha(p):
     with (ROOT/p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 
 def main():
+    global EXP
+    if len(sys.argv)>1:EXP=sys.argv[1]
+    assert EXP in ['EXP-20261125-013','EXP-20261125-014']
     fm=read('data/manifests/market_math_features_v8.json')
     assert sha(fm['input'])==fm['input_sha256'] and sha(fm['output'])==fm['output_sha256']
     assert sha(fm['bar_cache'])==fm['bar_cache_sha256']
@@ -34,7 +37,8 @@ def main():
         if b['features']['macro_fomc_known']==0:assert b['features']['macro_FOMC'] is None
     manifest=read(f'data/manifests/{EXP}.json');run=read(f'results/{EXP}.json')
     assert manifest['feature_input_sha256']==fm['output_sha256']
-    assert manifest['config_sha256']==sha('configs/market_math_v8.json')
+    config='configs/market_math_v8.json' if EXP.endswith('013') else 'configs/market_math_scaled_v8.json'
+    assert manifest['config_sha256']==sha(config)
     assert manifest['holdout_price_rows_read']==fm['holdout_price_rows_read']==0
     lookup={(r['mode'],r['model'],r['width_model']):r for r in run['results']}
     count=published=0;controls=[]
@@ -50,6 +54,9 @@ def main():
             if r['state_probabilities'] is not None:
                 p=np.array(r['state_probabilities']);assert np.isfinite(p).all() and (p>=0).all() and abs(p.sum()-1)<1e-9
             if r['hod_zone'] is None:assert r['lod_zone'] is None and r['reason'];continue
+            if EXP.endswith('014'):
+                assert r['target_scale'] in ['ewma94','gjr_sigma','har_range','mad20']
+                assert np.isfinite(r['target_scale_factor']) and r['target_scale_factor']>0
             published+=1;cap=width(wm,r['anchor']);assert cap==r['width_cap']
             for key in ['hod_zone','lod_zone']:
                 lo,hi=r[key];assert lo<=hi and hi-lo<=cap+1e-9

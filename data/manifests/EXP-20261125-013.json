@@ -1,0 +1,225 @@
+{
+  "config_sha256": "02894bd2f8e574c232ce4bc959dd8c09ba9e501252ea8d718dea4c08e049577f",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__control_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4f9e01fa8601c1a3b03ff3155eb625c61562f086cb6194d3bd9487d1fe81b013"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__control_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "f51b43bef8414560b09ee93e52d671058a4ef71f38023d6eae1071517e695c22"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__vol_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "07a89d132581d69b1eff521a625d231f736ff92f25d195a32801e0444a5f68e0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__vol_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a275cb4c989d5ad783ee4d2e462de68d4d981479c642ef35bdf4b18fd798b7a5"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5174f4a377be880424b74d1cc6279654f6953bf31ef4773918be922ef795e5b6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "cf97088ae8ce92fd0cb416979ba2760b2fafd922084e0e267ddb9b0a99a09eff"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "16ebec14d6226394c87b93d8c536e23761d68bb4100e93fb8bd7681a2f23b7c5"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "537373a3dedc830513c5ffc484e74dbee8159e1678f1579cbfc56e2191ddce45"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__calendar_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "37f48e2e86f03d3e1fa0333f501b5e8a600952b6d4f9538d116da9327e6d1f32"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__calendar_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "36cfad71a9874187f1685327a15b005732d5b22e2c6faf2e37ae1ea1e2b6186c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ba640d45c44dc811be23ddefdf65015a1c894c2ce46a1c894a24695888dea91f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_leaf_forest__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0e1ca001384e23029aa85fb607685ac4ea95d3b5a180e2240cec1508e8a43632"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_scale_neighbors__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "56b785c042089b7e498e0cddb531d0836870a822a18ec452233dda71e2ab7f9e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_scale_neighbors__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "85ae860151075e27703d082f4357658a8b2bcbf4ca8acb7cddab07fe7d4c6a5a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_brownian_grid__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c87141f569a92b9c0a65a8ccf31bae5f52a60fd5a5a6cdcfe7741d4da89b7adf"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_brownian_grid__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c99497f447f5da89e59a4e7e6deb5afc287c945090d2c69ab37ca0536cd5373c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_brownian_t4__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "962f622e604a91e8b04da6e88c5e772c5ee4c02ba595f07ef3308d2868fdbd61"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_globex_open_brownian_t4__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "663cbbc883f1b21845d00972c9729f44e633e5a70bc065be670e60d9bf5cbf26"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__control_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "502be22e21eb907eb43e7b0620a018dd2b38863270dff4c20f9360fd46a374b5"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__control_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "67c8795cd3e7982550234c9006d3b3f6b2621e11636d1e33d9929c4618dbc48e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__vol_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "87acd2f956d35b9ab62d378271c5f541da1d0b48fe9627c110e07eed32b289ff"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__vol_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "746a7a088b9f446a6c57fce67427a2b179d9539d8ecc0316a53fef427922e2c8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "54869f88564a4db47d905f9024cd918c10c6ee3026d3a6dbdcab69d8d2626c3e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "b0a7730dfdf1f49d5b66f2d17a294bd1921a0f002f06853fa334dbfed87800aa"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0754eff16d2085a86e89e7a1b168bad1797f2ec6b11d34542fc191990dffd595"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0ed7706cc4ccc25922dfe9b0cf27c77d77e4cc1f27b45fa6cdd3823442b2d561"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__calendar_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "024cc10bce9bc777a21b79caae62e388fa7d6070b0147be5662854dcaa06f23b"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__calendar_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4e099840980229904ff0a39d72dc49bce30ec9b2c30a5c3a3ae064e48bdc638a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ab460ac96cf81305c4a85f01ce815fd36b8f9110bb0e5d2c2eb6c02da9ce8413"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_leaf_forest__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9ff7773e1dfe988ad3ae335db0b8dbff441c853649a4d0930c803c3be729f957"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_scale_neighbors__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "528868583009823b8abc6e10c21eaea4ed4adb2fede6610d18a9ab7c5b5fb2b2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_scale_neighbors__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "b5fee4465b552bcd4aaa047275698b43d3d80d81f1c3a6d379da97f082dbdbaf"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_brownian_grid__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "57c541bcf2c13323cda7a1433ca13a51ef29c354beb7df543e7a5555d177f5d0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_brownian_grid__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "b55838366b0157ecf46880b63821186db05b7880eaae8e2e48d29d65644181f0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_brownian_t4__all_math_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "b376c5a966ddb7186220dc09ec2b6e73a64eac16868f9aae2cfdb3c39ef5b38e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-013_midnight_brownian_t4__all_math_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "100ced0c52bcfb65e0c74699f4fd5ddb5660fe0f5a6ed70dc11df8a9bd850c98"
+    }
+  ]
+}
