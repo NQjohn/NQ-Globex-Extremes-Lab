@@ -263,3 +263,13 @@ ces constats au-delà des méthodes fixes testées. 30 % non atteints.
 de cap/tick/horodatage/hash ; les4130 features horaires sont recalculées.
 Test final2025+ fermé, largeurs inchangées, aucune activation en production.
 Rapports : reports/MIDNIGHT_HOURLY_V13.md, reports/MIDNIGHT_TRANSFORM_KERNEL_V14.md.
+
+## 25 novembre2026 — gel025, partitions sensibles à la distribution
+
+Nouvelle hypothèse : apprendre les partitions sur la seule moyenne log des
+extensions manque les changements de forme/dépendance. Deux cibles multivariées
+figées :96 coordonnées Fourier conjointes,128 labels de couverture sous les
+caps historiques exacts. Arbres, contexte déviations504, support empirique
+et lissageScott inchangés. Quatre évaluations prévues. 163tests passent avant
+scores ; test025 non calculé au gel, final2025+ fermé, caps inchangés.
+Protocole :docs/MIDNIGHT_DISTRIBUTION_FOREST_V15_PROTOCOL.md.

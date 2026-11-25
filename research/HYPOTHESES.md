@@ -71,3 +71,7 @@ H-v13-hourly : non soutenue par023 ; meilleurs17,79 %W1 /5,09 %W2,
 sous022. H-v14-transform : non soutenue conjointement ;17,60 %/5,35 %,
 pertesW1 vs022 avec IC95 négatifs. Les deux hypothèses conservent leurs
 protocoles, résultats, caches privés et manifestes ; aucun réglage rétroactif.
+
+H-v15-distribution : des partitions apprises sur une représentation de la
+distribution jointe ou de la couverture dépassent celles apprises sur la
+moyenne log des extensions. EXP-025 : deux objectifs fixes, Scott inchangé.

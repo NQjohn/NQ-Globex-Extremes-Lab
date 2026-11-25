@@ -36,6 +36,7 @@ CONFIGS = {
     'EXP-20261125-022': 'configs/midnight_smooth_v12.json',
     'EXP-20261125-023': 'configs/midnight_hourly_v13.json',
     'EXP-20261125-024': 'configs/midnight_transform_kernel_v14.json',
+    'EXP-20261125-025': 'configs/midnight_distribution_forest_v15.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
