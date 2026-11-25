@@ -615,3 +615,14 @@ règles de facteurs partagées ; ce n'est pas une validation externe du ratio.
 211tests passaient avant scores ; aucun modèle/paramètre changé après83a73b4.
 Rapportv28, négatifs conservés, références022W1/031W2,30 %non atteints,
 test final fermé, aucune activation ni redistribution des données sous licence.
+
+EXP-037 pré-score : nouvelle famille paramétrique conditionnelle, classifier
+quatre états et GMM joint contexte/log-sévérités positives, conditionnement
+analytique. Contexte6fixe ; contrôle baseline022 et contrôle forêt compact6
+pour séparer changement de contexte/densité. Six évaluations,4contrôles.
+64Sobolnormaux fixes/composante, états rares<30ou GMM non convergée en
+paires empiriques closes ;1composante30–59,2à60+,reg.05,100itérations.
+Scénarios PRÉDICTIFS, jamais observations inventées. Sourcev8 seulement,
+pas de donnée additionnelle ni largeur modifiée.215tests passent dont
+conditionnement connu, contrôles exacts, poison direct sans cache du sélecteur,
+états/scénarios/replis/caps/fences. Paramètres figés avant scores, final fermé.

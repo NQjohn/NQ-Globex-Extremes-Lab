@@ -1,0 +1,16 @@
+{
+  "experiment_id": "EXP-20261125-037",
+  "tests_before_scores": 215,
+  "new_tests": 4,
+  "evaluations_planned": 6,
+  "controls": 4,
+  "compact_features": 6,
+  "normal_sobol_nodes_per_component": 64,
+  "mixture_minimum_state_samples": 30,
+  "two_component_minimum_state_samples": 60,
+  "mixture_reg_covar": 0.05,
+  "mixture_max_iter": 100,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}

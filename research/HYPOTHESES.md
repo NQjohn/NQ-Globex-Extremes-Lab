@@ -185,3 +185,10 @@ H-v28-regime résultat036 : non soutenue. Les deux règles perdentW1 avec
 IC entièrement négatifs, W2 sous contrôle sans différence établie. Support
 effectif fortement réduit sans gain. Pas de sélection post-score d'une
 demi-vie/clips/C différente sous036, ni de généralisation à toute adaptation.
+
+H-v29-mixture : une densité paramétrique conditionnelle peut mieux déplacer
+les sévérités positives que le réservoir discret de paires historiques.
+EXP-037 préenregistré, GMM conditionnelle avec états hurdle, deux contrôles
+baseline/compact, même Scott. Scénarios de modèle et non nouvelles données.
+215tests passent avant scores ; probabilités non calibrées et hypothèse
+gaussienne exploratoire, aucune garantie d'atteindre30%.

@@ -48,6 +48,7 @@ CONFIGS = {
     'EXP-20261125-034': 'configs/midnight_refined_rectangle_v26.json',
     'EXP-20261125-035': 'configs/midnight_range_balance_v27.json',
     'EXP-20261125-036': 'configs/midnight_regime_reweight_v28.json',
+    'EXP-20261125-037': 'configs/midnight_conditional_mixture_v29.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -494,6 +495,17 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('037'):
+                kind=row['model_family'].removeprefix('conditional_')
+                assert row['conditional_density_kind']==kind
+                if kind=='mixture' and not row['fallback']:
+                    assert row['predictive_scenarios'] and row['mixture_scenario_nodes']>=1
+                    assert row['mixture_log_clip_count']>=0
+                    assert set(row['mixture_fitted_states'])<=set([1,2,3])
+                    assert not set(row['mixture_fitted_states'])&set(row['mixture_empirical_states'])
+                    probability4(row['mixture_predicted_state_mass'],context)
+                    assert np.allclose(row['mixture_predicted_state_mass'],row['state_probabilities'],atol=1e-10,rtol=0)
+                    assert 1-1e-9<=row['effective_support']<=row['mixture_scenario_nodes']+1e-8
             if exp.endswith('036'):
                 kind=row['model_family'].removeprefix('regime_')
                 assert row['regime_reweighting']==kind
@@ -657,8 +669,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'regime control parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
+        if exp.endswith('037') and model=='conditional_baseline__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'conditional mixture baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036')):
+    if exp.endswith(('015','032','033','034','035','036','037')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

@@ -1,0 +1,72 @@
+{
+  "experiment_id": "EXP-20261125-037",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_CONDITIONAL_MIXTURE_V29_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "conditional_baseline",
+      "conditional_compact",
+      "conditional_mixture"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Conditional Gaussian mixture scenarios are model predictions, not fabricated market data",
+    "Compact six-feature control separates density-family from context effect",
+    "Uncalibrated state classifier and Gaussian severity assumptions; fixed64 Sobol nodes per component",
+    "Rare/unconverged states retain closed empirical pairs, no date removal",
+    "Input clip10, log-scenario clip20 and covariance regularization fixed before scores; widths unchanged"
+  ],
+  "model_factories": {
+    "conditional_baseline": {
+      "module": "src.models.conditional_mixture_v29",
+      "class": "ConditionalMixtureRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "conditional_compact": {
+      "module": "src.models.conditional_mixture_v29",
+      "class": "ConditionalMixtureRectangle",
+      "kwargs": {
+        "kind": "compact"
+      }
+    },
+    "conditional_mixture": {
+      "module": "src.models.conditional_mixture_v29",
+      "class": "ConditionalMixtureRectangle",
+      "kwargs": {
+        "kind": "mixture"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}
