@@ -1,0 +1,1933 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-25",
+  "scope": "NQ2017-2024 metadata only",
+  "validation_cohort_sessions": 1551,
+  "calendar_flags_changed": false,
+  "cohort_changed": false,
+  "new_predictive_scores_calculated": false,
+  "holdout_price_rows_read": 0,
+  "counts": {
+    "total_exceptions": 92,
+    "open_early_close": 70,
+    "scheduled_closed": 22,
+    "validation_open_early_close": 53,
+    "validation_scheduled_closed": 15
+  },
+  "local_source_sha256": {
+    "configs/cme_nq_calendar_2017_2024_v2.csv": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+    "results/audit_calendar_rollovers_v2/closed_dates.csv": "a1182a8db27422fffe98de759c17936e5410bdb9e1fe4fe7090fafa10dff605b",
+    "results/audit_residual_v3_bounded/session_audit.csv": "3a548ea47a363567c5e7efa3c5dc8ac124bbf91c821d63714b17c19f89e90f64",
+    "src/data/cme_calendar.py": "ec458b797b6fe6aaddb4501eadccf75e03206870a6965df84cd55fa20ea47fbb",
+    "docs/CALENDAR_ROLLOVER_AUDIT_V2.md": "e17cbfa46d85362ef2eafc2579338647c7d80ab8899b040f3be9dee83f17c5bf",
+    "docs/RESIDUAL_AUDIT_V3_PROTOCOL.md": "81108492743844c7abd9175ae027f486b5f37d43658d182243b83f8476cd1cbc"
+  },
+  "remote_sources": [
+    {
+      "url": "https://www.cmegroup.com/market-regulation/rule-filings/2021/6/21-244R_2.pdf",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "url": "https://www.cmegroup.com/notices/electronic-trading/2021/06/20210614.html",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2024-good-friday-advisory.pdf",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2024-christmas-advisory.pdf",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    },
+    {
+      "url": "https://www.cmegroup.com/trading-hours.html",
+      "consulted_on": "2026-11-25",
+      "inspection_method": "web_text_extraction",
+      "local_copy_created": false,
+      "document_bytes_sha256": null
+    }
+  ],
+  "regular_pause_evidence": {
+    "corroborated": true,
+    "product": "E-mini NASDAQ100 Index Futures NQ",
+    "effective_trade_date": "2021-06-28",
+    "eliminated_pause_ct": [
+      "15:15",
+      "15:30"
+    ],
+    "source_url": "https://www.cmegroup.com/market-regulation/rule-filings/2021/6/21-244R_2.pdf",
+    "source_pages": [
+      2,
+      4
+    ],
+    "separate_from_holiday_exception_certification": true
+  },
+  "unknown_target_metadata": {
+    "count": 23,
+    "all_calendar_status_regular": true,
+    "vendor_embargo_count": 12,
+    "with_missing_slots_count": 12,
+    "protected_preholdout_boundary_count": 2,
+    "categories_overlap": true,
+    "early_close_overlap_count": 0,
+    "targets_newly_admitted": 0
+  },
+  "exceptions": [
+    {
+      "session": "2017-01-02",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2017-01-02",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-01-16",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-01-16",
+          "start": "2017-01-15T23:00:00+00:00",
+          "end": "2017-01-16T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-02-20",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-02-20",
+          "start": "2017-02-19T23:00:00+00:00",
+          "end": "2017-02-20T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-04-14",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2017-04-14",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-05-29",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-05-29",
+          "start": "2017-05-28T22:00:00+00:00",
+          "end": "2017-05-29T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-07-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-07-03",
+          "start": "2017-07-02T22:00:00+00:00",
+          "end": "2017-07-03T17:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-07-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-07-04",
+          "start": "2017-07-03T22:00:00+00:00",
+          "end": "2017-07-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-09-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-09-04",
+          "start": "2017-09-03T22:00:00+00:00",
+          "end": "2017-09-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-11-23",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-11-23",
+          "start": "2017-11-22T23:00:00+00:00",
+          "end": "2017-11-23T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-11-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2017-11-24",
+          "start": "2017-11-23T23:00:00+00:00",
+          "end": "2017-11-24T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2017-12-25",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2017-12-25",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-01-01",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2018-01-01",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-01-15",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-01-15",
+          "start": "2018-01-14T23:00:00+00:00",
+          "end": "2018-01-15T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-02-19",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-02-19",
+          "start": "2018-02-18T23:00:00+00:00",
+          "end": "2018-02-19T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-03-30",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2018-03-30",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-05-28",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-05-28",
+          "start": "2018-05-27T22:00:00+00:00",
+          "end": "2018-05-28T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-07-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-07-03",
+          "start": "2018-07-02T22:00:00+00:00",
+          "end": "2018-07-03T17:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-07-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-07-04",
+          "start": "2018-07-03T22:00:00+00:00",
+          "end": "2018-07-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-09-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-09-03",
+          "start": "2018-09-02T22:00:00+00:00",
+          "end": "2018-09-03T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-11-22",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-11-22",
+          "start": "2018-11-21T23:00:00+00:00",
+          "end": "2018-11-22T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-11-23",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-11-23",
+          "start": "2018-11-22T23:00:00+00:00",
+          "end": "2018-11-23T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-12-05",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2018-12-05",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-12-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2018-12-24",
+          "start": "2018-12-23T23:00:00+00:00",
+          "end": "2018-12-24T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2018-12-25",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2018-12-25",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-01-01",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2019-01-01",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-01-21",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-01-21",
+          "start": "2019-01-20T23:00:00+00:00",
+          "end": "2019-01-21T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-02-18",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-02-18",
+          "start": "2019-02-17T23:00:00+00:00",
+          "end": "2019-02-18T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-04-19",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2019-04-19",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-05-27",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-05-27",
+          "start": "2019-05-26T22:00:00+00:00",
+          "end": "2019-05-27T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-07-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-07-03",
+          "start": "2019-07-02T22:00:00+00:00",
+          "end": "2019-07-03T17:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-07-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-07-04",
+          "start": "2019-07-03T22:00:00+00:00",
+          "end": "2019-07-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-09-02",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-09-02",
+          "start": "2019-09-01T22:00:00+00:00",
+          "end": "2019-09-02T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-11-28",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-11-28",
+          "start": "2019-11-27T23:00:00+00:00",
+          "end": "2019-11-28T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-11-29",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-11-29",
+          "start": "2019-11-28T23:00:00+00:00",
+          "end": "2019-11-29T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-12-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2019-12-24",
+          "start": "2019-12-23T23:00:00+00:00",
+          "end": "2019-12-24T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2019-12-25",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2019-12-25",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-01-01",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2020-01-01",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-01-20",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-01-20",
+          "start": "2020-01-19T23:00:00+00:00",
+          "end": "2020-01-20T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-02-17",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-02-17",
+          "start": "2020-02-16T23:00:00+00:00",
+          "end": "2020-02-17T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-04-10",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2020-04-10",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-05-25",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-05-25",
+          "start": "2020-05-24T22:00:00+00:00",
+          "end": "2020-05-25T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-07-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-07-03",
+          "start": "2020-07-02T22:00:00+00:00",
+          "end": "2020-07-03T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-09-07",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-09-07",
+          "start": "2020-09-06T22:00:00+00:00",
+          "end": "2020-09-07T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-11-26",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-11-26",
+          "start": "2020-11-25T23:00:00+00:00",
+          "end": "2020-11-26T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-11-27",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-11-27",
+          "start": "2020-11-26T23:00:00+00:00",
+          "end": "2020-11-27T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-12-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2020-12-24",
+          "start": "2020-12-23T23:00:00+00:00",
+          "end": "2020-12-24T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2020-12-25",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2020-12-25",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-01-01",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2021-01-01",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-01-18",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-01-18",
+          "start": "2021-01-17T23:00:00+00:00",
+          "end": "2021-01-18T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-02-15",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-02-15",
+          "start": "2021-02-14T23:00:00+00:00",
+          "end": "2021-02-15T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-04-02",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-04-02",
+          "start": "2021-04-01T22:00:00+00:00",
+          "end": "2021-04-02T13:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-05-31",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-05-31",
+          "start": "2021-05-30T22:00:00+00:00",
+          "end": "2021-05-31T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-07-05",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-07-05",
+          "start": "2021-07-04T22:00:00+00:00",
+          "end": "2021-07-05T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-09-06",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-09-06",
+          "start": "2021-09-05T22:00:00+00:00",
+          "end": "2021-09-06T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-11-25",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-11-25",
+          "start": "2021-11-24T23:00:00+00:00",
+          "end": "2021-11-25T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-11-26",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2021-11-26",
+          "start": "2021-11-25T23:00:00+00:00",
+          "end": "2021-11-26T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2021-12-24",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2021-12-24",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-01-17",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-01-17",
+          "start": "2022-01-16T23:00:00+00:00",
+          "end": "2022-01-17T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-02-21",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-02-21",
+          "start": "2022-02-20T23:00:00+00:00",
+          "end": "2022-02-21T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-04-15",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2022-04-15",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-05-30",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-05-30",
+          "start": "2022-05-29T22:00:00+00:00",
+          "end": "2022-05-30T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-06-20",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-06-20",
+          "start": "2022-06-19T22:00:00+00:00",
+          "end": "2022-06-20T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-07-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-07-04",
+          "start": "2022-07-03T22:00:00+00:00",
+          "end": "2022-07-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-09-05",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-09-05",
+          "start": "2022-09-04T22:00:00+00:00",
+          "end": "2022-09-05T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-11-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-11-24",
+          "start": "2022-11-23T23:00:00+00:00",
+          "end": "2022-11-24T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-11-25",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2022-11-25",
+          "start": "2022-11-24T23:00:00+00:00",
+          "end": "2022-11-25T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2022-12-26",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2022-12-26",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-01-02",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2023-01-02",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-01-16",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-01-16",
+          "start": "2023-01-15T23:00:00+00:00",
+          "end": "2023-01-16T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-02-20",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-02-20",
+          "start": "2023-02-19T23:00:00+00:00",
+          "end": "2023-02-20T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-04-07",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-04-07",
+          "start": "2023-04-06T22:00:00+00:00",
+          "end": "2023-04-07T13:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-05-29",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-05-29",
+          "start": "2023-05-28T22:00:00+00:00",
+          "end": "2023-05-29T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-06-19",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-06-19",
+          "start": "2023-06-18T22:00:00+00:00",
+          "end": "2023-06-19T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-07-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-07-03",
+          "start": "2023-07-02T22:00:00+00:00",
+          "end": "2023-07-03T17:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-07-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-07-04",
+          "start": "2023-07-03T22:00:00+00:00",
+          "end": "2023-07-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-09-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-09-04",
+          "start": "2023-09-03T22:00:00+00:00",
+          "end": "2023-09-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-11-23",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-11-23",
+          "start": "2023-11-22T23:00:00+00:00",
+          "end": "2023-11-23T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-11-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2023-11-24",
+          "start": "2023-11-23T23:00:00+00:00",
+          "end": "2023-11-24T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2023-12-25",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2023-12-25",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-01-01",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2024-01-01",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-01-15",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-01-15",
+          "start": "2024-01-14T23:00:00+00:00",
+          "end": "2024-01-15T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-02-19",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-02-19",
+          "start": "2024-02-18T23:00:00+00:00",
+          "end": "2024-02-19T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-03-29",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2024-03-29",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-05-27",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-05-27",
+          "start": "2024-05-26T22:00:00+00:00",
+          "end": "2024-05-27T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-06-19",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-06-19",
+          "start": "2024-06-18T22:00:00+00:00",
+          "end": "2024-06-19T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-07-03",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-07-03",
+          "start": "2024-07-02T22:00:00+00:00",
+          "end": "2024-07-03T17:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-07-04",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-07-04",
+          "start": "2024-07-03T22:00:00+00:00",
+          "end": "2024-07-04T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-09-02",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-09-02",
+          "start": "2024-09-01T22:00:00+00:00",
+          "end": "2024-09-02T17:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-11-28",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-11-28",
+          "start": "2024-11-27T23:00:00+00:00",
+          "end": "2024-11-28T18:00:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-11-29",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-11-29",
+          "start": "2024-11-28T23:00:00+00:00",
+          "end": "2024-11-29T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-12-24",
+      "kind": "open_early_close",
+      "current_is_open": true,
+      "current_verified": false,
+      "current_status": "early_close",
+      "current_segments": [
+        {
+          "session": "2024-12-24",
+          "start": "2024-12-23T23:00:00+00:00",
+          "end": "2024-12-24T18:15:00+00:00",
+          "verified": false,
+          "status": "early_close",
+          "evidence": "library_holiday_exception_review_pending",
+          "source_url": "https://github.com/rsheftel/pandas_market_calendars/blob/master/pandas_market_calendars/calendars/cme.py"
+        }
+      ],
+      "metadata_source": "configs/cme_nq_calendar_2017_2024_v2.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    },
+    {
+      "session": "2024-12-25",
+      "kind": "scheduled_closed",
+      "current_is_open": false,
+      "current_verified": null,
+      "verified_column_present_in_source": false,
+      "generator_declared_closed_verified": false,
+      "generator_policy_source": "src/data/cme_calendar.py",
+      "current_closed_date_metadata": {
+        "session": "2024-12-25",
+        "status": "scheduled_closed",
+        "evidence": "library_holiday_rules_corrected_2024_good_friday"
+      },
+      "metadata_source": "results/audit_calendar_rollovers_v2/closed_dates.csv",
+      "exact_historical_nq_globex_schedule_evidence": "missing_in_this_bounded_review",
+      "exception_promoted_to_verified": false
+    }
+  ]
+}
