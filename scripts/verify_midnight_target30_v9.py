@@ -37,6 +37,7 @@ CONFIGS = {
     'EXP-20261125-023': 'configs/midnight_hourly_v13.json',
     'EXP-20261125-024': 'configs/midnight_transform_kernel_v14.json',
     'EXP-20261125-025': 'configs/midnight_distribution_forest_v15.json',
+    'EXP-20261125-026': 'configs/midnight_advance_calendar_v16.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -115,6 +116,8 @@ def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
     if normalized(manifest['feature_manifest']) == 'data/manifests/hourly_prefix_features_v13.json':
         return verify_hourly_features(manifest, fm)
+    if normalized(manifest['feature_manifest']) == 'data/manifests/advance_calendar_features_v16.json':
+        return verify_advance_features(manifest,fm)
     assert normalized(manifest['feature_manifest']) == 'data/manifests/market_math_features_v8.json'
     assert normalized(fm['output']) == normalized(manifest['feature_input'])
     assert sha(fm['input']) == fm['input_sha256']
@@ -182,6 +185,43 @@ def verify_hourly_features(manifest, fm):
         else:assert b.get('feature_source_latest') is None
         check_fences(b,timestamp(b['cutoff']),('hourly feature',b['session']))
     assert complete==fm['midnight_complete_snapshots']
+    eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
+    assert len(eligible)==len({p['session'] for p in eligible})==1551
+    return fm,eligible
+
+
+def verify_advance_features(manifest,fm):
+    from src.features.advance_calendar_v16 import advance_features,COLUMNS
+    from src.cli import json_safe
+    assert normalized(fm['parent_feature_manifest'])=='data/manifests/market_math_features_v8.json'
+    assert sha(fm['parent_feature_manifest'])==fm['parent_manifest_sha256']
+    verify_features(dict(feature_manifest=fm['parent_feature_manifest'],feature_input=fm['input'],
+        feature_input_sha256=fm['input_sha256'],holdout_price_rows_read=0))
+    assert sha(fm['input'])==fm['input_sha256']
+    assert normalized(manifest['feature_input'])==normalized(fm['output'])
+    assert sha(fm['output'])==fm['output_sha256']==manifest['feature_input_sha256']
+    assert sha(fm['calendar_config'])==fm['calendar_sha256']
+    assert sha(fm['evidence_manifest'])==fm['evidence_sha256']
+    assert sha(fm['feature_groups'])==fm['feature_groups_sha256']
+    assert read(fm['feature_groups'])['advance_calendar']==fm['new_columns']==COLUMNS
+    assert fm['holdout_price_rows_read']==manifest['holdout_price_rows_read']==0
+    cfg=read(fm['calendar_config']);old,new=read(fm['input']),read(fm['output'])
+    assert len(old)==len(new)==fm['rows']==4130
+    known=0
+    for a,b in zip(old,new):
+        assert a['session']==b['session']<'2025-01-01'
+        for key in a:
+            if key not in ('features','feature_source_latest'):same_field(a,b,key,('advance lineage',b['session']))
+        for key,value in a['features'].items():assert b['features'][key]==value
+        assert set(b['features'])==set(a['features'])|set(COLUMNS)
+        expected,stamp=advance_features(b['session'],b['cutoff'],cfg)
+        assert {k:b['features'][k] for k in COLUMNS}==json_safe(expected)
+        latest=[timestamp(a['feature_source_latest'])] if a.get('feature_source_latest') else []
+        if stamp is not None:latest.append(stamp);known+=1
+        if latest:assert timestamp(b['feature_source_latest'])==max(latest)
+        else:assert b.get('feature_source_latest') is None
+        check_fences(b,timestamp(b['cutoff']),('advance feature',b['session']))
+    assert known==fm['known_rows']
     eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
     assert len(eligible)==len({p['session'] for p in eligible})==1551
     return fm,eligible

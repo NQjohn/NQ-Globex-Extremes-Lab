@@ -1,0 +1,31 @@
+{
+  "input": "data/processed/market_math_examples_v8.json",
+  "input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "output": "data/processed/advance_calendar_examples_v16.json",
+  "output_sha256": "55f1dd958d8c37cd6cbb6735e545a445aba34aaaa92738b0a23585378265467a",
+  "parent_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "parent_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "calendar_config": "configs/macro_schedules_v16.json",
+  "calendar_sha256": "4e1a631bc0bc758c660a797c46d1efc6562d99d5dc7f68c4969bf639248b31b5",
+  "evidence_manifest": "data/manifests/omb_publication_evidence_v16.json",
+  "evidence_sha256": "dad91944991e5d4b35524a8c6ff05be815ecdd4f03db06cd5ce47e903d16da72",
+  "feature_groups": "configs/advance_calendar_feature_groups_v16.json",
+  "feature_groups_sha256": "c985f63ada3b05e7cf0a66358bb34608f3318ce18188b2e29d8addcc1052f9fa",
+  "rows": 4130,
+  "known_rows": 3616,
+  "new_columns": [
+    "advance_bls_known",
+    "advance_CPI_today",
+    "advance_CPI_days_until",
+    "advance_CPI_days_since",
+    "advance_NFP_today",
+    "advance_NFP_days_until",
+    "advance_NFP_days_since",
+    "advance_PPI_today",
+    "advance_PPI_days_until",
+    "advance_PPI_days_since"
+  ],
+  "holdout_price_rows_read": 0,
+  "exact_historical_pdf_bytes_certified": false,
+  "policy": "Listed advance dates only, known-at fence; legacy features unchanged; no release values or realized rescheduling"
+}

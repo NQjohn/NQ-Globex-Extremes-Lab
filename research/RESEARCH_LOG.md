@@ -290,3 +290,15 @@ hashés et pages travail vérifiées visuellement,108dates valides. Aucun prix
 ouvert. Métadonnées anciennes insuffisantes pour certifier une disponibilité
 publique ponctuelle : config désactivée, sans known-at inventé. Ces dates ne
 sont utilisées dans aucun score. Voir research/sources/OMB_ADVANCE_SCHEDULES_V16.md.
+
+## 25 novembre2026 — gel026, calendriers annoncés restaurés
+
+Sources primaires Census25Oct2018/27Oct2020/27Oct2021 référencent les
+calendriers OMB suivants avant1Jan ; lecture headers/citations via outilweb,
+directdownload403 sans contournement. Disponibilité édition étayée, octets
+historiques exacts non certifiés. Nouvelle config versionnée, ancienne intacte.
+10variables distinctes today/next/last CPI/NFP/PPI+known, aucune valeur macro.
+167tests passent et4130instantanés recalculés avant scores ;1551séances
+identiques, capsinchangés et final2025+ fermé. Deuxestimateurs fixes, quatre
+évaluations prévues ; aucun score026 encore calculé.
+Voir docs/MIDNIGHT_ADVANCE_CALENDAR_V16_PROTOCOL.md.

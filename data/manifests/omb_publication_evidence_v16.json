@@ -1,0 +1,36 @@
+{
+  "retrieved_date": "2026-11-25",
+  "evidence_method": "Primary dated Census PDF header plus advance-calendar citation on page4, inspected via web PDF extraction",
+  "direct_download_status": "HTTP403; no access-control bypass attempted",
+  "exact_historical_pdf_bytes_certified": false,
+  "holdout_price_rows_read": 0,
+  "sources": [
+    {
+      "year": 2019,
+      "url": "https://www.census.gov/manufacturing/m3/historical_data/pressreleases/adv/2018/sep18adv.pdf",
+      "release_date": "2018-10-25",
+      "release_header_page": 1,
+      "calendar_citation_page": 4,
+      "reference_kind": "literal calendar URL",
+      "conservative_known_at": "2019-01-01T00:00:00-05:00"
+    },
+    {
+      "year": 2021,
+      "url": "https://www.census.gov/manufacturing/m3/historical_data/pressreleases/adv/2020/sep20adv.pdf",
+      "release_date": "2020-10-27",
+      "release_header_page": 1,
+      "calendar_citation_page": 4,
+      "reference_kind": "literal calendar URL",
+      "conservative_known_at": "2021-01-01T00:00:00-05:00"
+    },
+    {
+      "year": 2022,
+      "url": "https://www.census.gov/manufacturing/m3/historical_data/pressreleases/adv/2021/sep21adv.pdf",
+      "release_date": "2021-10-27",
+      "release_header_page": 1,
+      "calendar_citation_page": 4,
+      "reference_kind": "named OMB2022 schedule hyperlink",
+      "conservative_known_at": "2022-01-01T00:00:00-05:00"
+    }
+  ]
+}

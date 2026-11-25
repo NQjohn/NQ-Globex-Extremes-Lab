@@ -80,3 +80,7 @@ H-v15-distribution : non soutenue par025 ; Fourier presque à égalitéW1,
 couverture plus faible. H-v16-calendar candidate : remplacer les années macro
 inconnues par calendriers annoncés uniquement après certification historique
 de leur disponibilité, protocole futur à figer avant scores.
+
+H-v16-calendar : éditions annoncées étayées par citations primaires datées ;
+EXP-026 préenregistré pour tester10variables de dates avec forêt/Scott
+inchangés. Résidu de vintage exact explicitement conservé.

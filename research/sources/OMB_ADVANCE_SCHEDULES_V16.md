@@ -34,3 +34,9 @@ condition the joint range distribution. Presence of a calendar is no evidence
 of improved forecast performance. A year previously unknown must not be silently
 treated as a no-event year. Retain original advance dates when realized schedules
 differ, unless a dated change notice was available at that session's publication.
+
+## Dated primary evidence recovered before026 scores
+
+Census advance reports dated [25October2018](https://www.census.gov/manufacturing/m3/historical_data/pressreleases/adv/2018/sep18adv.pdf), [27October2020](https://www.census.gov/manufacturing/m3/historical_data/pressreleases/adv/2020/sep20adv.pdf), and [27October2021](https://www.census.gov/manufacturing/m3/historical_data/pressreleases/adv/2021/sep21adv.pdf) reference the following-year OMB schedules on page4; their release headers are on page1. The2019/2021 citations name the literal OMB URL; the2022 citation names the OMB2022 schedule hyperlink. This supports edition availability before1January. The exact historical byte content remains uncertified, so this residual vintage limit is retained.
+
+A direct Census download returnedHTTP403. No bypass was attempted; the primary release header and calendar citation were read through the web PDF service. The attempted downloader script is retained for reproduction where public server access works. Evidence fields and URLs are in data/manifests/omb_publication_evidence_v16.json. The immutable candidate config remains disabled; new configs/macro_schedules_v16.json merges the supported editions with conservative1January availability for experiment026, leaving all old features/results unchanged.
