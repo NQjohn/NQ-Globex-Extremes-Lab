@@ -1,0 +1,58 @@
+{
+  "config_sha256": "17ada21d9d5d16e4e08b7b1cab95a083bc71bce0cad9ecaca8d68c5d4a06d762",
+  "feature_input": "data\\processed\\hourly_prefix_examples_v13.json",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_leaf_forest__hourly_compact_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0c1920359e9ea11f6585baa67fcf5a47b7dfaf74a2b2a82eaabfe8416aa30eb4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_leaf_forest__hourly_compact_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "6bb845529a30d3fd26de006d189150af79b7a0e8ad3f2a0013a6a1cc729afef2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_leaf_forest__hourly_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "6f2e865a95a93ffaf79f6da58b9f18548e3a6dd5159b50b50f104bb0235d7521"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_leaf_forest__hourly_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0a144aa2381666c1389ff863c48a7357a24e7e4e7cb4216cbb4523121638c351"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_smooth_scott__hourly_compact_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7ad6aa54c4f48c90197abf4814d802d849be73c88af29c30a73a796f1331f1cf"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_smooth_scott__hourly_compact_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9ccfbba2d520e5c71bdbea7df36b2ccac4a4f717759a0f056d8384f9eec50e9d"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_smooth_scott__hourly_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "db5f939af12312b4631c42a93f966cf2614338dc9044e662dccff4a1e717efe0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-023_midnight_smooth_scott__hourly_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "8118a4e5ef99e2a3a9bb2aae02d5fa882b5fb70d8ad1a5394f7a143f70f9df12"
+    }
+  ],
+  "model_source_manifests": []
+}

@@ -97,3 +97,19 @@ quatre évaluations. Audit 6204 lignes, 6180 prévisions, aucun défaut de
 cap/tick/horodatage/hash. La normalisation des noyaux respecte le support
 positif et conserve la masse des extensions nulles. Les gains ne sont pas
 statistiquement établis ; W1 2024 reste 6,56 %, contre 7,72 % auparavant.
+
+## 25 novembre 2026 — bilan 023/024
+
+Douze évaluations supplémentaires figées avant scores, mêmes 1551 séances.
+023 (séquence horaire) : meilleur W1 17,79497 %, W2 5,09349 %.
+024 (noyaux transformés) : meilleur W1 17,60155 %, W2 5,35139 %.
+Aucun modèle ne dépasse les meilleurs022 : W1 18,76209 % et W2 5,48034 %.
+Les noyaux log/racine ont davantage de couvertures marginales dans certains cas
+mais ne gagnent pas conjointement ; leurs pertes W1 vs022 ont des IC95
+entièrement négatifs dans ce lot. Le contexte horaire complet peut diluer
+le signal ; le compact fait mieux sans battre022. Pas de généralisation de
+ces constats au-delà des méthodes fixes testées. 30 % non atteints.
+159 tests passent ; 18612 lignes et18540 prévisions auditées, aucun défaut
+de cap/tick/horodatage/hash ; les4130 features horaires sont recalculées.
+Test final2025+ fermé, largeurs inchangées, aucune activation en production.
+Rapports : reports/MIDNIGHT_HOURLY_V13.md, reports/MIDNIGHT_TRANSFORM_KERNEL_V14.md.

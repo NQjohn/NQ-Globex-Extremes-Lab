@@ -1,0 +1,19 @@
+{
+  "experiments": [
+    "EXP-20261125-023",
+    "EXP-20261125-024"
+  ],
+  "freezes": {
+    "023": "6fc95e4",
+    "024": "a4f8f8f"
+  },
+  "evaluations": 12,
+  "tests_total": 159,
+  "rows_verified": 18612,
+  "forecasts_verified": 18540,
+  "feature_rows_recomputed": 4130,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

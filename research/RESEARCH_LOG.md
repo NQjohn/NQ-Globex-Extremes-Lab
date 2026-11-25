@@ -247,3 +247,19 @@ Deux noyaux fixes log1p/racine, même forêt 504 et contexte déviations de022,
 quatre évaluations prévues. Quatre tests ciblés passent (intégration numérique
 avec Jacobien, atomes, poison labels, barrières temporelles et caps/ticks).
 Pas de score de024 calculé à ce stade ; test final et largeurs inchangés.
+
+## 25 novembre 2026 — bilan 023/024
+
+Douze évaluations supplémentaires figées avant scores, mêmes 1551 séances.
+023 (séquence horaire) : meilleur W1 17,79497 %, W2 5,09349 %.
+024 (noyaux transformés) : meilleur W1 17,60155 %, W2 5,35139 %.
+Aucun modèle ne dépasse les meilleurs022 : W1 18,76209 % et W2 5,48034 %.
+Les noyaux log/racine ont davantage de couvertures marginales dans certains cas
+mais ne gagnent pas conjointement ; leurs pertes W1 vs022 ont des IC95
+entièrement négatifs dans ce lot. Le contexte horaire complet peut diluer
+le signal ; le compact fait mieux sans battre022. Pas de généralisation de
+ces constats au-delà des méthodes fixes testées. 30 % non atteints.
+159 tests passent ; 18612 lignes et18540 prévisions auditées, aucun défaut
+de cap/tick/horodatage/hash ; les4130 features horaires sont recalculées.
+Test final2025+ fermé, largeurs inchangées, aucune activation en production.
+Rapports : reports/MIDNIGHT_HOURLY_V13.md, reports/MIDNIGHT_TRANSFORM_KERNEL_V14.md.

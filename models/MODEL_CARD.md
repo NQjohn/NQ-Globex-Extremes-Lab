@@ -1,5 +1,11 @@
 # Model card — candidats de recherche v8
 
+Dernière recherche : 023/024, douze évaluations supplémentaires sans gain.
+Références conservées : 18,76 % W1 et 5,48 % W2 ; 30 % non atteints.
+159 tests réussis ; test final fermé et caps inchangés. Voir
+reports/MIDNIGHT_HOURLY_V13.md et reports/MIDNIGHT_TRANSFORM_KERNEL_V14.md.
+
+
 25 novembre 2026 — reprise cible 30 %, expériences 021/022.
 16 évaluations supplémentaires sur les mêmes 1551 séances. Nouveau meilleur
 observé W1 : 18,7621 % (291/1551), smooth_scott ; W2 : 5,4803 %
