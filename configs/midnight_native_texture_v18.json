@@ -1,0 +1,61 @@
+{
+  "experiment_id": "EXP-20261125-027",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_NATIVE_TEXTURE_V18_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/native_texture_examples_v18.json",
+  "feature_groups_file": "configs/native_texture_feature_groups_v18.json",
+  "feature_manifest": "data/manifests/native_texture_features_v18.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "native_deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "native_texture"
+    ],
+    "native_compact": [
+      "base",
+      "market",
+      "external",
+      "native_texture"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "leaf_forest",
+      "smooth_scott"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Native OHLCV texture is not aggressor flow, CVD, book depth or transaction print sizes",
+    "Native closed5s plus assumed60s delay, no receive-time certification"
+  ],
+  "model_factories": {
+    "smooth_scott": {
+      "module": "src.models.smooth_rectangle_v12",
+      "class": "SmoothRectangle",
+      "kwargs": {
+        "bandwidth_rule": "scott"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

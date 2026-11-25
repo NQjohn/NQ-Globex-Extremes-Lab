@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261125-027",
+  "tests_before_scores": 175,
+  "feature_rows_recomputed": 4130,
+  "native_rows_streamed": 28284993,
+  "eligible_sessions": 1551,
+  "complete_native_eligible": 1545,
+  "evaluations_planned": 8,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "assumed_lag_seconds": 60,
+  "receive_time_certified": false
+}

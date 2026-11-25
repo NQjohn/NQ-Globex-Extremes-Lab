@@ -38,11 +38,13 @@ CONFIGS = {
     'EXP-20261125-024': 'configs/midnight_transform_kernel_v14.json',
     'EXP-20261125-025': 'configs/midnight_distribution_forest_v15.json',
     'EXP-20261125-026': 'configs/midnight_advance_calendar_v16.json',
+    'EXP-20261125-027': 'configs/midnight_native_texture_v18.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
     'training_latest_end', 'model_fit_cutoff', 'selector_latest_end',
     'source_forecast_cutoff', 'gate_fit_cutoff', 'copula_calibration_latest_end',
+    'native_texture_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
     'session', 'mode', 'cutoff', 'end', 'contract', 'anchor', 'atr', 'valid',
@@ -50,6 +52,7 @@ SNAPSHOT_FIELDS = (
     'observed', 'hod', 'lod', 'future_hod', 'future_lod', 'feature_source_latest',
     'external_source_available_at', 'external_source_observation_date',
     'math_gjr_fit_end', 'math_gjr_fit_success',
+    'native_texture_assumed_available_at',
 )
 DATE_FIELDS = set(TIME_FIELDS) | {'cutoff', 'end'}
 
@@ -118,6 +121,8 @@ def verify_features(manifest):
         return verify_hourly_features(manifest, fm)
     if normalized(manifest['feature_manifest']) == 'data/manifests/advance_calendar_features_v16.json':
         return verify_advance_features(manifest,fm)
+    if normalized(manifest['feature_manifest']) == 'data/manifests/native_texture_features_v18.json':
+        return verify_native_features(manifest,fm)
     assert normalized(manifest['feature_manifest']) == 'data/manifests/market_math_features_v8.json'
     assert normalized(fm['output']) == normalized(manifest['feature_input'])
     assert sha(fm['input']) == fm['input_sha256']
@@ -222,6 +227,43 @@ def verify_advance_features(manifest,fm):
         else:assert b.get('feature_source_latest') is None
         check_fences(b,timestamp(b['cutoff']),('advance feature',b['session']))
     assert known==fm['known_rows']
+    eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
+    assert len(eligible)==len({p['session'] for p in eligible})==1551
+    return fm,eligible
+
+
+def verify_native_features(manifest,fm):
+    from scripts.build_native_texture_v18 import reconstruct
+    from src.features.native_texture_v18 import COLUMNS,LAG_SECONDS
+    from src.cli import json_safe
+    assert normalized(fm['parent_feature_manifest'])=='data/manifests/market_math_features_v8.json'
+    assert sha(fm['parent_feature_manifest'])==fm['parent_manifest_sha256']
+    verify_features(dict(feature_manifest=fm['parent_feature_manifest'],feature_input=fm['input'],
+        feature_input_sha256=fm['input_sha256'],holdout_price_rows_read=0))
+    assert sha(fm['input'])==fm['input_sha256']
+    assert normalized(manifest['feature_input'])==normalized(fm['output'])
+    assert sha(fm['output'])==fm['output_sha256']==manifest['feature_input_sha256']
+    assert sha(fm['native_manifest'])==fm['native_manifest_sha256']
+    nm=read(fm['native_manifest'])
+    assert normalized(fm['native_source'])==normalized(nm['cache'])=='data/processed/databento_primary_5s_2017_2024.parquet'
+    assert sha(fm['native_source'])==fm['native_sha256']==nm['cache_sha256']
+    assert sha(fm['feature_groups'])==fm['feature_groups_sha256']
+    assert read(fm['feature_groups'])['native_texture']==fm['new_columns']==COLUMNS
+    assert fm['assumed_lag_seconds']==LAG_SECONDS==60 and fm['receive_time_certified'] is False
+    assert fm['holdout_price_rows_read']==manifest['holdout_price_rows_read']==nm['holdout_price_rows_read']==0
+    old,new=read(fm['input']),read(fm['output'])
+    assert len(old)==len(new)==fm['rows']==4130
+    for a,b in zip(old,new):
+        for key in a:
+            if key not in ('features','feature_source_latest'):same_field(a,b,key,('native lineage',b['session']))
+        for key,value in a['features'].items():assert b['features'][key]==value
+        assert set(b['features'])==set(a['features'])|set(COLUMNS)
+        check_fences(b,timestamp(b['cutoff']),('native feature',b['session']))
+    rebuilt,metadata=reconstruct(old)
+    assert json_safe(rebuilt)==new,'Full native feature recomputation mismatch'
+    assert metadata['native_rows_streamed']==fm['native_rows_streamed']==nm['native_5s_rows']
+    assert metadata['native_sessions_seen']==fm['native_sessions_seen']
+    assert sum(a['mode']=='midnight' and a['finite']==32 for a in metadata['availability'])==fm['complete_midnight_rows']
     eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
     assert len(eligible)==len({p['session'] for p in eligible})==1551
     return fm,eligible

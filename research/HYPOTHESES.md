@@ -89,3 +89,7 @@ H-v16-calendar : non soutenue par026 ; quatre résultats sous022.
 Les dates ajoutent une information disponible, sans preuve de gain conjoint.
 H-next-native : tester des statistiques5s causales absentes des agrégats5m ;
 aucun résultat ni protocole figé à ce stade, aucune assimilation au vrai orderflow.
+
+H-v18-native : texture5s disponible sous hypothèse de délai60s, sans vrai
+orderflow, ajoute une information conjointe aux résumés5m. EXP-027 figé
+avant scores :32variables, deux contextes et deux estimateurs inchangés.

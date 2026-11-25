@@ -333,3 +333,18 @@ ATP retardé préconfigurées exécutées sur données réelles préholdout ; me
 joint descriptive W1 3,55 %, W2 0,64 %. Aucun score de flow inventé ;2025+ fermé.
 Rapport complet : reports/NAHOM_ORDER_FLOW_V17.md.
 
+
+## 25 novembre2026 — gel027, texture native5s
+
+Hypothèse : la texture intrabar et les concentrations de volumes des bougies
+complètent les résumés5m.32variables1h/6h, contrat/session exacts,5s closes
+avec délai supposé60s. Ce délai ne certifie pas la réception historique ;
+aucune assimilation à delta agressif/CVD/carnet ou taille de transactions.
+175tests réussis avant scores,4130instantanés recalculés depuis28284993barres
+du seul cache2017–2024 vérifié par hash.1545/1551séances ont32variables
+complètes ;6autres restent au score,23cibles inconnues restent des échecs.
+Deux contextes, forêt et Scott inchangés : huit évaluations prévues, caps
+fixes et final2025+ fermé. Aucun score027 calculé au gel.
+Incidents pré-score : ns/us normalisés ; sérialisation compteur int64 corrigée,
+reconstruction comparée sans écraser le cache (hash identique).
+Protocole docs/MIDNIGHT_NATIVE_TEXTURE_V18_PROTOCOL.md.

@@ -1,0 +1,8 @@
+{
+  "stage": "feature_manifest_serialization_before_any_model_scores",
+  "error": "numpy int64 count not JSON serializable",
+  "fix": "explicit Python int; rebuild and compare existing snapshots without overwriting",
+  "snapshot_sha256_before_resume": "7a7739f7a450782532734bc0ea6f3fc70b8dc7cf10cdf53a9b52e0b90d352195",
+  "model_scores_calculated": false,
+  "final_test_opened": false
+}
