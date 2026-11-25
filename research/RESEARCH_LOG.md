@@ -558,3 +558,15 @@ gradient analytique, voisinage tick±1, acceptation uniquement si masse augmente
 de>1e-12. Pas de garantie globale ni de probabilité de succès calibrée.
 203tests passent avant scores, dont gradient/CDF, oracle synthétique ticks,
 atomes, parité contrôle et poison courant. Protocolev26 figé, final fermé.
+
+034 terminé : contrôle291/1551W1,76/1551W2 exact022 ; raffinement289/1551
+(18,6331 %) et77/1551 (4,9645 %). Gains/pertes de succès2/4 W1 et4/3 W2.
+Delta -0,1290pp[-0,4513;+0,1934] /+0,0645pp[-0,2579;+0,3885], non robuste.
+988zones modifiéesW1,1211W2, déplacement maximal des côtés médian2/1,75pts,
+p90=5,5/5pts, max26,25/15,75pts. Gain de masse médian3,099e-6/4,688e-6,
+jamais négatif, loin d'une preuve d'amélioration réelle. Audit numérique
+indépendant sans optimiseur :6180masses, erreur max2,22e-16,3090paires,
+gain moyen1,903e-5. Journaux6204lignes/6180prévisions, caps/ticks/fences,
+probabilités inchangées et métriques années/états/futur vérifiés.
+203tests passaient avant scores ; aucun modèle/paramètre changé après4ab0659.
+Rapportv26, références022W1/031W2 conservées,30 %non atteints, final fermé.

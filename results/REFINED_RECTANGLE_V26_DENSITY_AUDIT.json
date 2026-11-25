@@ -1,0 +1,10 @@
+{
+  "experiment_id": "EXP-20261125-034",
+  "zone_masses_recomputed": 6180,
+  "refined_control_pairs": 3090,
+  "max_absolute_mass_error": 2.220446049250313e-16,
+  "min_independent_mass_gain": 0.0,
+  "mean_independent_mass_gain": 1.9029513498567103e-05,
+  "holdout_price_rows_read": 0,
+  "objective_recomputation": "independent_CDF_formula_without_refinement_optimizer"
+}

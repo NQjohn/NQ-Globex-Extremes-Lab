@@ -141,3 +141,10 @@ contrôlé séparément ; availability seul n'apporte pas non plus de gain.
 absences ultérieures ne suppriment pas les variables externes de l'historique.
 Conclusions exploratoires, pas preuve d'absence universelle de relation entre
 actifs.30 %non atteints,200tests,12408lignes auditées, aucune activation.
+
+034 : le raffinement local trouve des masses légèrement supérieures sans
+nouveau maximum de couverture. Jamais un certificat d'optimum global ou
+de probabilité de succès calibrée. Incumbent préservé même si convergence
+manque ; aucune séance supprimée. Audit6180masses indépendant des optimisations,
+erreur2,22e-16. Références18,7621 %W1 /5,9317 %W2 inchangées, validation
+réutilisée et IC sans correction de sélection.30 %non atteints, final fermé.

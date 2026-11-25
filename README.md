@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot034 : raffinement numérique du placement, aucun nouveau maximum.
+203tests réussis,6204lignes et6180masses de zones vérifiées séparément.
+Meilleurs conservés : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport034](reports/MIDNIGHT_REFINED_RECTANGLE_V26.md).
+
 Dernier lot033 : contexte EURUSD/or, huit évaluations avec contrôles.
 Prix complets :17,79 %W1 /4,64 %W2, sans nouveau maximum.
 Meilleurs conservés : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

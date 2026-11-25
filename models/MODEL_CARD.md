@@ -1,6 +1,16 @@
 # Model card — modèles de recherche
 
-Dernier lot033 : EURUSD/or CFD pré-minuit, couverture partielle2023–2024.
+Dernier lot034 : raffinement de la même masse Scott, contrôle exact022.
+Refined289/1551 W1 (18,6331 %),77/1551 W2 (4,9645 %) : aucun nouveau maximum.
+Vs contrôle -0,1290pp[-0,4513;+0,1934] /+0,0645pp[-0,2579;+0,3885].
+988zones changéesW1 et1211W2, déplacements médians2/1,75points.
+203tests passent ;6204lignes et6180masses indépendamment vérifiées,
+erreur maximale2,22e-16, aucune diminution de masse. Gain de masse moyen
+1,903e-5 non calibré, pas une probabilité de succès certifiée. Pas de
+garantie globale de l'optimiseur. Références18,7621 %W1 /5,9317 %W2
+conservées,30 %non atteints, caps inchangés, final fermé, aucune activation.
+
+Historique033 : EURUSD/or CFD pré-minuit, couverture partielle2023–2024.
 Prix complets276/1551 W1 (17,7950 %),72/1551 W2 (4,6422 %), sous022 et031.
 Vs blank :W1 -0,5803pp[-1,0961;-0,0645],W2 -0,2579pp[-0,6447;+0,0645].
 Vs disponibilité seuleW1 +0,1290pp[-0,1934;+0,4513], pas un gain établi.

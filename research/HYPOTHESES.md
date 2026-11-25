@@ -157,3 +157,8 @@ H-v26-selector : améliorer numériquement la masse du même rectangle prédicti
 peut améliorer la couverture par rapport à la grille022. EXP-034 préenregistré,
 deux méthodes×W1/W2 ; aucune étiquette courante dans l'optimisation.
 Masse monotone ne signifie pas succès réel accru : comparaison falsifiable.
+
+H-v26-selector résultat034 : masse effectivement accrue et vérifiée, mais
+aucun gain de couverture robuste ni nouveau maximum. Rejeter l'idée que
+ce raffinement local fixe suffit à résoudre l'écart ; aucune preuve de
+maximum global, ni impossibilité de tous les autres placements.

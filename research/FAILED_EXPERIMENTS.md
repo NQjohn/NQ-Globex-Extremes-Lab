@@ -279,3 +279,11 @@ W2 -0,2579pp[-0,6447;+0,0645]. Petit écartW1 vs disponibilité seule
 à d'autres marchés/historiques. Blank vs baseline montre aussi un effet de
 structure des colonnes ; ne pas attribuer celui-ci aux données externes.
 30 %non atteints, références022W1/031W2 conservées, test final fermé.
+
+034 : raffinement numérique du placement échoue à améliorer les références.
+Même densité/même largeur, masses jamais décroissantes vérifiées sur6180zones,
+mais289/1551W1 et77/1551W2, sous291W1/92W2 conservés. Vs contrôle022
+-2succèsW1,+1W2, IC englobant0. Le gain moyen de masse1,903e-5 est minime
+et non calibré ; ne pas le présenter comme une couverture accrue. Optimisation
+locale multi-départs sans certificat global, pas une impossibilité universelle.
+203tests,6204lignes auditées, final fermé et aucune activation.
