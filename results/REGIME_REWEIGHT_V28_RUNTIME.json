@@ -1,0 +1,16 @@
+{
+  "experiment_id": "EXP-20261125-036",
+  "freeze": "83a73b4c0387d89364b359e85da65f6c03c8f4b6",
+  "evaluations": 6,
+  "controls": 2,
+  "tests_before_scores": 211,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "zone_masses_recomputed": 9270,
+  "state_mass_vectors_recomputed": 9270,
+  "weight_fit_months_rebuilt": 72,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

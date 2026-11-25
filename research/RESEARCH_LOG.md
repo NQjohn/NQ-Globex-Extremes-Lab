@@ -601,3 +601,17 @@ la forêt ; multiplication des masses et renormalisation, Scott inchangé
 passent, dont facteurs indépendants de toutes les étiquettes H/L, neutralité
 sur entrées constantes, support/contrôle/warmup/poison/fences. Protocolev28
 figé avant scores. Test final fermé, aucune activation.
+
+036 terminé : contrôle291/1551W1,76/1551W2, parité022 exact3102lignes.
+Recency259/71 (16,6989 %/4,5777 %),ratio264/75 (17,0213 %/4,8356 %).
+DeltasW1 vscontrôle -2,0632pp[-3,2237;-0,8382] et-1,7408pp[-3,0319;-0,5158].
+W2 -0,3224pp[-1,4829;+0,8382] et-0,0645pp[-1,1605;+1,0316]. Ratio vsâge
+gain ponctuel5W1/4W2 sans IC excluant0, aucun nouveau maximum. Support
+effectif médian190,09contrôle contre68,21/68,67pondérés, minima16,19/14,37.
+Audit9306lignes/9270prévisions, années/états/futur/caps/ticks/fences/hashes.
+Reconstruction séparée d'une seule forêt et72fits de poids :9270masses et
+vecteurs d'états, erreurs max3,33e-16/4,44e-16. Formule de masse indépendante,
+règles de facteurs partagées ; ce n'est pas une validation externe du ratio.
+211tests passaient avant scores ; aucun modèle/paramètre changé après83a73b4.
+Rapportv28, négatifs conservés, références022W1/031W2,30 %non atteints,
+test final fermé, aucune activation ni redistribution des données sous licence.

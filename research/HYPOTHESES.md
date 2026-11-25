@@ -180,3 +180,8 @@ préenregistré,63séances et clips/C fixés, mêmes paires et contexte022.
 Les poids n'utilisent aucune cible actuelle ou performance historique pour
 sélectionner un régime.211tests passent avant scores, aucune amélioration
 encore annoncée ; drift d'entrée ne prouve pas stabilité conditionnelle.
+
+H-v28-regime résultat036 : non soutenue. Les deux règles perdentW1 avec
+IC entièrement négatifs, W2 sous contrôle sans différence établie. Support
+effectif fortement réduit sans gain. Pas de sélection post-score d'une
+demi-vie/clips/C différente sous036, ni de généralisation à toute adaptation.

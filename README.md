@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot036 : pondération par âge/régime, aucun nouveau maximum.
+211tests réussis,9306lignes auditées,9270masses recalculées séparément.
+Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport036](reports/MIDNIGHT_REGIME_REWEIGHT_V28.md).
+
 Dernier lot035 : partitions amplitude/répartition, aucun nouveau maximum.
 Nouveau modèle16,96 %W1 /4,64 %W2 ;207tests réussis,6204lignes auditées.
 Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

@@ -1,0 +1,10 @@
+{
+  "experiment_id": "EXP-20261125-036",
+  "zone_masses_recomputed": 9270,
+  "weight_fit_months_rebuilt": 72,
+  "state_mass_vectors_recomputed": 9270,
+  "max_absolute_zone_mass_error": 3.3306690738754696e-16,
+  "max_absolute_state_mass_error": 4.440892098500626e-16,
+  "holdout_price_rows_read": 0,
+  "method": "One unchanged base forest, separately reconstructed factor multiplication, independent CDF mass formula"
+}

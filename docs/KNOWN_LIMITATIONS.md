@@ -154,3 +154,11 @@ amélioration. La perte multi-sorties pèse différemment amplitude et balance,
 ce qui change les partitions et les poids des mêmes paires. Aucun nouveau
 signal, aucune calibration de masse affirmée. PerteW1 observée, référence
 022 conservée ;W2reste sous031.207tests,6204lignes vérifiées, final fermé.
+
+036 : ratio ajusté sur les mêmes entrées historiques qui reçoivent ses poids,
+sans validation externe du drift ni preuve de stabilité conditionnelle des
+extrêmes. La concentration de masse réduit le support effectif, sans gain ici.
+Âge et ratio sous contrôle ; pas de changement post-score de63/clips/C.
+Recalcul9270masses via CDF indépendante de la sélection, facteurs partagés
+avec production figée : vérifie les calculs, pas l'hypothèse économique.
+211tests,9306lignes auditées, références conservées,30 %non atteints, final fermé.

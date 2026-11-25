@@ -1,6 +1,17 @@
 # Model card — modèles de recherche
 
-Dernier lot035 : partitions log-amplitude/balance, paires historiques originales.
+Dernier lot036 : adaptation de masse par âge ou ratio récent/ancien.
+Âge259/1551W1 (16,6989 %),71/1551W2 (4,5777 %) ; ratio264/1551W1
+(17,0213 %),75/1551W2 (4,8356 %), sous contrôle exact022=291/76.
+DeltaW1 âge -2,0632pp[-3,2237;-0,8382],ratio -1,7408pp[-3,0319;-0,5158].
+Support effectif médian190,09contrôle,68,21âge,68,67ratio ; concentration
+sans gain de couverture.211tests,9306lignes/9270prévisions auditées,
+9270masses et vecteurs d'états recalculés séparément, erreurs<4,45e-16.
+72fits reconstruits, mêmes paires, aucun tuning post-score de63/clips/C.
+Références18,7621 %W1 /5,9317 %W2 conservées,30 %non atteints,
+final fermé et caps inchangés, aucune activation. Rapportv28.
+
+Historique035 : partitions log-amplitude/balance, paires historiques originales.
 Nouveau modèle263/1551W1 (16,9568 %),72/1551W2 (4,6422 %), sous contrôle.
 Vs022 : -1,8053pp[-2,9014;-0,7092] W1, -0,2579pp[-1,2250;+0,7092] W2.
 24succès gagnés/52perdusW1,29/33W2. Variation totale moyenne des quatre

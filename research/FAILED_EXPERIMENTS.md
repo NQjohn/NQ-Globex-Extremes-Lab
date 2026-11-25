@@ -294,3 +294,11 @@ W1 -1,8053pp[-2,9014;-0,7092],W2 -0,2579pp[-1,2250;+0,7092] vs contrôle.
 Support historique conservé, mais nouvelle géométrie des pertes de forêt.
 Aucun facteur/poids d'axe ajusté après lecture, ni conclusion universelle sur
 toutes les représentations.207tests,6204lignes auditées,30 %non atteints.
+
+036 : pondérer le même support par récence ou ratio d'entrées récentes ne
+gagne pas. Âge259/1551W1,71/1551W2 ;ratio264/75, sous contrôle291/76
+et meilleurs291/92. PertesW1 vscontrôle -2,0632pp[-3,2237;-0,8382] et
+-1,7408pp[-3,0319;-0,5158]. Support effectif médian réduit190→68–69 sans
+gain de couverture.211tests,9306lignes,9270masses recalculées,72fits
+de poids reconstruits. Ne pas retuner63/clips/C à partir de ces résultats.
+Pas une impossibilité de toute adaptation de régime, final fermé,30 %non atteints.
