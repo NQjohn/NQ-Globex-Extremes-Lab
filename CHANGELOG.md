@@ -86,3 +86,9 @@ de validation, contre319/323précédemment.31tests passent. Expérience002préen
 - 61 tests et 74 448 lignes vérifiés ; caps et test final inchangés.
 - Reprises d'export et de performance tracées ; journaux existants préservés.
 
+# 25 novembre 2026 — Nahom / order flow V17
+
+Ports causaux des reconstructions ATP/Powell, primitives de delta et microprice,
+tests de disponibilité, replay ATP retardé sur1551séances et rapport des limites.
+Huit évaluations négatives conservées. Pas d'activation ni de changement de caps.
+

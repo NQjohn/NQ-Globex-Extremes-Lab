@@ -1,0 +1,17 @@
+{
+  "id": "NAHOM-V17-20261125",
+  "status": "experimental",
+  "frozen_before_scores": true,
+  "evaluation_sessions": ["2019-01-01", "2025-01-01"],
+  "modes": ["globex_open", "midnight"],
+  "ratios": [1.5, 2.0],
+  "width_models": ["W1", "W2"],
+  "window_timezone": "America/Chicago",
+  "window": "20:00-00:00",
+  "bar_seconds": 300,
+  "required_bars": 48,
+  "max_range_age_hours": 80,
+  "policy": "latest completed range of same contract only; at midnight current night unavailable; ratios are separate experiments, never selected on outcome",
+  "final_test": "2025+ untouched",
+  "production": false
+}
