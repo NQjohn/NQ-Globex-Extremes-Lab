@@ -1,0 +1,83 @@
+{
+  "experiment_id": "EXP-20261125-045",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_TEMPORAL_BUDGET_V37_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/hourly_prefix_examples_v13.json",
+  "feature_groups_file": "configs/hourly_prefix_feature_groups_v13.json",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "budget_baseline",
+      "budget_chronological",
+      "budget_permuted"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "722parameter network trained from roughly504sessions;64correlated rewards are not64times more independent sessions",
+    "Two supervised adjacent-hour filters compare chronological to fixed scrambled adjacency; permutation loses no information",
+    "Baseline has original022context; CNN has only24hourlyinputs, so baseline contrast is multifactorial",
+    "Finite nonconverged optimizer parameters usable with status recorded; numerical errors fallback exactly022",
+    "OriginalScott baseline prepared at every valid publication beforeCNN; no current label informs either method",
+    "Only maxiter changes200to2000; sourcev36 remains byte-identical",
+    "Numerical convergence/objective question precedes exploratory coverage comparison; no global optimum guarantee",
+    "Original200 controls from immutable audited044journals, no repeated200 refits",
+    "Finite policy unchanged for all returned statuses, no automatic budget extension after045"
+  ],
+  "model_factories": {
+    "budget_baseline": {
+      "module": "src.models.temporal_budget_v37",
+      "class": "TemporalBudgetRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "budget_chronological": {
+      "module": "src.models.temporal_budget_v37",
+      "class": "TemporalBudgetRectangle",
+      "kwargs": {
+        "kind": "chronological"
+      }
+    },
+    "budget_permuted": {
+      "module": "src.models.temporal_budget_v37",
+      "class": "TemporalBudgetRectangle",
+      "kwargs": {
+        "kind": "permuted"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "budget_reference_experiment": "EXP-20261125-044",
+  "budget_reference_diagnostic": "results/TEMPORAL_COVERAGE_V36_OPTIMIZER_DIAGNOSTIC.json",
+  "budget_reference_diagnostic_sha256": "a83ff2161f27b0babecbc78eb73bd5bac5515f4b11b451e060ef2650ed7f6675",
+  "frozen_source_v36_sha256": "1bbd28b80d967e2cadc65bc81cc5a83af2d431e09e872c7b2a41b92070ddd92b",
+  "reference_experiment": "EXP-20261125-044",
+  "reference_experiment_sha256": "d42cf57ce23e5b53d8bc552b5ffa2761840611e61ddeac8a9bf7d39f9b15e8c2",
+  "optimizer_diagnostic": "results/TEMPORAL_COVERAGE_V36_OPTIMIZER_DIAGNOSTIC.json",
+  "optimizer_diagnostic_sha256": "a83ff2161f27b0babecbc78eb73bd5bac5515f4b11b451e060ef2650ed7f6675"
+}

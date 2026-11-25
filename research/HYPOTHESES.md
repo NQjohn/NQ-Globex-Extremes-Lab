@@ -249,3 +249,5 @@ H-v36-temporal : des filtres supervises peuvent exploiter une adjacence horaire 
 H-v35-policy resultat043 : aucun gain robuste du meilleur gain decisionnel face au controle L2. Le menu fini et arret strictement positif restent des limites documentees ; pas de retuning sous043 ni de conclusion universelle sur toutes les politiques de couverture.
 
 H-v36-temporal resultat044 : pas de gain robuste de chrono face a permutation, aucune nouvelle reference. Limite du budget :167/288 ajustements finis ne declarent pas de succes et atteignent200 iterations. La representation, le petit echantillon et optimisation limitee interdisent une conclusion universelle ; aucun retuning sous044.
+
+H-v37-budget : le budget200 laisse167fits044 au plafond. Budget2000 unique, fige avant scores, teste diminution du risque d entrainement et des arrets par limite ; ne suppose ni optimum global ni gain predictif. Les121fits deja declares reussis doivent conserver sorties et comptes. Comparaison couverture045moins044 sur toutes1551seances, sans nouvelle grille ni alteration de044.

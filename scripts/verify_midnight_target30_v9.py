@@ -56,6 +56,7 @@ CONFIGS = {
     'EXP-20261125-042': 'configs/midnight_future_transport_v34.json',
     'EXP-20261125-043': 'configs/midnight_coverage_policy_v35.json',
     'EXP-20261125-044': 'configs/midnight_temporal_coverage_v36.json',
+    'EXP-20261125-045': 'configs/midnight_temporal_budget_v37.json',
 }
 TIME_FIELDS = (
     'temporal_fit_cutoff','temporal_fit_latest_end',
@@ -440,7 +441,12 @@ def main(exp):
         assert read(cfg['reference_input_audit'])==reconstruct_audit()
     expected_sessions = [r['session'] for r in eligible]
     snapshots = {r['session']: r for r in eligible}
-    temporal_references={wm:{r['session']:r for r in read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')} for wm in ['W1','W2']} if exp.endswith('044') else {}
+    temporal_references={wm:{r['session']:r for r in read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')} for wm in ['W1','W2']} if exp.endswith(('044','045')) else {}
+    budget_references={(kind,wm):{r['session']:r for r in read(f'data/processed/EXP-20261125-044_midnight_temporal_{kind}__deviations_{wm}_journal.json')} for kind in ['chronological','permuted'] for wm in ['W1','W2']} if exp.endswith('045') else {}
+    if exp.endswith('045'):
+        assert cfg['reference_experiment']=='EXP-20261125-044'
+        assert sha('results/EXP-20261125-044.json')==cfg['reference_experiment_sha256']
+        assert sha(cfg['optimizer_diagnostic'])==cfg['optimizer_diagnostic_sha256']
     history_cache={}
     sequence_history_cache={}
     if exp.endswith('040'):
@@ -530,11 +536,25 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
-            if exp.endswith('044'):
-                kind=row['model_family'].removeprefix('temporal_')
+            if exp.endswith(('044','045')):
+                kind=row['model_family'].removeprefix('budget_' if exp.endswith('045') else 'temporal_')
                 assert row['temporal_method']==kind
                 if kind!='baseline':
                     assert row['temporal_parameter_count']==722
+                    if exp.endswith('045'):
+                        assert row['temporal_optimizer_budget']==2000
+                        assert row['temporal_budget_reference_experiment']=='EXP-20261125-044'
+                        from src.models.temporal_budget_v37 import V36_SHA256
+                        assert row['temporal_budget_source_v36_sha256']==V36_SHA256==sha('src/models/temporal_coverage_v36.py')
+                        old=budget_references[(kind,wm)][sid]
+                        for field in ['temporal_fit_cutoff','temporal_fit_latest_end','temporal_training_sessions_sha256',
+                            'temporal_complete_training_sequences','temporal_channel_median','temporal_channel_scale']:
+                            same_field(old,row,field,(context,'identical budget design'))
+                        if old['temporal_optimizer_success'] and not old['temporal_fallback']:
+                            for field in ['hod_zone','lod_zone','state_probabilities','predictive_rectangle_mass','temporal_scores',
+                                'temporal_selected_action','temporal_selected_score','temporal_optimizer_iterations',
+                                'temporal_optimizer_function_evaluations','temporal_optimizer_objective','temporal_optimizer_status']:
+                                same_field(old,row,field,(context,'already successful fit budget parity'))
                     assert row['temporal_is_density'] is False and row['temporal_score_is_calibrated'] is False
                     if row['temporal_fallback']:
                         old=temporal_references[wm][sid]
@@ -866,7 +886,7 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'coverage policy baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
-        if exp.endswith('044') and model=='temporal_baseline__deviations':
+        if (exp.endswith('044') and model=='temporal_baseline__deviations') or (exp.endswith('045') and model=='budget_baseline__deviations'):
             previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
             assert len(previous)==len(rows)
             for old,new in zip(previous,rows):
@@ -874,7 +894,7 @@ def main(exp):
                     same_field(old,new,field,(exp,wm,'temporal coverage baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
