@@ -243,3 +243,5 @@ H-v34-future: baseline final extensions embed historical prefix censoring. Same-
 H-v34-future resultat042 : hypothese non soutenue par gain robuste ; transport seul sous baseline, apprendre U,D perd encore W1. Le contraste learned-vs-baseline est negatif avec IC95 excluant0W1. Pas de conclusion universelle sur toute modelisation de futur. Pas de retuning sous042.
 
 H-v35-policy: partitioning for best-action coverage may allocate capacity more directly than vector membership variance. MatchedL2/decision contrast isolates gain formula; comparisons with Scott also change rendering and objective. No claim30 achievable, no action-grid retuning after scores.
+
+H-v36-temporal : des filtres supervises peuvent exploiter une adjacence horaire que les resumes aplatis et distances DTW fixes ne valorisent pas. Le controle permute conserve les24valeurs et les722parametres ; il change le voisinage des filtres, sans retirer information. Pas de recherche architecture/seed/penalite sur validation. Comparaison a Scott multifactorielle, aucune performance supposee.

@@ -1,0 +1,72 @@
+{
+  "experiment_id": "EXP-20261125-044",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_TEMPORAL_COVERAGE_V36_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/hourly_prefix_examples_v13.json",
+  "feature_groups_file": "configs/hourly_prefix_feature_groups_v13.json",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "temporal_baseline",
+      "temporal_chronological",
+      "temporal_permuted"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "722parameter network trained from roughly504sessions;64correlated rewards are not64times more independent sessions",
+    "Two supervised adjacent-hour filters compare chronological to fixed scrambled adjacency; permutation loses no information",
+    "Baseline has original022context; CNN has only24hourlyinputs, so baseline contrast is multifactorial",
+    "Finite nonconverged optimizer parameters usable with status recorded; numerical errors fallback exactly022",
+    "OriginalScott baseline prepared at every valid publication beforeCNN; no current label informs either method",
+    "No after-score parameter, optimizer, permutation or menu retuning under044"
+  ],
+  "model_factories": {
+    "temporal_baseline": {
+      "module": "src.models.temporal_coverage_v36",
+      "class": "TemporalCoverageRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "temporal_chronological": {
+      "module": "src.models.temporal_coverage_v36",
+      "class": "TemporalCoverageRectangle",
+      "kwargs": {
+        "kind": "chronological"
+      }
+    },
+    "temporal_permuted": {
+      "module": "src.models.temporal_coverage_v36",
+      "class": "TemporalCoverageRectangle",
+      "kwargs": {
+        "kind": "permuted"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}
