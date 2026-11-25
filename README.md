@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot040 : analogues horaires alignés/DTW, aucun nouveau maximum.
+225tests réussis,9306lignes auditées,6180sélections et masses reconstruites.
+Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport040](reports/MIDNIGHT_SEQUENCE_ANALOGUE_V32.md).
+
 Dernier lot039 : historique croissant vs504séances, aucun nouveau maximum.
 221tests réussis,6204lignes auditées avec reconstitution des historiques.
 Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

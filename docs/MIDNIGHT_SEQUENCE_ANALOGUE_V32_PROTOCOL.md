@@ -37,8 +37,10 @@ Stable chronological order breaks ties. No distance/warp/K parameter search.
 
 Record complete counts, chosen historical session IDs, scaling and distance
 limits in private journals. Current realized HOD/LOD/state not used; historical
-target modifications cannot change selected IDs. Targets are read only AFTER
-selection, from already closed cases. Scott kernel/candidate grid and caps
+target modifications cannot change selected IDs. Analogue support targets are
+read after selection, from already closed cases. Separately the fallback
+forest reads closed historical targets during preparation; its outputs are
+not inputs to the sequence ranking. Scott kernel/candidate grid and caps
 unchanged. Four-state mass from selected pairs, not current realized state.
 
 All1551eligible2019–2024 primary denominator, missing forecasts and23unknown

@@ -183,3 +183,11 @@ expanding/rolling504, pas une longueur optimale sélectionnée. Contrôle et
 climatologie504préservés, seuls antécédents clos accessibles à chaque cutoff.
 Plus de paires mais perte de couverture ici.221tests,6204lignes vérifiées,
 références conservées,30 %non atteints, final fermé, aucune activation.
+
+040 : seulement quatre canaux×sixheures pour le matching, face à une forêt
+avec plus d'inputs et cadence mensuelle. Le contraste aligné/DTW isole mieux
+la géométrie, sans gain robuste établi. Barres closes selon cachev13,
+réceptions historiques non certifiées héritées. Préparation du repli lit
+des cibles historiques closes, pas de labels actuels/futurs ; ranking n'en
+dépend pas, testé et reconstruit.225tests,9306lignes auditées,6180masses/
+sélections vérifiées, références inchangées,30 %non atteints, final fermé.

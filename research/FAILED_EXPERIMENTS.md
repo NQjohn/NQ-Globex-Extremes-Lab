@@ -324,3 +324,11 @@ aucun gain robuste établi ; ne pas le présenter comme une amélioration.
 W1observée. Capacité forêt et source identiques ; aucune conclusion sur
 tous les modèles avec ancien historique.221tests,6204lignes auditées,
 antécédents/climatologies reconstruits,30 %non atteints, final fermé.
+
+040 : analogues horaires alignés/DTW ne gagnent pas les références.242/64
+succès alignésW1/W2,244/68DTW, sous291/76baseline et291/92meilleurs.
+DTWvsaligné +0,1289pp[-0,9026;+1,1605] /+0,2579pp[-0,6447;+1,2895],
+pas de gain robuste. Aucun repli, sélections de123–126paires closes, pas
+d'observation créée par DTW.225tests,9306lignes,6180sélections/probabilités/
+masses recalculées. Différence d'inputs/cadence vsbaseline explicitée,
+30 %non atteints, final fermé, pas de retuning post-score sous040.

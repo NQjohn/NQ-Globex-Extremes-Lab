@@ -1,6 +1,18 @@
 # Model card — modèles de recherche
 
-Dernier lot039 : expanding depuis2017 vs rolling504, même modèle/contexte.
+Dernier lot040 : analogues des six heures observées, alignés ou DTW band1.
+Aligné242/1551W1 (15,6028 %),64/1551W2 (4,1264 %) ; DTW244/68
+(15,7318 %/4,3843 %), sous contrôle291/76 et meilleurs291/92.
+DTW vsaligné +0,1289pp[-0,9026;+1,1605] /+0,2579pp[-0,6447;+1,2895],
+aucun gain robuste.123–126voisins par prévision sur491–504candidats complets,
+aucun repli activé.225tests,9306lignes/9270prévisions auditées ;6180sélections,
+probabilités et masses reconstruites depuis inputs/paires choisies.
+Baseline exact022 incluant climatologie. Les analogues utilisent24valeurs
+horaires seulement, pas tout le contexte de la forêt, et une cadence différente.
+Références18,7621 %W1 /5,9317 %W2 conservées,30 %non atteints,
+final fermé, caps inchangés, aucune activation. Rapportv32.
+
+Historique039 : expanding depuis2017 vs rolling504, même modèle/contexte.
 Expanding265/1551W1 (17,0858 %),73/1551W2 (4,7066 %), sous contrôle291/76.
 Deltas -1,6763pp[-2,9658;-0,3868] /-0,1934pp[-1,2250;+0,9026].
 Fits491–2000paires, médiane1246, support effectif médian339,95contre190,09

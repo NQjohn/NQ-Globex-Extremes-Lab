@@ -689,12 +689,27 @@ références022W1/031W2,30 %non atteints, final fermé, aucune activation.
 
 EXP-040 pré-score : analogues de séquence horaire via distance alignée et
 DTW limité à1heure. Même cache horairev13, hash original vérifié,1545séquences
-complètes de24canaux/valeurs choisis sur1551éligibles. Quatre canaux×sixheures,
+complètes de24valeurs sur1551éligibles. Quatre canaux×sixheures,
 IQR sur passé clos complet, K=max(60,ceil(n/4)), sélection indépendante des
 labels. Band0aligné,band1DTW, coûts/6sans normalisation par longueur variable.
-Répéter un indice d'alignement ne crée pas de barres. Cibles lues seulement
-après choix des dates closes ; Scott inchangé. Référence forest022 maintenue
+Répéter un indice d'alignement ne crée pas de barres. Cibles du support analogue
+lues après choix des dates closes ; Scott inchangé. Référence forest022 maintenue
 à chaque date pour garantir repli exact sans suppression d'évaluation.
 Six évaluations,4contrôles,225tests dont identité de distance, décalage connu,
 poison courant direct et labels historiques n'affectant pas la sélection,
 contrôle/repli/caps/fences. Protocolev32 figé avant scores, final fermé.
+
+040 terminé : baseline291/1551W1,76W2 exact022 incluant climatologie.
+Aligné242/64 (15,6028 %/4,1264 %), DTW244/68 (15,7318 %/4,3843 %).
+DTWvsaligné +0,1289pp[-0,9026;+1,1605]W1,+0,2579pp[-0,6447;+1,2895]W2.
+VsbaselineW1 DTW -3,0303pp[-4,7066;-1,5474], mais inputs/famille/cadence
+diffèrent du baseline ; ne pas attribuer ce delta seulement au warping.
+Tous1545préfixes publiés complets,491–504candidats,123–126voisins, aucun
+repli. Audit9306lignes/9270prévisions, source horaire reconstruite et legacy
+inchangé ;6180sélections/rankings/scales/labels de support/probabilités/masses
+recalculés, caps/ticks/fences/années/états/futur/hashes validés.225tests avant
+scores, aucun modèle/paramètre changé aprèsa7cef73. Formulation du protocole
+précisée : labels des analogues lus après classement ; le baseline de repli
+lit aussi des labels HISTORIQUES CLOS avant classement, sans effet sur IDs.
+Test de poison historique valide l'indépendance des IDs. Rapportv32,
+références022W1/031W2 conservées,30 %non atteints, final fermé, aucune activation.

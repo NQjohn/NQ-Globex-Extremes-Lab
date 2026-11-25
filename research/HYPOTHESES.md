@@ -227,3 +227,9 @@ analogues différents de résumés aplatis et de l'alignement strict.040figé,
 band1heure et4canaux du cachev13, contrôle aligné même cadence/scaling/K,
 baseline exact022, aucun nouveau prix ni création d'observations.
 225tests passent avant scores ; aucune amélioration présumée.
+
+H-v32-sequence résultat040 : non soutenue par un gain robuste du warping,
+2succès netsW1/4W2 de plus que l'alignement mais IC incluent0. Les deux
+analogues sont sous baseline, avec un contexte plus réduit et une autre
+cadence. Pas de rejet universel de tous les chemins/résolutions/métriques,
+ni de changement post-score du band/K/canaux sous040.
