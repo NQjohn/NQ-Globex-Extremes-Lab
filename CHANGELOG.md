@@ -1,5 +1,15 @@
 # Historique
 
+## 25 novembre2026 — mathématiques de marché et calendriers v8
+
+52 backtests013/014 : volatilité robuste/asymétrique, HAR-RANGE, déviations,
+VWAP session/semaine, horloge5m, dates macro préannoncées et normalisation
+des cibles par EWMA/GJR/HAR/MAD. Sources calendaires incomplètes explicites.
+Meilleurs joints W1 :11,86%à18h /17,99%àminuit ; gains appariés incertains,
+80%non atteints. W2 ne bat pas les meilleurs précédents.85 tests réussis,
+80652 lignes auditées ; contrôle v7 reproduit, aucun cap/tick/cutoff violé.
+Test final, contraintes de largeur et afficheur TradingView inchangés.
+
 ## 25 novembre 2026 — afficheur TradingView demandé par l'utilisateur
 
 Indicateur Pine séparé `NQ Globex Extremes Predictor`, afficheur des prévisions

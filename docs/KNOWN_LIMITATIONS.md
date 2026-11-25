@@ -32,3 +32,25 @@
   inconnues : manquants. Aucun saut de rollover brut n'est utilisé comme cible.
 - La capture Λ_σ(MD) n'apporte pas d'équation opérationnelle ni de preuve du
   taux annoncé ; les variables inspirées ne sont pas une reproduction de son algorithme.
+# Complément v8 —25novembre2026
+
+Les hausses ponctuelles W1 à11,86%/17,99%ne sont pas des gains robustes établis.
+Calendriers CPI/NFP/PPI uniquement2018/2020/2023/2024, FOMC2019/2021/2022/2023/2024.
+Les archives annuelles sont préannoncées, mais les révisions successives et
+horodatages de chaque version ne sont pas entièrement reconstitués ; disponibilité
+conservatrice selon la configuration, sans assimilation à un calendrier actualisé exact.
+Ni résultats macro révisés ni réunions d'urgence imprévisibles utilisés.
+
+σ20/MAD/EWMA/GJR/HAR utilisent les observations closes certifiables ; les jours
+incomplets sont sautés sans inventer de rendement. Le temps entre observations
+n'est donc pas toujours une séance ; l'âge du dernier état est explicite.
+Le contexte et les caps héritent encore du proxyATR v7 et du calendrier v2.
+Les profils VWAP utilisent les seules barres disponibles du même contrat ; une
+semaine incomplète ou un contrat peu actif peut réduire leur représentativité.
+
+La réflexion suppose une diffusion sans drift/jumps. Les chemins sont discrétisés
+et sont des prévisions simulées évaluées sur de vraies cibles, pas des données réelles.
+Le t4 est un mélange commun de variance, pas un modèle de ticks iid. Le diagnosticα
+n'est pas un fit MLE de loi stable. Le leg60min est une convention causale explicite,
+pas l'identification d'une manipulation. Turn-of-month et expiration sont des
+proxys calendaires déterministes définis au protocole, pas une nouvelle certification CME.

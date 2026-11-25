@@ -43,3 +43,11 @@ incertaines encore ouvertes. Objectif de couverture conjointe de 80 % non attein
 - [ ] Pareto largeur/couverture, régimes, événements macro point-in-time, bootstrap apparié.
 - [ ] Test final après gel ; >=250 sessions puis validation prospective.
 - [ ] Pine fidèle après validation ; ordonnanceur NY avec contrôle de fraîcheur.
+# Mise à jour25novembre2026 — mathématiques / calendrier
+
+- [x] 52 comparaisons013/014, volatilités robustes/asymétriques et normalisation
+  des cibles, déviations, horloge, calendriers préannoncés avec inconnus explicites.
+- [x] Audit indépendant80652 lignes, contrôles v7 identiques,85 tests ; rapport v8.
+- [ ] Gain robuste indépendant :11,86%/17,99%observés, IC de gains incluant0.
+- [ ] Compléter/certifier les vintages de calendriers macro et leurs révisions.
+- [ ] Objectif80% et validation prospective ; test final reste fermé, caps inchangés.

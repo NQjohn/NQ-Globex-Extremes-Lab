@@ -146,3 +146,14 @@ Calendriers macro incomplets : années inconnues explicites ; pas de surprises
 ou dates réalisées supposées disponibles. Réserve finale et caps préservés.
 Résultats non encore consultés à cette étape ; commit de gel avant lancement.
 
+# 25 novembre2026 — bilan013/014
+
+52 résultats terminés, 85 tests réussis. Gain W1 observé à18h avec normalisation
+GJR :11,86%contre11,09%, +0,77pp IC95[-0,58;+2,13]. Àminuit, déviations :
+17,99%contre17,09%, +0,90pp[-0,13;+2,00]. Gains non établis après incertitude
+et sélection multiple. W2 : meilleurs nouveaux2,84%/4,77%, sous les anciens
+2,97%/5,16%. Tout empiler dégrade le meilleur18h ; normaliser par MAD ne gagne
+pas. Baselines browniennes/t4 ne battent pas les anciens meilleurs globaux.
+80652 lignes,80470 prévisions et4130 snapshots audités ; métriques recalculées,
+contrôles identiques, caps et test final préservés. Bilan :reports/MARKET_MATH_V8.md.
+

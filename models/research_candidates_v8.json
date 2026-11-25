@@ -1,0 +1,43 @@
+{
+  "version": "research-v8",
+  "status": "experimental_config_only_no_live_model",
+  "production_allowed": false,
+  "selection_basis": "repeatedly consulted validation point estimates; gains not established",
+  "candidates": [
+    {
+      "mode": "globex_open",
+      "width_model": "W1",
+      "experiment_id": "EXP-20261125-014",
+      "model": "scaled_leaf_gjr_sigma__vol_clock",
+      "joint_validation": 0.11863313990973566,
+      "retained_previous": false
+    },
+    {
+      "mode": "globex_open",
+      "width_model": "W2",
+      "experiment_id": "EXP-20261124-012",
+      "model": "residual_forest__market",
+      "joint_validation": 0.029658284977433915,
+      "retained_previous": true
+    },
+    {
+      "mode": "midnight",
+      "width_model": "W1",
+      "experiment_id": "EXP-20261125-013",
+      "model": "leaf_forest__deviations",
+      "joint_validation": 0.17988394584139264,
+      "retained_previous": false
+    },
+    {
+      "mode": "midnight",
+      "width_model": "W2",
+      "experiment_id": "EXP-20261124-009",
+      "model": "007_base",
+      "joint_validation": 0.05157962604771115,
+      "retained_previous": true
+    }
+  ],
+  "source_summary": "results/MARKET_MATH_V8_SUMMARY.json",
+  "final_test_used": false,
+  "width_policy_unchanged": true
+}

@@ -1,5 +1,15 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot — **mathématiques et calendrier v8, 25 novembre 2026** :52 backtests
+supplémentaires sur les mêmes1551 séances2019–2024. Meilleurs joints W1 observés :
+**11,86% à18h** (normalisationGJR) et **17,99% àminuit** (déviations).
+Gains de+0,77/+0,90 point, avec IC appariés incluant zéro : amélioration robuste
+non établie. En2024 seulement :6,56%/7,72%. **80% non atteints** ; W2 ne bat
+pas ses meilleurs précédents. Test final fermé, caps inchangés, aucune promotion.
+Voir [le bilan complet v8](reports/MARKET_MATH_V8.md).
+
+Les paragraphes suivants conservent l'historique des études précédentes.
+
 Étude finalisée le **25 novembre 2026** : 48 nouvelles variantes séparent les extrêmes
 déjà formés des extensions futures. Meilleurs joints W1 observés : **11,09 % à 18h**
 et **17,09 % à minuit**. Les gains sur l'étude précédente restent incertains ;

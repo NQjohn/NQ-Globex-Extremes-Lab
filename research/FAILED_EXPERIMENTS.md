@@ -32,3 +32,16 @@ selon la famille ; aucun algorithme de réussite 95 % n'est présumé reproduit.
 Tous les modèles, années, cohortes et résultats défavorables sont conservés.
 Deux reprises techniques sont documentées sans modification statistique ni
 écrasement des anciens journaux. Aucun modèle promu en production.
+# Mathématiques / calendriers013–014 — 25 novembre2026
+
+Les52nouveaux essais n'atteignent pas80%. Les hausses W1 à11,86%/17,99%
+ne constituent pas des gains robustes : IC appariés englobant zéro, pas de
+correction de sélection. Tous les modèles W2 restent sous les meilleurs précédents.
+La réunion de toutes les variables fait10,51%à18h, sous le contrôle11,09% ;
+les mesures ajoutées ne sont pas automatiquement complémentaires.
+Les simulations browniennes/t4 et les distributions empiriques normalisées ne
+résolvent pas l'objectif. Les forêts normalisées EWMA/GJR/HAR/MAD ne battent pas
+le meilleur modèle de minuit avec déviations. En2024, les deux meilleurs W1 ne
+font que6,56%/7,72%. Sources macro partielles, diagnostics α non assimilés à un
+fit α-stable, leg60min non assimilé à une manipulation institutionnelle.
+Résultats et erreurs conservés ; aucune promotion, aucun élargissement.

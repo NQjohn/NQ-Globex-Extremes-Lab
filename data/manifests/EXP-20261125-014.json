@@ -1,0 +1,105 @@
+{
+  "config_sha256": "05c951d1a8c921985ddc1d40ab385ed3496772c9f4f42ae1a644ce324814f120",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_ewma94__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "155c28daef7aff1ad955d769788a55eaa427416840f5ee14a376b2f96e7ea106"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_ewma94__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "39bc06d10c7c4d73874577e196516b1c0e1fb1cc61af91df373d60ee7e5afa4a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_gjr_sigma__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c6fe44541c9e52e6b331d7178cdaa9de5760c41228421d5b7fb9af2c9d543da9"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_gjr_sigma__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e0cc2fad0bc7f83aaa5bb80eaa3eb337c522fe1316b431cda90b95f12f80b99e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_har_range__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9cbd5cd1ca480ab1934c2db0f8a66fb7cbbb605bdf8a5eead686a0f3029d3f52"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_har_range__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "bd0eb90432c225bcfb270ad0c71ae720ebfcc781bec9d6103864699cafbfc9d2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_mad20__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4cd585a45fc47b6f274c0f1aabb3abf7f10ecf3108fdc92e55c54616efb9bee6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_globex_open_scaled_leaf_mad20__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "21eeaf25dd74173688bca884e04c86212dda0fccd22373671dd88d59be306b66"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_ewma94__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "edfc8bb243bdb860c742f6b8aa8ccdec710b7e738187e611fd323c050849c743"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_ewma94__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7d9bfca75cd9063d9034d43844711c101f79d92a92f8fdd4f310b01b32d96148"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_gjr_sigma__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "47c56e0829f1a8152a274a93ad594f8f9beb035cb6feb133fd56280d37ec24d2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_gjr_sigma__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9dca69dde434228568503005741fdf12be77d74b8758ad69aba06612d2b6754a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_har_range__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "f423c182540965590eef5f05bc137f4054977adf44a576bb5bf744e71affd10a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_har_range__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "20bed6376a03165e09e89fc9fd25f18a124667ab87de0cdf2cbe811db91ebeb0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_mad20__vol_clock_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c9f3c029c03e6a9bdb7d4c973054f9825eca8bbc454d929edc80770ac8818dff"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-014_midnight_scaled_leaf_mad20__vol_clock_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e2890924b4234eeb176999f9684255c415f7b9b27a6ad009b4f489f3c1dab6fa"
+    }
+  ]
+}

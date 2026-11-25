@@ -11,10 +11,16 @@ def read(p):return json.loads((ROOT/p).read_text())
 def pct(x):return f'{100*x:.2f}%'
 def hits(rows):return np.asarray([p['hod_zone'] is not None and p['hod'] is not None and p['lod'] is not None and
     p['hod_zone'][0]<=p['hod']<=p['hod_zone'][1] and p['lod_zone'][0]<=p['lod']<=p['lod_zone'][1] for p in rows],dtype=float)
-def journal(r):return read(f'data/processed/{EXP}_{r["mode"]}_{r["model"]}_{r["width_model"]}_journal.json')
+def journal(r):return read(f'data/processed/{r.get("experiment_id",EXP)}_{r["mode"]}_{r["model"]}_{r["width_model"]}_journal.json')
 
 def main():
-    run=read(f'results/{EXP}.json');verification=read(f'results/{EXP}_VERIFICATION.json')
+    run=read(f'results/{EXP}.json')
+    companion=read('results/EXP-20261125-014.json')
+    for source in [run,companion]:
+        for r in source['results']:r['experiment_id']=source['experiment_id']
+    run['results'].extend(companion['results'])
+    verification=read(f'results/{EXP}_VERIFICATION.json')
+    extra_check=read('results/EXP-20261125-014_VERIFICATION.json')
     features=read('data/processed/market_math_examples_v8.json')
     fmap={(r['mode'],r['session']):r['features'] for r in features}
     # Past-only fixed descriptive regime thresholds, never validation quantiles.
@@ -32,8 +38,8 @@ def main():
             if 'metrics' in r and r['metrics'].get('sessions')==1551 and r.get('width_model') in ['W1','W2']:
                 previous.append((path.stem,r))
     lines=['# Mathématiques, déviations et calendrier — bilan v8','',
-        '25 novembre 2026. Protocole et code figés avant les scores, commit '+run['code_commit']+'.',
-        '**36 résultats**, 1551 séances éligibles par publication, validation2019–2024.',
+        '25 novembre 2026. Protocoles figés avant les scores respectifs ; commits '+run['code_commit']+' / '+companion['code_commit']+'.',
+        '**52 résultats** (36 ajouts et baselines013,16 normalisations014), 1551 séances éligibles par publication, validation2019–2024.',
         '**Test final fermé ; W1=50 et W2=50×ancre/27000 points totaux par zone inchangés.**','',
         '## Ce qui a été ajouté et testé','',
         'σ20, MAD20, EWMA0,94, Parkinson20, RV et semi-variances, GJR-GARCH QMLE,',
@@ -47,6 +53,8 @@ def main():
         'tous leurs scores reposent sur les vrais extrêmes certifiés, jamais sur des données simulées.',
         'Le t4 est un mélange d’échelles commun à tout le parcours, pas des ticks iid t4.',
         'Le diagnostic α n’est pas un fit de loi α-stable, le HAR-RANGE n’est pas un HAR-RV exact.',
+        'Le complément014 normalise les cibles par EWMA/GJR/HAR/MAD avant apprentissage de la forêt,',
+        'puis reconvertit les échantillons en prix pour conserver les mêmes caps.',
         'Les projections de jambe ne prouvent aucun mécanisme de manipulation.','',
         '## Résultats complets','',
         '| Publication | Méthode / ajout | Cap | HOD | LOD | Joint | IC95 joint | Δ vs contrôle (pp) | IC95 Δ (pp) |',
@@ -97,16 +105,24 @@ def main():
             '| Année | Séances | Prévisions | Joint |','|---|---:|---:|---:|']
         for y,m in r['by_year'].items():lines.append(f'| {y} | {m["sessions"]} | {m["valid_predictions"]} | {pct(m["joint_accuracy"])} |')
         lines+=['','Régimes descriptifs σ20/ATR : seuils tertiles calculés en2017–2018 seulement.',
-            '| Régime | Séances | Joint |','|---|---:|---:|']
+            '', '| Régime | Séances | Joint |','|---|---:|---:|']
         for k,m in r['by_volatility_regime'].items():
             if m['sessions']:lines.append(f'| {k} | {m["sessions"]} | {pct(m["joint_accuracy"])} |')
+        lines+=['','Séances avec annonce préprogrammée dans les années couvertes seulement ;',
+            'ces sous-groupes descriptifs ne mesurent pas à eux seuls l’apport causal du calendrier.','',
+            '| Annonce prévue | Séances | Joint |','|---|---:|---:|']
+        for kind,m in r['by_announced_event'].items():
+            if m['sessions']:lines.append(f'| {kind} | {m["sessions"]} | {pct(m["joint_accuracy"])} |')
         if r['mode']=='midnight':
             lines+=['','| État réalisé après publication (évaluation seulement) | Séances | Joint |','|---|---:|---:|']
             for s,m in r['by_realized_extension_state'].items():lines.append(f'| {s} | {m["sessions"]} | {pct(m["joint_accuracy"])} |')
             lines+=['',f'Couverture des seuls extrêmes futurs (métrique distincte) : {pct(r["future_only_metrics"]["joint_accuracy"])}.']
+            lines+=['Ces zones sont optimisées pour les extrêmes de toute la séance ; ce diagnostic',
+                'ne constitue pas un second modèle entraîné sur les seuls extrêmes futurs absolus.']
     lines+=['','## Limites et décision','',
         '**80% non atteints.**' if max(r['metrics']['joint_accuracy'] for r in best)<.8 else 'Objectif observé atteint dans ce lot exploratoire : validation indépendante encore nécessaire.',
         'Les IC appariés ne corrigent pas la sélection du meilleur parmi de nombreux essais.',
+        'Le complément014 a été gelé après les premiers scores013 à18h ; son caractère exploratoire reste explicite.',
         'Le meilleur résultat ne justifie donc pas une promotion automatique.',
         '1550 prévisions à18h et1545 àminuit sur1551 ;23 cibles non certifiables conservées comme échecs.',
         'CPI/NFP/PPI couverts en2018/2020/2023/2024 seulement, FOMC en2019/2021/2022/2023/2024.',
@@ -116,10 +132,10 @@ def main():
         'Les baselines browniennes à18h ne modélisent pas le gap d’ouverture ; la réflexion suppose une diffusion sans jumps.',
         'Aucune activation en production ni remplacement de l’indicateur TradingView historique.','',
         '## Vérifications','',
-        f'{verification["journals"]} journaux / {verification["rows_verified"]} lignes audités ; '
-        f'{verification["forecasts_verified"]} prévisions vérifiées. Contrôles v7 identiques borne pour borne,',
+        f'{verification["journals"]+extra_check["journals"]} journaux / {verification["rows_verified"]+extra_check["rows_verified"]} lignes audités ; '
+        f'{verification["forecasts_verified"]+extra_check["forecasts_verified"]} prévisions vérifiées. Contrôles v7 identiques borne pour borne,',
         'variables antérieures inchangées, hashes et métriques recalculés, aucune violation de cap/tick/cutoff.',
-        '81 tests Python réussis ; données brutes et journaux détaillés restent privés et hors Git.','',
+        '85 tests Python réussis ; données brutes et journaux détaillés restent privés et hors Git.','',
         '## Sources et méthode','',
         '[GJR1993](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1540-6261.1993.tb05128.x), '
         '[HAR de Corsi2009](https://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/References/Corsi2009JFinEtrics_LMmodelRealizedVola.pdf), '
@@ -127,9 +143,21 @@ def main():
         'Toutes les sources de calendriers sont conservées dans `configs/macro_schedules_v8.json`.',
         'Définitions exactes et paramètres : `docs/MARKET_MATH_V8_PROTOCOL.md`.']
     (ROOT/'reports/MARKET_MATH_V8.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-    summary=dict(experiment_id=EXP,best=best,comparisons=comparisons,regime_thresholds_2017_2018=thresholds,
+    summary=dict(experiment_ids=[EXP,companion['experiment_id']],best=best,comparisons=comparisons,regime_thresholds_2017_2018=thresholds,
         objective80=max(r['metrics']['joint_accuracy'] for r in best)>=.8,final_test_opened=False,width_policy_unchanged=True)
     (ROOT/'results/MARKET_MATH_V8_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n')
+    selection=[]
+    for r in best:
+        retain_old=r['previous_best']['metrics']['joint_accuracy']>r['metrics']['joint_accuracy']
+        selected=r['previous_best'] if retain_old else r
+        selection.append(dict(mode=r['mode'],width_model=r['width_model'],
+            experiment_id=selected['experiment_id'],model=selected['model'],
+            joint_validation=selected['metrics']['joint_accuracy'],retained_previous=retain_old))
+    candidates=dict(version='research-v8',status='experimental_config_only_no_live_model',
+        production_allowed=False,selection_basis='repeatedly consulted validation point estimates; gains not established',
+        candidates=selection,source_summary='results/MARKET_MATH_V8_SUMMARY.json',
+        final_test_used=False,width_policy_unchanged=True)
+    (ROOT/'models/research_candidates_v8.json').write_text(json.dumps(candidates,indent=2)+'\n')
     print(json.dumps([dict(mode=r['mode'],width=r['width_model'],model=r['model'],joint=r['metrics']['joint_accuracy'],
         delta_vs_previous=r['versus_previous_best']) for r in best],indent=2))
 
