@@ -63,3 +63,6 @@ mais IC des écarts englobant zéro ; hypothèse non confirmée, cible30 non att
 H-v13-hourly : décomposer les six heures connues dans leur ordre améliore
 les distributions jointes au-delà des agrégats de chemin. EXP-023 préenregistré,
 paramètres forest/Scott inchangés ; deux contextes pour mesurer ajout et dilution.
+
+H-v14-transform : noyaux dans un espace log1p/racine des extensions ATR,
+pour séparer densité près de zéro et queues ; EXP-024 préenregistré.

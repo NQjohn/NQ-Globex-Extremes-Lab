@@ -238,3 +238,12 @@ forêt et Scott inchangés : huit évaluations prévues. 155 tests passent et
 4130 instantanés recalculés avant scores, mêmes 1551 séances, 23 cibles
 inconnues pénalisées, test final fermé. Aucun score de 023 encore calculé.
 Voir docs/MIDNIGHT_HOURLY_V13_PROTOCOL.md.
+
+## 25 novembre 2026 — gel 024, noyaux transformés
+
+Hypothèse spécifiée avant consultation des scores 023 : le lissage uniforme
+en unités ATR ne représente pas assez la densité près de zéro et les queues.
+Deux noyaux fixes log1p/racine, même forêt 504 et contexte déviations de022,
+quatre évaluations prévues. Quatre tests ciblés passent (intégration numérique
+avec Jacobien, atomes, poison labels, barrières temporelles et caps/ticks).
+Pas de score de024 calculé à ce stade ; test final et largeurs inchangés.
