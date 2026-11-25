@@ -109,3 +109,7 @@ Les flags sont issus d’une reconstruction personnelle, pas d’ordres observé
 H-v20-Powell : non soutenue robustement par029. Les légers gains de
 contexte compactW1 et completW2 ont des IC englobant0 ; perte complèteW1.
 Aucune conclusion sur une méthode originale non identifiée ou du vrai flow.
+
+H-v21-pool : combinaison de masses conditionnelles sur support apparié,
+avant sélection du rectangle, dépasse un seul contexte régularisé. EXP-030
+préenregistré : deux pools fixes et un contrôle de régularisation identique.

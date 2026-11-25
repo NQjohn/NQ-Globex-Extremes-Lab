@@ -1,0 +1,15 @@
+{
+  "experiment_id": "EXP-20261125-030",
+  "tests_before_scores": 187,
+  "new_tests": 5,
+  "evaluations_planned": 6,
+  "prior_share": 0.05,
+  "members": [
+    "deviations",
+    "compact",
+    "volatility_path"
+  ],
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}

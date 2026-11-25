@@ -428,3 +428,16 @@ minuit. Calendrier partiellement certifié et réception nominale hérités.
 Testfinal2025+ fermé, caps inchangés, aucune promotion. Rapport :
 reports/MIDNIGHT_POWELL_GEOMETRY_V20.md. Le travail de confluence fixe
 parallèle reste distinct de cette ablation de variables apprises.
+
+## 25 novembre 2026 — gel030, combinaison de distributions
+
+Hypothèse : combiner la masse prédictive avant le placement des zones réduit
+la variance sans sélection discontinue d’un expert ni union de zones. Trois
+contextes fixes du cachev8 : déviations, compact, volatilité/chemin. Moyenne
+arithmétique et géométrique après5 %de masse uniforme ; contrôle référence
+avec la même régularisation. Supports et calendriers de fit alignés exactement.
+Paramètres forest/Scott inchangés,504séances closes, mêmes1551séances, caps
+W1/W2 et final2025+ fermé. Six résultats prévus, aucun score030 à ce gel.
+Cinq tests ciblés et187tests complets réussis avant scores : formules, masse,
+labels courants, futur/holdout, supports incompatibles, secours et caps/ticks.
+Protocole docs/MIDNIGHT_DENSITY_POOL_V21_PROTOCOL.md.

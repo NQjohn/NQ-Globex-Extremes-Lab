@@ -41,6 +41,7 @@ CONFIGS = {
     'EXP-20261125-027': 'configs/midnight_native_texture_v18.json',
     'EXP-20261125-028': 'configs/midnight_native_ablation_v19.json',
     'EXP-20261125-029': 'configs/midnight_powell_geometry_v20.json',
+    'EXP-20261125-030': 'configs/midnight_density_pool_v21.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
