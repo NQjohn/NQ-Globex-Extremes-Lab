@@ -32,6 +32,8 @@ CONFIGS = {
     # the parent has frozen it; do not assume a future filename or model count.
     'EXP-20261125-019': None,
     'EXP-20261125-020': None,
+    'EXP-20261125-021': 'configs/midnight_honest_v11.json',
+    'EXP-20261125-022': 'configs/midnight_smooth_v12.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
