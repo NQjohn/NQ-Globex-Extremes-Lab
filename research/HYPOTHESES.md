@@ -105,3 +105,7 @@ H-v20-Powell : la géométrie des gaps et ranges de retournement observés,
 non encore franchis jusqu’à publication, complète la distribution jointe
 apprise. EXP-029 préenregistré, quatre évaluations, mêmes contrôles Scott.
 Les flags sont issus d’une reconstruction personnelle, pas d’ordres observés.
+
+H-v20-Powell : non soutenue robustement par029. Les légers gains de
+contexte compactW1 et completW2 ont des IC englobant0 ; perte complèteW1.
+Aucune conclusion sur une méthode originale non identifiée ou du vrai flow.

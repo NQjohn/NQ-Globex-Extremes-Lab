@@ -1,5 +1,9 @@
 # Model card — modèles de recherche
 
+Dernier lot : 029, quatre évaluations de géométrie Powell apprise, sans gain.
+Meilleurs observés conservés : **18,76 % W1** et **5,54 % W2**.
+**30 % non atteints.** Test final fermé, caps inchangés, aucune activation.
+
 Bilan027/028 : dix évaluations de texture OHLCV5s et contrôle compact.
 Meilleurs observés : **18,76 % W1** et **5,54 % W2** (86/1551).
 Le gain W2 sur l’ancienne référence est d’une seule séance, incertain.

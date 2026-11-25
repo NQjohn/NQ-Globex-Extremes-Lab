@@ -1,0 +1,16 @@
+{
+  "experiment_id": "EXP-20261125-029",
+  "freeze": "aaef146",
+  "evaluations": 4,
+  "new_feature_tests": 3,
+  "scoped_tests_before_scores": 178,
+  "workspace_tests_before_scores": 182,
+  "rows_verified": 6204,
+  "forecasts_verified": 6180,
+  "feature_rows_recomputed": 4130,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false,
+  "original_fidelity_certified": false
+}

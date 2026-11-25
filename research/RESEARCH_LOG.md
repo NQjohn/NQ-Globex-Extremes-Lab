@@ -404,3 +404,27 @@ scopée178tests sans le nouveau fichier de confluence externe. Des fichiers
 orderflow non utilisés par029 sont modifiés en parallèle et exclus du gel.
 Aucun score029 calculé à ce stade. Protocole :
 docs/MIDNIGHT_POWELL_GEOMETRY_V20_PROTOCOL.md.
+
+## 25 novembre 2026 — bilan029, variables de géométrie Powell
+
+Quatre résultats figés au aaef146 : contexte complet17,73050 %W1 et
+5,02901 %W2 ; compact17,60155 %W1 et4,83559 %W2. Aucun modèle
+ne dépasse les références022W1 18,76209 % et027W2 5,54481 %.
+Comparaisons au même contexte sans Powell : completW1 -1,03pp
+IC95[-2,06;-0,06], completW2 +0,13pp[-0,71;+0,90] ; compactW1
++0,39pp[-0,84;+1,55], compactW2 -0,06pp[-0,90;+0,77]. Pas de gain
+robuste de la géométrie apprise dans ce lot. 30 %non atteints.
+
+6204lignes et6180prévisions auditées,4130features recalculées, sourceport
+et cache vérifiés par hash ; métriques/années/états/futur/caps/ticks/fences
+recalculés sans défaut. Comptages observables sur1550/1551séances ; la
+séance manquante, les6prévisions absentes et23cibles inconnues ne sont pas
+retirées du dénominateur. Tests nouveaux3 ; suite partagée182 et scope178
+passés avant scores (fichiers orderflow externes en cours alors).
+
+Référence personnelle PowellV11, fidélité historique non certifiée ; géométrie
+OB propre à l’expérience, aucune inférence de carnet. ATP courant exclu à
+minuit. Calendrier partiellement certifié et réception nominale hérités.
+Testfinal2025+ fermé, caps inchangés, aucune promotion. Rapport :
+reports/MIDNIGHT_POWELL_GEOMETRY_V20.md. Le travail de confluence fixe
+parallèle reste distinct de cette ablation de variables apprises.

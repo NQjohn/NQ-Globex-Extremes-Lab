@@ -100,3 +100,7 @@ Meilleur W1 conservé18,76209 %. 30 %non atteints, aucune activation.
 Contrôle028 : effet des natives dans le compact isolé algorithmiquement,
 pas preuve causale économique : W2+0,64pp[-0,45;+1,68], W1-0,32pp
 [-1,35;+0,71]. Validation réutilisée, conclusions non confirmées.
+
+029 ne gagne pas globalement ; géométrie issue d’un port personnel et
+définitions de recherche, pas certification d’ordres au carnet ou des dessins
+originaux. Références18,76 %W1 /5,54 %W2,30 %non atteints.

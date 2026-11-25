@@ -1,0 +1,34 @@
+{
+  "config_sha256": "472204e4e839c0f684ee9510822f8f142a5e308c50ce97bbe425a7be9f0bdcc6",
+  "feature_input": "data\\processed\\powell_geometry_examples_v20.json",
+  "feature_input_sha256": "f0333168859ca2c9f0c0d78d0b5a43f4397fb2c6b3b0dca2a4a73190421c77f2",
+  "feature_manifest": "data/manifests/powell_geometry_features_v20.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-029_midnight_smooth_scott__powell_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "71698ba19804ab8c5ddce21b78c664b8708571d0a96510ccd72881c43b9d8006"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-029_midnight_smooth_scott__powell_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7245bef4138ed8cd455beba3f3e994870dfe65229f22406312b1fe2fbad1e821"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-029_midnight_smooth_scott__powell_compact_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5fa456473ebac674e9c9ede6701106f9a7a037963361f356b72a89814d90d2cb"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-029_midnight_smooth_scott__powell_compact_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "712e9240174e25a26b7018687c01209fe12e3ce7036d3659a98400883df2807d"
+    }
+  ],
+  "model_source_manifests": []
+}
