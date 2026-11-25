@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-20261125-043",
+  "baseline022_controls_verified": 2,
+  "policy_forecasts_recomputed": 6180,
+  "monthly_cap_specific_fits_recomputed": 288,
+  "trees_with_all_proposals_objectives_and_leaf_frequencies_verified": 36864,
+  "nodes_verified": 1061838,
+  "leaves_verified": 549351,
+  "closed_training_reward_rows_recomputed": 145100,
+  "maximum_action_score_absolute_error": 0.0,
+  "shared_frozen_fit_implementation": true,
+  "separate_reward_tree_objective_and_route_reconstruction": true,
+  "external_validation": false,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "freeze": "9e39445fe0945f38177f7823eed19054fa6ccf18",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "completed_experiment_sha256": "16e300956cd2ee589ac40962e655163ddf1b5cbb9fbe92b52c7a030112965e32"
+}

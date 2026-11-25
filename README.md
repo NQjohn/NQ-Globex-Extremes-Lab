@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot043 : objectif direct de couverture, aucun nouveau maximum.
+241 tests,9306 lignes auditees,6180 decisions et36864 arbres reconstruits.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport043](reports/MIDNIGHT_COVERAGE_POLICY_V35.md).
+
 Dernier lot042 : transport des excursions futures, aucun nouveau maximum.
 234 tests,9306 lignes auditees,6180 supports/projections/masses reconstruits.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
