@@ -1,0 +1,15 @@
+{
+  "experiment_id": "EXP-20261125-032",
+  "freeze": "0ea407d95a385888c456714e3eeb89b6336ddb52",
+  "evaluations": 6,
+  "controls": 2,
+  "new_evaluations": 4,
+  "tests_before_scores": 196,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "control_parity": "exact_zones_caps_probabilities_and_mass",
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

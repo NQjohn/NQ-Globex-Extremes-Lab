@@ -117,3 +117,10 @@ consultation de validation : sélection héritée. Gain W2 six succès nets,
 W1 en baisse, référence022 conservée. Délais natifs W2 supposés60s et
 vintages/réceptions historiques non certifiés, limites calendaires/ATR héritées.
 30 %non atteints, aucun réglage post-score sous031, aucune activation.
+
+032 : normaliser par variance restante estimée ne prouve aucune meilleure
+couverture. Le blend préfixe est une hypothèse fixe, pas une estimation
+certifiée de variance future. UpdatedW2 gagne ponctuellement face au
+contrôleATR, reste sous031 ; IC incluent0. Aucune modification post-score
+du blend/clips, aucune sélection par année ; limites sourcesv8 héritées.
+Meilleurs18,7621 %W1 /5,9317 %W2,30 %non atteints, final fermé.

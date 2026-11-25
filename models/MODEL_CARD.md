@@ -1,6 +1,14 @@
 # Model card — modèles de recherche
 
-Dernier lot :031, quatre évaluations de calibration causale des erreurs closes.
+Dernier lot032 : horloge de variance restante, seule17,7305 %W1 /4,1908 %W2,
+ajustée par variance préfixe17,7950 %/5,2869 %. Aucun nouveau maximum.
+ContrôleATR exact022 sur3102lignes, zones/masses/probabilités comprises.
+UpdatedW2 vs contrôle +0,3868pp[-0,8382;+1,6119], vs031 -0,6447pp
+[-2,1293;+0,8382] : aucun gain robuste établi.196tests passent,
+9306lignes/9270prévisions auditées. Références18,7621 %W1 /5,9317 %W2,
+test2025+ fermé, caps inchangés,30 %non atteints. Rapportv24.
+
+Historique031 : quatre évaluations de calibration causale des erreurs closes.
 W1 uniforme16,9568 %, conditionnelle17,2792 % : référence022 conservée18,7621 %.
 W2 uniforme5,5448 %, conditionnelle5,9317 % (92/1551) : nouveau maximum
 exploratoire, +0,3868pp vs027, IC95[-0,9026;+1,7408]pp incluant0.

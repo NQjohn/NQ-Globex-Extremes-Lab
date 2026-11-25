@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot : 032, normalisation par horloge de variance, sans nouveau maximum.
+Deux variantes et un contrôle exact : six évaluations, 196 tests réussis,
+9 306 lignes vérifiées. Meilleurs conservés : **18,76 % W1** / **5,93 % W2**.
+**30 % non atteints**, test final fermé et caps inchangés.
+[Rapport032](reports/MIDNIGHT_VARIANCE_CLOCK_V24.md).
+
 Dernier lot : 031, calibration causale des erreurs closes, quatre évaluations.
 Meilleurs observés : **18,76 % W1** (291/1551,022) et **5,93 % W2**
 (92/1551,031). Gain W2 +0,39pp, IC95[-0,90;+1,74] : incertain.

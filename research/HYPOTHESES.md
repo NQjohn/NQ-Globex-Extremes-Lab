@@ -132,3 +132,7 @@ H-v24-clock-scale : la variance restante prédite à minuit et sa mise à jour
 par variance préfixe normalisent mieux les extensions que l'ATR quotidien.
 EXP-032 préenregistré, contrôleATR et deux facteurs fixes, sans retuning.
 Horloge issue de séances closes, ratio issu uniquement du préfixe connu.
+
+H-v24-clock-scale résultat032 : non confirmée. Prior sous contrôle aux
+deux caps ; updated sous contrôleW1, gain ponctuelW2 sans IC excluant0,
+et sous meilleure référence031. Ne pas régler le blend après ces scores.

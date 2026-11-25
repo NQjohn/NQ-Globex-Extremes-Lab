@@ -501,3 +501,15 @@ Scott inchangés, contrôleATR exact. Trois méthodes fixes, six évaluations
 dont deux contrôles. Blend variance50/50, clips ratio[.25,4]/facteur[.05,4]
 figés avant scores.196tests passent dont5nouveaux. Aucun résultat032
 calculé au gel, test final fermé, caps inchangés. Protocolev24.
+
+032 terminé : contrôle291/1551 W1,76/1551 W2, parité exacte022 sur
+3102lignes (zones, caps, masses, probabilités). Clock prior275/1551
+(17,7305 %)W1 et65/1551 (4,1908 %)W2 ; updated276/1551 (17,7950 %)
+et82/1551 (5,2869 %). UpdatedW2 +0,3868pp vs contrôle, IC95
+[-0,8382;+1,6119], mais -0,6447pp vs031[-2,1293;+0,8382]. Aucun
+nouveau maximum et aucun gain robuste. Facteurs courants sans manque,
+médianes0,6507prior/0,6066updated ; bornes de clip non atteintes en validation.
+Audit9306lignes/9270prévisions, métriques années/états/futur, facteurs,
+sources/caps/ticks/fences validés.196tests passaient avant scores ; aucun
+modèle/paramètre modifié après gel0ea407d. Références022W1/031W2 conservées.
+Rapportv24, test final fermé,30 %non atteints, aucune activation.

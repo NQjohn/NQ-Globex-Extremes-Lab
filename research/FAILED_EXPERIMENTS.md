@@ -261,3 +261,11 @@ ConditionnelleW2 nouveau maximum exploratoire92/1551, six succès nets
 supplémentaires, IC95 du delta[-0,90;+1,74]pp : pas de gain robuste prouvé.
 Les simulations sources ne sont pas des publications historiques réelles.
 Originales immuables, aucun oracle, test final fermé, caps identiques.
+
+032 : hypothèse d'horloge de variance non confirmée, normalisation prior
+17,7305 %W1 /4,1908 %W2 ; updated17,7950 %/5,2869 %. Contrôle exact022
+18,7621 %/4,9001 %, meilleure référenceW2031=5,9317 % conservée.
+UpdatedW2 +0,39pp vs contrôle[-0,84;+1,61] mais -0,64pp vs031
+[-2,13;+0,84]. Pas de gain robuste et pas de nouveau maximum. Aucune
+correction de sélection des IC, validation réutilisée. Facteurs connus à
+publication et caps d'origine indépendamment vérifiés, pas d'activation.
