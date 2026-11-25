@@ -50,10 +50,10 @@ def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual t
         lo,hi=m['joint_ci95']
         lines.append(f'| {r["model"]} | {wm} | {m["valid_predictions"]}/1551 | {100*m["hod_accuracy"]:.2f} | {100*m["lod_accuracy"]:.2f} | {100*m["joint_accuracy"]:.2f} | [{100*lo:.2f}; {100*hi:.2f}] | {100*delta.mean():+.2f} [{100*ci[0]:+.2f}; {100*ci[1]:+.2f}] |')
     if additional:
-        lines+=['','## Comparaison aux meilleurs précédents 022','',
-            '| Méthode | Cap | Δ joint pp | IC95 pp |','|---|---|---:|---|']
+        lines+=['','## Comparaison aux références précédentes','',
+            '| Méthode | Cap | Référence | Δ joint pp | IC95 pp |','|---|---|---|---:|---|']
         for a in additional:
-            lines.append(f'| {a["model"]} | {a["width_model"]} | {100*a["delta"]:+.2f} | [{100*a["ci95"][0]:+.2f}; {100*a["ci95"][1]:+.2f}] |')
+            lines.append(f'| {a["model"]} | {a["width_model"]} | {a["reference_experiment"]}/{a["reference_model"]} | {100*a["delta"]:+.2f} | [{100*a["ci95"][0]:+.2f}; {100*a["ci95"][1]:+.2f}] |')
     best=[]
     for wm in refs:
         r=max((x for x in run['results'] if x['width_model']==wm),key=lambda x:x['metrics']['joint_accuracy']); best.append(r)

@@ -16,18 +16,18 @@ Même validation déjà consultée : résultats exploratoires, aucune activation
 | smooth_scott__native_compact | W1 | 1545/1551 | 37.07 | 45.39 | 16.89 | [13.73; 20.25] | -1.10 [-2.71; +0.58] |
 | smooth_scott__native_compact | W2 | 1545/1551 | 21.92 | 32.88 | 5.54 | [4.32; 6.77] | +0.39 [-1.03; +1.87] |
 
-## Comparaison aux meilleurs précédents 022
+## Comparaison aux références précédentes
 
-| Méthode | Cap | Δ joint pp | IC95 pp |
-|---|---|---:|---|
-| leaf_forest__native_deviations | W1 | -1.61 | [-3.09; -0.19] |
-| leaf_forest__native_deviations | W2 | -2.00 | [-3.16; -0.97] |
-| leaf_forest__native_compact | W1 | -2.39 | [-3.93; -0.90] |
-| leaf_forest__native_compact | W2 | -2.26 | [-3.42; -1.03] |
-| smooth_scott__native_deviations | W1 | -0.97 | [-1.87; -0.06] |
-| smooth_scott__native_deviations | W2 | -0.64 | [-1.74; +0.52] |
-| smooth_scott__native_compact | W1 | -1.87 | [-3.16; -0.58] |
-| smooth_scott__native_compact | W2 | +0.06 | [-1.29; +1.35] |
+| Méthode | Cap | Référence | Δ joint pp | IC95 pp |
+|---|---|---|---:|---|
+| leaf_forest__native_deviations | W1 | EXP-20261125-022/smooth_scott__deviations | -1.61 | [-3.09; -0.19] |
+| leaf_forest__native_deviations | W2 | EXP-20261125-022/smooth_half_scott__deviations | -2.00 | [-3.16; -0.97] |
+| leaf_forest__native_compact | W1 | EXP-20261125-022/smooth_scott__deviations | -2.39 | [-3.93; -0.90] |
+| leaf_forest__native_compact | W2 | EXP-20261125-022/smooth_half_scott__deviations | -2.26 | [-3.42; -1.03] |
+| smooth_scott__native_deviations | W1 | EXP-20261125-022/smooth_scott__deviations | -0.97 | [-1.87; -0.06] |
+| smooth_scott__native_deviations | W2 | EXP-20261125-022/smooth_half_scott__deviations | -0.64 | [-1.74; +0.52] |
+| smooth_scott__native_compact | W1 | EXP-20261125-022/smooth_scott__deviations | -1.87 | [-3.16; -0.58] |
+| smooth_scott__native_compact | W2 | EXP-20261125-022/smooth_half_scott__deviations | +0.06 | [-1.29; +1.35] |
 
 ## W1 — smooth_scott__native_deviations (choix exploratoire global)
 
@@ -82,6 +82,9 @@ Les volumes concentrés sont des volumes de bougies, pas des tailles de transact
 La disponibilité utilise la clôture5s plus un délai supposé de60secondes.
 **Les timestamps de réception historiques ne sont pas certifiés.** Cette hypothèse interdit une affirmation de disponibilité live prouvée.
 Les valeurs manquantes ne retirent aucune séance du score. Les23cibles inconnues restent des échecs.
+
+Le contexte compact retire aussi des groupes anciens : son gain ponctuel ne peut pas être attribué aux seules variables natives.
+Le contrôle028 sans natives est figé séparément après027 pour isoler cette contribution.
 
 | Année | Séances | 32variables complètes | Au moins une variable manquante |
 |---|---:|---:|---:|

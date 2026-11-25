@@ -97,3 +97,6 @@ avant scores :32variables, deux contextes et deux estimateurs inchangés.
 H-v18-native : pas de gain W1 ; meilleur W2 ponctuel +1séance, incertain,
 effet non isolé du retrait des anciens groupes. H-v19-control : EXP-028
 compare le compact sans natives au compact027, paramètres identiques.
+
+H-v19-control : comparaison028 effectuée, W2 natif+0,64pp mais IC englobe0 ;
+W1 -0,32pp, également incertain. H-v18-native reste non confirmée.

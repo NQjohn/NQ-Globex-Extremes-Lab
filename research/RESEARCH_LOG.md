@@ -368,3 +368,22 @@ réception historique non certifiée ; aucun vrai delta/CVD/carnet inféré.
 30 %non atteints, final2025+ fermé, caps inchangés, aucune promotion.
 Rapport reports/MIDNIGHT_NATIVE_TEXTURE_V18.md ; protocole028 :
 docs/MIDNIGHT_NATIVE_ABLATION_V19_PROTOCOL.md.
+
+## 25 novembre 2026 — contrôle compact028 terminé
+
+Gel9ddef7b avant ses deux scores. Contrôle Scott sans natives :
+W1 17,21470 %, W2 4,90006 %, sur1551séances, mêmes caps et paramètres.
+Effet apparié natif027 moins contrôle028 : W1 -0,3224pp,
+IC95[-1,35;+0,71] ; W2 +0,6447pp, IC95[-0,45;+1,68].
+Les écarts ne sont pas établis ; aucune attribution forte aux variables natives.
+Références exploratoires conservées :022W1 18,76209 %,027W2 5,54481 %.
+30 %non atteints. Aucun modèle promu, testfinal fermé, largeurs inchangées.
+028 :3102lignes et3090prévisions auditées. Total027/028 :15510lignes et
+15450prévisions vérifiées, métriques/années/états/futur/hashes/caps/ticks/fences
+recalculés. 175tests passent avant scores027 ;028 n’ajoute pas de modèle.
+Le délai natif60s reste une hypothèse sans réception historique certifiée.
+Rapport :reports/MIDNIGHT_NATIVE_ABLATION_V19.md.
+Recherche de noms de fichiers DBN/MBP/MBO/trades parquet surD:/Projets :
+seuls8artefacts de trades de backtests d’un autre projet apparaissent ;
+aucun prix de ces fichiers n’a été lu. Cela ne constitue pas un inventaire
+exhaustif de toutes les sources possibles ni des transactions classées disponibles.

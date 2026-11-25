@@ -1,0 +1,22 @@
+{
+  "config_sha256": "05adad2b03d9d42e60366a331dd6bf1e21f1a29bdf3c8a84ec63e04138b017aa",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-028_midnight_smooth_scott__compact_control_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c998af903a00b54af2bdaf12aba16a5981bb17a699e1c6ffacdb48d814cdd695"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-028_midnight_smooth_scott__compact_control_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "6f5940bbcb8b03bb688a06d91687eaaf8cdd622e577ee606d308196aca16f63c"
+    }
+  ],
+  "model_source_manifests": []
+}

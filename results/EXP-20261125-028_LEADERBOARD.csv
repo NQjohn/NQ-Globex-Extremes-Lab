@@ -1,0 +1,3 @@
+experiment_id,mode,model,width_model,sessions,valid_predictions,missing_predictions,unscorable_targets,joint_accuracy,hod_accuracy,lod_accuracy,mean_width
+EXP-20261125-028,midnight,smooth_scott__compact_control,W1,1551,1545,6,23,0.172147001934236,0.36814958091553834,0.4564796905222437,50.0
+EXP-20261125-028,midnight,smooth_scott__compact_control,W2,1551,1545,6,23,0.049000644745325596,0.2134107027724049,0.32559638942617664,24.17411003236246

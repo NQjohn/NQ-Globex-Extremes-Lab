@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Bilan027/028 : dix évaluations de texture OHLCV5s et contrôle compact.
+Meilleurs observés : **18,76 % W1** et **5,54 % W2** (86/1551).
+Le gain W2 sur l’ancienne référence est d’une seule séance, incertain.
+Le contrôle natif reste non concluant ; réception historique non certifiée.
+**30 % non atteints.** 175 tests passent, test final fermé, caps inchangés.
+
 Dernier lot : 027, huit évaluations de texture OHLCV5s.
 Meilleurs observés : **18,76 % W1** (022) et **5,54 % W2** (027, 86/1551).
 Le gain W2 est d’une seule séance, incertain ; la réception native n’est pas certifiée.

@@ -24,6 +24,8 @@ def main():
         'La disponibilité utilise la clôture5s plus un délai supposé de60secondes.',
         '**Les timestamps de réception historiques ne sont pas certifiés.** Cette hypothèse interdit une affirmation de disponibilité live prouvée.',
         'Les valeurs manquantes ne retirent aucune séance du score. Les23cibles inconnues restent des échecs.','',
+        'Le contexte compact retire aussi des groupes anciens : son gain ponctuel ne peut pas être attribué aux seules variables natives.',
+        'Le contrôle028 sans natives est figé séparément après027 pour isoler cette contribution.','',
         '| Année | Séances | 32variables complètes | Au moins une variable manquante |',
         '|---|---:|---:|---:|']
     for year in range(2019,2025):
