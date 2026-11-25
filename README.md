@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot038 : splits L1/L2, aucun nouveau maximum.
+218tests réussis,6204lignes auditées, contrôle exact022.
+Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport038](reports/MIDNIGHT_ROBUST_SPLIT_V30.md).
+
 Dernier lot037 : mélange conditionnel et contrôle compact, sans nouveau maximum.
 215tests réussis,9306lignes auditées,6180masses/scénarios reconstruits.
 Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

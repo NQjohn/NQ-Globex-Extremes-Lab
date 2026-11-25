@@ -650,3 +650,14 @@ hyperparamètres inchangés, quatre évaluations dont deux contrôles exacts.
 218tests passent, dont outlier clos conservé, poison direct sans cache,
 contrôle/fallback/support/caps/fences. Petit benchmark synthétique de l'API
 L1 seulement avant gel, aucun score réel038. Protocolev30, final fermé.
+
+038 terminé : contrôle exact022=291/1551W1,76W2 ;L1=288/78, soit18,5687 %
+et5,0290 %. Deltas vsL2 -0,1934pp[-1,0961;+0,7737]W1,+0,1289pp
+[-0,8382;+1,0316]W2, aucun gain robuste.1061/1312zones changées,26/29
+succès gagnés/perdusW1,29/27W2. Support effectif médian190,56L1 contre
+190,09L2, TV moyenne des masses des états0,028869. Toutes paires historiques
+conservées, pas de critère actuel de difficulté. Audit6204lignes/6180prévisions,
+source/caps/ticks/fences/années/états/futur/métriques/hashes ; contrôle022
+exact3102lignes.218tests avant scores, aucun paramètre/modèle modifié après
+f9ba0b3. Pas de nouveau maximum, références022W1/031W2 conservées.
+Rapportv30, test final fermé,30 %non atteints, aucune activation.

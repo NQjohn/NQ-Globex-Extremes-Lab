@@ -310,3 +310,10 @@ de log-sévérité, donc pas une perte expliquée par ces gardes numériques.
 Six variables seulement, hypothèses lognormales,64Sobol/composante et Scott
 supplémentaire limitent l'interprétation. Pas de rejet universel des GMM.
 215tests,9306lignes,6180masses/scénarios reconstruits,30 %non atteints.
+
+038 : critère absolu des partitions ne dépasse pas les références. L1=288/1551
+W1,78/1551W2, vs291/76contrôleL2 et291/92meilleurs. Delta -0,1934pp
+[-1,0961;+0,7737] /+0,1289pp[-0,8382;+1,0316]. Support complet conservé,
+sans réduction du contexte ni poids de difficulté. Résultat incertain mais
+aucun gain robuste établi ; ne pas le présenter comme une amélioration.
+218tests,6204lignes vérifiées, test final fermé,30 %non atteints.

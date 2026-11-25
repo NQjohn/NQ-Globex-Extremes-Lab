@@ -170,3 +170,9 @@ une GMM jointe optimise sa densité jointe et non directement la couverture.
 Aucun repli/nonconvergence ni log saturé observé, aucun gain. Audit séparé
 réutilise les générateurs et une CDF indépendante : vérifie le calcul,
 pas la validité externe du modèle.215tests,9306lignes auditées, final fermé.
+
+038 : L1 modifie la géométrie des partitions et les poids conditionnels,
+sans supprimer les grandes extensions. Pas un objectif direct de couverture
+conjointe, pas de gain robuste constaté. L1W2 gagne2séances vs contrôle mais
+reste sous031 ;L1W1 perd3. IC incluent0, validation réutilisée.218tests,
+6204lignes auditées, références inchangées,30 %non atteints, final fermé.

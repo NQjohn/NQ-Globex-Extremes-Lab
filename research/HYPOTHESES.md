@@ -204,3 +204,8 @@ erreurs sur les partitions sans éliminer leurs observations du support.
 EXP-038 préenregistré, contexte complet022, deux critères×W1/W2, mêmes
 poids de feuilles et Scott. Pas un objectif de couverture joint direct.
 218tests passent avant scores ; aucune amélioration présumée.
+
+H-v30-robust-split résultat038 : non soutenue par un gain robuste. L1 perd
+3succès netsW1 et gagne2W2 vsL2, IC englobant0, aucun nouveau maximum.
+Support effectif comparable, pas de conclusion universelle sur toutes les
+pertes robustes ou tous les objectifs de couverture. Ne pas retuner après scores.

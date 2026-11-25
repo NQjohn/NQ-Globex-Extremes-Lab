@@ -1,6 +1,15 @@
 # Model card — modèles de recherche
 
-Dernier lot037 : classifier des états et GMM conditionnelle de sévérités,
+Dernier lot038 : critère absolu des splits, contexte complet022 conservé.
+L1 : 288/1551 W1 (18,5687 %),78/1551 W2 (5,0290 %), sous meilleurs291/92.
+VsL2 -0,1934pp[-1,0961;+0,7737] /+0,1289pp[-0,8382;+1,0316], aucun
+gain robuste établi. Support original complet conservé, support effectif
+médian190,56L1 vs190,09L2.26succès gagnés/29perdusW1,29/27W2.
+218tests passent,6204lignes/6180prévisions auditées ;3102contrôles exacts
+sur zones/caps/masses/probabilités. Références18,7621 %W1 /5,9317 %W2
+conservées,30 %non atteints, final fermé, aucune activation. Rapportv30.
+
+Historique037 : classifier des états et GMM conditionnelle de sévérités,
 scénarios prédictifs Sobol, jamais observations inventées. Compact251/1551W1
 (16,1831 %),68/1551W2 (4,3843 %) ; mélange242/1551W1 (15,6028 %),57/1551W2
 (3,6750 %), sous contrôles. Mélange vs compact -0,5803pp[-1,8698;+0,6447]
