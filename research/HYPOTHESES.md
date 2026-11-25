@@ -123,3 +123,7 @@ H-v23-residual: les erreurs fermees des simulations as-of apportent une
 calibration utile des centres et dispersions. EXP-031 preenregistre deux
 methodes fixes, minimum60/window252/conditional180, quatre evaluations.
 Current/future truth poison tests passent; aucune performance encore calculee.
+
+H-v23-residual résultat031 : rejet utile pourW1 (les deux méthodes en baisse),
+gain ponctuel conditionnelW2 de6séances (+0,3868pp), IC95 inclut0.
+Pas de preuve robuste de calibration améliorée ni de30 %atteints.

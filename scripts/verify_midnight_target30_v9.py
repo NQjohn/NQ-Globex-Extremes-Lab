@@ -390,6 +390,7 @@ def main(exp):
         for filename,records in sources.items():
             residual_ends[filename]=np.array([timestamp(r['end']).value for sid,r in sorted(records.items())
                 if r.get('hod') is not None and r.get('lod') is not None and r.get('hod_zone') is not None and r.get('lod_zone') is not None],dtype=np.int64)
+            assert np.all(np.diff(residual_ends[filename])>=0), 'Residual closure order'
     lookup = {(r['model'], r['width_model']): r for r in run['results']}
     assert set(lookup) == expected_keys, 'Results do not match the frozen configuration'
     assert len(lookup) == len(run['results']) == len(manifest['journals'])
@@ -451,11 +452,11 @@ def main(exp):
                 filename=f'data/processed/{source_exp}_midnight_{source_model}_{wm}_journal.json'
                 assert filename in libraries[model]['files']
                 chosen=sources[filename][sid]
-                for key in ['cutoff','contract','anchor','atr','observed']:same_field(row,chosen,key,(context,'residual source'))
+                for key in ['cutoff','end','contract','anchor','atr','observed']:same_field(row,chosen,key,(context,'residual source'))
                 assert timestamp(row['source_forecast_cutoff'])==cut
-                ends=residual_ends[filename];count=int(np.searchsorted(ends,cut.value,side='right'))
-                assert row['residual_closed_candidates']==min(252,count)
-                if count<60:
+                ends=residual_ends[filename];closed_count=int(np.searchsorted(ends,cut.value,side='right'))
+                assert row['residual_closed_candidates']==min(252,closed_count)
+                if closed_count<60:
                     assert row['fallback'] and row['residual_calibration_samples']==row['calibration_samples']==0
                     for key in ['hod_zone','lod_zone','state_probabilities']:same_field(row,chosen,key,(context,'cold source parity'))
                     assert row['residual_fit_cutoff'] is None and row['residual_calibration_latest_end'] is None
@@ -527,6 +528,7 @@ def main(exp):
     assert seen == set(lookup)
     if exp.endswith('015'):
         assert len(controls) == 2
+    assert count==1551*len(manifest['journals'])
     verification = dict(experiment_id=exp, journals=len(manifest['journals']), rows_verified=count,
         forecasts_verified=published, feature_rows_verified=fm['rows'], eligible_sessions_per_journal=1551,
         realized_states_verified=state_count, controls=controls,

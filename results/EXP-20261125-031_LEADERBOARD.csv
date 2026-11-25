@@ -1,0 +1,5 @@
+experiment_id,mode,model,width_model,sessions,valid_predictions,missing_predictions,unscorable_targets,joint_accuracy,hod_accuracy,lod_accuracy,mean_width
+EXP-20261125-031,midnight,residual_uniform__fixed_residual_context,W1,1551,1545,6,23,0.16956802063185042,0.3597678916827853,0.44938749194068345,50.0
+EXP-20261125-031,midnight,residual_uniform__fixed_residual_context,W2,1551,1545,6,23,0.05544809800128949,0.20954223081882656,0.3223726627981947,24.17411003236246
+EXP-20261125-031,midnight,residual_conditional__fixed_residual_context,W1,1551,1545,6,23,0.17279174725983237,0.36879432624113473,0.4397163120567376,50.0
+EXP-20261125-031,midnight,residual_conditional__fixed_residual_context,W2,1551,1545,6,23,0.05931656995486783,0.2205029013539652,0.31785944551902,24.17411003236246

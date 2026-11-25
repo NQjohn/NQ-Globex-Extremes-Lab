@@ -109,3 +109,11 @@ originaux. Références18,76 %W1 /5,54 %W2,30 %non atteints.
 diagnosticv22 utilise les réalisations pour analyser les erreurs, jamais
 pour déplacer les zones courantes ; il ne constitue pas un score prédictif.
 Six absences sont incluses dans les23cibles inconnues, pas29échecs distincts.
+
+031 : calibration uniquement sur erreurs de simulations as-of closes, pas
+sur un historique réellement publié prospectivement. Sources choisies après
+consultation de validation : sélection héritée. Gain W2 six succès nets,
+92/1551 (5,9317 %), IC95 du delta[-0,90;+1,74]pp, non concluant.
+W1 en baisse, référence022 conservée. Délais natifs W2 supposés60s et
+vintages/réceptions historiques non certifiés, limites calendaires/ATR héritées.
+30 %non atteints, aucun réglage post-score sous031, aucune activation.

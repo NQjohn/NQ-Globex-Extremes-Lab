@@ -253,3 +253,11 @@ inclus hors répertoires techniques exclus) : aucun SCID/NTD/QSH/TCK/TICK/DBN
 renvoyé dansD:/Projets,Documents,Downloads. Périmètre et limites dans
 data/manifests/tick_format_inventory_v22.json ; aucun prix décodé, pas une
 preuve d’absence sur tous supports ou services distants.
+
+031 : calibration des erreurs closes ne résout pas l'écart à30 %.
+Uniforme16,9568 %W1 /5,5448 %W2 ; conditionnelle17,2792 %/5,9317 %.
+W1 sous022, uniformeW2 identique au score027 (zones distinctes).
+ConditionnelleW2 nouveau maximum exploratoire92/1551, six succès nets
+supplémentaires, IC95 du delta[-0,90;+1,74]pp : pas de gain robuste prouvé.
+Les simulations sources ne sont pas des publications historiques réelles.
+Originales immuables, aucun oracle, test final fermé, caps identiques.

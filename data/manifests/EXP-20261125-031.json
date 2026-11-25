@@ -1,0 +1,83 @@
+{
+  "config_sha256": "f83b9fc7ee526f9e287d78d9bd09705a20d621e31b4c4924e974ff79d61f6758",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-031_midnight_residual_uniform__fixed_residual_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "459dc6fe62a6bfa6675826ff9f86e0a840e30646a487ee16507a076113c250fc"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-031_midnight_residual_uniform__fixed_residual_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4d34b3b999f5fec0f3ec68084e69950e53d26ced24605afb91e41f36d8302f56"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-031_midnight_residual_conditional__fixed_residual_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d2db1d1ecbc3845c0d3d9fdf436b4f4fb00984bdc8325e56d6a9f6f25cdee388"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-031_midnight_residual_conditional__fixed_residual_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c79070e97f1cfbaadf63d589914629302e329504b6079c6850d8e133c057ea42"
+    }
+  ],
+  "model_source_manifests": [
+    {
+      "library_sha256": "3d1ffc4939cf19a91c65008329ca83761755e7a36cbc5b2a76db75542549f994",
+      "model": "residual_uniform__fixed_residual_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-022.json",
+          "origin_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+          "sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3"
+        },
+        {
+          "file": "data/processed/EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-027.json",
+          "origin_manifest_sha256": "c2514df24fca4f40af4c371ed595479dd4fae8024ba6f0b43004f7661077e7a4",
+          "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "origin_manifest": "data/manifests/market_math_features_v8.json",
+          "origin_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        }
+      ]
+    },
+    {
+      "library_sha256": "3d1ffc4939cf19a91c65008329ca83761755e7a36cbc5b2a76db75542549f994",
+      "model": "residual_conditional__fixed_residual_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-022.json",
+          "origin_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+          "sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3"
+        },
+        {
+          "file": "data/processed/EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-027.json",
+          "origin_manifest_sha256": "c2514df24fca4f40af4c371ed595479dd4fae8024ba6f0b43004f7661077e7a4",
+          "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "origin_manifest": "data/manifests/market_math_features_v8.json",
+          "origin_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        }
+      ]
+    }
+  ]
+}

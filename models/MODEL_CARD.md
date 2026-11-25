@@ -1,6 +1,16 @@
 # Model card — modèles de recherche
 
-Dernier lot : 030, six évaluations de combinaison de distributions, sans gain.
+Dernier lot :031, quatre évaluations de calibration causale des erreurs closes.
+W1 uniforme16,9568 %, conditionnelle17,2792 % : référence022 conservée18,7621 %.
+W2 uniforme5,5448 %, conditionnelle5,9317 % (92/1551) : nouveau maximum
+exploratoire, +0,3868pp vs027, IC95[-0,9026;+1,7408]pp incluant0.
+191tests passent,6204lignes/6180prévisions vérifiées. Sources historiques
+as-of rétrospectives, sélectionnées sur validation consultée, jamais un
+historique réel de publications prospectives. W2 hérite du délai natif60s
+supposé et des réceptions non certifiées. Test2025+ fermé, caps inchangés,
+30 %non atteints, aucune activation. Rapportv23.
+
+Historique030 : six évaluations de combinaison de distributions, sans gain.
 Meilleurs observés conservés : **18,76 % W1** et **5,54 % W2**.
 **30 % non atteints.** 187 tests passent, test final fermé, caps inchangés.
 

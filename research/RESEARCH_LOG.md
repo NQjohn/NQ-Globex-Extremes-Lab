@@ -481,3 +481,15 @@ recalibration mensuelle et placement Scott inchange. Protocolv23 et config
 figes avant scores;191tests passent dont4 nouveaux, trois sources verifiees
 contre leurs manifests originaux. Biais de selection des references explicite.
 Test2025+ ferme, caps identiques, originaux immuables, aucune activation.
+
+031 terminé : uniforme W1=263/1551 (16,9568 %), W2=86/1551 (5,5448 %),
+conditionnel W1=268/1551 (17,2792 %), W2=92/1551 (5,9317 %).
+Gain W2 vs027 +0,3868pp, IC95[-0,9026;+1,7408]pp : incertain ; aucune
+confirmation indépendante. Référence W1022 conservée291/1551 (18,7621 %).
+67copies exactes de warmup,6absences sources,1478séances calibrées par
+journal. Conditionnel :125uniformes puis1353forest, sans sélection par cible.
+Audit6204lignes/6180prévisions,3sources immuables, métriques annuelles,
+états, futur, hashes, cutoffs résiduels, caps et ticks validés. Correction
+du compteur de lignes dans le seul vérificateur après gel, aucun changement
+de modèle, paramètres ou journaux. Rapportv23 et manifests archivés.
+30 %non atteints, test final fermé, aucune activation.

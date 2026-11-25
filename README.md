@@ -1,5 +1,12 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot : 031, calibration causale des erreurs closes, quatre évaluations.
+Meilleurs observés : **18,76 % W1** (291/1551,022) et **5,93 % W2**
+(92/1551,031). Gain W2 +0,39pp, IC95[-0,90;+1,74] : incertain.
+**30 % non atteints.** 191 tests passent ; 6204 lignes auditées.
+Test final fermé, caps inchangés, aucune activation.
+[Rapport031](reports/MIDNIGHT_FORECAST_RESIDUAL_V23.md).
+
 Dernier lot : 030, six évaluations de combinaison de distributions, sans gain.
 Meilleurs observés conservés : **18,76 % W1** et **5,54 % W2**.
 **30 % non atteints.** 187 tests passent, test final fermé, caps inchangés.
