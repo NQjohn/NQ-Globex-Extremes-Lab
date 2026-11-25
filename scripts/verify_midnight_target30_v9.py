@@ -47,6 +47,7 @@ CONFIGS = {
     'EXP-20261125-033': 'configs/midnight_cross_asset_v25.json',
     'EXP-20261125-034': 'configs/midnight_refined_rectangle_v26.json',
     'EXP-20261125-035': 'configs/midnight_range_balance_v27.json',
+    'EXP-20261125-036': 'configs/midnight_regime_reweight_v28.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -493,6 +494,19 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('036'):
+                kind=row['model_family'].removeprefix('regime_')
+                assert row['regime_reweighting']==kind
+                if kind=='control' or row['fallback']:assert not row['regime_weights_applied']
+                else:
+                    assert row['regime_weights_applied'] and row['regime_recent_sessions']==63
+                    assert timestamp(row['reweight_fit_cutoff'])==timestamp(row['model_fit_cutoff'])
+                    assert timestamp(row['reweight_training_latest_end'])==timestamp(row['training_latest_end'])
+                    assert 1-1e-9<=row['regime_effective_support']<=row['training_samples']+1e-8
+                    if kind=='recency':
+                        assert row['regime_factor_max']==1.
+                        assert row['regime_factor_min']==np.exp2(-(row['training_samples']-1)/63)
+                    else:assert .25<=row['regime_factor_min']<=row['regime_factor_max']<=4.
             if exp.endswith('035'):
                 assert row['partition_coordinates']==row['model_family'].removeprefix('partition_')
                 if not row['fallback']:assert row['partition_dimensions']==2
@@ -636,8 +650,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'side coordinate control'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
+        if exp.endswith('036') and model=='regime_control__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'regime control parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035')):
+    if exp.endswith(('015','032','033','034','035','036')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

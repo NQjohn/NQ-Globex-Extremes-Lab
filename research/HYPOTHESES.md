@@ -173,3 +173,10 @@ H-v27-range-balance résultat035 : non soutenue. PerteW1 de28succès nets,
 IC du delta entièrement négatif, perteW2 de4avec IC englobant0. L'inversibilité
 des coordonnées ne rend pas la perte de forêt ni ses partitions invariantes.
 Pas de retuning des axes/poids après scores sous cet identifiant.
+
+H-v28-regime : réservoir504 uniforme trop lent face aux changements de
+régime ; tester âge seul vs ratio de densité des entrées récentes. EXP-036
+préenregistré,63séances et clips/C fixés, mêmes paires et contexte022.
+Les poids n'utilisent aucune cible actuelle ou performance historique pour
+sélectionner un régime.211tests passent avant scores, aucune amélioration
+encore annoncée ; drift d'entrée ne prouve pas stabilité conditionnelle.

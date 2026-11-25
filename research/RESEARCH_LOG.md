@@ -590,3 +590,14 @@ Audit6204lignes/6180prévisions, parité3102contrôles, sources/caps/ticks/fence
 années/états/futur/métriques et hashes vérifiés.207tests avant scores,
 aucun modèle/paramètre modifié après512cb65. Rapportv27, résultats négatifs
 conservés ; références022W1/031W2,30 %non atteints, final fermé.
+
+EXP-036 pré-score : adaptation de masse conditionnelle aux régimes récents,
+sans changer forêt ni support. Contrôle022, décroissance demi-vie63séances,
+ratio de densité récente63/plein504estimé uniquement depuis les variables
+closes. LogisticC.1 équilibrée, IQR/imputation passé, ratio récent/plein
+clip[.25,4], paramètres fixes. Facteurs et dates alignés sur fit mensuel de
+la forêt ; multiplication des masses et renormalisation, Scott inchangé
+(bandwidth réagit aux poids), aucun cap changé. Six évaluations,211tests
+passent, dont facteurs indépendants de toutes les étiquettes H/L, neutralité
+sur entrées constantes, support/contrôle/warmup/poison/fences. Protocolev28
+figé avant scores. Test final fermé, aucune activation.

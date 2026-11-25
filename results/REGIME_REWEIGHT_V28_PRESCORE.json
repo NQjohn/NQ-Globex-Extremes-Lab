@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261125-036",
+  "tests_before_scores": 211,
+  "new_tests": 4,
+  "evaluations_planned": 6,
+  "controls": 2,
+  "recent_sessions_and_half_life": 63,
+  "density_ratio_C": 0.1,
+  "density_ratio_factor_clip": [0.25, 4.0],
+  "original_support_preserved": true,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}
