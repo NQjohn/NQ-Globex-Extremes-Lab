@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261125-039",
+  "freeze": "afbce5e683d5c7d7976640faea3def046a194d6d",
+  "evaluations": 4,
+  "controls": 2,
+  "tests_before_scores": 221,
+  "rows_verified": 6204,
+  "forecasts_verified": 6180,
+  "history_counts_end_fences_and_climatology_rebuilt": true,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

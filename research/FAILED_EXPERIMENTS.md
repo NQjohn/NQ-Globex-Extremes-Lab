@@ -317,3 +317,10 @@ W1,78/1551W2, vs291/76contrôleL2 et291/92meilleurs. Delta -0,1934pp
 sans réduction du contexte ni poids de difficulté. Résultat incertain mais
 aucun gain robuste établi ; ne pas le présenter comme une amélioration.
 218tests,6204lignes vérifiées, test final fermé,30 %non atteints.
+
+039 : expanding tout passé clos ne gagne pas face au rolling504.265/1551W1,
+73/1551W2 contre291/76contrôle ; delta -1,6763pp[-2,9658;-0,3868] et
+-0,1934pp[-1,2250;+0,9026]. Support effectif médian340contre190 mais perte
+W1observée. Capacité forêt et source identiques ; aucune conclusion sur
+tous les modèles avec ancien historique.221tests,6204lignes auditées,
+antécédents/climatologies reconstruits,30 %non atteints, final fermé.

@@ -216,3 +216,8 @@ préenregistré : rolling504contrôle vs expandingdepuis archive2017, mêmes
 features/modèle/Scott. Pas une fenêtre optimale recherchée après coup.
 221tests avant scores, aucun30%présumé, anciennes périodes possiblement
 non stationnaires et limites de source héritées.
+
+H-v31-history résultat039 : non soutenue.26succès netsW1 perdus avec IC du
+delta entièrement négatif,3W2perdus avec IC incluant0. Davantage de support
+effectif mais couverture inférieure, sous hyperparamètres fixés. Pas de
+retuning de longueur/capacité sous039, ni de rejet universel des fenêtres croissantes.

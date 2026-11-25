@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot039 : historique croissant vs504séances, aucun nouveau maximum.
+221tests réussis,6204lignes auditées avec reconstitution des historiques.
+Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport039](reports/MIDNIGHT_HISTORY_POLICY_V31.md).
+
 Dernier lot038 : splits L1/L2, aucun nouveau maximum.
 218tests réussis,6204lignes auditées, contrôle exact022.
 Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

@@ -673,3 +673,16 @@ Climatologie explicitement alignée à chaque historique pour préserver
 le contrôle original.221tests passent, dont650lignes synthétiques,
 parité rolling et climatologie, support expanding et poison direct,
 future dans préfixe écarté rejeté. Protocolev31 figé, final fermé.
+
+039 terminé : contrôle291/1551W1 et76W2, parité exacte022 incluant climatologie
+sur3102lignes. Expanding265/73,17,0858 %/4,7066 % ;deltas vscontrôle
+-1,6763pp[-2,9658;-0,3868] /-0,1934pp[-1,2250;+0,9026].46gagnés/72perdusW1,
+35/38W2,1092/1366zones changées. Fits expanding491–2000, médiane1246;
+max2019lignes disponibles/sélectionnées à publication, distinct du fit mensuel.
+Support effectif médian339,95contre190,09rolling. Audit6204lignes/6180prévisions,
+reconstruction des antécédents par cutoff de publication/fit, bornes et
+climatologies, sources/caps/ticks/fences/années/états/futur/hashes vérifiés.
+221tests avant scores, aucun modèle/paramètre changé aprèsafbce5e.
+Pas de nouveau maximum ni de preuve générale contre tout historique ancien :
+modèle/capacité fixe et non-stationnarité restent des facteurs. Rapportv31,
+références022W1/031W2,30 %non atteints, final fermé, aucune activation.

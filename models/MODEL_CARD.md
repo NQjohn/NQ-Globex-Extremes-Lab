@@ -1,6 +1,16 @@
 # Model card — modèles de recherche
 
-Dernier lot038 : critère absolu des splits, contexte complet022 conservé.
+Dernier lot039 : expanding depuis2017 vs rolling504, même modèle/contexte.
+Expanding265/1551W1 (17,0858 %),73/1551W2 (4,7066 %), sous contrôle291/76.
+Deltas -1,6763pp[-2,9658;-0,3868] /-0,1934pp[-1,2250;+0,9026].
+Fits491–2000paires, médiane1246, support effectif médian339,95contre190,09
+au contrôle. Plus d'historique n'améliore pas ce protocole à capacité fixe.
+221tests,6204lignes/6180prévisions auditées, comptes/bornes des antécédents
+et climatologies reconstruits ;3102contrôles exacts022 incluant climatologie.
+Références18,7621 %W1 /5,9317 %W2 conservées,30 %non atteints,
+final fermé et caps inchangés, aucune activation. Rapportv31.
+
+Historique038 : critère absolu des splits, contexte complet022 conservé.
 L1 : 288/1551 W1 (18,5687 %),78/1551 W2 (5,0290 %), sous meilleurs291/92.
 VsL2 -0,1934pp[-1,0961;+0,7737] /+0,1289pp[-0,8382;+1,0316], aucun
 gain robuste établi. Support original complet conservé, support effectif

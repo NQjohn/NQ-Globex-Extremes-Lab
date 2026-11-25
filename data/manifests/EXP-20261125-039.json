@@ -1,0 +1,34 @@
+{
+  "config_sha256": "1718b165d6b9383382e28c0a35a9657376a8c3c402d5bf99bfb948a712684235",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-039_midnight_history_rolling__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "103d660263dcf8a3e599c7da4336930b36e3e5cc030560f48b3be5d67538c10e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-039_midnight_history_rolling__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "916f96ce6158625e0ae18810846efc4e44f7dca512090ea0908462c6a3a70be6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-039_midnight_history_expanding__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "96a15df6fbd22d8daac55996b10dd3aaf519c41308be2de55e27664d1af12c58"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-039_midnight_history_expanding__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5918c1c808ebcc8ca61d20b671fcf76e8435b04c8fde4b824355fceffb2a764c"
+    }
+  ],
+  "model_source_manifests": []
+}

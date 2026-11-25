@@ -176,3 +176,10 @@ sans supprimer les grandes extensions. Pas un objectif direct de couverture
 conjointe, pas de gain robuste constaté. L1W2 gagne2séances vs contrôle mais
 reste sous031 ;L1W1 perd3. IC incluent0, validation réutilisée.218tests,
 6204lignes auditées, références inchangées,30 %non atteints, final fermé.
+
+039 : archive2017–2024 entière n'est ni stationnaire ni synonyme d'une
+résolution conditionnelle plus fine à profondeur fixe. Comparaison prédéfinie
+expanding/rolling504, pas une longueur optimale sélectionnée. Contrôle et
+climatologie504préservés, seuls antécédents clos accessibles à chaque cutoff.
+Plus de paires mais perte de couverture ici.221tests,6204lignes vérifiées,
+références conservées,30 %non atteints, final fermé, aucune activation.
