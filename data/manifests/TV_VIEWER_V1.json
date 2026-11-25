@@ -1,0 +1,17 @@
+{
+  "viewer_version": "1.0.0",
+  "experiment": "EXP-20261124-012",
+  "width_model": "W1",
+  "rows": 120,
+  "sessions_per_publication": 60,
+  "first_session": "2024-10-08",
+  "last_session": "2024-12-31",
+  "sources": {
+    "data\\processed\\EXP-20261124-012_globex_open_leaf_forest__path_W1_journal.json": "03d65ef564d6b151b943d977710531689625ca86373b707c48b7f18d4c9701dd",
+    "data\\processed\\EXP-20261124-012_midnight_leaf_forest__liquidity_W1_journal.json": "6756654e2ad62a8d4e489e8130655aa579e1aa071506aa68b04d07f80037d55f"
+  },
+  "payload_sha256": "dd0c6e37e7d54ac0308bb33582bebc7feb626a1950a85a2e1fef80575c774352",
+  "pine_sha256": "e21dfe94f29cb5a47d20e5e77304fff9dca96f5716a71b8a58762ec195e9c722",
+  "contains_outcomes": false,
+  "final_test_opened": false
+}

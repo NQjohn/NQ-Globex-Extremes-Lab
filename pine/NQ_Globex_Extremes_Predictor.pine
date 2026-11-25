@@ -1,0 +1,138 @@
+//@version=6
+indicator("NQ Globex Extremes Predictor", shorttitle="NQ Zones Lab", overlay=true, max_boxes_count=500)
+// Display-only bridge v1.0.0. The Python model is NOT recalculated in Pine.
+// Payload contains forecast outputs only; never realized HOD/LOD or raw bars.
+string publication = input.string("Minuit", "Publication NY", options=["18h", "Minuit"])
+string payload = input.text_area("", "Previsions Python (export du laboratoire)", tooltip="Une ligne par prevision. Importer le fichier .txt genere localement. Aucune connexion automatique au modele Python.")
+bool continuousOK = input.bool(false, "Continu NON ajuste : contrat et raccordement verifies", tooltip="Laisser decoche sur NQ1! avec B-ADJ. Les niveaux sont des prix de contrats bruts. Par defaut, seul le contrat exact est accepte.")
+bool showTable = input.bool(true, "Afficher le tableau")
+var int[] pubs = array.new_int()
+var int[] ends = array.new_int()
+var string[] contracts = array.new_string()
+var float[] anchors = array.new_float()
+var float[] atrs = array.new_float()
+var float[] caps = array.new_float()
+var float[] hl = array.new_float()
+var float[] hh = array.new_float()
+var float[] ll = array.new_float()
+var float[] lh = array.new_float()
+var bool[] available = array.new_bool()
+var bool[] drawn = array.new_bool()
+string wanted = publication == "18h" ? "A" : "B"
+isTick(float p) =>
+    not na(p) and p > 0 and math.abs(p * 4 - math.round(p * 4)) < 0.00001
+if barstate.isfirst and str.length(str.trim(payload)) > 0
+    string[] rows = str.split(str.replace_all(payload, "\r", ""), "\n")
+    if array.size(rows) > 500
+        runtime.error("Maximum 500 previsions par import.")
+    for row in rows
+        if str.length(str.trim(row)) > 0
+            string[] f = str.split(row, ";")
+            if array.size(f) != 12
+                runtime.error("Format d'import invalide : 12 champs requis.")
+            string mode = array.get(f, 0)
+            if mode != "A" and mode != "B"
+                runtime.error("Publication invalide.")
+            if mode == wanted
+                int p = int(str.tonumber(array.get(f, 1)))
+                int e = int(str.tonumber(array.get(f, 2)))
+                string c = array.get(f, 3)
+                float a = str.tonumber(array.get(f, 4))
+                float v = str.tonumber(array.get(f, 5))
+                float w = str.tonumber(array.get(f, 6))
+                float h0 = str.tonumber(array.get(f, 7))
+                float h1 = str.tonumber(array.get(f, 8))
+                float l0 = str.tonumber(array.get(f, 9))
+                float l1 = str.tonumber(array.get(f, 10))
+                string status = array.get(f, 11)
+                bool ok = status == "ok"
+                if na(p) or na(e) or e <= p or str.length(c) == 0 or (status != "ok" and status != "missing")
+                    runtime.error("Horodatage, contrat ou statut invalide.")
+                if array.size(pubs) > 0 and p <= array.last(pubs)
+                    runtime.error("Previsions non chronologiques ou dupliquees.")
+                if ok and (not isTick(h0) or not isTick(h1) or not isTick(l0) or not isTick(l1) or h1 < h0 or l1 < l0 or na(w) or w != 50 or h1 - h0 > w + 0.000001 or l1 - l0 > w + 0.000001 or na(a) or a <= 0 or na(v) or v <= 0)
+                    runtime.error("Zones invalides : ticks 0.25, bornes, ATR ou cap W1.")
+                array.push(pubs, p)
+                array.push(ends, e)
+                array.push(contracts, c)
+                array.push(anchors, a)
+                array.push(atrs, v)
+                array.push(caps, w)
+                array.push(hl, h0)
+                array.push(hh, h1)
+                array.push(ll, l0)
+                array.push(lh, l1)
+                array.push(available, ok)
+                array.push(drawn, false)
+int idx = -1
+int left = 0
+int right = array.size(pubs) - 1
+// The last-bar table follows the visible window when inspecting old sessions.
+int lookupTime = barstate.islast ? math.min(time, chart.right_visible_bar_time) : time
+while left <= right
+    int mid = int(math.floor((left + right) / 2))
+    if array.get(pubs, mid) <= lookupTime
+        idx := mid
+        left := mid + 1
+    else
+        right := mid - 1
+bool active = false
+bool forecastOK = false
+bool contractOK = false
+string contract = "--"
+float h0 = na
+float h1 = na
+float l0 = na
+float l1 = na
+if idx >= 0
+    active := lookupTime >= array.get(pubs, idx) and lookupTime < array.get(ends, idx)
+    contract := array.get(contracts, idx)
+    forecastOK := active and array.get(available, idx)
+    contractOK := syminfo.ticker == contract or (str.contains(syminfo.ticker, "!") and syminfo.root == "NQ" and continuousOK)
+    if forecastOK and contractOK
+        h0 := array.get(hl, idx)
+        h1 := array.get(hh, idx)
+        l0 := array.get(ll, idx)
+        l1 := array.get(lh, idx)
+// Time-based rectangles start at publication and stop at the official CME end.
+// They neither join across sessions nor move with the chart's subsequent prices.
+if barstate.islast and array.size(pubs) > 0
+    for k = 0 to array.size(pubs) - 1
+        string c = array.get(contracts, k)
+        bool matches = syminfo.ticker == c or (str.contains(syminfo.ticker, "!") and syminfo.root == "NQ" and continuousOK)
+        if not array.get(drawn, k) and array.get(pubs, k) <= time
+            if array.get(available, k) and matches
+                box.new(left=array.get(pubs, k), top=array.get(hh, k), right=array.get(ends, k), bottom=array.get(hl, k), xloc=xloc.bar_time, border_color=color.red, bgcolor=color.new(color.red, 80))
+                box.new(left=array.get(pubs, k), top=array.get(lh, k), right=array.get(ends, k), bottom=array.get(ll, k), xloc=xloc.bar_time, border_color=color.lime, bgcolor=color.new(color.lime, 80))
+            array.set(drawn, k, true)
+plot(h0, "HOD borne basse", display=display.data_window)
+plot(h1, "HOD borne haute", display=display.data_window)
+plot(l0, "LOD borne basse", display=display.data_window)
+plot(l1, "LOD borne haute", display=display.data_window)
+var table panel = table.new(position.top_right, 2, 12, bgcolor=color.new(color.black, 10), border_width=1)
+if barstate.islast and showTable
+    string state = not active ? "Aucune prevision pour cette seance" : not forecastOK ? "Prevision manquante" : not contractOK ? "Contrat brut requis / verifier B-ADJ" : "Zones importees et figees"
+    table.cell(panel, 0, 0, "NQ ZONES LAB", text_color=color.white)
+    table.cell(panel, 1, 0, "EXPERIMENTAL", text_color=color.orange)
+    table.cell(panel, 0, 1, "Publication NY", text_color=color.silver)
+    table.cell(panel, 1, 1, publication, text_color=color.white)
+    table.cell(panel, 0, 2, "Statut", text_color=color.silver)
+    table.cell(panel, 1, 2, state, text_color=forecastOK and contractOK ? color.white : color.orange)
+    table.cell(panel, 0, 3, "HOD", text_color=color.red)
+    table.cell(panel, 1, 3, not na(h0) ? str.tostring(h0, "#.00") + " - " + str.tostring(h1, "#.00") : "--", text_color=color.red)
+    table.cell(panel, 0, 4, "LOD", text_color=color.lime)
+    table.cell(panel, 1, 4, not na(l0) ? str.tostring(l0, "#.00") + " - " + str.tostring(l1, "#.00") : "--", text_color=color.lime)
+    table.cell(panel, 0, 5, "Contrat / publication", text_color=color.silver)
+    table.cell(panel, 1, 5, active ? contract + " / " + str.format_time(array.get(pubs, idx), "yyyy-MM-dd HH:mm", "America/New_York") : "--", text_color=color.white)
+    table.cell(panel, 0, 6, "Reference / cap total", text_color=color.silver)
+    table.cell(panel, 1, 6, forecastOK ? str.tostring(array.get(anchors, idx), "#.00") + " / " + str.tostring(array.get(caps, idx), "#.00") : "--", text_color=color.white)
+    table.cell(panel, 0, 7, "ATR14 proxy historique", text_color=color.silver)
+    table.cell(panel, 1, 7, forecastOK ? str.tostring(array.get(atrs, idx), "#.00") : "--", text_color=color.white)
+    table.cell(panel, 0, 8, "Modele Python importe", text_color=color.silver)
+    table.cell(panel, 1, 8, publication == "18h" ? "012 leaf_forest/path W1" : "012 leaf_forest/liquidity W1", text_color=color.white)
+    table.cell(panel, 0, 9, "Joint validation 2019-24", text_color=color.silver)
+    table.cell(panel, 1, 9, publication == "18h" ? "11.09% [8.51;13.48] / 1551" : "17.09% [13.93;20.37] / 1551", text_color=color.white)
+    table.cell(panel, 0, 10, "Dernier import NY", text_color=color.silver)
+    table.cell(panel, 1, 10, array.size(pubs) > 0 ? str.format_time(array.last(pubs), "yyyy-MM-dd HH:mm", "America/New_York") : "Aucun", text_color=color.white)
+    table.cell(panel, 0, 11, "Afficheur v1.0.0", text_color=color.silver)
+    table.cell(panel, 1, 11, "Import manuel / pas de flux Python", text_color=color.orange)

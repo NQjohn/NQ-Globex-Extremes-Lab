@@ -1,5 +1,17 @@
 # Historique
 
+## 25 novembre 2026 — afficheur TradingView demandé par l'utilisateur
+
+Indicateur Pine séparé `NQ Globex Extremes Predictor`, afficheur des prévisions
+Python W1 de l'expérience 012, choix 18h/minuit. Export privé des 60 dernières
+séances par publication, sans cibles réalisées ni données brutes. Bornes exactes,
+horaires CME importés, garde de contrat et prévisions absentes explicites.
+Le script ne calcule pas de nouvelles prévisions et n'active aucune production.
+Test final et contraintes de largeur inchangés.
+Installation réelle dans le layout 🧊, version TradingView 3, parité visuelle
+18h/minuit sur le 12 décembre 2024 et relecture du source identique à l'export.
+72 tests réussis, layout sauvegardé et retour au graphique actuel NQ1!.
+
 ## 0.1.0 — 2026-11-24
 
 Initialisation réelle du laboratoire ; cahier des charges sauvegardé, accès vérifiés,
