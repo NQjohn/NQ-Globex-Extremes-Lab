@@ -40,12 +40,14 @@ CONFIGS = {
     'EXP-20261125-026': 'configs/midnight_advance_calendar_v16.json',
     'EXP-20261125-027': 'configs/midnight_native_texture_v18.json',
     'EXP-20261125-028': 'configs/midnight_native_ablation_v19.json',
+    'EXP-20261125-029': 'configs/midnight_powell_geometry_v20.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
     'training_latest_end', 'model_fit_cutoff', 'selector_latest_end',
     'source_forecast_cutoff', 'gate_fit_cutoff', 'copula_calibration_latest_end',
     'native_texture_assumed_available_at',
+    'powell_geometry_available_at',
 )
 SNAPSHOT_FIELDS = (
     'session', 'mode', 'cutoff', 'end', 'contract', 'anchor', 'atr', 'valid',
@@ -54,6 +56,7 @@ SNAPSHOT_FIELDS = (
     'external_source_available_at', 'external_source_observation_date',
     'math_gjr_fit_end', 'math_gjr_fit_success',
     'native_texture_assumed_available_at',
+    'powell_geometry_available_at',
 )
 DATE_FIELDS = set(TIME_FIELDS) | {'cutoff', 'end'}
 
@@ -124,6 +127,8 @@ def verify_features(manifest):
         return verify_advance_features(manifest,fm)
     if normalized(manifest['feature_manifest']) == 'data/manifests/native_texture_features_v18.json':
         return verify_native_features(manifest,fm)
+    if normalized(manifest['feature_manifest']) == 'data/manifests/powell_geometry_features_v20.json':
+        return verify_powell_features(manifest,fm)
     assert normalized(manifest['feature_manifest']) == 'data/manifests/market_math_features_v8.json'
     assert normalized(fm['output']) == normalized(manifest['feature_input'])
     assert sha(fm['input']) == fm['input_sha256']
@@ -265,6 +270,40 @@ def verify_native_features(manifest,fm):
     assert metadata['native_rows_streamed']==fm['native_rows_streamed']==nm['native_5s_rows']
     assert metadata['native_sessions_seen']==fm['native_sessions_seen']
     assert sum(a['mode']=='midnight' and a['finite']==32 for a in metadata['availability'])==fm['complete_midnight_rows']
+    eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
+    assert len(eligible)==len({p['session'] for p in eligible})==1551
+    return fm,eligible
+
+
+def verify_powell_features(manifest,fm):
+    from scripts.build_powell_geometry_v20 import reconstruct,BARS,PORT
+    from src.features.powell_geometry_v20 import COLUMNS
+    from src.cli import json_safe
+    assert normalized(fm['parent_feature_manifest'])=='data/manifests/market_math_features_v8.json'
+    assert sha(fm['parent_feature_manifest'])==fm['parent_manifest_sha256']
+    verify_features(dict(feature_manifest=fm['parent_feature_manifest'],feature_input=fm['input'],
+        feature_input_sha256=fm['input_sha256'],holdout_price_rows_read=0))
+    assert sha(fm['input'])==fm['input_sha256']
+    assert normalized(manifest['feature_input'])==normalized(fm['output'])
+    assert sha(fm['output'])==fm['output_sha256']==manifest['feature_input_sha256']
+    assert normalized(fm['bar_cache'])==BARS and sha(BARS)==fm['bar_cache_sha256']
+    assert normalized(fm['source_port'])==PORT and sha(PORT)==fm['source_port_sha256']
+    assert fm['personal_pine_blob']=='1cd665dc79dde1de72b48ef0347339e095d3081a'
+    assert fm['original_fidelity_certified'] is False
+    assert sha(fm['feature_groups'])==fm['feature_groups_sha256']
+    assert read(fm['feature_groups'])['powell_geometry']==fm['new_columns']==COLUMNS
+    assert fm['holdout_price_rows_read']==manifest['holdout_price_rows_read']==0
+    old,new=read(fm['input']),read(fm['output'])
+    assert len(old)==len(new)==fm['rows']==4130
+    for a,b in zip(old,new):
+        for key in a:
+            if key not in ('features','feature_source_latest'):same_field(a,b,key,('Powell lineage',b['session']))
+        for key,value in a['features'].items():assert b['features'][key]==value
+        assert set(b['features'])==set(a['features'])|set(COLUMNS)
+        check_fences(b,timestamp(b['cutoff']),('Powell feature',b['session']))
+    rebuilt,metadata=reconstruct(old)
+    assert json_safe(rebuilt)==new,'Full Powell geometry recomputation mismatch'
+    for key,value in metadata.items():assert fm[key]==value
     eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
     assert len(eligible)==len({p['session'] for p in eligible})==1551
     return fm,eligible

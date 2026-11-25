@@ -1,0 +1,60 @@
+{
+  "experiment_id": "EXP-20261125-029",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_POWELL_GEOMETRY_V20_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/powell_geometry_examples_v20.json",
+  "feature_groups_file": "configs/powell_geometry_feature_groups_v20.json",
+  "feature_manifest": "data/manifests/powell_geometry_features_v20.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "powell_deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "powell_geometry"
+    ],
+    "powell_compact": [
+      "base",
+      "market",
+      "external",
+      "powell_geometry"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "smooth_scott"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Existing personal Powell port plus explicit research geometry, not certified original drawings or resting liquidity",
+    "Only closed-bar far-edge traversals through publication; current ATP unavailable and unused"
+  ],
+  "model_factories": {
+    "smooth_scott": {
+      "module": "src.models.smooth_rectangle_v12",
+      "class": "SmoothRectangle",
+      "kwargs": {
+        "bandwidth_rule": "scott"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

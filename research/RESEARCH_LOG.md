@@ -387,3 +387,20 @@ Recherche de noms de fichiers DBN/MBP/MBO/trades parquet surD:/Projets :
 seuls8artefacts de trades de backtests d’un autre projet apparaissent ;
 aucun prix de ces fichiers n’a été lu. Cela ne constitue pas un inventaire
 exhaustif de toutes les sources possibles ni des transactions classées disponibles.
+
+## 25 novembre 2026 — gel029, géométrie observée du port Powell
+
+30variables de géométrie OHLC dérivées du port personnel PowellV11, hash
+exact enregistré. Signaux sur2/3barres5m contiguës, connus à clôture ;
+franchissement de la borne éloignée calculé uniquement sur barres closes
+avant minuit. Les zones OB sont notre définition (range précédent),
+aucune certification des dessins originaux ni de véritables ordres au carnet.
+ATP courant indisponible àminuit : exclu. Deux contextes, Scott inchangé,
+quatre résultats prévus ; contrôles appariés022(full) et028(compact).
+4130instantanés recalculés et champs hérités inchangés, même1551séances,
+23cibles inconnues et absences pénalisées. Testfinal fermé, caps inchangés.
+Troistests nouveaux passent ; suite espace partagé182tests, vérification
+scopée178tests sans le nouveau fichier de confluence externe. Des fichiers
+orderflow non utilisés par029 sont modifiés en parallèle et exclus du gel.
+Aucun score029 calculé à ce stade. Protocole :
+docs/MIDNIGHT_POWELL_GEOMETRY_V20_PROTOCOL.md.

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261125-029",
+  "new_feature_tests": 3,
+  "workspace_full_tests": 182,
+  "scoped_tests": 178,
+  "parallel_unrelated_changes_excluded": true,
+  "feature_rows_recomputed": 4130,
+  "eligible_sessions": 1551,
+  "evaluations_planned": 4,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "original_indicator_fidelity_certified": false
+}

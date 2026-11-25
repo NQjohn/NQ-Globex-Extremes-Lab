@@ -100,3 +100,8 @@ compare le compact sans natives au compact027, paramètres identiques.
 
 H-v19-control : comparaison028 effectuée, W2 natif+0,64pp mais IC englobe0 ;
 W1 -0,32pp, également incertain. H-v18-native reste non confirmée.
+
+H-v20-Powell : la géométrie des gaps et ranges de retournement observés,
+non encore franchis jusqu’à publication, complète la distribution jointe
+apprise. EXP-029 préenregistré, quatre évaluations, mêmes contrôles Scott.
+Les flags sont issus d’une reconstruction personnelle, pas d’ordres observés.
