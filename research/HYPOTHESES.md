@@ -168,3 +168,8 @@ d'allocation aide les partitions conditionnelles sans modifier le support.
 EXP-035 préenregistré :2coordonnées fixes, deux méthodes×W1/W2, mêmes
 features et Scott. Pas de nouvelle information, seulement une représentation.
 207tests passent avant scores ; aucun résultat035 encore calculé.
+
+H-v27-range-balance résultat035 : non soutenue. PerteW1 de28succès nets,
+IC du delta entièrement négatif, perteW2 de4avec IC englobant0. L'inversibilité
+des coordonnées ne rend pas la perte de forêt ni ses partitions invariantes.
+Pas de retuning des axes/poids après scores sous cet identifiant.

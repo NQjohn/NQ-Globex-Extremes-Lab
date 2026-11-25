@@ -1,6 +1,16 @@
 # Model card — modèles de recherche
 
-Dernier lot034 : raffinement de la même masse Scott, contrôle exact022.
+Dernier lot035 : partitions log-amplitude/balance, paires historiques originales.
+Nouveau modèle263/1551W1 (16,9568 %),72/1551W2 (4,6422 %), sous contrôle.
+Vs022 : -1,8053pp[-2,9014;-0,7092] W1, -0,2579pp[-1,2250;+0,7092] W2.
+24succès gagnés/52perdusW1,29/33W2. Variation totale moyenne des quatre
+masses d'états0,03133, diagnostic de distribution et non gain calibré.
+Contrôle exact022 zones/caps/masses/probabilités sur3102lignes ;207tests,
+6204lignes/6180prévisions vérifiées. Aucun paramètre ajusté après gel.
+Références18,7621 %W1 /5,9317 %W2 conservées,30 %non atteints, caps
+inchangés, final fermé, aucune activation. Rapportv27.
+
+Historique034 : raffinement de la même masse Scott, contrôle exact022.
 Refined289/1551 W1 (18,6331 %),77/1551 W2 (4,9645 %) : aucun nouveau maximum.
 Vs contrôle -0,1290pp[-0,4513;+0,1934] /+0,0645pp[-0,2579;+0,3885].
 988zones changéesW1 et1211W2, déplacements médians2/1,75points.

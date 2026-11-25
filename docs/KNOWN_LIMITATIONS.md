@@ -148,3 +148,9 @@ de probabilité de succès calibrée. Incumbent préservé même si convergence
 manque ; aucune séance supprimée. Audit6180masses indépendant des optimisations,
 erreur2,22e-16. Références18,7621 %W1 /5,9317 %W2 inchangées, validation
 réutilisée et IC sans correction de sélection.30 %non atteints, final fermé.
+
+035 : coordonnées inversibles ne signifient pas prévisions équivalentes ni
+amélioration. La perte multi-sorties pèse différemment amplitude et balance,
+ce qui change les partitions et les poids des mêmes paires. Aucun nouveau
+signal, aucune calibration de masse affirmée. PerteW1 observée, référence
+022 conservée ;W2reste sous031.207tests,6204lignes vérifiées, final fermé.

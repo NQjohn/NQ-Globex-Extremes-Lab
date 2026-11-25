@@ -579,3 +579,14 @@ inversées ni de données fabriquées. Contrôle log1pH/log1pL exact022,
 même contexte/Scott/hyperparamètres, quatre évaluations.207tests passent,
 dont identité des coordonnées, support original, contrôle exact, warmup,
 poison courant et gardes. Protocolev27 figé avant scores, final fermé.
+
+035 terminé : contrôle exact022=291/1551W1,76/1551W2. Range/balance=263
+(16,9568 %) et72 (4,6422 %). Différences vs contrôle -1,8053pp
+[-2,9014;-0,7092] /-0,2579pp[-1,2250;+0,7092], aucune amélioration.
+Succès gagnés/perdus24/52W1,29/33W2 ;1073/1323zones modifiées. TV moyenne
+des masses des états0,031325, max0,162794, identique aux deux caps car même
+distribution. Simple effet de représentation, aucune nouvelle information.
+Audit6204lignes/6180prévisions, parité3102contrôles, sources/caps/ticks/fences,
+années/états/futur/métriques et hashes vérifiés.207tests avant scores,
+aucun modèle/paramètre modifié après512cb65. Rapportv27, résultats négatifs
+conservés ; références022W1/031W2,30 %non atteints, final fermé.

@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot035 : partitions amplitude/répartition, aucun nouveau maximum.
+Nouveau modèle16,96 %W1 /4,64 %W2 ;207tests réussis,6204lignes auditées.
+Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport035](reports/MIDNIGHT_RANGE_BALANCE_V27.md).
+
 Dernier lot034 : raffinement numérique du placement, aucun nouveau maximum.
 203tests réussis,6204lignes et6180masses de zones vérifiées séparément.
 Meilleurs conservés : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

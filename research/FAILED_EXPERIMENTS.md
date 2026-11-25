@@ -287,3 +287,10 @@ mais289/1551W1 et77/1551W2, sous291W1/92W2 conservés. Vs contrôle022
 et non calibré ; ne pas le présenter comme une couverture accrue. Optimisation
 locale multi-départs sans certificat global, pas une impossibilité universelle.
 203tests,6204lignes auditées, final fermé et aucune activation.
+
+035 : range/balance échoue à améliorer les partitions sur ce protocole.
+263/1551W1,72/1551W2, sous291/76du contrôle exact022 et sous92W2de031.
+W1 -1,8053pp[-2,9014;-0,7092],W2 -0,2579pp[-1,2250;+0,7092] vs contrôle.
+Support historique conservé, mais nouvelle géométrie des pertes de forêt.
+Aucun facteur/poids d'axe ajusté après lecture, ni conclusion universelle sur
+toutes les représentations.207tests,6204lignes auditées,30 %non atteints.
