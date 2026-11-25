@@ -1,0 +1,46 @@
+{
+  "config_sha256": "fe7e7a532a434b55167b2a220fc80a8833f5507ac1244f296509144279126452",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-016_midnight_quantile_direct_copula__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "2b4767bd5c0b4e61b87ae1c21e289a89c376678c70545926aaf23c421f2348d7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-016_midnight_quantile_direct_copula__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "cbfe9311ce5105f4cdfb8b9aee058a9e83923021d5803bf82907a6aab41fee5d"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-016_midnight_quantile_hurdle_copula__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "085f104dd643a85fd480401c8e5887702f2dcd93e1494f7627e55bdc22debd3f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-016_midnight_quantile_hurdle_copula__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "07aae11c25f858f1625ecd8ef630d2c57c77a4c3a13b23572be6fd9169adcebb"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-016_midnight_quantile_hurdle_ewma__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a315e48fa5f92f47dfb18d28c93f2e84031d254e87468f0f44e968f3944e245b"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-016_midnight_quantile_hurdle_ewma__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "78e1946378d8d57094633b65365a1bfe0dd00526dc01549642a6b2561b893f92"
+    }
+  ],
+  "model_source_manifests": []
+}

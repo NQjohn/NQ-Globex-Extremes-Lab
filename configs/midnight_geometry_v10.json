@@ -1,0 +1,35 @@
+{
+  "experiment_id": "EXP-20261125-019",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "target_joint_coverage": 0.30,
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": ["W1","W2"],
+  "protocol": "docs/MIDNIGHT_GEOMETRY_V10_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {"geometry_context": ["base","market","external","path","liquidity","vol_math","deviations","clock","calendar"]},
+  "methods_by_mode": {"midnight": ["geometry_compact","geometry_full"]},
+  "features_for_method": {"geometry_compact": ["geometry_context"],"geometry_full": ["geometry_context"]},
+  "direct_zone_forecast": true,
+  "source_library_definition": "src/models/regime_ensemble_v9.py:EXPERTS",
+  "model_factories": {
+    "geometry_compact": {"module":"src.models.geometry_gate_v10","class":"GeometryCoverageGate","kwargs":{"method":"geometry_compact"}},
+    "geometry_full": {"module":"src.models.geometry_gate_v10","class":"GeometryCoverageGate","kwargs":{"method":"geometry_full"}}
+  },
+  "limitations": [
+    "Two geometry-gate variants proposed before reading the detailed017results; no new019score used to select parameters",
+    "Original library17experts is frozen; current forecast geometry is known at publication but realized current truth stays opaque",
+    "Binary labels are expert joint coverage on already closed eligible sessions; unknown targets are failures",
+    "Equal total training weight per session reduces repeated-proposal influence but cannot remove within-session correlation",
+    "LightGBM gate scores are not calibrated coverage probabilities and confer no coverage guarantee",
+    "Exact original zones are selected per cap; no averaging, widening, later publication or denominator reduction",
+    "Original repeated-validation selection, partial macro vintages, calendar and ATR-proxy caveats remain",
+    "30percent is a target, not a claimed result; final test and production remain closed"
+  ]
+}

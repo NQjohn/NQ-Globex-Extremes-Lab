@@ -1,0 +1,315 @@
+"""Independent lineage, publication-fence and forecast audit for v9 lots015–018.
+
+Reads only the immutable pre-2025 feature cache and completed forecast journals.
+An absent predictive_rectangle_mass is normal for a direct ranking model: its
+ranking score must never be interpreted as a calibrated event probability.
+"""
+from __future__ import annotations
+
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import numpy as np
+import pandas as pd
+
+from src.evaluation.metrics import evaluate
+from src.prediction.zones import width
+from experiments.run_extensions_v7 import state_report
+
+
+ROOT = Path(__file__).resolve().parents[1]
+FINAL = pd.Timestamp('2025-01-01T00:00Z')
+CONFIGS = {
+    'EXP-20261125-015': 'configs/midnight_density_v9.json',
+    'EXP-20261125-016': 'configs/midnight_quantile_v9.json',
+    'EXP-20261125-017': 'configs/midnight_ensemble_v9.json',
+    'EXP-20261125-018': 'configs/midnight_coverage_v9.json',
+    # The geometry gate configuration is discovered by its immutable ID once
+    # the parent has frozen it; do not assume a future filename or model count.
+    'EXP-20261125-019': None,
+}
+TIME_FIELDS = (
+    'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
+    'training_latest_end', 'model_fit_cutoff', 'selector_latest_end',
+    'source_forecast_cutoff', 'gate_fit_cutoff', 'copula_calibration_latest_end',
+)
+SNAPSHOT_FIELDS = (
+    'session', 'mode', 'cutoff', 'end', 'contract', 'anchor', 'atr', 'valid',
+    'training_valid', 'input_reason', 'volatility_missing_age', 'volatility_policy',
+    'observed', 'hod', 'lod', 'future_hod', 'future_lod', 'feature_source_latest',
+    'external_source_available_at', 'external_source_observation_date',
+    'math_gjr_fit_end', 'math_gjr_fit_success',
+)
+DATE_FIELDS = set(TIME_FIELDS) | {'cutoff', 'end'}
+
+
+def path(relative):
+    p = (ROOT / relative).resolve()
+    if not p.is_relative_to(ROOT):
+        raise AssertionError('Artifact path leaves the research workspace')
+    return p
+
+
+def normalized(relative):
+    return str(Path(relative)).replace('\\', '/')
+
+
+def read(relative):
+    return json.loads(path(relative).read_text(encoding='utf-8'))
+
+
+def sha(relative):
+    with path(relative).open('rb') as f:
+        return hashlib.file_digest(f, 'sha256').hexdigest()
+
+
+def timestamp(value):
+    p = pd.Timestamp(value)
+    assert p.tzinfo is not None, 'Naive artifact timestamp'
+    return p
+
+
+def same_field(a, b, key, context):
+    av, bv = a.get(key), b.get(key)
+    if key in DATE_FIELDS and av is not None and bv is not None:
+        assert timestamp(av) == timestamp(bv), (context, key)
+    else:
+        assert av == bv, (context, key)
+
+
+def probability4(value, context):
+    if value is None:
+        return
+    p = np.asarray(value, dtype=float)
+    assert p.shape == (4,), (context, 'probability shape')
+    assert np.isfinite(p).all() and (p >= -1e-12).all(), (context, 'probability range')
+    assert abs(p.sum() - 1.) < 1e-9, (context, 'probability mass')
+
+
+def check_fences(row, cut, context):
+    additional = [key for key in row if key.endswith(('_fit_cutoff', '_fit_end',
+        '_latest_end', '_available_at', '_as_of'))]
+    for key in set(TIME_FIELDS) | set(additional):
+        if row.get(key) is not None:
+            assert timestamp(row[key]) <= cut, (context, key, 'future information')
+    if row.get('model_fit_cutoff') is not None and row.get('training_latest_end') is not None:
+        assert timestamp(row['training_latest_end']) <= timestamp(row['model_fit_cutoff']), (context, 'fit chronology')
+    if row.get('copula_calibration_latest_end') is not None:
+        assert row.get('model_fit_cutoff') is not None
+        assert timestamp(row['copula_calibration_latest_end']) <= timestamp(row['model_fit_cutoff']), (context, 'copula chronology')
+    if row.get('gate_fit_cutoff') is not None and row.get('selector_latest_end') is not None:
+        assert timestamp(row['selector_latest_end']) <= timestamp(row['gate_fit_cutoff']), (context, 'gate chronology')
+
+
+def verify_features(manifest):
+    fm = read(manifest['feature_manifest'])
+    assert normalized(manifest['feature_manifest']) == 'data/manifests/market_math_features_v8.json'
+    assert normalized(fm['output']) == normalized(manifest['feature_input'])
+    assert sha(fm['input']) == fm['input_sha256']
+    assert sha(fm['output']) == fm['output_sha256'] == manifest['feature_input_sha256']
+    assert normalized(fm['bar_cache']) == 'data/processed/databento_5m_all_contracts_2017_2024.parquet'
+    assert sha(fm['bar_cache']) == fm['bar_cache_sha256']
+    assert sha('configs/macro_schedules_v8.json') == fm['macro_config_sha256']
+    assert fm['holdout_price_rows_read'] == manifest['holdout_price_rows_read'] == 0
+    old, new = read(fm['input']), read(fm['output'])
+    assert len(old) == len(new) == fm['rows'] == 4130
+    for a, b in zip(old, new):
+        sid = b['session']
+        assert a['session'] == sid < '2025-01-01'
+        for key in a:
+            if key not in ['features', 'feature_source_latest']:
+                same_field(a, b, key, ('feature lineage', sid))
+        for key, value in a['features'].items():
+            assert b['features'][key] == value, ('legacy feature changed', sid, key)
+        check_fences(b, timestamp(b['cutoff']), ('feature', sid))
+        for kind in ['CPI', 'NFP', 'PPI']:
+            if not b['features']['macro_bls_known']:
+                assert b['features']['macro_' + kind] is None
+        if not b['features']['macro_fomc_known']:
+            assert b['features']['macro_FOMC'] is None
+    eligible = [p for p in new if p['mode'] == 'midnight' and '2019-01-01' <= p['session'] <= '2024-12-31']
+    assert len(eligible) == 1551
+    assert len({p['session'] for p in eligible}) == 1551
+    return fm, eligible
+
+
+def source_libraries(manifest):
+    libraries = {}
+    hashes = {}
+    source_rows = {}
+    for library in manifest.get('model_source_manifests', []):
+        entries = library['sources']
+        library_hash = hashlib.sha256(json.dumps(entries, sort_keys=True).encode()).hexdigest()
+        assert library_hash == library['library_sha256'], ('expert library digest', library['model'])
+        permitted = set()
+        for source in entries:
+            filename = normalized(source['file'])
+            assert filename.startswith('data/processed/') and filename.endswith('_journal.json')
+            if filename in hashes:
+                assert hashes[filename] == source['sha256']
+            else:
+                assert sha(source['file']) == source['sha256'], ('expert source digest', filename)
+            hashes[filename] = source['sha256']
+            permitted.add(filename)
+            if filename not in source_rows:
+                rows = read(source['file'])
+                assert len(rows) == 1551 and len({r['session'] for r in rows}) == 1551
+                for r in rows:
+                    assert r['mode'] == 'midnight' and r['session'] < '2025-01-01'
+                    check_fences(r, timestamp(r['cutoff']), ('expert source', filename, r['session']))
+                source_rows[filename] = {r['session']: r for r in rows}
+        libraries[library['model']] = dict(sha256=library_hash, files=permitted)
+    return libraries, hashes, source_rows
+
+
+def main(exp):
+    config_file = CONFIGS[exp]
+    if config_file is None:
+        matches = [str(p.relative_to(ROOT)) for p in (ROOT/'configs').glob('*.json')
+                   if json.loads(p.read_text(encoding='utf-8')).get('experiment_id') == exp]
+        assert len(matches) == 1, 'Exactly one frozen configuration must identify this experiment'
+        config_file = matches[0]
+    output_file = f'results/{exp}.json'
+    manifest_file = f'data/manifests/{exp}.json'
+    if not path(output_file).exists() or not path(manifest_file).exists():
+        raise FileNotFoundError('Experiment result and final manifest must both exist before this audit runs')
+    cfg, run, manifest = read(config_file), read(output_file), read(manifest_file)
+    assert cfg == run['config'] and cfg['experiment_id'] == run['experiment_id'] == exp
+    assert cfg['target_joint_coverage'] == .3 and cfg['holdout_start'] == '2025-01-01'
+    assert cfg['width_models'] == ['W1', 'W2'] and list(cfg['methods_by_mode']) == ['midnight']
+    assert not cfg['promote_to_production']
+    assert sha(config_file) == manifest['config_sha256']
+    assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
+    fm, eligible = verify_features(manifest)
+    expected_sessions = [r['session'] for r in eligible]
+    snapshots = {r['session']: r for r in eligible}
+    libraries, source_hashes, sources = source_libraries(manifest)
+    copied_expert_experiment = exp.endswith(('017', '019'))
+    feature_sets = cfg.get('feature_sets_by_mode', {}).get('midnight', cfg['feature_sets'])
+    expected_keys = {(method+'__'+feature, wm)
+        for method in cfg['methods_by_mode']['midnight']
+        for feature in feature_sets
+        if feature in cfg.get('features_for_method', {}).get(method, [feature])
+        for wm in cfg['width_models']}
+    if copied_expert_experiment:
+        assert set(libraries) == {model for model, _ in expected_keys}
+        assert source_hashes, 'Direct expert selection requires a hashed source library'
+    else:
+        assert not libraries
+    lookup = {(r['model'], r['width_model']): r for r in run['results']}
+    assert set(lookup) == expected_keys, 'Results do not match the frozen configuration'
+    assert len(lookup) == len(run['results']) == len(manifest['journals'])
+    seen = set()
+    count = published = state_count = copied = direct_null_mass = 0
+    controls = []
+    for item in manifest['journals']:
+        assert sha(item['file']) == item['sha256'], ('journal digest', item['file'])
+        rows = read(item['file'])
+        assert len(rows) == item['rows'] == 1551
+        assert [r['session'] for r in rows] == expected_sessions, 'Missing/reordered eligible sessions'
+        wm = Path(item['file']).stem.rsplit('_', 2)[-2]
+        model = rows[0]['feature_set']
+        key = model, wm
+        assert key in lookup and key not in seen
+        seen.add(key)
+        result = lookup[key]
+        assert result['mode'] == 'midnight'
+        for row in rows:
+            count += 1
+            sid = row['session']; context = exp, model, wm, sid
+            source = snapshots[sid]
+            assert row['mode'] == 'midnight' and row['feature_set'] == model and sid < '2025-01-01'
+            cut = timestamp(row['cutoff'])
+            local = cut.tz_convert('America/New_York')
+            assert cut < FINAL and local.strftime('%Y-%m-%d') == sid
+            assert local.hour == local.minute == local.second == local.microsecond == 0
+            assert timestamp(row['end']) > cut
+            for field in SNAPSHOT_FIELDS:
+                if field in source:
+                    same_field(row, source, field, context)
+            check_fences(row, cut, context)
+            probability4(row.get('state_probabilities'), context)
+            probability4(row.get('state_climatology'), context)
+            truth = row.get('hod') is not None and row.get('lod') is not None
+            if truth and row.get('observed') is not None:
+                h, l = row['observed']
+                assert row['hod'] >= h - 1e-9 and row['lod'] <= l + 1e-9
+                realized = int(row['hod'] > h + 1e-9) + 2*int(row['lod'] < l - 1e-9)
+                assert row['true_extension_state'] == realized, (context, 'realized-state contradiction')
+                state_count += 1
+            else:
+                assert row.get('true_extension_state') is None
+            if row['hod_zone'] is None:
+                assert row['lod_zone'] is None and row.get('reason'), context
+                continue
+            assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
+            published += 1
+            cap = width(wm, row['anchor'])
+            assert cap == row['width_cap']
+            for zone in ['hod_zone', 'lod_zone']:
+                lo, hi = row[zone]
+                assert np.isfinite([lo, hi]).all() and 0 <= hi-lo <= cap+1e-9, (context, zone)
+                assert abs(lo*4-round(lo*4)) < 1e-9 and abs(hi*4-round(hi*4)) < 1e-9, (context, 'tick')
+            assert row['hod_zone'][0] >= row['observed'][0] - 1e-9
+            assert row['lod_zone'][1] <= row['observed'][1] + 1e-9
+            mass = row.get('predictive_rectangle_mass')
+            if mass is not None:
+                assert np.isfinite(mass) and -1e-9 <= mass <= 1+1e-9, (context, 'predictive mass')
+            else:
+                direct_null_mass += 1
+            if row.get('coverage_rank_score') is not None:
+                assert row.get('coverage_score_is_calibrated') is False
+            if 'gate_score_is_calibrated_probability' in row:
+                assert row['gate_score_is_calibrated_probability'] is False
+            if copied_expert_experiment:
+                library = libraries[model]
+                assert row['expert_library_sha256'] == library['sha256']
+                selected = row['selected_expert']
+                selected_exp, selected_model = selected.split('/', 1)
+                filename = f'data/processed/{selected_exp}_midnight_{selected_model}_{wm}_journal.json'
+                assert filename in library['files']
+                chosen = sources[filename][sid]
+                for field in ['session','cutoff','end','contract','anchor','observed','hod','lod',
+                              'hod_zone','lod_zone','width_cap','state_probabilities']:
+                    same_field(row, chosen, field, (context, 'selected expert'))
+                assert timestamp(row['source_forecast_cutoff']) == cut
+                copied += 1
+        assert evaluate(rows) == result['metrics'], (exp, model, wm, 'metric recomputation')
+        assert state_report(rows) == result['formation_probability_metrics'], (exp, model, wm, 'state metric recomputation')
+        expected_future = [{**r, 'hod': r['future_hod'], 'lod': r['future_lod']} for r in rows]
+        assert evaluate(expected_future) == result['future_only_metrics'], (exp, model, wm, 'future-only metrics')
+        for year in range(2019, 2025):
+            assert evaluate([r for r in rows if r['session'].startswith(str(year))]) == result['by_year'][str(year)]
+        for state in range(4):
+            assert evaluate([r for r in rows if r.get('true_extension_state') == state]) == result['by_realized_extension_state'][str(state)]
+        if exp.endswith('015') and model == 'leaf_forest__deviations':
+            previous = read(f'data/processed/EXP-20261125-013_midnight_leaf_forest__deviations_{wm}_journal.json')
+            assert len(previous) == len(rows)
+            for old, new in zip(previous, rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities']:
+                    same_field(old, new, field, (exp, wm, 'control parity'))
+            controls.append(dict(model=model, width_model=wm, reference='EXP-20261125-013', parity='exact_zones_and_probabilities'))
+    assert seen == set(lookup)
+    if exp.endswith('015'):
+        assert len(controls) == 2
+    verification = dict(experiment_id=exp, journals=len(manifest['journals']), rows_verified=count,
+        forecasts_verified=published, feature_rows_verified=fm['rows'], eligible_sessions_per_journal=1551,
+        realized_states_verified=state_count, controls=controls,
+        immutable_expert_sources_verified=len(source_hashes), selected_expert_copies_verified=copied,
+        direct_forecasts_with_no_probability_mass=direct_null_mass,
+        metric_and_state_recomputation='passed', annual_and_state_metrics_recomputed=True,
+        future_only_metrics_recomputed=True, sha256='passed', legacy_features_unchanged=True,
+        width_violations=0, tick_violations=0, publication_fence_violations=0,
+        target_contradictions=0, holdout_price_rows_read=0)
+    path(f'results/{exp}_VERIFICATION.json').write_text(json.dumps(verification, indent=2)+'\n', encoding='utf-8')
+    print(json.dumps(verification, indent=2))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('experiment_id', choices=CONFIGS)
+    main(parser.parse_args().experiment_id)
