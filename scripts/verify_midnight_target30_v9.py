@@ -44,6 +44,7 @@ CONFIGS = {
     'EXP-20261125-030': 'configs/midnight_density_pool_v21.json',
     'EXP-20261125-031': 'configs/midnight_forecast_residual_v23.json',
     'EXP-20261125-032': 'configs/midnight_variance_clock_v24.json',
+    'EXP-20261125-033': 'configs/midnight_cross_asset_v25.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -51,6 +52,7 @@ TIME_FIELDS = (
     'source_forecast_cutoff', 'gate_fit_cutoff', 'copula_calibration_latest_end',
     'native_texture_assumed_available_at',
     'powell_geometry_available_at',
+    'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
     'session', 'mode', 'cutoff', 'end', 'contract', 'anchor', 'atr', 'valid',
@@ -60,6 +62,7 @@ SNAPSHOT_FIELDS = (
     'math_gjr_fit_end', 'math_gjr_fit_success',
     'native_texture_assumed_available_at',
     'powell_geometry_available_at',
+    'cross_asset_assumed_available_at',
 )
 DATE_FIELDS = set(TIME_FIELDS) | {'cutoff', 'end'}
 
@@ -132,6 +135,8 @@ def verify_features(manifest):
         return verify_native_features(manifest,fm)
     if normalized(manifest['feature_manifest']) == 'data/manifests/powell_geometry_features_v20.json':
         return verify_powell_features(manifest,fm)
+    if normalized(manifest['feature_manifest']) == 'data/manifests/cross_asset_features_v25.json':
+        return verify_cross_features(manifest,fm)
     assert normalized(manifest['feature_manifest']) == 'data/manifests/market_math_features_v8.json'
     assert normalized(fm['output']) == normalized(manifest['feature_input'])
     assert sha(fm['input']) == fm['input_sha256']
@@ -307,6 +312,51 @@ def verify_powell_features(manifest,fm):
     rebuilt,metadata=reconstruct(old)
     assert json_safe(rebuilt)==new,'Full Powell geometry recomputation mismatch'
     for key,value in metadata.items():assert fm[key]==value
+    eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
+    assert len(eligible)==len({p['session'] for p in eligible})==1551
+    return fm,eligible
+
+
+def verify_cross_features(manifest,fm):
+    from scripts.build_cross_asset_v25 import reconstruct
+    from src.features.cross_asset_v25 import COLUMNS,SYMBOLS
+    from src.cli import json_safe
+    parent=read(fm['parent_feature_manifest'])
+    assert sha(fm['parent_feature_manifest'])==fm['parent_manifest_sha256']
+    verify_features(dict(feature_manifest=fm['parent_feature_manifest'],feature_input=fm['input'],
+        feature_input_sha256=fm['input_sha256'],holdout_price_rows_read=0))
+    assert sha(fm['input'])==fm['input_sha256']==parent['output_sha256']
+    assert normalized(manifest['feature_input'])==normalized(fm['output'])
+    assert sha(fm['output'])==fm['output_sha256']==manifest['feature_input_sha256']
+    assert sha(fm['inventory'])==fm['inventory_sha256']
+    assert sha(fm['feature_groups'])==fm['feature_groups_sha256']
+    inventory=read(fm['inventory'])
+    assert [r['symbol'] for r in fm['asset_caches']]==list(SYMBOLS)
+    for r in fm['asset_caches']:
+        source=next(v for v in inventory['records'] if v['path']==r['source'])
+        # Raw external prices are logically filtered before returning to Python.
+        assert sha(r['cache'])==r['cache_sha256'] and r['rows']==source['between_2017_2024']
+        assert hashlib.file_digest(open(r['source'],'rb'),'sha256').hexdigest()==r['source_sha256']==source['sha256']
+        expected=pd.read_parquet(r['source'],columns=['open','high','low','close'],filters=[
+            (source['timestamp_column'],'>=',pd.Timestamp('2017-01-01T00:00Z')),
+            (source['timestamp_column'],'<',pd.Timestamp('2025-01-01T00:00Z'))])
+        cached=pd.read_parquet(path(r['cache']))
+        pd.testing.assert_frame_equal(expected,cached)
+        assert len(cached)==r['rows'] and cached.index.max()<FINAL
+        assert cached.index.is_monotonic_increasing and not cached.index.has_duplicates
+    old,new=read(fm['input']),read(fm['output'])
+    assert len(old)==len(new)==fm['rows']==4130
+    assert fm['new_columns']==list(COLUMNS) and fm['delivery_lag_seconds']==60
+    assert fm['spread_and_volume_excluded'] and not fm['historical_receipts_certified']
+    assert fm['holdout_price_rows_read']==manifest['holdout_price_rows_read']==0
+    for a,b in zip(old,new):
+        for key in a:
+            if key not in ['features','feature_source_latest']:same_field(a,b,key,('cross source',a['session']))
+        assert set(b['features'])==set(a['features'])|set(COLUMNS)
+        assert all(b['features'][k]==v for k,v in a['features'].items())
+        check_fences(b,timestamp(b['cutoff']),('cross snapshot',b['session']))
+    rebuilt,availability=reconstruct(old,fm['asset_caches'])
+    assert json_safe(rebuilt)==new and availability==fm['availability']
     eligible=[p for p in new if p['mode']=='midnight' and '2019-01-01'<=p['session']<='2024-12-31']
     assert len(eligible)==len({p['session'] for p in eligible})==1551
     return fm,eligible
@@ -546,9 +596,27 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'ATR Scott control parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
+        if exp.endswith('033') and model=='cross_baseline__fixed_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'cross baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032')):
+    if exp.endswith(('015','032','033')):
         assert len(controls) == 2
+    if exp.endswith('033'):
+        for wm in cfg['width_models']:
+            variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}
+            early=0
+            for i,sid in enumerate(expected_sessions):
+                f=snapshots[sid]['features']
+                if any(v is not None for k,v in f.items() if k.startswith(('cross_eurusd_','cross_xauusd_'))):break
+                early+=1
+                for k in ['availability','prices']:
+                    for field in ['hod_zone','lod_zone','state_probabilities','predictive_rectangle_mass']:
+                        same_field(variants['blank'][i],variants[k][i],field,(exp,wm,sid,'no-source era parity'))
+            assert early>1000
     assert count==1551*len(manifest['journals'])
     verification = dict(experiment_id=exp, journals=len(manifest['journals']), rows_verified=count,
         forecasts_verified=published, feature_rows_verified=fm['rows'], eligible_sessions_per_journal=1551,

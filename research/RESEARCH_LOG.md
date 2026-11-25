@@ -524,3 +524,14 @@ Protocole d'extractionv25 figé avant lectureOHLC, helper causal testé avec
 prix synthétiques. Cache pré2025 et protocole de modèle restent à construire.
 RapportCROSS_ASSET_V25_SOURCE_AUDIT, aucun achat, finalNQ fermé, caps inchangés.
 198tests passent dont2nouveaux. Aucun prix réel extrait par ce lot de sources.
+
+Préparation033 : cache séparé de1,350,570OHLC externes pré2025 construit
+depuis les trois sources approuvées ; aucune sourceNQ/NAS100 ouverte.
+4130snapshots reconstruits intégralement, anciens champs et features préservés.
+Contexte exploitable minuit :351EURUSD,358or,1GER40. GER40 exclu du modèle
+avant scores faute de disponibilité, conservé dans les artefacts de sources.
+Quatre comparaisons fixes ×W1/W2 :baseline022, blank de même dimension,
+disponibilité seule, prix complets. Pas de suppression de dates sans contexte.
+200tests passent, nouvelle invariance des prix masqués et des labels courants,
+parité synthétique du baseline et des designs augmentés avant sources.
+EXP-033 figé avant scores ; test final fermé, caps inchangés, aucune activation.

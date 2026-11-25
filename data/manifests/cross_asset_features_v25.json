@@ -1,0 +1,90 @@
+{
+  "input": "data/processed/market_math_examples_v8.json",
+  "input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "output": "data/processed/cross_asset_examples_v25.json",
+  "output_sha256": "a19aeca98aa8944d033767d7eaec459dc5dd6cfa9067583b8ce0687f30791674",
+  "parent_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "parent_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "inventory": "data/manifests/cross_asset_inventory_v25.json",
+  "inventory_sha256": "01269304b88aaeccaebe7f05164ef027956dd715e8a68eac82a29f404308ba06",
+  "asset_caches": [
+    {
+      "symbol": "EURUSD",
+      "source": "D:/Projets/luxalgo/data_cfd/blackbull_eurusd_p_m1.parquet",
+      "source_sha256": "ee704e1c4100f2b2fc5f7a16a62bca733a34e7ec2dbdea6e493da7f155949216",
+      "cache": "data/processed/cross_eurusd_m1_pre2025_v25.parquet",
+      "cache_sha256": "e67811bd6a4ba3c6996045c63f5deb0d6586d16d84c36132e9f44e2d7f9d0a38",
+      "rows": 500382,
+      "minimum": "2023-08-08 21:17:00+00:00",
+      "maximum": "2024-12-31 21:58:00+00:00"
+    },
+    {
+      "symbol": "XAUUSD",
+      "source": "D:/Projets/luxalgo/data_cfd/blackbull_xauusd_m1.parquet",
+      "source_sha256": "ca53c4c116c8c5a6d4f9be8c28791060846c2566d1bdcea8caf13de3cd719e79",
+      "cache": "data/processed/cross_xauusd_m1_pre2025_v25.parquet",
+      "cache_sha256": "4af31b6d073e008fdc4709120b78da1efc61cb3ae0c005d7e79eb6e10a2ecb67",
+      "rows": 492533,
+      "minimum": "2023-08-09 00:00:00+00:00",
+      "maximum": "2024-12-31 21:59:00+00:00"
+    },
+    {
+      "symbol": "GER40",
+      "source": "D:/Projets/luxalgo/data_cfd/blackbull_ger40_m1.parquet",
+      "source_sha256": "3b35800a836fc11fa077366199ac0ed04cd47625ad5030d177c8d334a15063d8",
+      "cache": "data/processed/cross_ger40_m1_pre2025_v25.parquet",
+      "cache_sha256": "2422b4302992880d126af3253593f3c891902367c1f3caf00a7f5bde74ddd8c7",
+      "rows": 357655,
+      "minimum": "2023-04-24 08:59:00+00:00",
+      "maximum": "2024-12-30 20:59:00+00:00"
+    }
+  ],
+  "feature_groups": "configs/cross_asset_feature_groups_v25.json",
+  "feature_groups_sha256": "4033a3fec2aa76c8bfa8cbb75c61276bc0bca5639626d775e895b2be80bc2c81",
+  "new_columns": [
+    "cross_eurusd_return_360_bps",
+    "cross_eurusd_return_60_bps",
+    "cross_eurusd_rv_360_bps",
+    "cross_eurusd_range_360_bps",
+    "cross_eurusd_position_360",
+    "cross_eurusd_coverage_360",
+    "cross_eurusd_staleness_minutes",
+    "cross_xauusd_return_360_bps",
+    "cross_xauusd_return_60_bps",
+    "cross_xauusd_rv_360_bps",
+    "cross_xauusd_range_360_bps",
+    "cross_xauusd_position_360",
+    "cross_xauusd_coverage_360",
+    "cross_xauusd_staleness_minutes",
+    "cross_ger40_return_360_bps",
+    "cross_ger40_return_60_bps",
+    "cross_ger40_rv_360_bps",
+    "cross_ger40_range_360_bps",
+    "cross_ger40_position_360",
+    "cross_ger40_coverage_360",
+    "cross_ger40_staleness_minutes"
+  ],
+  "rows": 4130,
+  "availability": {
+    "EURUSD": {
+      "midnight_with_prefix": 353,
+      "midnight_with_price_context": 351,
+      "eligible_with_price_context": 351
+    },
+    "XAUUSD": {
+      "midnight_with_prefix": 358,
+      "midnight_with_price_context": 358,
+      "eligible_with_price_context": 358
+    },
+    "GER40": {
+      "midnight_with_prefix": 1,
+      "midnight_with_price_context": 1,
+      "eligible_with_price_context": 1
+    }
+  },
+  "delivery_lag_seconds": 60,
+  "historical_receipts_certified": false,
+  "spread_and_volume_excluded": true,
+  "holdout_price_rows_read": 0,
+  "policy": "M1 duration60s plus assumed delivery60s; no current labels; missing context retained"
+}

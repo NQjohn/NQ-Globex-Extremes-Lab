@@ -1,0 +1,80 @@
+{
+  "experiment_id": "EXP-20261125-033",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_CROSS_ASSET_V25_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/cross_asset_examples_v25.json",
+  "feature_groups_file": "configs/cross_asset_feature_groups_v25.json",
+  "feature_manifest": "data/manifests/cross_asset_features_v25.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "fixed_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "cross_asset"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "cross_baseline",
+      "cross_blank",
+      "cross_availability",
+      "cross_prices"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Partial2023-2024 broker CFD bid context, no exchange-futures or flow claim",
+    "M1 duration60s plus assumed60s delivery lag, receipts uncertified, spread and volume excluded",
+    "GER40 source retained in cache but excluded from model for availability before scores",
+    "Blank and availability controls have identical dimensions; constant and informative fields can alter forest splits"
+  ],
+  "model_factories": {
+    "cross_baseline": {
+      "module": "src.models.cross_asset_v25",
+      "class": "CrossAssetRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "cross_blank": {
+      "module": "src.models.cross_asset_v25",
+      "class": "CrossAssetRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "cross_availability": {
+      "module": "src.models.cross_asset_v25",
+      "class": "CrossAssetRectangle",
+      "kwargs": {
+        "kind": "availability"
+      }
+    },
+    "cross_prices": {
+      "module": "src.models.cross_asset_v25",
+      "class": "CrossAssetRectangle",
+      "kwargs": {
+        "kind": "prices"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

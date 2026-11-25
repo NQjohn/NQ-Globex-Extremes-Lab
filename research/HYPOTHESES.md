@@ -142,3 +142,8 @@ du contexte causal supplémentaire. Source locale partielle2023–2024 trouvée,
 pas de résultat encore. Disponibilité incomplète conservée et explicitée ;
 les1551séances doivent rester dans les futurs scores. Spread rempli avec
 profil global exclu. Des contrôles appariés et un gel séparé sont nécessaires.
+
+H-v25-cross préenregistrée033 : deux actifs retenus avant scores selon
+disponibilité, baseline/blank/availability/prices pour isoler les effets de
+dimension et de présence des données. GER40 écarté du modèle car1contexte
+exploitable seulement. Aucun score033 calculé au gel,200tests passent.

@@ -32,3 +32,10 @@ and final-reserve/wrong-symbol rejection. These are correctness tests, not
 empirical forecasting results. No new joint coverage is reported by this audit.
 Full test suite:198passed, including2new cross-asset helper tests.
 Current references remain18.7621%W1 and5.9317%W2;30%not achieved.
+
+Subsequent preparation, before033 scores: separate pre2025 OHLC caches were
+extracted for the three approved assets,1,350,570rows. Full reconstruction
+verified4130feature rows with all legacy fields preserved. Usable eligible
+midnight price contexts:351EURUSD,358gold,1GER40. GER40 is excluded from033
+model context before performance evaluation. Source caches remain ignored;
+only manifests and aggregate diagnostics are versioned.200tests pass.
