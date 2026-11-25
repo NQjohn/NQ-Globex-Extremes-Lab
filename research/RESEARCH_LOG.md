@@ -513,3 +513,14 @@ Audit9306lignes/9270prévisions, métriques années/états/futur, facteurs,
 sources/caps/ticks/fences validés.196tests passaient avant scores ; aucun
 modèle/paramètre modifié après gel0ea407d. Références022W1/031W2 conservées.
 Rapportv24, test final fermé,30 %non atteints, aucune activation.
+
+Sourcev25 : inventaire inter-marchés borné14fichiers, uniquement horodatages
+et schémas,0colonne de prix décodée. ES/YM/RTY locaux ne couvrent pas2019–2024.
+Trois CFD BlackBull disponibles partiellement avant2025 : EURUSD.P500382,
+XAUUSD492533,GER40357655timestamps, débuts2023. Nouvelle piste de contexte,
+pas un résultat de modèle. Provenance cTrader UTC inspectée ; spreads exclus
+car fallback calculé sur tout historique, volume exclu, réception non certifiée.
+Protocole d'extractionv25 figé avant lectureOHLC, helper causal testé avec
+prix synthétiques. Cache pré2025 et protocole de modèle restent à construire.
+RapportCROSS_ASSET_V25_SOURCE_AUDIT, aucun achat, finalNQ fermé, caps inchangés.
+198tests passent dont2nouveaux. Aucun prix réel extrait par ce lot de sources.

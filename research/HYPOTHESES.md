@@ -136,3 +136,9 @@ Horloge issue de séances closes, ratio issu uniquement du préfixe connu.
 H-v24-clock-scale résultat032 : non confirmée. Prior sous contrôle aux
 deux caps ; updated sous contrôleW1, gain ponctuelW2 sans IC excluant0,
 et sous meilleure référence031. Ne pas régler le blend après ces scores.
+
+H-v25-cross : les rendements/variance pré-minuit EURUSD,or et GER40 apportent
+du contexte causal supplémentaire. Source locale partielle2023–2024 trouvée,
+pas de résultat encore. Disponibilité incomplète conservée et explicitée ;
+les1551séances doivent rester dans les futurs scores. Spread rempli avec
+profil global exclu. Des contrôles appariés et un gel séparé sont nécessaires.

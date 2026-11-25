@@ -124,3 +124,10 @@ certifiée de variance future. UpdatedW2 gagne ponctuellement face au
 contrôleATR, reste sous031 ; IC incluent0. Aucune modification post-score
 du blend/clips, aucune sélection par année ; limites sourcesv8 héritées.
 Meilleurs18,7621 %W1 /5,9317 %W2,30 %non atteints, final fermé.
+
+Sourcev25 : les CFD externes locaux ne couvrent qu'une partie de2023–2024,
+pas2019–2022. Source cTrader rétroextraite, récéptions historiques non
+certifiées, future hypothèse de délai60s à déclarer. Le champ spread utilise
+un fallback de profil global : exclu, avec volume. Des CFD EURUSD/or/GER40 ne
+prouvent aucune information prédictive NQ ; audit de temps seul, pas de score.
+Aucun fichier NAS100/NQ final ni colonne de prix n'a été décodé par cet audit.
