@@ -56,3 +56,6 @@ chronologiques, échelles ATR/points/racine. EXP-021 : aucun des six modèles
 ne bat les références ; meilleure couverture W1 16,57 %, W2 4,32 %.
 H-v12-smooth : lisser les masses conditionnelles discrètes en gardant les atomes
 zéro ; EXP-022 gelé avant scores (0806399), évaluation en cours.
+
+H-v12-smooth : score ponctuel favorable (18,76 % W1 / 5,48 % W2),
+mais IC des écarts englobant zéro ; hypothèse non confirmée, cible30 non atteinte.

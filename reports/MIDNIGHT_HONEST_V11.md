@@ -63,5 +63,5 @@ Extrêmes futurs seuls : 1.93 % (diagnostic distinct).
 30 % observés : non.
 Bootstrap circulaire blocs 10 séances, 2000 répétitions, seed 271828 ; IC sans correction de sélection.
 Le calendrier partiellement certifié, le proxy ATR et les vintages externes restent des limites héritées.
-Les scénarios transportés sont des prévisions estimées, pas de nouvelles données de marché.
+Les distributions estimées ne sont pas de nouvelles observations de marché ni des probabilités de succès calibrées.
 Audit : 18612 lignes et 18540 prévisions, métriques annuelles/états/futur recalculées ; caps, ticks, horodatages et hashes vérifiés.

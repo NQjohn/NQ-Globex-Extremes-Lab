@@ -1,5 +1,16 @@
 # NQ-Globex-Extremes-Lab
 
+25 novembre 2026 — reprise cible 30 %, expériences 021/022.
+16 évaluations supplémentaires sur les mêmes 1551 séances. Nouveau meilleur
+observé W1 : 18,7621 % (291/1551), smooth_scott ; W2 : 5,4803 %
+(85/1551), smooth_half_scott, expérience EXP-20261125-022.
+Gains +0,7737 / +0,3224 pp ; IC95 appariés [-0,58;+2,26] / [-1,10;+1,81]
+incluent zéro. Résultats exploratoires, aucune promotion ni activation.
+30 % non atteints ; test final fermé, caps inchangés, absences pénalisées.
+152 tests passent ; 24816 lignes et 24720 prévisions des deux lots auditées.
+Rapports : reports/MIDNIGHT_HONEST_V11.md et reports/MIDNIGHT_SMOOTH_V12.md.
+
+
 25 novembre 2026 — objectif utilisateur : 30 % de couverture conjointe à minuit.
 Trois agents ont étudié les densités conjointes, les quantiles/copules et la sélection
 causale d’experts, puis les scores de couverture, la géométrie et les paires HOD/LOD.
