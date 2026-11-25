@@ -1,6 +1,18 @@
 # Model card — modèles de recherche
 
-Dernier lot036 : adaptation de masse par âge ou ratio récent/ancien.
+Dernier lot037 : classifier des états et GMM conditionnelle de sévérités,
+scénarios prédictifs Sobol, jamais observations inventées. Compact251/1551W1
+(16,1831 %),68/1551W2 (4,3843 %) ; mélange242/1551W1 (15,6028 %),57/1551W2
+(3,6750 %), sous contrôles. Mélange vs compact -0,5803pp[-1,8698;+0,6447]
+W1 et-0,7092pp[-1,8698;+0,5158]W2, sans gain établi. Aucun repli GMM ni
+saturation de log-sévérité observé,384–385points/scénarios par publication.
+215tests,9306lignes/9270prévisions auditées ;6180masses/scénarios compact+
+mélange reconstruits, erreur de masse2,22e-16, états exacts. Baseline exact022.
+Contexte compact et lissage/scénarios sont des limites : pas de rejet universel
+des mélanges conditionnels. Références18,7621 %W1 /5,9317 %W2 conservées,
+30 %non atteints, caps inchangés, final fermé, aucune activation. Rapportv29.
+
+Historique036 : adaptation de masse par âge ou ratio récent/ancien.
 Âge259/1551W1 (16,6989 %),71/1551W2 (4,5777 %) ; ratio264/1551W1
 (17,0213 %),75/1551W2 (4,8356 %), sous contrôle exact022=291/76.
 DeltaW1 âge -2,0632pp[-3,2237;-0,8382],ratio -1,7408pp[-3,0319;-0,5158].

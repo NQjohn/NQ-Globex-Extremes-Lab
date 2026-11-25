@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot037 : mélange conditionnel et contrôle compact, sans nouveau maximum.
+215tests réussis,9306lignes auditées,6180masses/scénarios reconstruits.
+Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test2025+ fermé, aucune activation.
+[Rapport037](reports/MIDNIGHT_CONDITIONAL_MIXTURE_V29.md).
+
 Dernier lot036 : pondération par âge/régime, aucun nouveau maximum.
 211tests réussis,9306lignes auditées,9270masses recalculées séparément.
 Références conservées : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

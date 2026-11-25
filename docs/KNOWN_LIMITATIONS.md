@@ -162,3 +162,11 @@ extrêmes. La concentration de masse réduit le support effectif, sans gain ici.
 Recalcul9270masses via CDF indépendante de la sélection, facteurs partagés
 avec production figée : vérifie les calculs, pas l'hypothèse économique.
 211tests,9306lignes auditées, références conservées,30 %non atteints, final fermé.
+
+037 : scénarios paramétriques prédictifs, jamais données historiques. Les
+classes et sévérités ne sont pas calibrées, le compact6n'est pas le contexte
+complet022. Le lissage Scott sur64Sobol/composante ajoute une approximation,
+une GMM jointe optimise sa densité jointe et non directement la couverture.
+Aucun repli/nonconvergence ni log saturé observé, aucun gain. Audit séparé
+réutilise les générateurs et une CDF indépendante : vérifie le calcul,
+pas la validité externe du modèle.215tests,9306lignes auditées, final fermé.

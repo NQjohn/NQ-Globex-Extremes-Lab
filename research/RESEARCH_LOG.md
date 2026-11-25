@@ -626,3 +626,17 @@ Scénarios PRÉDICTIFS, jamais observations inventées. Sourcev8 seulement,
 pas de donnée additionnelle ni largeur modifiée.215tests passent dont
 conditionnement connu, contrôles exacts, poison direct sans cache du sélecteur,
 états/scénarios/replis/caps/fences. Paramètres figés avant scores, final fermé.
+
+037 terminé : baseline291/1551W1,76/1551W2 exact022 ;compact251/68,
+mélange242/57, soit15,6028 %/3,6750 %. Mélange vscompact -0,5803pp
+[-1,8698;+0,6447]W1 et-0,7092pp[-1,8698;+0,5158]W2. VsbaselineW1
+-3,1593pp[-4,6422;-1,8037], mais compact seul perd déjà2,5790pp ;
+séparer contexte et densité, pas de conclusion universelle sur la famille.
+Aucun repli d'état rare/GMM non convergée ni valeur log saturée sur1545
+publications,384–385scénarios chacune. Audit9306lignes/9270prévisions,
+sources/caps/ticks/fences/années/états/futur/hashes ; reconstruction séparée
+6180masses compact+mélange via générateurs figés et CDF indépendante,
+erreur max2,22e-16, vecteurs d'états exacts.215tests avant scores, aucun
+modèle/paramètre changé après813160e. Rapportv29, résultats négatifs et
+scénarios PRÉDICTIFS conservés en privé, pas de données de marché fabriquées.
+Références022W1/031W2,30 %non atteints, final fermé, aucune activation.

@@ -192,3 +192,9 @@ EXP-037 préenregistré, GMM conditionnelle avec états hurdle, deux contrôles
 baseline/compact, même Scott. Scénarios de modèle et non nouvelles données.
 215tests passent avant scores ; probabilités non calibrées et hypothèse
 gaussienne exploratoire, aucune garantie d'atteindre30%.
+
+H-v29-mixture résultat037 : non soutenue pour ce protocole. Perte ponctuelle
+face au contrôle compact avec IC incluant0, perte nette vsbaselineW1 mais
+contexte compact déjà plus faible. Tous états positifs ajustés sans repli ni
+saturation ; pas une défaillance de repli. Pas de retuning ni de rejet de
+toute densité paramétrique, probabilités/scénarios non calibrés.

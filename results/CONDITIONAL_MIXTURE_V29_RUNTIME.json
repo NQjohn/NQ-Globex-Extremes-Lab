@@ -1,0 +1,15 @@
+{
+  "experiment_id": "EXP-20261125-037",
+  "freeze": "813160e1300c67b5c46ad0055e2f2071391fb92d",
+  "evaluations": 6,
+  "controls": 4,
+  "tests_before_scores": 215,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "new_density_and_compact_zone_masses_recomputed": 6180,
+  "state_mass_vectors_recomputed": 6180,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

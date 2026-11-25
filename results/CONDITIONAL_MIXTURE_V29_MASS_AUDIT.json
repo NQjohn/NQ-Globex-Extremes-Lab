@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP-20261125-037",
+  "new_density_and_compact_zone_masses_recomputed": 6180,
+  "state_mass_vectors_recomputed": 6180,
+  "max_absolute_zone_mass_error": 2.220446049250313e-16,
+  "max_absolute_state_mass_error": 0.0,
+  "holdout_price_rows_read": 0,
+  "method": "Production samplers reconstructed without selector, independent CDF mass formula; baseline audited by exact022parity"
+}

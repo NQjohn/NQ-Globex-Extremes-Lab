@@ -302,3 +302,11 @@ et meilleurs291/92. PertesW1 vscontrôle -2,0632pp[-3,2237;-0,8382] et
 gain de couverture.211tests,9306lignes,9270masses recalculées,72fits
 de poids reconstruits. Ne pas retuner63/clips/C à partir de ces résultats.
 Pas une impossibilité de toute adaptation de régime, final fermé,30 %non atteints.
+
+037 : mélange conditionnel classifier+GMM ne gagne pas.242/1551W1 et57W2,
+sous contrôle compact251/68 et baseline291/76. Vscompact -0,5803pp
+[-1,8698;+0,6447] /-0,7092pp[-1,8698;+0,5158]. Aucun repli ni saturation
+de log-sévérité, donc pas une perte expliquée par ces gardes numériques.
+Six variables seulement, hypothèses lognormales,64Sobol/composante et Scott
+supplémentaire limitent l'interprétation. Pas de rejet universel des GMM.
+215tests,9306lignes,6180masses/scénarios reconstruits,30 %non atteints.
