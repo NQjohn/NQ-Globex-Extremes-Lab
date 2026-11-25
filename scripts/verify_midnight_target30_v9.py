@@ -42,6 +42,7 @@ CONFIGS = {
     'EXP-20261125-028': 'configs/midnight_native_ablation_v19.json',
     'EXP-20261125-029': 'configs/midnight_powell_geometry_v20.json',
     'EXP-20261125-030': 'configs/midnight_density_pool_v21.json',
+    'EXP-20261125-031': 'configs/midnight_forecast_residual_v23.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -322,6 +323,13 @@ def source_libraries(manifest):
         for source in entries:
             filename = normalized(source['file'])
             context_cache = filename == 'data/processed/market_math_examples_v8.json'
+            if source.get('origin_manifest') is not None:
+                assert sha(source['origin_manifest'])==source['origin_manifest_sha256']
+                origin=read(source['origin_manifest'])
+                if context_cache:
+                    assert normalized(origin['output'])==filename and origin['output_sha256']==source['sha256']
+                else:
+                    assert any(normalized(j['file'])==filename and j['sha256']==source['sha256'] for j in origin['journals'])
             assert filename.startswith('data/processed/') and (filename.endswith('_journal.json') or context_cache)
             if filename in hashes:
                 assert hashes[filename] == source['sha256']
@@ -372,11 +380,16 @@ def main(exp):
         for feature in feature_sets
         if feature in cfg.get('features_for_method', {}).get(method, [feature])
         for wm in cfg['width_models']}
-    if copied_expert_experiment:
+    if copied_expert_experiment or exp.endswith('031'):
         assert set(libraries) == {model for model, _ in expected_keys}
         assert source_hashes, 'Direct expert selection requires a hashed source library'
     else:
         assert not libraries
+    residual_ends={}
+    if exp.endswith('031'):
+        for filename,records in sources.items():
+            residual_ends[filename]=np.array([timestamp(r['end']).value for sid,r in sorted(records.items())
+                if r.get('hod') is not None and r.get('lod') is not None and r.get('hod_zone') is not None and r.get('lod_zone') is not None],dtype=np.int64)
     lookup = {(r['model'], r['width_model']): r for r in run['results']}
     assert set(lookup) == expected_keys, 'Results do not match the frozen configuration'
     assert len(lookup) == len(run['results']) == len(manifest['journals'])
@@ -432,6 +445,29 @@ def main(exp):
                 if not row.get('fallback'):
                     assert row['pool_uniform_prior_share']==.05
                     assert 1-1e-9<=row['pool_effective_support']<=row['training_samples']+1e-8
+            if exp.endswith('031'):
+                assert row['expert_library_sha256']==libraries[model]['sha256']
+                source_exp,source_model=row['source_residual_reference'].split('/',1)
+                filename=f'data/processed/{source_exp}_midnight_{source_model}_{wm}_journal.json'
+                assert filename in libraries[model]['files']
+                chosen=sources[filename][sid]
+                for key in ['cutoff','contract','anchor','atr','observed']:same_field(row,chosen,key,(context,'residual source'))
+                assert timestamp(row['source_forecast_cutoff'])==cut
+                ends=residual_ends[filename];count=int(np.searchsorted(ends,cut.value,side='right'))
+                assert row['residual_closed_candidates']==min(252,count)
+                if count<60:
+                    assert row['fallback'] and row['residual_calibration_samples']==row['calibration_samples']==0
+                    for key in ['hod_zone','lod_zone','state_probabilities']:same_field(row,chosen,key,(context,'cold source parity'))
+                    assert row['residual_fit_cutoff'] is None and row['residual_calibration_latest_end'] is None
+                else:
+                    assert not row['fallback']
+                    fit=timestamp(row['residual_fit_cutoff']);used=int(np.searchsorted(ends,fit.value,side='right'))
+                    assert 60<=used and row['residual_calibration_samples']==row['calibration_samples']==min(252,used)
+                    assert timestamp(row['residual_calibration_latest_end']).value==int(ends[used-1])
+                    assert timestamp(row['residual_calibration_latest_end'])<=fit<=cut
+                    assert fit.tz_convert('America/New_York').strftime('%Y-%m')==sid[:7]
+                    expected_mode='forest' if row['residual_method']=='conditional' and min(252,used)>=180 else 'uniform'
+                    assert row['residual_calibration_mode']==expected_mode
             cap = width(wm, row['anchor'])
             assert cap == row['width_cap']
             for zone in ['hod_zone', 'lod_zone']:

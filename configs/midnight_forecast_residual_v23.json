@@ -1,0 +1,62 @@
+{
+  "experiment_id": "EXP-20261125-031",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_FORECAST_RESIDUAL_V23_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "fixed_residual_context": [
+      "base",
+      "market",
+      "external",
+      "path"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "residual_uniform",
+      "residual_conditional"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Only closed source forecast errors calibrate current bands; source references chosen on consulted validation",
+    "W2 source inherits native60s delay assumption, historical receipts not certified",
+    "New residual scenarios are model distributions, not fabricated observations; original zones unchanged"
+  ],
+  "model_factories": {
+    "residual_uniform": {
+      "module": "src.models.forecast_residual_v23",
+      "class": "ForecastResidualCalibration",
+      "pass_columns": false,
+      "kwargs": {
+        "kind": "uniform"
+      }
+    },
+    "residual_conditional": {
+      "module": "src.models.forecast_residual_v23",
+      "class": "ForecastResidualCalibration",
+      "pass_columns": false,
+      "kwargs": {
+        "kind": "conditional"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

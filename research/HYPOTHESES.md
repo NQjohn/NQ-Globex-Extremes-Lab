@@ -118,3 +118,8 @@ H-v21-pool : non confirmée par030, les deux pools sous leur contrôle.
 Diagnosticv22 : médiane Hproche0, biais Lverslebas et grandes erreurs de
 queue. Une calibration causale sur résidus de prévisions closes est une
 hypothèse suivante, non testée, sans nouvelle performance annoncée.
+
+H-v23-residual: les erreurs fermees des simulations as-of apportent une
+calibration utile des centres et dispersions. EXP-031 preenregistre deux
+methodes fixes, minimum60/window252/conditional180, quatre evaluations.
+Current/future truth poison tests passent; aucune performance encore calculee.

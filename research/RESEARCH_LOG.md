@@ -472,3 +472,12 @@ inclus hors répertoires techniques exclus) : aucun SCID/NTD/QSH/TCK/TICK/DBN
 renvoyé dansD:/Projets,Documents,Downloads. Périmètre et limites dans
 data/manifests/tick_format_inventory_v22.json ; aucun prix décodé, pas une
 preuve d’absence sur tous supports ou services distants.
+
+EXP-20261125-031 pre-score: calibration des erreurs de simulations historiques
+as-of022/W1 et027/W2, jamais un historique de publications prospectives.
+Deux methodes fixes, uniformes ou conditionnelles, quatre evaluations.
+252 erreurs closes au maximum, minimum60, forest conditionnelle a180,
+recalibration mensuelle et placement Scott inchange. Protocolv23 et config
+figes avant scores;191tests passent dont4 nouveaux, trois sources verifiees
+contre leurs manifests originaux. Biais de selection des references explicite.
+Test2025+ ferme, caps identiques, originaux immuables, aucune activation.
