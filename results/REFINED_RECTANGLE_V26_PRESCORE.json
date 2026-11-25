@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261125-034",
+  "tests_before_scores": 203,
+  "new_tests": 3,
+  "evaluations_planned": 4,
+  "controls": 2,
+  "coarse_seeds": 4,
+  "optimizer": "L-BFGS-B",
+  "maxiter": 30,
+  "ftol": 1e-10,
+  "gtol": 1e-8,
+  "maxls": 20,
+  "acceptance_tolerance": 1e-12,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}

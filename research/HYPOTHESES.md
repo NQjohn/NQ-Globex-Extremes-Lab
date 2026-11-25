@@ -152,3 +152,8 @@ H-v25-cross résultat033 : non soutenue sur cette représentation/méthode et
 cette période partielle. Prix sous blank et références, faible différenceW1
 vs availability avec IC incluant0. Pas de conclusion universelle sur les
 relations entre actifs ; ne pas rechercher un seuil de disponibilité après scores.
+
+H-v26-selector : améliorer numériquement la masse du même rectangle prédictif
+peut améliorer la couverture par rapport à la grille022. EXP-034 préenregistré,
+deux méthodes×W1/W2 ; aucune étiquette courante dans l'optimisation.
+Masse monotone ne signifie pas succès réel accru : comparaison falsifiable.

@@ -549,3 +549,12 @@ passaient avant scores. Aucun modèle/paramètre changé après3d69add ; seul
 vérificateur renforcé (fermeture du handle source et contrôle du kind).
 Rapportv25 et journaux conservés, références022W1/031W2 inchangées.
 30 %non atteints, finalNQ fermé, aucune activation, aucune donnée brute publiée.
+
+EXP-034 pré-score : tester si la grille approximative de placement022 manque
+des maxima utiles de la même densité Scott. Forêt, contexte, distributions,
+bandwidths et caps identiques. Contrôle exact et raffinement numérique,
+quatre évaluations.4seeds, intérieur et faces zéro explicites, L-BFGS-B borné,
+gradient analytique, voisinage tick±1, acceptation uniquement si masse augmente
+de>1e-12. Pas de garantie globale ni de probabilité de succès calibrée.
+203tests passent avant scores, dont gradient/CDF, oracle synthétique ticks,
+atomes, parité contrôle et poison courant. Protocolev26 figé, final fermé.
