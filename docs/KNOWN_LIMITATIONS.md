@@ -104,3 +104,8 @@ pas preuve causale économique : W2+0,64pp[-0,45;+1,68], W1-0,32pp
 029 ne gagne pas globalement ; géométrie issue d’un port personnel et
 définitions de recherche, pas certification d’ordres au carnet ou des dessins
 originaux. Références18,76 %W1 /5,54 %W2,30 %non atteints.
+
+030 : pas de gain des pools fixes, pas de conclusion universelle. Le
+diagnosticv22 utilise les réalisations pour analyser les erreurs, jamais
+pour déplacer les zones courantes ; il ne constitue pas un score prédictif.
+Six absences sont incluses dans les23cibles inconnues, pas29échecs distincts.

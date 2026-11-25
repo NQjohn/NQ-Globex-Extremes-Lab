@@ -113,3 +113,8 @@ Aucune conclusion sur une méthode originale non identifiée ou du vrai flow.
 H-v21-pool : combinaison de masses conditionnelles sur support apparié,
 avant sélection du rectangle, dépasse un seul contexte régularisé. EXP-030
 préenregistré : deux pools fixes et un contrôle de régularisation identique.
+
+H-v21-pool : non confirmée par030, les deux pools sous leur contrôle.
+Diagnosticv22 : médiane Hproche0, biais Lverslebas et grandes erreurs de
+queue. Une calibration causale sur résidus de prévisions closes est une
+hypothèse suivante, non testée, sans nouvelle performance annoncée.

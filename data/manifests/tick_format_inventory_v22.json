@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-25",
+  "scope_roots": ["D:/Projets", "C:/Users/John/Documents", "C:/Users/John/Downloads"],
+  "method": "rg --files --hidden --no-ignore with explicit extension globs; filenames only",
+  "globs": ["*.scid", "*.ntd", "*.qsh", "*.tck", "*.tick", "*.dbn", "*.dbn.zst"],
+  "excluded_directories": ["node_modules", ".git", ".venv", "venv", "site-packages"],
+  "rg_exit_code": 1,
+  "rg_error_output": "",
+  "matched_files": [],
+  "price_rows_decoded": 0,
+  "limitations": "Bounded filename search as executed, not a claim that no tick source exists; other drives, formats, archives, remote accounts and excluded directories are not certified absent. No classification or market-price rows were read."
+}

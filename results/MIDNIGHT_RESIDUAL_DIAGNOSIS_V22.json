@@ -1,0 +1,535 @@
+{
+  "diagnostic_only": true,
+  "forecast_zones_modified": false,
+  "new_forecasts": false,
+  "final_test_opened": false,
+  "feature_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "training_regime_rows": 499,
+  "regime_threshold_training_latest_end": "2018-12-31T22:00:00+00:00",
+  "regime_edges": [
+    -4.7224605714561525,
+    -4.434441405617063,
+    -4.044235395542392
+  ],
+  "regime_feature": "log_atr_price",
+  "references": {
+    "W1": {
+      "experiment": "EXP-20261125-022",
+      "model": "smooth_scott__deviations",
+      "journal_sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3",
+      "metrics": {
+        "sessions": 1551,
+        "valid_predictions": 1545,
+        "missing_predictions": 6,
+        "unscorable_targets": 23,
+        "hod_accuracy": 0.38168923275306255,
+        "lod_accuracy": 0.4590586718246293,
+        "joint_accuracy": 0.18762088974854932,
+        "fully_successful": 291,
+        "partially_successful": 722,
+        "fully_failed": 538,
+        "mean_width": 50.0,
+        "median_width": 50.0,
+        "max_width": 50.0,
+        "mean_width_by_price": 0.0041853042213636695,
+        "mean_width_by_atr": 0.23643217332180871,
+        "mean_miss_distance": 94.83333333333333,
+        "median_error": 15.5,
+        "error_percentiles": [
+          15.5,
+          159.0,
+          213.875,
+          360.5374999999997
+        ],
+        "hod_ci95": [
+          0.3436492585428756,
+          0.41843971631205673
+        ],
+        "lod_ci95": [
+          0.4229368149580916,
+          0.4932301740812379
+        ],
+        "joint_ci95": [
+          0.15538362346872986,
+          0.22114764667956158
+        ]
+      },
+      "overall": {
+        "sessions": 1551,
+        "categories": {
+          "success": 291,
+          "high_only_miss": 421,
+          "low_only_miss": 301,
+          "both_miss": 515,
+          "missing_prediction": 6,
+          "uncertifiable_with_prediction": 17
+        },
+        "miss_direction_counts": {
+          "high_below": 364,
+          "high_above": 572,
+          "low_below": 649,
+          "low_above": 167
+        },
+        "uncertifiable_targets_total": 23,
+        "missing_with_uncertifiable_target": 6,
+        "scored_predictions": 1528,
+        "median_high_residual_atr": -0.002881807387971281,
+        "median_low_residual_atr": -0.04187800877867498,
+        "high_residual_atr_quantiles": [
+          -0.34189300911500464,
+          -0.002881807387971281,
+          0.5616788538757009
+        ],
+        "low_residual_atr_quantiles": [
+          -0.7569333806660983,
+          -0.04187800877867498,
+          0.25141717348810466
+        ],
+        "maximum_side_miss_points_quantiles": [
+          40.5,
+          83.0,
+          151.25,
+          231.95000000000005
+        ]
+      },
+      "by_known_regime": {
+        "0": {
+          "sessions": 3,
+          "categories": {
+            "success": 1,
+            "high_only_miss": 1,
+            "low_only_miss": 1,
+            "both_miss": 0,
+            "missing_prediction": 0,
+            "uncertifiable_with_prediction": 0
+          },
+          "miss_direction_counts": {
+            "high_below": 0,
+            "high_above": 1,
+            "low_below": 1,
+            "low_above": 0
+          },
+          "uncertifiable_targets_total": 0,
+          "missing_with_uncertifiable_target": 0,
+          "scored_predictions": 3,
+          "median_high_residual_atr": -0.20620068359314775,
+          "median_low_residual_atr": -0.08314543693272086,
+          "high_residual_atr_quantiles": [
+            -0.3074749056999938,
+            -0.20620068359314775,
+            0.3874895255349466
+          ],
+          "low_residual_atr_quantiles": [
+            -0.7274759205667868,
+            -0.08314543693272086,
+            0.24966262829890684
+          ],
+          "maximum_side_miss_points_quantiles": [
+            21.875,
+            28.5,
+            35.125,
+            39.1
+          ]
+        },
+        "1": {
+          "sessions": 121,
+          "categories": {
+            "success": 51,
+            "high_only_miss": 26,
+            "low_only_miss": 32,
+            "both_miss": 12,
+            "missing_prediction": 0,
+            "uncertifiable_with_prediction": 0
+          },
+          "miss_direction_counts": {
+            "high_below": 3,
+            "high_above": 35,
+            "low_below": 39,
+            "low_above": 5
+          },
+          "uncertifiable_targets_total": 0,
+          "missing_with_uncertifiable_target": 0,
+          "scored_predictions": 121,
+          "median_high_residual_atr": 0.030367809286566266,
+          "median_low_residual_atr": 0.01870380299717979,
+          "high_residual_atr_quantiles": [
+            -0.25746263937556224,
+            0.030367809286566266,
+            0.5385174803457818
+          ],
+          "low_residual_atr_quantiles": [
+            -0.9367285147787033,
+            0.01870380299717979,
+            0.2849003019616213
+          ],
+          "maximum_side_miss_points_quantiles": [
+            16.375,
+            49.5,
+            82.3125,
+            140.27500000000003
+          ]
+        },
+        "2": {
+          "sessions": 661,
+          "categories": {
+            "success": 142,
+            "high_only_miss": 180,
+            "low_only_miss": 136,
+            "both_miss": 196,
+            "missing_prediction": 1,
+            "uncertifiable_with_prediction": 6
+          },
+          "miss_direction_counts": {
+            "high_below": 138,
+            "high_above": 238,
+            "low_below": 256,
+            "low_above": 76
+          },
+          "uncertifiable_targets_total": 7,
+          "missing_with_uncertifiable_target": 1,
+          "scored_predictions": 654,
+          "median_high_residual_atr": 0.003058042947809874,
+          "median_low_residual_atr": -0.03363194496514085,
+          "high_residual_atr_quantiles": [
+            -0.34649479488630397,
+            0.003058042947809874,
+            0.6114770686259824
+          ],
+          "low_residual_atr_quantiles": [
+            -0.8416908809907048,
+            -0.03363194496514085,
+            0.24680771259752213
+          ],
+          "maximum_side_miss_points_quantiles": [
+            39.0,
+            73.625,
+            140.9375,
+            210.45000000000002
+          ]
+        },
+        "3": {
+          "sessions": 765,
+          "categories": {
+            "success": 97,
+            "high_only_miss": 214,
+            "low_only_miss": 132,
+            "both_miss": 307,
+            "missing_prediction": 4,
+            "uncertifiable_with_prediction": 11
+          },
+          "miss_direction_counts": {
+            "high_below": 223,
+            "high_above": 298,
+            "low_below": 353,
+            "low_above": 86
+          },
+          "uncertifiable_targets_total": 15,
+          "missing_with_uncertifiable_target": 4,
+          "scored_predictions": 750,
+          "median_high_residual_atr": -0.009665150489583078,
+          "median_low_residual_atr": -0.06099615861450922,
+          "high_residual_atr_quantiles": [
+            -0.36428123685869035,
+            -0.009665150489583078,
+            0.5319512357645819
+          ],
+          "low_residual_atr_quantiles": [
+            -0.6946057732843741,
+            -0.06099615861450922,
+            0.20116537680193577
+          ],
+          "maximum_side_miss_points_quantiles": [
+            47.5,
+            98.5,
+            170.25,
+            257.2500000000001
+          ]
+        },
+        "unknown": {
+          "sessions": 1,
+          "categories": {
+            "success": 0,
+            "high_only_miss": 0,
+            "low_only_miss": 0,
+            "both_miss": 0,
+            "missing_prediction": 1,
+            "uncertifiable_with_prediction": 0
+          },
+          "miss_direction_counts": {
+            "high_below": 0,
+            "high_above": 0,
+            "low_below": 0,
+            "low_above": 0
+          },
+          "uncertifiable_targets_total": 1,
+          "missing_with_uncertifiable_target": 1,
+          "scored_predictions": 0,
+          "median_high_residual_atr": null,
+          "median_low_residual_atr": null,
+          "high_residual_atr_quantiles": null,
+          "low_residual_atr_quantiles": null,
+          "maximum_side_miss_points_quantiles": null
+        }
+      }
+    },
+    "W2": {
+      "experiment": "EXP-20261125-027",
+      "model": "smooth_scott__native_compact",
+      "journal_sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd",
+      "metrics": {
+        "sessions": 1551,
+        "valid_predictions": 1545,
+        "missing_predictions": 6,
+        "unscorable_targets": 23,
+        "hod_accuracy": 0.2192134107027724,
+        "lod_accuracy": 0.3288201160541586,
+        "joint_accuracy": 0.05544809800128949,
+        "fully_successful": 86,
+        "partially_successful": 678,
+        "fully_failed": 787,
+        "mean_width": 24.17411003236246,
+        "median_width": 24.0,
+        "max_width": 41.25,
+        "mean_width_by_price": 0.0018411521946236052,
+        "mean_width_by_atr": 0.10525086101126348,
+        "mean_miss_distance": 94.20092928377153,
+        "median_error": 37.25,
+        "error_percentiles": [
+          37.25,
+          181.25,
+          232.5625,
+          379.4249999999997
+        ],
+        "hod_ci95": [
+          0.19729206963249515,
+          0.24049000644745325
+        ],
+        "lod_ci95": [
+          0.30303030303030304,
+          0.35589941972920697
+        ],
+        "joint_ci95": [
+          0.04319793681495809,
+          0.06769825918762089
+        ]
+      },
+      "overall": {
+        "sessions": 1551,
+        "categories": {
+          "success": 86,
+          "high_only_miss": 424,
+          "low_only_miss": 254,
+          "both_miss": 764,
+          "missing_prediction": 6,
+          "uncertifiable_with_prediction": 17
+        },
+        "miss_direction_counts": {
+          "high_below": 534,
+          "high_above": 654,
+          "low_below": 785,
+          "low_above": 233
+        },
+        "uncertifiable_targets_total": 23,
+        "missing_with_uncertifiable_target": 6,
+        "scored_predictions": 1528,
+        "median_high_residual_atr": -0.017620888492015763,
+        "median_low_residual_atr": -0.06800487543569556,
+        "high_residual_atr_quantiles": [
+          -0.41763457217180877,
+          -0.017620888492015763,
+          0.5417312351411263
+        ],
+        "low_residual_atr_quantiles": [
+          -0.7760710878773895,
+          -0.06800487543569556,
+          0.26759699150951444
+        ],
+        "maximum_side_miss_points_quantiles": [
+          39.75,
+          86.625,
+          154.3125,
+          235.25
+        ]
+      },
+      "by_known_regime": {
+        "0": {
+          "sessions": 3,
+          "categories": {
+            "success": 0,
+            "high_only_miss": 1,
+            "low_only_miss": 0,
+            "both_miss": 2,
+            "missing_prediction": 0,
+            "uncertifiable_with_prediction": 0
+          },
+          "miss_direction_counts": {
+            "high_below": 2,
+            "high_above": 1,
+            "low_below": 2,
+            "low_above": 0
+          },
+          "uncertifiable_targets_total": 0,
+          "missing_with_uncertifiable_target": 0,
+          "scored_predictions": 3,
+          "median_high_residual_atr": -0.15132469521755199,
+          "median_low_residual_atr": -0.3076381166510672,
+          "high_residual_atr_quantiles": [
+            -0.2632203619022041,
+            -0.15132469521755199,
+            0.4410713977197379
+          ],
+          "low_residual_atr_quantiles": [
+            -0.952082925572877,
+            -0.3076381166510672,
+            0.023685725689130896
+          ],
+          "maximum_side_miss_points_quantiles": [
+            25.625,
+            36.25,
+            55.875,
+            67.65
+          ]
+        },
+        "1": {
+          "sessions": 121,
+          "categories": {
+            "success": 12,
+            "high_only_miss": 38,
+            "low_only_miss": 28,
+            "both_miss": 43,
+            "missing_prediction": 0,
+            "uncertifiable_with_prediction": 0
+          },
+          "miss_direction_counts": {
+            "high_below": 27,
+            "high_above": 54,
+            "low_below": 62,
+            "low_above": 9
+          },
+          "uncertifiable_targets_total": 0,
+          "missing_with_uncertifiable_target": 0,
+          "scored_predictions": 121,
+          "median_high_residual_atr": 0.039703233529534615,
+          "median_low_residual_atr": -0.09210057533154542,
+          "high_residual_atr_quantiles": [
+            -0.2375804827480832,
+            0.039703233529534615,
+            0.5255007563260127
+          ],
+          "low_residual_atr_quantiles": [
+            -1.0057424533675317,
+            -0.09210057533154542,
+            0.09030475232097958
+          ],
+          "maximum_side_miss_points_quantiles": [
+            16.25,
+            34.0,
+            81.75,
+            134.60000000000002
+          ]
+        },
+        "2": {
+          "sessions": 661,
+          "categories": {
+            "success": 46,
+            "high_only_miss": 177,
+            "low_only_miss": 120,
+            "both_miss": 311,
+            "missing_prediction": 1,
+            "uncertifiable_with_prediction": 6
+          },
+          "miss_direction_counts": {
+            "high_below": 204,
+            "high_above": 284,
+            "low_below": 314,
+            "low_above": 117
+          },
+          "uncertifiable_targets_total": 7,
+          "missing_with_uncertifiable_target": 1,
+          "scored_predictions": 654,
+          "median_high_residual_atr": 0.009469536399054863,
+          "median_low_residual_atr": -0.046182862742630074,
+          "high_residual_atr_quantiles": [
+            -0.4044255111312793,
+            0.009469536399054863,
+            0.5840187713265279
+          ],
+          "low_residual_atr_quantiles": [
+            -0.8256745901532474,
+            -0.046182862742630074,
+            0.34600130487105224
+          ],
+          "maximum_side_miss_points_quantiles": [
+            35.75,
+            75.375,
+            139.5625,
+            202.25000000000017
+          ]
+        },
+        "3": {
+          "sessions": 765,
+          "categories": {
+            "success": 28,
+            "high_only_miss": 208,
+            "low_only_miss": 106,
+            "both_miss": 408,
+            "missing_prediction": 4,
+            "uncertifiable_with_prediction": 11
+          },
+          "miss_direction_counts": {
+            "high_below": 301,
+            "high_above": 315,
+            "low_below": 407,
+            "low_above": 107
+          },
+          "uncertifiable_targets_total": 15,
+          "missing_with_uncertifiable_target": 4,
+          "scored_predictions": 750,
+          "median_high_residual_atr": -0.028413075079865895,
+          "median_low_residual_atr": -0.08382490511362534,
+          "high_residual_atr_quantiles": [
+            -0.4369541775252291,
+            -0.028413075079865895,
+            0.47782561923919203
+          ],
+          "low_residual_atr_quantiles": [
+            -0.742851149064018,
+            -0.08382490511362534,
+            0.2700353135742815
+          ],
+          "maximum_side_miss_points_quantiles": [
+            55.0,
+            103.25,
+            182.25,
+            266.025
+          ]
+        },
+        "unknown": {
+          "sessions": 1,
+          "categories": {
+            "success": 0,
+            "high_only_miss": 0,
+            "low_only_miss": 0,
+            "both_miss": 0,
+            "missing_prediction": 1,
+            "uncertifiable_with_prediction": 0
+          },
+          "miss_direction_counts": {
+            "high_below": 0,
+            "high_above": 0,
+            "low_below": 0,
+            "low_above": 0
+          },
+          "uncertifiable_targets_total": 1,
+          "missing_with_uncertifiable_target": 1,
+          "scored_predictions": 0,
+          "median_high_residual_atr": null,
+          "median_low_residual_atr": null,
+          "high_residual_atr_quantiles": null,
+          "low_residual_atr_quantiles": null,
+          "maximum_side_miss_points_quantiles": null
+        }
+      }
+    }
+  }
+}

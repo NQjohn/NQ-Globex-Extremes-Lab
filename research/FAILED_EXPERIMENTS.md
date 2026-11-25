@@ -222,3 +222,34 @@ minuit. Calendrier partiellement certifié et réception nominale hérités.
 Testfinal2025+ fermé, caps inchangés, aucune promotion. Rapport :
 reports/MIDNIGHT_POWELL_GEOMETRY_V20.md. Le travail de confluence fixe
 parallèle reste distinct de cette ablation de variables apprises.
+
+## 25 novembre 2026 — bilan030 et diagnostic des résidus
+
+Six résultats figés au fc08984, mêmes1551séances. Contrôle régularisé :
+18,69761 %W1 /4,90006 %W2 ; pool arithmétique17,92392 %/4,70664 % ;
+pool logarithmique17,60155 %/4,57769 %. Aucun gain sur022W1/027W2.
+Face au même contrôle régularisé, logarithmiqueW1 -1,10pp
+IC95[-2,00;-0,26] ; arithmétiqueW1 -0,77pp[-1,68;+0,06].
+Ces règles fixes ne confirment pas l’hypothèse, sans conclusion sur tous les
+pools possibles. 187tests passent avant scores ;9306lignes/9270prévisions
+auditées, masses/membres/support effectif/fences/caps/ticks/hashes et
+métriques annuelles/états/futur vérifiés. 30 %non atteints, final fermé.
+Rapport :reports/MIDNIGHT_DENSITY_POOL_V21.md.
+
+Diagnostic après clôture des références, sans nouvelle prévision ni correction :
+W1 291succès,421échecs Hseul,301Lseul,515deux,6absences et17cibles
+noncertifiables avec prévision. Les6absences ont aussi des cibles inconnues :
+les23cibles inconnues ne doivent pas être ajoutées encore aux6absences.
+Résidu médianW1 H≈-0,0029ATR, L≈-0,0419ATR ; médiane de la plus grande
+distance hors zone sur les échecs mesurables83points. Régimes définis
+uniquement sur le log(ATR/prix) des séances closes avant2019. Aucun score
+rétrospectivement corrigé ni intervalle élargi n’est calculé.
+Rapport :reports/MIDNIGHT_RESIDUAL_DIAGNOSIS_V22.md. Cette observation motive
+un futur test de calibration sur erreurs de prévisions antérieures closes,
+pas un déplacement vers les extrêmes réalisés de la séance courante.
+
+Recherche de formats natifs supplémentaires (noms seulement, dossiers ignorés
+inclus hors répertoires techniques exclus) : aucun SCID/NTD/QSH/TCK/TICK/DBN
+renvoyé dansD:/Projets,Documents,Downloads. Périmètre et limites dans
+data/manifests/tick_format_inventory_v22.json ; aucun prix décodé, pas une
+preuve d’absence sur tous supports ou services distants.

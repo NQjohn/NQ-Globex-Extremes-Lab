@@ -425,6 +425,13 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('030'):
+                rule=row['model_family'].removeprefix('pool_')
+                assert row['density_pool']==rule
+                assert row['pool_members']==(1 if row.get('fallback') or rule=='reference' else 3)
+                if not row.get('fallback'):
+                    assert row['pool_uniform_prior_share']==.05
+                    assert 1-1e-9<=row['pool_effective_support']<=row['training_samples']+1e-8
             cap = width(wm, row['anchor'])
             assert cap == row['width_cap']
             for zone in ['hod_zone', 'lod_zone']:

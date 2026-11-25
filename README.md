@@ -1,5 +1,9 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot : 030, six évaluations de combinaison de distributions, sans gain.
+Meilleurs observés conservés : **18,76 % W1** et **5,54 % W2**.
+**30 % non atteints.** 187 tests passent, test final fermé, caps inchangés.
+
 Dernier lot : 029, quatre évaluations de géométrie Powell apprise, sans gain.
 Meilleurs observés conservés : **18,76 % W1** et **5,54 % W2**.
 **30 % non atteints.** Test final fermé, caps inchangés, aucune activation.
