@@ -241,3 +241,5 @@ H-v33-reference resultat041 : ajout archive Quant/Kestrel non soutenu par gain r
 H-v34-future: baseline final extensions embed historical prefix censoring. Same-date future excursion pairs transported through current barriers may retain useful information. Transport-vs-baseline isolates representation plus Scott atoms/bandwidth effects; learned-vs-transport isolates partition targets. Six fixed evaluations, no post-score tuning or presupposed gain.
 
 H-v34-future resultat042 : hypothese non soutenue par gain robuste ; transport seul sous baseline, apprendre U,D perd encore W1. Le contraste learned-vs-baseline est negatif avec IC95 excluant0W1. Pas de conclusion universelle sur toute modelisation de futur. Pas de retuning sous042.
+
+H-v35-policy: partitioning for best-action coverage may allocate capacity more directly than vector membership variance. MatchedL2/decision contrast isolates gain formula; comparisons with Scott also change rendering and objective. No claim30 achievable, no action-grid retuning after scores.

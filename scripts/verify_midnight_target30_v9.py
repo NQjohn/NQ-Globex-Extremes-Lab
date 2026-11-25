@@ -54,6 +54,7 @@ CONFIGS = {
     'EXP-20261125-040': 'configs/midnight_sequence_analogue_v32.json',
     'EXP-20261125-041': 'configs/midnight_reference_context_v33.json',
     'EXP-20261125-042': 'configs/midnight_future_transport_v34.json',
+    'EXP-20261125-043': 'configs/midnight_coverage_policy_v35.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -526,6 +527,22 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('043'):
+                kind=row['model_family'].removeprefix('policy_')
+                assert row['coverage_policy_criterion']==kind
+                if kind!='baseline':
+                    assert row['coverage_policy_actions']==64
+                    assert row['coverage_policy_score_is_calibrated'] is False
+                    assert row['coverage_policy_is_density'] is False
+                    assert row['state_probabilities'] is None and row['predictive_rectangle_mass'] is None
+                    scores=np.asarray(row['coverage_policy_scores'])
+                    assert scores.shape==(64,) and np.isfinite(scores).all() and (scores>=0).all() and (scores<=1).all()
+                    action=int(np.argmax(scores))
+                    assert action==row['coverage_policy_selected_action']
+                    assert row['coverage_policy_selected_score']==scores[action]
+                    from src.models.coverage_policy_v35 import action_zones
+                    hz,lz,cap=action_zones(source,wm,action)
+                    assert row['hod_zone']==list(hz) and row['lod_zone']==list(lz) and row['width_cap']==cap
             if exp.endswith('042'):
                 kind=row['model_family'].removeprefix('future_')
                 assert row['future_transport_method']==kind
@@ -818,8 +835,15 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'future transport baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('043') and model=='policy_baseline__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'coverage policy baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

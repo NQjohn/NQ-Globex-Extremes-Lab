@@ -1,0 +1,22 @@
+{
+  "experiment_id": "EXP-20261125-043",
+  "tests_before_scores": 241,
+  "new_tests": 7,
+  "evaluations_planned": 6,
+  "controls": 2,
+  "eligible_sessions": 1551,
+  "actions": 64,
+  "action_menu_source": "distribution_forest_v15.GRID",
+  "custom_models_per_cap": true,
+  "trees": 128,
+  "max_depth": 6,
+  "min_leaf": 20,
+  "max_features": 0.8,
+  "seed": 271828,
+  "strict_positive_gain_stopping": true,
+  "custom_score_is_density": false,
+  "custom_score_is_calibrated": false,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}
