@@ -1,0 +1,53 @@
+{
+  "experiment_id": "EXP-20261125-018",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_COVERAGE_V9_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ],
+    "compact": [
+      "base",
+      "path",
+      "vol_math"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "coverage_boost"
+    ]
+  },
+  "limitations": [
+    "Midnight only, target30 is not assumed achieved",
+    "ALL1551 sessions; missing forecasts and23 unknown targets failures",
+    "No final-test data or width modifications",
+    "Joint classifier ranking scores are not calibrated coverage probabilities",
+    "Training proposal distribution pooled from closed training data; finite candidate grid limits optimizer",
+    "Repeatedly consulted validation, no multiple-comparison correction, no live activation"
+  ],
+  "model_factories": {
+    "coverage_boost": {
+      "module": "src.models.coverage_score_v9",
+      "class": "CoverageScoreDistribution"
+    }
+  },
+  "target_joint_coverage": 0.3
+}

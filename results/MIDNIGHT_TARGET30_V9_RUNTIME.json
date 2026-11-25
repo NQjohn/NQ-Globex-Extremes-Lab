@@ -1,0 +1,22 @@
+{
+  "experiments": [
+    "EXP-20261125-015",
+    "EXP-20261125-016",
+    "EXP-20261125-017",
+    "EXP-20261125-018"
+  ],
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "numba": "0.67.0",
+    "threadpoolctl": "3.6.0",
+    "pyarrow": "24.0.0",
+    "lightgbm": "4.6.0"
+  },
+  "threads_per_process": 1,
+  "tests_before_scores": 123,
+  "current_query_outcomes_stripped": true
+}

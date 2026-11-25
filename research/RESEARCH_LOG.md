@@ -157,3 +157,14 @@ pas. Baselines browniennes/t4 ne battent pas les anciens meilleurs globaux.
 80652 lignes,80470 prévisions et4130 snapshots audités ; métriques recalculées,
 contrôles identiques, caps et test final préservés. Bilan :reports/MARKET_MATH_V8.md.
 
+# 25 novembre2026 — nouvelle cible30% à minuit et travail multi-agents
+
+L'utilisateur remplace la cible intermédiaire par30% **à minuit** et demande
+explicitement plusieurs agents. Trois branches préparent densité conjointe015,
+quantiles/couple016 et sélection causale d'experts017. Agent principal : objectif
+joint direct018 et intégration.26nouveauxrésultats plus2contrôles préenregistrés.
+123tests passent avant scores. Revue croisée des champs courants, des pools de
+propositions et des calendriers de fit ; vérité/certification future expurgée
+de toute requêtecourante. Testfinal fermé, caps/population inchangés.
+Les résultats des nouveauxmodèles ne sont pas encore consultés à ce gel.
+

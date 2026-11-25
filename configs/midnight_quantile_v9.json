@@ -1,0 +1,74 @@
+{
+  "experiment_id": "EXP-20261125-016",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_QUANTILE_V9_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "quantile_direct_copula",
+      "quantile_hurdle_copula",
+      "quantile_hurdle_ewma"
+    ]
+  },
+  "limitations": [
+    "Target30%joint at midnight is an objective, never an assumed result",
+    "All1551 eligible sessions retained; missing forecasts and23 unknown targets are failures",
+    "W1=50 total points per zone andW2=50*anchor/27000 unchanged; .25ticks",
+    "Final NQ reserve>=2025 remains closed",
+    "Historical validation repeatedly consulted; selection and multiple comparisons exploratory",
+    "Hurdle states are marginalized at prediction, never taken from current realized labels",
+    "Copula PIT pairs and state calibration use a chronological closed suffix excluded from fitting",
+    "Fixed seven quantiles and monotone rearrangement approximate tails; no conditional coverage guarantee",
+    "Rare missing calibration states use an explicit independence assumption, not invented market observations",
+    "Original v8 calendar, latency, ATR proxy and IV vintage limitations remain"
+  ],
+  "model_factories": {
+    "quantile_direct_copula": {
+      "module": "src.models.quantile_density_v9",
+      "class": "MonthlyQuantileDensity",
+      "kwargs": {
+        "kind": "quantile_direct_copula",
+        "manage_threads": false
+      }
+    },
+    "quantile_hurdle_copula": {
+      "module": "src.models.quantile_density_v9",
+      "class": "MonthlyQuantileDensity",
+      "kwargs": {
+        "kind": "quantile_hurdle_copula",
+        "manage_threads": false
+      }
+    },
+    "quantile_hurdle_ewma": {
+      "module": "src.models.quantile_density_v9",
+      "class": "MonthlyQuantileDensity",
+      "kwargs": {
+        "kind": "quantile_hurdle_ewma",
+        "manage_threads": false
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

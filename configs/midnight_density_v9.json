@@ -1,0 +1,81 @@
+{
+  "experiment_id": "EXP-20261125-015",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_DENSITY_V9_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "leaf_forest",
+      "joint_bins_fixed",
+      "joint_bins_quantile",
+      "joint_autoreg",
+      "joint_product_bins"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "Categorical conditional densities retain finite empirical support; unsupported Cartesian cells are discarded rather than fabricated",
+    "Autoregressive first-side bin is marginalized, never supplied from current realized HOD",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved"
+  ],
+  "model_factories": {
+    "joint_bins_fixed": {
+      "module": "src.models.joint_density_v9",
+      "class": "JointDensityDistribution",
+      "kwargs": {
+        "kind": "joint_bins_fixed",
+        "manage_threads": false
+      }
+    },
+    "joint_bins_quantile": {
+      "module": "src.models.joint_density_v9",
+      "class": "JointDensityDistribution",
+      "kwargs": {
+        "kind": "joint_bins_quantile",
+        "manage_threads": false
+      }
+    },
+    "joint_autoreg": {
+      "module": "src.models.joint_density_v9",
+      "class": "JointDensityDistribution",
+      "kwargs": {
+        "kind": "joint_autoreg",
+        "manage_threads": false
+      }
+    },
+    "joint_product_bins": {
+      "module": "src.models.joint_density_v9",
+      "class": "JointDensityDistribution",
+      "kwargs": {
+        "kind": "joint_product_bins",
+        "manage_threads": false
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}

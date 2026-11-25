@@ -1,0 +1,92 @@
+{
+  "experiment_id": "EXP-20261125-017",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "target_joint_coverage": 0.3,
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_ENSEMBLE_V9_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "fixed_gate": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "clock"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "expert_beta63",
+      "expert_beta126",
+      "expert_regime252",
+      "expert_meta504"
+    ]
+  },
+  "features_for_method": {
+    "expert_beta63": [
+      "fixed_gate"
+    ],
+    "expert_beta126": [
+      "fixed_gate"
+    ],
+    "expert_regime252": [
+      "fixed_gate"
+    ],
+    "expert_meta504": [
+      "fixed_gate"
+    ]
+  },
+  "direct_zone_forecast": true,
+  "source_library_definition": "src/models/regime_ensemble_v9.py:EXPERTS",
+  "limitations": [
+    "Selection among immutable historical OOS expert forecasts, not averaging or widening zones",
+    "Expert library and fixed fallback were chosen from already-consulted validation; exploratory selection bias remains",
+    "No current HOD/LOD, current success label or future expert winner is used for selection",
+    "All closed eligible source sessions count in gate performance; unknown targets and missing expert forecasts are failures",
+    "Original calendar v2 and ATR proxy caveats remain; original expert state probabilities are not calibrated gate probabilities",
+    "30 percent is a research target, not a promised result; final test remains closed"
+  ],
+  "model_factories": {
+    "expert_beta63": {
+      "module": "src.models.regime_ensemble_v9",
+      "class": "CausalExpertSelector",
+      "kwargs": {
+        "method": "expert_beta63"
+      }
+    },
+    "expert_beta126": {
+      "module": "src.models.regime_ensemble_v9",
+      "class": "CausalExpertSelector",
+      "kwargs": {
+        "method": "expert_beta126"
+      }
+    },
+    "expert_regime252": {
+      "module": "src.models.regime_ensemble_v9",
+      "class": "CausalExpertSelector",
+      "kwargs": {
+        "method": "expert_regime252"
+      }
+    },
+    "expert_meta504": {
+      "module": "src.models.regime_ensemble_v9",
+      "class": "CausalExpertSelector",
+      "kwargs": {
+        "method": "expert_meta504"
+      }
+    }
+  }
+}

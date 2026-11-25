@@ -1,6 +1,6 @@
 """Frozen same-session evaluation of signed forecasts versus future extensions."""
 from pathlib import Path
-import sys,json,hashlib,subprocess
+import sys,json,hashlib,subprocess,importlib
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import numpy as np
 import pandas as pd
@@ -15,6 +15,24 @@ from src.cli import json_safe
 from src.models.market_math import MathDistribution,ScaledLeafDistribution
 
 ROOT=Path(__file__).resolve().parents[1]
+
+def make_model(method,columns,cfg):
+    spec=cfg.get('model_factories',{}).get(method)
+    if spec is not None:
+        if not spec['module'].startswith('src.models.'):raise ValueError('Only local research model modules')
+        klass=getattr(importlib.import_module(spec['module']),spec['class'])
+        kwargs=dict(spec.get('kwargs',{}))
+        if spec.get('pass_columns',True):kwargs['columns']=columns
+        return klass(**kwargs)
+    if method.startswith('scaled_leaf_'):return ScaledLeafDistribution(columns,method.removeprefix('scaled_leaf_'),manage_threads=False)
+    if method in ['scale_neighbors','brownian_grid','brownian_t4']:return MathDistribution(method)
+    return MonthlyDistribution(columns,method,manage_threads=False) if method not in ['anchor_neighbors','extension_neighbors'] else None
+
+def publication_query(row):
+    # Current target certification itself is known only AFTER close. Strip it,
+    # too, so a new model cannot accidentally use this outcome-derived flag.
+    hidden={'hod','lod','future_hod','future_lod','true_extension_state','training_valid'}
+    return {k:v for k,v in row.items() if k not in hidden}
 def digest(p):
     with Path(p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 
@@ -42,17 +60,19 @@ def main():
             if p.get(key) is not None:p[key]=pd.Timestamp(p[key])
         assert p['feature_source_latest'] is None or p['feature_source_latest']<=p['cutoff']
     commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
-    results=[];journals=[];leader=[]
+    results=[];journals=[];leader=[];model_sources=[]
     for mode,methods in cfg['methods_by_mode'].items():
         examples=[p for p in data if p['mode']==mode]
         for method in methods:
             for feature_name,selected_groups in cfg.get('feature_sets_by_mode',{}).get(mode,cfg['feature_sets']).items():
                 if feature_name not in cfg.get('features_for_method',{}).get(method,[feature_name]):continue
                 columns=[k for g in selected_groups for k in groups[g]]
-                if method.startswith('scaled_leaf_'):model=ScaledLeafDistribution(columns,method.removeprefix('scaled_leaf_'),manage_threads=False)
-                elif method in ['scale_neighbors','brownian_grid','brownian_t4']:model=MathDistribution(method)
-                else:model=MonthlyDistribution(columns,method,manage_threads=False) if method not in ['anchor_neighbors','extension_neighbors'] else None
+                model=make_model(method,columns,cfg)
+                direct=model is not None and hasattr(model,'forecast')
                 name=method+'__'+feature_name
+                if model is not None and hasattr(model,'source_manifest'):
+                    model_sources.append(dict(model=name,sources=model.source_manifest,
+                        library_sha256=getattr(model,'library_sha256',None)))
                 existing={wm:ROOT/f'data/processed/{exp}_{mode}_{name}_{wm}_journal.json' for wm in cfg['width_models']}
                 resumed=all(p.exists() for p in existing.values())
                 outputs={wm:json.loads(existing[wm].read_text()) if resumed else [] for wm in cfg['width_models']}
@@ -60,30 +80,46 @@ def main():
                     if p['session']<cfg['evaluation_start']:continue
                     history=[r for r in examples[:i] if r['training_valid'] and r['end']<=p['cutoff']][-cfg['train_window']:]
                     points=None;metadata={};reason=p.get('input_reason');prob=None;clim=None
-                    if p['valid'] and len(history)>=cfg['min_train']:
-                        if method=='anchor_neighbors':
-                            y,metadata=neighbor_samples(history,p,columns,cfg['min_train']);weights=np.ones(len(y))/len(y)
-                            points=project_pairs(y,p,extension=False)
+                    query=publication_query(p)
+                    ready=p['valid'] and len(history)>=cfg['min_train']
+                    if ready:
+                        if direct:
+                            metadata=dict(training_samples=len(history),training_latest_end=max(r['end'] for r in history),
+                                model_fit_cutoff=None,calibration_samples=0,fallback=False)
+                        elif method=='anchor_neighbors':
+                            y,metadata=neighbor_samples(history,query,columns,cfg['min_train']);weights=np.ones(len(y))/len(y)
+                            points=project_pairs(y,query,extension=False)
                             if mode=='midnight':
                                 h,l=p['observed'];extensions=np.column_stack([np.maximum(points[:,0]-h,0),np.maximum(l-points[:,1],0)])
                                 prob=np.bincount(states(extensions),weights=weights,minlength=4)
                         else:
-                            y,weights,prob,metadata=model.samples(history,p,cfg['min_train']) if model else extension_neighbors(history,p,columns,cfg['min_train'])
-                            points=project_pairs(y,p)
+                            y,weights,prob,metadata=model.samples(history,query,cfg['min_train']) if model else extension_neighbors(history,query,columns,cfg['min_train'])
+                            points=project_pairs(y,query)
                         assert metadata['training_latest_end']<=p['cutoff']
                         if mode=='midnight':clim=(np.bincount(states(target_pairs(history)),minlength=4)+1)/(len(history)+4)
                     elif p['valid']:reason='insufficient_training_history'
-                    # Realized state is attached AFTER prediction, for scoring only.
-                    truth=int(states(target_pairs([p]))[0]) if mode=='midnight' and p['hod'] is not None and p['observed'] is not None else None
                     for wm in outputs:
                         row={k:v for k,v in p.items() if k!='features'}
                         name=method+'__'+feature_name
                         row.update(feature_set=name,model_family=method,feature_groups=selected_groups,hod_zone=None,lod_zone=None,
                             reason=reason,state_probabilities=prob.tolist() if prob is not None else None,
-                            state_climatology=clim.tolist() if clim is not None else None,true_extension_state=truth,**metadata)
-                        if points is not None:
+                            state_climatology=clim.tolist() if clim is not None else None,true_extension_state=None,**metadata)
+                        if direct and ready:
+                            prediction=model.forecast(history,query,wm)
+                            meta=prediction.get('metadata',{})
+                            for key in ['training_latest_end','model_fit_cutoff','selector_latest_end','source_forecast_cutoff','gate_fit_cutoff','copula_calibration_latest_end']:
+                                if meta.get(key) is not None:assert pd.Timestamp(meta[key])<=p['cutoff']
+                            selected_prob=prediction.get('state_probabilities')
+                            row.update(meta)
+                            row.update(hod_zone=prediction.get('hod_zone'),lod_zone=prediction.get('lod_zone'),
+                                width_cap=prediction.get('width_cap'),predictive_rectangle_mass=prediction.get('predictive_rectangle_mass',meta.get('predictive_rectangle_mass')),
+                                state_probabilities=np.asarray(selected_prob).tolist() if selected_prob is not None else None,
+                                reason=prediction.get('reason','no_direct_forecast') if prediction.get('hod_zone') is None else None)
+                        elif points is not None:
                             cap=width(wm,p['anchor']);(hz,lz),mass=weighted_rectangle(points,weights,cap,p['observed'])
                             row.update(hod_zone=hz,lod_zone=lz,width_cap=cap,predictive_rectangle_mass=mass,reason=None)
+                        # Attach realized state only after ALL prediction calls.
+                        row['true_extension_state']=int(states(target_pairs([p]))[0]) if mode=='midnight' and p['hod'] is not None and p['observed'] is not None else None
                         outputs[wm].append(row)
                 for wm,rows in outputs.items():
                     metrics=evaluate(rows);name=method+'__'+feature_name
@@ -102,7 +138,8 @@ def main():
                         ['sessions','valid_predictions','missing_predictions','unscorable_targets','joint_accuracy','hod_accuracy','lod_accuracy','mean_width']}))
                     print(exp,mode,name,wm,metrics['valid_predictions'],'/',metrics['sessions'],'joint',round(metrics['joint_accuracy'],6),flush=True)
     save_once(ROOT/f'data/manifests/{exp}.json',dict(feature_input=str(feature_path.relative_to(ROOT)),feature_input_sha256=digest(feature_path),
-        feature_manifest=cfg.get('feature_manifest','data/manifests/extension_features_v7.json'),config_sha256=digest(ROOT/cfg_path),journals=journals,holdout_price_rows_read=0))
+        feature_manifest=cfg.get('feature_manifest','data/manifests/extension_features_v7.json'),config_sha256=digest(ROOT/cfg_path),journals=journals,
+        model_source_manifests=model_sources,holdout_price_rows_read=0))
     save_once(output,dict(experiment_id=exp,code_commit=commit,original_model_code_commit='7772e13',
         threading_resume_incident='results/EXTENSION_V7_THREADING_RESUME.json' if exp.endswith('012') else None,
         resume_incident=cfg.get('resume_incident','results/EXTENSION_V7_SERIALIZATION_INCIDENT.json'),config=cfg,results=results,
