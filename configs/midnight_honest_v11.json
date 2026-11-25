@@ -1,0 +1,100 @@
+{
+  "experiment_id": "EXP-20261125-021",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 1260,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_HONEST_V11_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "honest_atr",
+      "honest_points",
+      "honest_sqrt_points",
+      "transport_atr",
+      "transport_points",
+      "transport_sqrt_points"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "Categorical conditional densities retain finite empirical support; unsupported Cartesian cells are discarded rather than fabricated",
+    "Autoregressive first-side bin is marginalized, never supplied from current realized HOD",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Honest support or chronological residual transport, 1260 closed sessions; longer history can add stale regimes",
+    "Residual transports are predictive scenarios, never observed synthetic market data"
+  ],
+  "model_factories": {
+    "honest_atr": {
+      "module": "src.models.honest_density_v11",
+      "class": "HonestDensity",
+      "kwargs": {
+        "kind": "honest",
+        "scale": "atr"
+      }
+    },
+    "honest_points": {
+      "module": "src.models.honest_density_v11",
+      "class": "HonestDensity",
+      "kwargs": {
+        "kind": "honest",
+        "scale": "points"
+      }
+    },
+    "honest_sqrt_points": {
+      "module": "src.models.honest_density_v11",
+      "class": "HonestDensity",
+      "kwargs": {
+        "kind": "honest",
+        "scale": "sqrt_points"
+      }
+    },
+    "transport_atr": {
+      "module": "src.models.honest_density_v11",
+      "class": "HonestDensity",
+      "kwargs": {
+        "kind": "transport",
+        "scale": "atr"
+      }
+    },
+    "transport_points": {
+      "module": "src.models.honest_density_v11",
+      "class": "HonestDensity",
+      "kwargs": {
+        "kind": "transport",
+        "scale": "points"
+      }
+    },
+    "transport_sqrt_points": {
+      "module": "src.models.honest_density_v11",
+      "class": "HonestDensity",
+      "kwargs": {
+        "kind": "transport",
+        "scale": "sqrt_points"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3
+}
