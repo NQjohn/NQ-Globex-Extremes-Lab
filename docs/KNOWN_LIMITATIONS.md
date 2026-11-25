@@ -90,3 +90,9 @@ macro des scores antérieurs restent donc inchangées.
 Census datées avant ces années. Les octets historiques exacts restent non
 certifiés. L’ajout des dates ne gagne pas :18,12 %W1 /4,45 %W2.
 Meilleurs022conservés,30 %non atteints ; testfinal fermé, caps inchangés.
+
+027 : W2 exploratoire 5,54481 % (86/1551), +1réussite non établie.
+Le compact retire aussi des variables anciennes ; contrôle028 nécessaire
+pour isoler la contribution native. Source OHLCV5s sans timestamps de
+réception, délai supposé60s ; aucune assimilation à agressor delta ou carnet.
+Meilleur W1 conservé18,76209 %. 30 %non atteints, aucune activation.

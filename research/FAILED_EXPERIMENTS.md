@@ -159,3 +159,23 @@ Joint W1 1,5R 3,55 %, 2R 2,71 % ; W2 0,64 %. Pas de promotion.
 Adaptation causale à18h/minuit, pas test de la méthode originale ni du flow.
 Voir reports/NAHOM_ORDER_FLOW_V17.md et results/NAHOM_V17.json.
 
+
+## 25 novembre 2026 — bilan 027 et gel du contrôle 028
+
+Huit évaluations natives 5s, gel 29a0d7f. Meilleur W1 du lot : 17,79497 %,
+sous la référence 022 à 18,76209 %. W2 compact Scott : 86/1551=5,54481 %,
+contre 85/1551=5,48034 % auparavant ; +0,0645 pp, IC95 apparié
+[-1,29;+1,35]. Un seul succès supplémentaire, gain non établi.
+Le contexte compact retire aussi des groupes anciens : effet natif non isolé.
+028 est préenregistré pour le même compact sans les32variables natives, même
+Scott et paramètres, sur le cache v8 dont les champs hérités sont identiques.
+Aucun score028 calculé à ce gel ; deux résultats prévus, aucune nouvelle
+implémentation de modèle ni sélection d’hyperparamètres.
+
+175tests passent ; 12408lignes et12360prévisions027 auditées,4130features
+reconstruites depuis28284993barres. Aucun défaut de cap/tick/fence/hash.
+Les6absences et23cibles inconnues restent pénalisées. Délai natif supposé60s,
+réception historique non certifiée ; aucun vrai delta/CVD/carnet inféré.
+30 %non atteints, final2025+ fermé, caps inchangés, aucune promotion.
+Rapport reports/MIDNIGHT_NATIVE_TEXTURE_V18.md ; protocole028 :
+docs/MIDNIGHT_NATIVE_ABLATION_V19_PROTOCOL.md.

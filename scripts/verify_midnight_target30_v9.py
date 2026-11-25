@@ -39,6 +39,7 @@ CONFIGS = {
     'EXP-20261125-025': 'configs/midnight_distribution_forest_v15.json',
     'EXP-20261125-026': 'configs/midnight_advance_calendar_v16.json',
     'EXP-20261125-027': 'configs/midnight_native_texture_v18.json',
+    'EXP-20261125-028': 'configs/midnight_native_ablation_v19.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',

@@ -93,3 +93,7 @@ aucun résultat ni protocole figé à ce stade, aucune assimilation au vrai orde
 H-v18-native : texture5s disponible sous hypothèse de délai60s, sans vrai
 orderflow, ajoute une information conjointe aux résumés5m. EXP-027 figé
 avant scores :32variables, deux contextes et deux estimateurs inchangés.
+
+H-v18-native : pas de gain W1 ; meilleur W2 ponctuel +1séance, incertain,
+effet non isolé du retrait des anciens groupes. H-v19-control : EXP-028
+compare le compact sans natives au compact027, paramètres identiques.

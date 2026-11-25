@@ -1,0 +1,18 @@
+{
+  "experiment_id": "EXP-20261125-027",
+  "freeze": "29a0d7f",
+  "evaluations": 8,
+  "tests_before_scores": 175,
+  "rows_verified": 12408,
+  "forecasts_verified": 12360,
+  "feature_rows_recomputed": 4130,
+  "native_rows_streamed": 28284993,
+  "complete_native_eligible": 1545,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false,
+  "assumed_lag_seconds": 60,
+  "receive_time_certified": false,
+  "native_compact_effect_isolated": false
+}

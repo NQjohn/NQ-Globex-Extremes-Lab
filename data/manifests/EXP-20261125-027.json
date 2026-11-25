@@ -1,0 +1,58 @@
+{
+  "config_sha256": "3ac1cf17893d5d8b90173a815beaa23e2e1e65f177a381b1c9f7c91200990932",
+  "feature_input": "data\\processed\\native_texture_examples_v18.json",
+  "feature_input_sha256": "7a7739f7a450782532734bc0ea6f3fc70b8dc7cf10cdf53a9b52e0b90d352195",
+  "feature_manifest": "data/manifests/native_texture_features_v18.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_leaf_forest__native_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "1b9f2dffb9fee876989be6c0c8c2d3ffcb4e7384842b8ad29367fc078fa1042b"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_leaf_forest__native_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "c9df7c6bd9088f8680b738da471a4a7602a063b0bfed58800282208ec620421f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_leaf_forest__native_compact_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "8861e22d37c093f3fb7d07c46aca3cd6f4cf543009f53f1b2785b088c51dc4e7"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_leaf_forest__native_compact_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "57efa982e77d89789be18f801cc49678f4be886522ecdb4f1453b9c9b066129a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_smooth_scott__native_deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "960ee80dd01e18e7a9361004609b5edddb212b3130e0c71b94c5f3e16bf053c0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_smooth_scott__native_deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "45ebe5ab2c72993c8b1bc5ab592e288ad749a6c8fe213f5fef9d4481b0050151"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_smooth_scott__native_compact_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "21298309df497b366543e6ead1c86dd10bd83d4c46472122b48d59777b928939"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+    }
+  ],
+  "model_source_manifests": []
+}

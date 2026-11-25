@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot : 027, huit évaluations de texture OHLCV5s.
+Meilleurs observés : **18,76 % W1** (022) et **5,54 % W2** (027, 86/1551).
+Le gain W2 est d’une seule séance, incertain ; la réception native n’est pas certifiée.
+**30 % non atteints.** 175 tests passent, test final fermé et caps inchangés.
+[Rapport du lot027](reports/MIDNIGHT_NATIVE_TEXTURE_V18.md).
+
 Dernier lot026 : quatre évaluations de calendriers annoncés, sans gain.
 Meilleurs conservés18,76 %W1 /5,48 %W2 ;30 %non atteints.167tests passent.
 Rapport :reports/MIDNIGHT_ADVANCE_CALENDAR_V16.md.
