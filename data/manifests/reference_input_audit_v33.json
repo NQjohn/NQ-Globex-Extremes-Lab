@@ -1,0 +1,123 @@
+{
+  "source_copies": [
+    {
+      "repository": "NQjohn/indicators_TV",
+      "path": "quant_vwap",
+      "git_blob_sha": "00c9d1e9714456ea2cfe9ece42039bd227864834",
+      "local_sha256": "e686b68164a9ebbe3750f2eaaeb93cbdf0c9b5e1dddca4ab7ce778b0111b72e0",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/indicators_TV",
+      "path": "interactive_lit_ob_micro_zone.pine",
+      "git_blob_sha": "9b92f279828bc8b1dedae480094025af59b8e3d9",
+      "local_sha256": "69c573eb31d2f64e9f67008885b32861fde7bb1d13c255904d150d8158b4a09d",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/indicators_TV",
+      "path": "kestrel_c8_rejection_15s.pine",
+      "git_blob_sha": "fb991a85c09ad18e8beb1d115c6a8ee12b379310",
+      "local_sha256": "3db102978d630940f26201d3aa1d5491271654dc92c9f5b6147c5a32991b7c41",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/indicators_TV",
+      "path": "kestrel_c9_rejection_5s.pine",
+      "git_blob_sha": "53a3594c58607fccef0e2847ebab54cc3f5398da",
+      "local_sha256": "6422ce2616c5767d8c8690f08d64fa8b30d16077df3faec9802aa6e40523415f",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/indicators_TV",
+      "path": "imp_levels.pine",
+      "git_blob_sha": "dae9bcd8656215c96795a4658a5db343f83c6d84",
+      "local_sha256": "332089141204ddc30e39fe631e02f7ca33583d6ee51bdb1a854b3901df6e179d",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/josh_hod_lod",
+      "path": "src/Josh_actif.pine",
+      "git_blob_sha": "80031d6d933e51aa33e799713fd6bc70564af7b7",
+      "local_sha256": "6f174dc43ec043487ed3924ba651b2f4bcb07300d7ce8979bfd51c368c677282",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/Kestrel",
+      "path": "README.md",
+      "git_blob_sha": "c191678a50188bdae76c8011a05fcb3a506f5255",
+      "local_sha256": "3eb6334696f6c6b8132e0698bee47755045d89d7a0938ce5e1eca1dac6ffac32",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/josh_hod_lod",
+      "path": "README.md",
+      "git_blob_sha": "24546f590921ee7cee50c73e32bf0c8c9267d378",
+      "local_sha256": "ee12a4b97a0511cc91a83ac590dc6a821a22e8f9c5b19bbfdf52248d95d6eed8",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    },
+    {
+      "repository": "NQjohn/indicators_TV",
+      "path": "kestrel.pine",
+      "git_blob_sha": "90854eb5477d7c2865518d35c512a8be8596df0d",
+      "local_sha256": "32a873e8ddbd794b92b87b2cc6df10b7a265e93a5a3680645a5e9a17077d1b52",
+      "local_copy_transform": "one_appended_LF",
+      "raw_source_redistributed": false
+    }
+  ],
+  "source_copy_count": 9,
+  "preserved_feature_columns": [
+    "quant_vwap",
+    "quant_sd",
+    "quant_z",
+    "quant_upper_sweeps",
+    "quant_lower_sweeps",
+    "kestrel_gk",
+    "kestrel_yz",
+    "kestrel_har",
+    "kestrel_15s_long_count",
+    "kestrel_15s_long_distance",
+    "kestrel_15s_long_age",
+    "kestrel_15s_short_count",
+    "kestrel_15s_short_distance",
+    "kestrel_15s_short_age",
+    "kestrel_5s_long_count",
+    "kestrel_5s_long_distance",
+    "kestrel_5s_long_age",
+    "kestrel_5s_short_count",
+    "kestrel_5s_short_distance",
+    "kestrel_5s_short_age"
+  ],
+  "snapshots_verified": 4130,
+  "native_event_feature_groups_recomputed": 16392,
+  "unavailable_scale_snapshots": 32,
+  "native_event_cache": "data/processed/indicator_events_v4.parquet",
+  "native_event_cache_sha256": "fdbf3cf20c5fdbd14b685af1f9895b59bca1d7791daad7c148485664af4883cb",
+  "native_event_rows": 100304,
+  "old_feature_manifest": "data/manifests/indicator_features_v4.json",
+  "old_feature_manifest_sha256": "e6252df2e06aa749ead3324f7adc0c78fa93ba0258e094240688d1dc059aa0c7",
+  "source_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "source_feature_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "source_reference_manifest": "research/indicators/reference_sources_v4.json",
+  "source_reference_manifest_sha256": "dde8c1784b556dc2edd9dd18b3f74afae1ce6430eacf79ea1f719875ad30f516",
+  "event_later_than_minute_metadata_snapshots": 0,
+  "receipt_times_certified": false,
+  "tradingview_numerical_parity_certified": false,
+  "holdout_price_rows_read": 0,
+  "limitations": [
+    "Pinned local copies checked, not current remote HEAD or historical public publication certification",
+    "Original copies contain exactly one appended LF; files preserved unchanged, canonical blob proven",
+    "Kestrel already native5s/15s, gaps/confirmation-price semantics inspected against pinned personal Pine",
+    "Quant is a1m research port, source host timeframe/feed parity not certified",
+    "Native event availability explicitly filtered; latest-minute timestamp is not a universal receipt proof",
+    "Josh personal reconstruction not active by that name in pinned layout, manual LIT anchor history unavailable"
+  ]
+}

@@ -52,6 +52,7 @@ CONFIGS = {
     'EXP-20261125-038': 'configs/midnight_robust_split_v30.json',
     'EXP-20261125-039': 'configs/midnight_history_policy_v31.json',
     'EXP-20261125-040': 'configs/midnight_sequence_analogue_v32.json',
+    'EXP-20261125-041': 'configs/midnight_reference_context_v33.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -429,6 +430,10 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('041'):
+        from scripts.audit_reference_inputs_v33 import reconstruct_audit
+        assert sha(cfg['reference_input_audit'])==cfg['reference_input_audit_sha256']
+        assert read(cfg['reference_input_audit'])==reconstruct_audit()
     expected_sessions = [r['session'] for r in eligible]
     snapshots = {r['session']: r for r in eligible}
     history_cache={}
@@ -520,6 +525,10 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('041'):
+                assert row['reference_context']==row['model_family'].removeprefix('reference_')
+                assert row['reference_input_policy']=='archived_Quant1m_Kestrel_native5s15s_v4'
+                assert row['manual_lit_or_josh_included'] is False
             if exp.endswith('040'):
                 kind=row['model_family'].removeprefix('sequence_');assert row['sequence_method']==kind
                 if kind!='baseline':
@@ -786,8 +795,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'sequence baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('041') and model=='reference_baseline__reference_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'archived reference baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039','040')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

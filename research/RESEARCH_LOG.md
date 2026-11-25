@@ -713,3 +713,5 @@ précisée : labels des analogues lus après classement ; le baseline de repli
 lit aussi des labels HISTORIQUES CLOS avant classement, sans effet sur IDs.
 Test de poison historique valide l'indépendance des IDs. Rapportv32,
 références022W1/031W2 conservées,30 %non atteints, final fermé, aucune activation.
+
+041 pre-score: archived Quant/Kestrel context addition to exact022 Scott, with baseline and dimension-matched blank controls. Nine source copies verified with bounded one-LF transform, twenty fields identical across4130 snapshots,16392 native event groups replayed. No port correction justified.228 tests pass, six evaluations frozen, final2025+ closed, caps unchanged. See v33 protocol and source audit.

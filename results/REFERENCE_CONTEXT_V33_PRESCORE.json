@@ -1,0 +1,16 @@
+{
+  "experiment_id": "EXP-20261125-041",
+  "tests_before_scores": 228,
+  "new_tests": 3,
+  "evaluations_planned": 6,
+  "controls": 4,
+  "eligible_sessions": 1551,
+  "source_copies_verified": 9,
+  "preserved_reference_columns": 20,
+  "snapshots_verified": 4130,
+  "native_event_groups_recomputed": 16392,
+  "reference_input_audit_sha256": "72f5e6619ac8b092fa58086b5e6dec29e12f9ee0e9c8cf8d4abf03e814f0af4c",
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}
