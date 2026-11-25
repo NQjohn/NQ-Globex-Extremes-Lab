@@ -198,3 +198,9 @@ face au contrôle compact avec IC incluant0, perte nette vsbaselineW1 mais
 contexte compact déjà plus faible. Tous états positifs ajustés sans repli ni
 saturation ; pas une défaillance de repli. Pas de retuning ni de rejet de
 toute densité paramétrique, probabilités/scénarios non calibrés.
+
+H-v30-robust-split : l'impureté L1 peut réduire l'influence des grandes
+erreurs sur les partitions sans éliminer leurs observations du support.
+EXP-038 préenregistré, contexte complet022, deux critères×W1/W2, mêmes
+poids de feuilles et Scott. Pas un objectif de couverture joint direct.
+218tests passent avant scores ; aucune amélioration présumée.

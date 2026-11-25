@@ -640,3 +640,13 @@ erreur max2,22e-16, vecteurs d'états exacts.215tests avant scores, aucun
 modèle/paramètre changé après813160e. Rapportv29, résultats négatifs et
 scénarios PRÉDICTIFS conservés en privé, pas de données de marché fabriquées.
 Références022W1/031W2,30 %non atteints, final fermé, aucune activation.
+
+EXP-038 pré-score : splits L1 vs L2 dans la distribution conditionnelle
+ExtraTrees, contexte COMPLET022 conservé après perte du compact037. Les
+anciens essaisv4de boosting L1 prédisaient des centres ; ici seuls les splits
+changent et TOUTES les paires historiques restent dans le support, sans poids
+explicites de difficulté ni sélection actuelle. Log1pH/log1pL, Scott et
+hyperparamètres inchangés, quatre évaluations dont deux contrôles exacts.
+218tests passent, dont outlier clos conservé, poison direct sans cache,
+contrôle/fallback/support/caps/fences. Petit benchmark synthétique de l'API
+L1 seulement avant gel, aucun score réel038. Protocolev30, final fermé.

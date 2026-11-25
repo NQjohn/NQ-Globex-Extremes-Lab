@@ -49,6 +49,7 @@ CONFIGS = {
     'EXP-20261125-035': 'configs/midnight_range_balance_v27.json',
     'EXP-20261125-036': 'configs/midnight_regime_reweight_v28.json',
     'EXP-20261125-037': 'configs/midnight_conditional_mixture_v29.json',
+    'EXP-20261125-038': 'configs/midnight_robust_split_v30.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -495,6 +496,11 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('038'):
+                assert row['split_impurity']==row['model_family'].removeprefix('split_')
+                if not row['fallback']:
+                    assert row['split_targets']=='log1p_original_HL_extensions'
+                    assert row['original_paired_support_rows']==row['training_samples']
             if exp.endswith('037'):
                 kind=row['model_family'].removeprefix('conditional_')
                 assert row['conditional_density_kind']==kind
@@ -676,8 +682,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'conditional mixture baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
+        if exp.endswith('038') and model=='split_squared_error__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'L2 split control parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037')):
+    if exp.endswith(('015','032','033','034','035','036','037','038')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
