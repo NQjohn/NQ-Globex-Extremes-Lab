@@ -1,5 +1,18 @@
 # Feuille de route
 
+25 novembre 2026 — objectif utilisateur : 30 % de couverture conjointe à minuit.
+Trois agents ont étudié les densités conjointes, les quantiles/copules et la sélection
+causale d’experts, puis les scores de couverture, la géométrie et les paires HOD/LOD.
+36 évaluations terminées (34 nouvelles, 2 contrôles), sur les mêmes 1 551 séances.
+Meilleur nouveau W1 : 17,34 % ; référence conservée : 17,99 % (279/1 551).
+Meilleur nouveau W2 : 4,51 % ; référence conservée : 5,16 % (80/1 551).
+Objectif 30 % non atteint. Aucun nouveau modèle promu, aucune activation en production.
+143 tests réussis ; 55 836 lignes et 55 620 prévisions vérifiées, sans violation détectée.
+Les 23 cibles non certifiables et les prévisions absentes comptent comme échecs.
+Test final fermé ; caps, ticks et publication à minuit inchangés. Le modèle de 18h
+et l’afficheur TradingView restent à leur version antérieure.
+Voir reports/MIDNIGHT_TARGET30_V9.md et results/MIDNIGHT_TARGET30_V9_SUMMARY.json.
+
 25 novembre 2026 — 011/012 terminées : 48 variantes de distributions d'extensions,
 forêts par feuilles, mélanges de probabilités d'état/sévérité et nouvelles variables
 de parcours et de niveaux connus. Meilleurs joints W1 : 11,09 % à 18h et 17,09 %

@@ -1,0 +1,31 @@
+{
+  "status": "experimental_only",
+  "production_allowed": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "source": "results/MIDNIGHT_TARGET30_V9_SUMMARY.json",
+  "candidates": [
+    {
+      "width_model": "W1",
+      "mode": "midnight",
+      "experiment_id": "EXP-20261125-013",
+      "model": "leaf_forest__deviations",
+      "joint_validation": 0.17988394584139264,
+      "retained_previous": true,
+      "status": "experimental_config_only_no_live_model",
+      "production_allowed": false,
+      "selection_basis": "consulted validation point estimate; no independent promotion"
+    },
+    {
+      "width_model": "W2",
+      "mode": "midnight",
+      "experiment_id": "EXP-20261124-009",
+      "model": "007_base",
+      "joint_validation": 0.05157962604771115,
+      "retained_previous": true,
+      "status": "experimental_config_only_no_live_model",
+      "production_allowed": false,
+      "selection_basis": "consulted validation point estimate; no independent promotion"
+    }
+  ]
+}

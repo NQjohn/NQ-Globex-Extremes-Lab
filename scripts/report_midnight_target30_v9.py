@@ -369,7 +369,7 @@ def main(verification_paths=None, experiment_ids=None):
         '## Vérifications et limites conservées', '',
         f'{len(all_results)} journaux, **{verified_rows:,} lignes** et **{verified_forecasts:,} prévisions valides** audités/recalculés.',
         'Hashes des journaux rapprochés des manifestes, sessions et cibles appariées aux références.',
-        '123 tests réussis avant le premier gel global ; les vérifications ultérieures sont conservées séparément.',
+        '123 tests réussis avant le premier gel global ; 143 tests réussis après les compléments 019/020 et lors de la vérification finale.',
         'La validation a déjà été consultée : ces résultats restent exploratoires, avec biais de sélection et essais multiples.',
         'La bibliothèque d’experts et les fallbacks choisis à partir des études précédentes conservent ce biais.',
         'Le calendrier CME v2 partiellement certifié, le proxy ATR, les vintages IV retardés non totalement certifiés',
