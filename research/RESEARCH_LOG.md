@@ -661,3 +661,15 @@ source/caps/ticks/fences/années/états/futur/métriques/hashes ; contrôle022
 exact3102lignes.218tests avant scores, aucun paramètre/modèle modifié après
 f9ba0b3. Pas de nouveau maximum, références022W1/031W2 conservées.
 Rapportv30, test final fermé,30 %non atteints, aucune activation.
+
+EXP-039 pré-score : fenêtre504 vs tout passé clos disponible, comparaison
+unique sans grille. Même contexte complet022, forêt et Scott ; plus de
+régimes anciens, aucune donnée supplémentaire. Archivev8=4130lignes
+deux modes,2019lignes minuit utilisables pour entraînement au total, plus
+ancienne2017-01-24. Chaque query ne reçoit que ses antécédents clos.
+Limite de livraison100000 supérieure à l'archive, pas des observations
+inventées ; le contrôle tronque504après garde de toute l'histoire fournie.
+Climatologie explicitement alignée à chaque historique pour préserver
+le contrôle original.221tests passent, dont650lignes synthétiques,
+parité rolling et climatologie, support expanding et poison direct,
+future dans préfixe écarté rejeté. Protocolev31 figé, final fermé.

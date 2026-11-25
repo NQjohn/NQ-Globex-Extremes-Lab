@@ -50,6 +50,7 @@ CONFIGS = {
     'EXP-20261125-036': 'configs/midnight_regime_reweight_v28.json',
     'EXP-20261125-037': 'configs/midnight_conditional_mixture_v29.json',
     'EXP-20261125-038': 'configs/midnight_robust_split_v30.json',
+    'EXP-20261125-039': 'configs/midnight_history_policy_v31.json',
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -429,6 +430,21 @@ def main(exp):
     fm, eligible = verify_features(manifest)
     expected_sessions = [r['session'] for r in eligible]
     snapshots = {r['session']: r for r in eligible}
+    history_cache={}
+    if exp.endswith('039'):
+        all_source=read(manifest['feature_input'])
+        assert cfg['train_window']==100000 and len(all_source)<100000
+        closed_rows=[dict(r,end=timestamp(r['end'])) for r in all_source if r['mode']=='midnight' and r['training_valid']]
+        assert all(a['end']<=b['end'] for a,b in zip(closed_rows,closed_rows[1:]))
+        def selected_history(cut,policy):
+            key=(cut.value,policy)
+            if key not in history_cache:
+                available=[r for r in closed_rows if r['end']<=cut]
+                selected=available[-504:] if policy=='rolling' else available
+                labels=[int((r['hod']-r['observed'][0])/r['atr']>1e-9)+2*int((r['observed'][1]-r['lod'])/r['atr']>1e-9) for r in selected]
+                climate=(np.bincount(labels,minlength=4)+1)/(len(selected)+4)
+                history_cache[key]=(len(available),selected,climate)
+            return history_cache[key]
     libraries, source_hashes, sources = source_libraries(manifest)
     copied_expert_experiment = exp.endswith(('017', '019', '020'))
     feature_sets = cfg.get('feature_sets_by_mode', {}).get('midnight', cfg['feature_sets'])
@@ -496,6 +512,19 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('039'):
+                policy=row['model_family'].removeprefix('history_')
+                assert row['history_policy']==policy
+                available,selected,climate=selected_history(cut,policy)
+                assert row['history_available_rows']==available and row['history_selected_rows']==len(selected)
+                assert timestamp(row['history_selected_earliest_end'])==selected[0]['end']
+                assert timestamp(row['history_selected_latest_end'])==selected[-1]['end']<=cut
+                assert np.array_equal(row['state_climatology'],climate)
+                if not row['fallback']:
+                    fit=timestamp(row['model_fit_cutoff']);_,fit_rows,_=selected_history(fit,policy)
+                    assert row['training_samples']==len(fit_rows)
+                    assert timestamp(row['training_latest_end'])==fit_rows[-1]['end']<=fit<=cut
+                    assert timestamp(row['history_fit_earliest_end'])==fit_rows[0]['end']
             if exp.endswith('038'):
                 assert row['split_impurity']==row['model_family'].removeprefix('split_')
                 if not row['fallback']:
@@ -689,8 +718,15 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'L2 split control parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_and_mass'))
+        if exp.endswith('039') and model=='history_rolling__deviations':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)
+            for old,new in zip(previous,rows):
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'rolling history control parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:

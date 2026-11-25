@@ -209,3 +209,10 @@ H-v30-robust-split résultat038 : non soutenue par un gain robuste. L1 perd
 3succès netsW1 et gagne2W2 vsL2, IC englobant0, aucun nouveau maximum.
 Support effectif comparable, pas de conclusion universelle sur toutes les
 pertes robustes ou tous les objectifs de couverture. Ne pas retuner après scores.
+
+H-v31-history : davantage de régimes historiques normalisés peut enrichir
+le support au lieu de concentrer les observations récentes. EXP-039
+préenregistré : rolling504contrôle vs expandingdepuis archive2017, mêmes
+features/modèle/Scott. Pas une fenêtre optimale recherchée après coup.
+221tests avant scores, aucun30%présumé, anciennes périodes possiblement
+non stationnaires et limites de source héritées.
