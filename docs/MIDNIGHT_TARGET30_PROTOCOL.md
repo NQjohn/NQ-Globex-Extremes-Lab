@@ -51,3 +51,16 @@ précédent apparié, bootstrap blocs10×2000, années/états/futur séparés.
 Les hyperparamètres ne sont pas retouchés dans un même identifiant après scores.
 Tous les essais défavorables sont conservés. Le choix du meilleur reste
 exploratoire, sans correction des nombreux essais antérieurs ni preuve30%.
+
+## Compléments19/20 gelés avant leurs propres scores
+
+Après la première batterie,019 ajoute deux gates sur la géométrie disponible
+des prévisions OOS (4résultats) ;020 ajoute deux gates qui peuvent choisir
+leHOD d'unexpert et leLOD d'unautre (4résultats). Les propositions restent
+exactement unezone par côté, de cap inchangé. Les deux sources sont tracées
+et aucune probabilité d'état mixte n'est inventée.
+
+Leurs protocoles séparés fixent les paramètres avant leurs propres résultats ;
+la consultation des précédentes validations est déclarée. Total final de cette
+étape :36backtests,34nouveaux et2contrôles. Les indépendances algorithmiques et
+les tests de poison de labels sont revus par unautre agent ; le test final restefermé.

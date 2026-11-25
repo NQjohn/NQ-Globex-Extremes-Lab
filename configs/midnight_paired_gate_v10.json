@@ -1,0 +1,46 @@
+{
+  "experiment_id": "EXP-20261125-020",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "target_joint_coverage": 0.3,
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": ["W1", "W2"],
+  "protocol": "docs/MIDNIGHT_PAIRED_GATE_V10_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "fixed_pair_gate": ["base", "market", "external", "path", "liquidity", "deviations", "clock"]
+  },
+  "methods_by_mode": {
+    "midnight": ["paired_marginal_gate", "paired_joint_gate"]
+  },
+  "direct_zone_forecast": true,
+  "source_library_definition": "src/models/regime_ensemble_v9.py:EXPERTS",
+  "model_factories": {
+    "paired_marginal_gate": {
+      "module": "src.models.paired_expert_gate_v10", "class": "PairedExpertGate",
+      "kwargs": {"method": "paired_marginal_gate"}
+    },
+    "paired_joint_gate": {
+      "module": "src.models.paired_expert_gate_v10", "class": "PairedExpertGate",
+      "kwargs": {"method": "paired_joint_gate"}
+    }
+  },
+  "limitations": [
+    "30 percent joint midnight coverage is a research objective, never a presumed result",
+    "ALL1551 eligible sessions, missing forecasts and23 unknown targets remain failures",
+    "One exact source HOD zone and one exact source LOD zone, same cap and .25ticks, no unions or widening",
+    "Source expert forecasts are historical OOS outputs; original library selection used repeatedly consulted validation and remains exploratory",
+    "Gate labels are accessed only after source and canonical snapshot end<=current cutoff; all source truths must agree with the canonical closed target",
+    "Joint proposal IDs are outcome-independent:17diagonals+32uniform crossed pairs without replacement; all289available pairs ranked at inference",
+    "Per-estimator total training weight equals one per closed eligible session, not one per proposal",
+    "Before120 closed source sessions, fixed fallback is013deviationsW1 or009baseW2 when available",
+    "Gate ranking scores are not calibrated probabilities; no invented mixed four-state distribution",
+    "Final reserve remains closed; no production or TradingView activation; original calendar, ATR proxy and IV vintage caveats retained"
+  ]
+}

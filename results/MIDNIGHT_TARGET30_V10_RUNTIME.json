@@ -1,0 +1,13 @@
+{
+  "experiments": [
+    "EXP-20261125-019",
+    "EXP-20261125-020"
+  ],
+  "tests_total_before_020_scores": 143,
+  "cross_agent_review": "no blocking causality, source-zone, proposal or width issue found",
+  "original_freeze": "3e4c80a",
+  "geometry_freeze": "fca9f73",
+  "width_policy_unchanged": true,
+  "final_test_opened": false,
+  "paired_gate_hyperparameters": "src/models/paired_expert_gate_v10.py:PARAMS"
+}

@@ -168,3 +168,12 @@ propositions et des calendriers de fit ; vérité/certification future expurgée
 de toute requêtecourante. Testfinal fermé, caps/population inchangés.
 Les résultats des nouveauxmodèles ne sont pas encore consultés à ce gel.
 
+# 25 novembre2026 — compléments géométrie019 et paires020
+
+Les premières familles015–018 restent sous le contrôle17,99% ; tous leurs
+résultats et audits sont conservés.019 fut gelé avant ses scores puis évalué,
+sans gain ;020sépare le choix duHOD et duLOD parmi les zones OOS figées.
+Deux variantes020 (marginal/joint), mêmes caps,13tests ciblés et revue croisée
+sans blocage.143tests passent avant ses propres scores. Total prévu36résultats,
+nouvelle étape exploratoire sur la même validation, aucune ouverture du testfinal.
+

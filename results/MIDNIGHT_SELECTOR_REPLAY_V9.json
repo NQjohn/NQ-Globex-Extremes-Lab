@@ -1,0 +1,852 @@
+{
+  "experiment_id": "EXP-20261125-017",
+  "frozen_forecast_code_commit": "3e4c80a8985725f07ffebd544cbd4db461fb842a",
+  "selector_source_sha256": "ac60cf84a9803abaaf6593332e06c4a3d89037141855b033de2b6171b9ac92be",
+  "all_journal_rows_checked": 12408,
+  "source_forecasts_exactly_copied": 12360,
+  "temporal_violations": 0,
+  "zone_copy_violations": 0,
+  "unique_source_hash_checks": 34,
+  "replay_forecast_calls": 86,
+  "replay_mode": "ten fixed positions per method/cap; meta-gate primed at independently derived first ready cutoff of its month",
+  "sample_positions": [
+    0,
+    30,
+    90,
+    180,
+    365,
+    600,
+    850,
+    1100,
+    1350,
+    1550
+  ],
+  "sample_dates": [
+    "2019-01-02",
+    "2019-02-13",
+    "2019-05-09",
+    "2019-09-12",
+    "2020-06-02",
+    "2021-04-29",
+    "2022-04-18",
+    "2023-04-05",
+    "2024-03-22",
+    "2024-12-31"
+  ],
+  "sampled_cases": 80,
+  "sample_mismatches": 0,
+  "current_query_removed_fields": [
+    "future_hod",
+    "future_lod",
+    "hod",
+    "lod",
+    "training_valid",
+    "true_extension_state"
+  ],
+  "current_truth_access_guard": "unit tests use unreadable current/future truth; replay queries contain no realized or future-target fields",
+  "samples": [
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/leaf_forest__path",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/hurdle_logit_neighbors__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_har_range__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/leaf_forest__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W1",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/scale_neighbors__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/leaf_forest__market",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_mad20__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta63",
+      "width_model": "W2",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_har_range__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261124-011/extension_neighbors__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W1",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261124-011/anchor_neighbors__market",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_ewma94__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_mad20__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_beta126",
+      "width_model": "W2",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-011/anchor_neighbors__market",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/hurdle_logit_neighbors__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/scale_neighbors__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/hurdle_forest__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__all_math",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W1",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/leaf_forest__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/leaf_forest__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261124-012/hurdle_logit_neighbors__liquidity",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_mad20__vol_clock",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_regime252",
+      "width_model": "W2",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": "2019-05-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": "2019-09-02",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": "2020-06-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_gjr_sigma__vol_clock",
+      "primed_at_session": "2021-04-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": "2022-04-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": "2023-04-03",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261124-011/extension_neighbors__liquidity",
+      "primed_at_session": "2024-03-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W1",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2019-01-02",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2019-02-13",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2019-05-09",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": "2019-05-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2019-09-12",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": "2019-09-02",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2020-06-02",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/brownian_t4__all_math",
+      "primed_at_session": "2020-06-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2021-04-29",
+      "missing": false,
+      "selected_expert": "EXP-20261124-009/007_base",
+      "primed_at_session": "2021-04-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2022-04-18",
+      "missing": false,
+      "selected_expert": "EXP-20261125-013/leaf_forest__deviations",
+      "primed_at_session": "2022-04-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2023-04-05",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_mad20__vol_clock",
+      "primed_at_session": "2023-04-03",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2024-03-22",
+      "missing": false,
+      "selected_expert": "EXP-20261125-014/scaled_leaf_mad20__vol_clock",
+      "primed_at_session": "2024-03-01",
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    },
+    {
+      "method": "expert_meta504",
+      "width_model": "W2",
+      "session": "2024-12-31",
+      "missing": true,
+      "selected_expert": null,
+      "primed_at_session": null,
+      "zones_equal": true,
+      "selector_metadata_equal": true
+    }
+  ],
+  "final_test_opened": false,
+  "new_model_or_config_changes": false,
+  "oracle_status": "descriptive ex-post union only; not a realizable forecast or universal upper bound"
+}

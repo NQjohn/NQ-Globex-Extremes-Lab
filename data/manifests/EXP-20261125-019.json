@@ -1,0 +1,327 @@
+{
+  "config_sha256": "f3b772c25a1fde150d8ca227260212ca0e9c68e1a30f11cc1948a128b02a322c",
+  "feature_input": "data\\processed\\market_math_examples_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-019_midnight_geometry_compact__geometry_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "247d5362e5ee0c4819aa9da1b175845aab41a73630b9608b3d4b789d26f031d9"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-019_midnight_geometry_compact__geometry_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "44ef7dc3a3220826a58dcf6c0f6c2237a3012a98062ae21d08228aec55216b18"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-019_midnight_geometry_full__geometry_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "85b379473577701474a3ab4f1a635b4620b6d30b117b0cba03c50850aa8cfcd6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-019_midnight_geometry_full__geometry_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "8f0561533eaed6026dc04c5f7e8ed06410ec10d8f5e846cf77025afbedaa7914"
+    }
+  ],
+  "model_source_manifests": [
+    {
+      "library_sha256": "6bec81c7e5b44308cb9e5c77fe88e01614a5de59c8b4f4a6851667a9a1c989db",
+      "model": "geometry_compact__geometry_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__deviations_W1_journal.json",
+          "sha256": "54869f88564a4db47d905f9024cd918c10c6ee3026d3a6dbdcab69d8d2626c3e"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__liquidity_W1_journal.json",
+          "sha256": "6756654e2ad62a8d4e489e8130655aa579e1aa071506aa68b04d07f80037d55f"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__market_W1_journal.json",
+          "sha256": "a63370c0add51d674feadd411c4b696e58dd2ad420dbb6a3cf328c5ee1b1bac5"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__path_W1_journal.json",
+          "sha256": "14baf9892b013ab6bbbf63215967355e3f1eb7c8f3a466735560f2aaf836c3aa"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_extension_neighbors__liquidity_W1_journal.json",
+          "sha256": "86a36af45739cc2f7a35dee9def92d99a3c5d2b008a9506a9c393c4499f86aed"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_anchor_neighbors__market_W1_journal.json",
+          "sha256": "5a9b9d6c274aae889394371b3c5e5be74f42297c2031244cf2dcf309122f67f7"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_forest__liquidity_W1_journal.json",
+          "sha256": "98c91c680ec87b5c13f26ad2f26f844f78ac8709e56e4e40535c119edfbe87d3"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_logit_neighbors__liquidity_W1_journal.json",
+          "sha256": "c963df1c71a361732a1fd235e7ae1699b9ee6155e4e8964292c5f84e0f6a79cf"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__clock_W1_journal.json",
+          "sha256": "0754eff16d2085a86e89e7a1b168bad1797f2ec6b11d34542fc191990dffd595"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__all_math_W1_journal.json",
+          "sha256": "ab460ac96cf81305c4a85f01ce815fd36b8f9110bb0e5d2c2eb6c02da9ce8413"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_brownian_t4__all_math_W1_journal.json",
+          "sha256": "b376c5a966ddb7186220dc09ec2b6e73a64eac16868f9aae2cfdb3c39ef5b38e"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_scale_neighbors__all_math_W1_journal.json",
+          "sha256": "528868583009823b8abc6e10c21eaea4ed4adb2fede6610d18a9ab7c5b5fb2b2"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_ewma94__vol_clock_W1_journal.json",
+          "sha256": "edfc8bb243bdb860c742f6b8aa8ccdec710b7e738187e611fd323c050849c743"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_gjr_sigma__vol_clock_W1_journal.json",
+          "sha256": "47c56e0829f1a8152a274a93ad594f8f9beb035cb6feb133fd56280d37ec24d2"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_har_range__vol_clock_W1_journal.json",
+          "sha256": "f423c182540965590eef5f05bc137f4054977adf44a576bb5bf744e71affd10a"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_mad20__vol_clock_W1_journal.json",
+          "sha256": "c9f3c029c03e6a9bdb7d4c973054f9825eca8bbc454d929edc80770ac8818dff"
+        },
+        {
+          "file": "data/processed/EXP-20261124-009_midnight_007_base_W1_journal.json",
+          "sha256": "452289b0b42a151202d8c8fa7217d3cf9aee27d6669b400b502133df01219c39"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__deviations_W2_journal.json",
+          "sha256": "b0a7730dfdf1f49d5b66f2d17a294bd1921a0f002f06853fa334dbfed87800aa"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__liquidity_W2_journal.json",
+          "sha256": "b709fa7691dad69fa862ed953bf0ff23ac613645e95ea266b73c3f162cc33bee"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__market_W2_journal.json",
+          "sha256": "97d17316d49753046b42393da727ef2b834469601eb46d4b30ff2682a9790c98"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__path_W2_journal.json",
+          "sha256": "e9ba93b3628d5dc81bf8154659c020a948649b67af3d843f4367a0b9efbba764"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_extension_neighbors__liquidity_W2_journal.json",
+          "sha256": "47cd65a049dba6693f71e2661583fc6f2664ec0ef1bba05505b95e5e6ca5035d"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_anchor_neighbors__market_W2_journal.json",
+          "sha256": "f8c7546c4c77f8a15fbe5a4fa5bcb25745c5cd1510c6416ef78dd87ee1fd820d"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_forest__liquidity_W2_journal.json",
+          "sha256": "4c37fd011c326caeac2bd893755fd2a75c6c869b7e34d96a9d73c2f9dcd6e083"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_logit_neighbors__liquidity_W2_journal.json",
+          "sha256": "3f091b31b133fde4894bd224b141b442565216f7e25226fc44126deac757497d"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__clock_W2_journal.json",
+          "sha256": "0ed7706cc4ccc25922dfe9b0cf27c77d77e4cc1f27b45fa6cdd3823442b2d561"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__all_math_W2_journal.json",
+          "sha256": "9ff7773e1dfe988ad3ae335db0b8dbff441c853649a4d0930c803c3be729f957"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_brownian_t4__all_math_W2_journal.json",
+          "sha256": "100ced0c52bcfb65e0c74699f4fd5ddb5660fe0f5a6ed70dc11df8a9bd850c98"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_scale_neighbors__all_math_W2_journal.json",
+          "sha256": "b5fee4465b552bcd4aaa047275698b43d3d80d81f1c3a6d379da97f082dbdbaf"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_ewma94__vol_clock_W2_journal.json",
+          "sha256": "7d9bfca75cd9063d9034d43844711c101f79d92a92f8fdd4f310b01b32d96148"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_gjr_sigma__vol_clock_W2_journal.json",
+          "sha256": "9dca69dde434228568503005741fdf12be77d74b8758ad69aba06612d2b6754a"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_har_range__vol_clock_W2_journal.json",
+          "sha256": "20bed6376a03165e09e89fc9fd25f18a124667ab87de0cdf2cbe811db91ebeb0"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_mad20__vol_clock_W2_journal.json",
+          "sha256": "e2890924b4234eeb176999f9684255c415f7b9b27a6ad009b4f489f3c1dab6fa"
+        },
+        {
+          "file": "data/processed/EXP-20261124-009_midnight_007_base_W2_journal.json",
+          "sha256": "edae73d6a9a6f4e40e981b89664258443a44e39ff14b2389e822bbce33586dbc"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        }
+      ]
+    },
+    {
+      "library_sha256": "6bec81c7e5b44308cb9e5c77fe88e01614a5de59c8b4f4a6851667a9a1c989db",
+      "model": "geometry_full__geometry_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__deviations_W1_journal.json",
+          "sha256": "54869f88564a4db47d905f9024cd918c10c6ee3026d3a6dbdcab69d8d2626c3e"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__liquidity_W1_journal.json",
+          "sha256": "6756654e2ad62a8d4e489e8130655aa579e1aa071506aa68b04d07f80037d55f"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__market_W1_journal.json",
+          "sha256": "a63370c0add51d674feadd411c4b696e58dd2ad420dbb6a3cf328c5ee1b1bac5"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__path_W1_journal.json",
+          "sha256": "14baf9892b013ab6bbbf63215967355e3f1eb7c8f3a466735560f2aaf836c3aa"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_extension_neighbors__liquidity_W1_journal.json",
+          "sha256": "86a36af45739cc2f7a35dee9def92d99a3c5d2b008a9506a9c393c4499f86aed"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_anchor_neighbors__market_W1_journal.json",
+          "sha256": "5a9b9d6c274aae889394371b3c5e5be74f42297c2031244cf2dcf309122f67f7"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_forest__liquidity_W1_journal.json",
+          "sha256": "98c91c680ec87b5c13f26ad2f26f844f78ac8709e56e4e40535c119edfbe87d3"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_logit_neighbors__liquidity_W1_journal.json",
+          "sha256": "c963df1c71a361732a1fd235e7ae1699b9ee6155e4e8964292c5f84e0f6a79cf"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__clock_W1_journal.json",
+          "sha256": "0754eff16d2085a86e89e7a1b168bad1797f2ec6b11d34542fc191990dffd595"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__all_math_W1_journal.json",
+          "sha256": "ab460ac96cf81305c4a85f01ce815fd36b8f9110bb0e5d2c2eb6c02da9ce8413"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_brownian_t4__all_math_W1_journal.json",
+          "sha256": "b376c5a966ddb7186220dc09ec2b6e73a64eac16868f9aae2cfdb3c39ef5b38e"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_scale_neighbors__all_math_W1_journal.json",
+          "sha256": "528868583009823b8abc6e10c21eaea4ed4adb2fede6610d18a9ab7c5b5fb2b2"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_ewma94__vol_clock_W1_journal.json",
+          "sha256": "edfc8bb243bdb860c742f6b8aa8ccdec710b7e738187e611fd323c050849c743"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_gjr_sigma__vol_clock_W1_journal.json",
+          "sha256": "47c56e0829f1a8152a274a93ad594f8f9beb035cb6feb133fd56280d37ec24d2"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_har_range__vol_clock_W1_journal.json",
+          "sha256": "f423c182540965590eef5f05bc137f4054977adf44a576bb5bf744e71affd10a"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_mad20__vol_clock_W1_journal.json",
+          "sha256": "c9f3c029c03e6a9bdb7d4c973054f9825eca8bbc454d929edc80770ac8818dff"
+        },
+        {
+          "file": "data/processed/EXP-20261124-009_midnight_007_base_W1_journal.json",
+          "sha256": "452289b0b42a151202d8c8fa7217d3cf9aee27d6669b400b502133df01219c39"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__deviations_W2_journal.json",
+          "sha256": "b0a7730dfdf1f49d5b66f2d17a294bd1921a0f002f06853fa334dbfed87800aa"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__liquidity_W2_journal.json",
+          "sha256": "b709fa7691dad69fa862ed953bf0ff23ac613645e95ea266b73c3f162cc33bee"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__market_W2_journal.json",
+          "sha256": "97d17316d49753046b42393da727ef2b834469601eb46d4b30ff2682a9790c98"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_leaf_forest__path_W2_journal.json",
+          "sha256": "e9ba93b3628d5dc81bf8154659c020a948649b67af3d843f4367a0b9efbba764"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_extension_neighbors__liquidity_W2_journal.json",
+          "sha256": "47cd65a049dba6693f71e2661583fc6f2664ec0ef1bba05505b95e5e6ca5035d"
+        },
+        {
+          "file": "data/processed/EXP-20261124-011_midnight_anchor_neighbors__market_W2_journal.json",
+          "sha256": "f8c7546c4c77f8a15fbe5a4fa5bcb25745c5cd1510c6416ef78dd87ee1fd820d"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_forest__liquidity_W2_journal.json",
+          "sha256": "4c37fd011c326caeac2bd893755fd2a75c6c869b7e34d96a9d73c2f9dcd6e083"
+        },
+        {
+          "file": "data/processed/EXP-20261124-012_midnight_hurdle_logit_neighbors__liquidity_W2_journal.json",
+          "sha256": "3f091b31b133fde4894bd224b141b442565216f7e25226fc44126deac757497d"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__clock_W2_journal.json",
+          "sha256": "0ed7706cc4ccc25922dfe9b0cf27c77d77e4cc1f27b45fa6cdd3823442b2d561"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_leaf_forest__all_math_W2_journal.json",
+          "sha256": "9ff7773e1dfe988ad3ae335db0b8dbff441c853649a4d0930c803c3be729f957"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_brownian_t4__all_math_W2_journal.json",
+          "sha256": "100ced0c52bcfb65e0c74699f4fd5ddb5660fe0f5a6ed70dc11df8a9bd850c98"
+        },
+        {
+          "file": "data/processed/EXP-20261125-013_midnight_scale_neighbors__all_math_W2_journal.json",
+          "sha256": "b5fee4465b552bcd4aaa047275698b43d3d80d81f1c3a6d379da97f082dbdbaf"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_ewma94__vol_clock_W2_journal.json",
+          "sha256": "7d9bfca75cd9063d9034d43844711c101f79d92a92f8fdd4f310b01b32d96148"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_gjr_sigma__vol_clock_W2_journal.json",
+          "sha256": "9dca69dde434228568503005741fdf12be77d74b8758ad69aba06612d2b6754a"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_har_range__vol_clock_W2_journal.json",
+          "sha256": "20bed6376a03165e09e89fc9fd25f18a124667ab87de0cdf2cbe811db91ebeb0"
+        },
+        {
+          "file": "data/processed/EXP-20261125-014_midnight_scaled_leaf_mad20__vol_clock_W2_journal.json",
+          "sha256": "e2890924b4234eeb176999f9684255c415f7b9b27a6ad009b4f489f3c1dab6fa"
+        },
+        {
+          "file": "data/processed/EXP-20261124-009_midnight_007_base_W2_journal.json",
+          "sha256": "edae73d6a9a6f4e40e981b89664258443a44e39ff14b2389e822bbce33586dbc"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        }
+      ]
+    }
+  ]
+}

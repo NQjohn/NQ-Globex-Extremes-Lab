@@ -31,6 +31,7 @@ CONFIGS = {
     # The geometry gate configuration is discovered by its immutable ID once
     # the parent has frozen it; do not assume a future filename or model count.
     'EXP-20261125-019': None,
+    'EXP-20261125-020': None,
 }
 TIME_FIELDS = (
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
@@ -148,13 +149,17 @@ def source_libraries(manifest):
         permitted = set()
         for source in entries:
             filename = normalized(source['file'])
-            assert filename.startswith('data/processed/') and filename.endswith('_journal.json')
+            context_cache = filename == 'data/processed/market_math_examples_v8.json'
+            assert filename.startswith('data/processed/') and (filename.endswith('_journal.json') or context_cache)
             if filename in hashes:
                 assert hashes[filename] == source['sha256']
             else:
                 assert sha(source['file']) == source['sha256'], ('expert source digest', filename)
             hashes[filename] = source['sha256']
             permitted.add(filename)
+            if context_cache:
+                assert source['sha256'] == manifest['feature_input_sha256'], 'Unrecognized publication context source'
+                continue
             if filename not in source_rows:
                 rows = read(source['file'])
                 assert len(rows) == 1551 and len({r['session'] for r in rows}) == 1551
@@ -188,7 +193,7 @@ def main(exp):
     expected_sessions = [r['session'] for r in eligible]
     snapshots = {r['session']: r for r in eligible}
     libraries, source_hashes, sources = source_libraries(manifest)
-    copied_expert_experiment = exp.endswith(('017', '019'))
+    copied_expert_experiment = exp.endswith(('017', '019', '020'))
     feature_sets = cfg.get('feature_sets_by_mode', {}).get('midnight', cfg['feature_sets'])
     expected_keys = {(method+'__'+feature, wm)
         for method in cfg['methods_by_mode']['midnight']
@@ -268,15 +273,26 @@ def main(exp):
             if copied_expert_experiment:
                 library = libraries[model]
                 assert row['expert_library_sha256'] == library['sha256']
-                selected = row['selected_expert']
-                selected_exp, selected_model = selected.split('/', 1)
-                filename = f'data/processed/{selected_exp}_midnight_{selected_model}_{wm}_journal.json'
-                assert filename in library['files']
-                chosen = sources[filename][sid]
-                for field in ['session','cutoff','end','contract','anchor','observed','hod','lod',
-                              'hod_zone','lod_zone','width_cap','state_probabilities']:
-                    same_field(row, chosen, field, (context, 'selected expert'))
-                assert timestamp(row['source_forecast_cutoff']) == cut
+                if exp.endswith('020'):
+                    assert row.get('selected_expert') is None
+                    for side,zone in [('high','hod_zone'),('low','lod_zone')]:
+                        selected_exp,selected_model=row[f'source_{side}_expert'].split('/',1)
+                        filename=f'data/processed/{selected_exp}_midnight_{selected_model}_{wm}_journal.json'
+                        assert filename in library['files']
+                        chosen=sources[filename][sid]
+                        for field in ['session','cutoff','end','contract','anchor','observed','hod','lod','width_cap',zone]:
+                            same_field(row,chosen,field,(context,'selected '+side+' expert'))
+                    assert row.get('state_probabilities') is None, 'No invented joint state probability for mixed experts'
+                else:
+                    selected = row['selected_expert']
+                    selected_exp, selected_model = selected.split('/', 1)
+                    filename = f'data/processed/{selected_exp}_midnight_{selected_model}_{wm}_journal.json'
+                    assert filename in library['files']
+                    chosen = sources[filename][sid]
+                    for field in ['session','cutoff','end','contract','anchor','observed','hod','lod',
+                                  'hod_zone','lod_zone','width_cap','state_probabilities']:
+                        same_field(row, chosen, field, (context, 'selected expert'))
+                if row.get('source_forecast_cutoff') is not None:assert timestamp(row['source_forecast_cutoff']) == cut
                 copied += 1
         assert evaluate(rows) == result['metrics'], (exp, model, wm, 'metric recomputation')
         assert state_report(rows) == result['formation_probability_metrics'], (exp, model, wm, 'state metric recomputation')
