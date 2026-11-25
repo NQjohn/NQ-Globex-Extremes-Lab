@@ -1,5 +1,21 @@
 # Protocole v1, enregistré avant nouveaux scores
 
+## Expériences 011/012 — extrêmes formés et extensions
+
+Protocole EXTENSION_MODELS_V7_PROTOCOL.md, modèle statistique gelé dans 7772e13
+avant scores. Reprise d'export e3be522 et optimisation de gestion d'un thread
+885e128 : aucune modification des paramètres statistiques. Journaux terminés
+conservés et contrôlés par leurs hashes ; incidents tracés séparément.
+Mêmes 1 551 séances, 23 cibles inconnues, caps W1/W2 et réserve finale fermée.
+À minuit les quatre états réalisés sont joints après prédiction pour évaluation,
+jamais comme variables. À 18h les deux distances futures restent signées.
+Formation et sévérité sont mesurées séparément ; les cohortes d'état et les
+probabilités de formation ne remplacent pas la couverture conjointe globale.
+Les périodes jour/semaine/mois sont limitées aux données connues et au même
+contrat pour les niveaux ; les niveaux de périodes incertaines restent manquants.
+Les écarts aux anciens meilleurs scores sont descriptifs, sélection sur validation
+déjà consultée et IC non corrigés des essais multiples. Vérification finale : 25 novembre 2026.
+
 ## Expériences007–010
 
 007/008 : protocole INDICATOR_ABLATION_V4_PROTOCOL.md, commit a1195b7 avant scores.

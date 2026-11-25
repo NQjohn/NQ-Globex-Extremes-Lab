@@ -6,5 +6,6 @@
   "title": "Project Formula: Lambda_sigma(MD)",
   "observed_claim": "up to 95-percent execution rate",
   "status": "not a verified joint HOD/LOD forecast hit rate; no computable formula supplied",
-  "testable_variables": "past known day/week/month extremes, volume-weighted deviations and causal confluence distances"
+  "testable_variables": "past known day/week/month extremes, volume-weighted deviations and causal confluence distances",
+  "public_source_identification": "Focused exact-phrase web search did not identify the screenshot author or a reproducible formula; no unrelated strategy substituted"
 }

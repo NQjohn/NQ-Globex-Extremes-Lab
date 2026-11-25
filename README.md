@@ -1,5 +1,16 @@
 # NQ-Globex-Extremes-Lab
 
+Étude finalisée le **25 novembre 2026** : 48 nouvelles variantes séparent les extrêmes
+déjà formés des extensions futures. Meilleurs joints W1 observés : **11,09 % à 18h**
+et **17,09 % à minuit**. Les gains sur l'étude précédente restent incertains ;
+**80 % non atteints**. Test final fermé et largeurs inchangées.
+Voir [le rapport des modèles d'extension](reports/EXTENSION_MODELS_V7.md).
+
+À minuit, sur 1 528 cibles mesurables, les deux extrêmes s'étendent ensuite dans
+929 cas ; ils étaient tous deux déjà formés dans seulement 6 cas.
+
+Les résultats ci-dessous décrivent les étapes précédentes conservées.
+
 Dernière étude : **102 variantes** de références, ablations, boosting, placement
 sur le support possible et volatilité implicite externe. Meilleurs joints W1 :
 **10,51 % à 18h** et **16,05 % à minuit**, sur 1 551 séances 2019–2024.

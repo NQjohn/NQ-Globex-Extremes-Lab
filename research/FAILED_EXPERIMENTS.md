@@ -21,3 +21,14 @@ l'objectif. Le modèle direct des extrema déjà observés atteint15,47%jointW1.
 La correction de support améliore quelques cas sans dépasser le meilleur16,05%.
 Résultats complets, essais moins performants et détails par année conservés dans
 007/008/009/010 et les rapports ; aucune variante défavorable supprimée.
+# Modèles d'extension 011/012 — 25 novembre 2026
+
+Les 48 variantes n'atteignent pas 80 %. Le changement de représentation des
+cibles et les modèles hurdle ne produisent pas de saut de couverture. Les forêts
+par feuilles améliorent les meilleurs scores observés à 11,09 % / 17,09 %, mais
+leurs gains appariés sur les anciens meilleurs résultats ne sont pas établis.
+Les variables de niveaux connus inspirées de la capture ont un apport inconstant
+selon la famille ; aucun algorithme de réussite 95 % n'est présumé reproduit.
+Tous les modèles, années, cohortes et résultats défavorables sont conservés.
+Deux reprises techniques sont documentées sans modification statistique ni
+écrasement des anciens journaux. Aucun modèle promu en production.

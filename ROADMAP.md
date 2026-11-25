@@ -1,5 +1,13 @@
 # Feuille de route
 
+25 novembre 2026 — 011/012 terminées : 48 variantes de distributions d'extensions,
+forêts par feuilles, mélanges de probabilités d'état/sévérité et nouvelles variables
+de parcours et de niveaux connus. Meilleurs joints W1 : 11,09 % à 18h et 17,09 %
+à minuit ; gains appariés non établis et forte dépendance annuelle. L'objectif
+de 80 % reste ouvert, sans changement des caps ni du test final.
+La capture Λ_σ(MD) est conservée comme hypothèse : pas de formule ou de preuve
+de taux HOD/LOD fournie ; niveaux jour/semaine/mois testés sans mécanisme présumé.
+
 Étude007–010 terminée : inspection réelle des références GitHub/🧊, reconstruction
 native5s/15s/1m,48ablations,12boostings,34placements sur support et8variantesVXN/VIX.
 Meilleurs joints W1 :10,51%à18h et16,05%àminuit ;80%non atteints. Les apports

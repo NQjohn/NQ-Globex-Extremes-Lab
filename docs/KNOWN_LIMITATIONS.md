@@ -19,3 +19,16 @@
 - VXN/VIX FRED historiques, décalés de deux jours ouvrés ; vintages et publications
   historiques non certifiés. Les valeurs brutes restent locales et sont citées comme CBOE/FRED.
 -23cibles incertaines conservées au dénominateur ; test final NQ toujours fermé.
+# Modèles d'extension 011/012 — 25 novembre 2026
+
+- Le meilleur joint W1 atteint 17,09 % à minuit ; 80 % non atteints. L'écart de
+  +1,03 point sur le meilleur précédent a un IC95 apparié [-0,52 ; +2,58] points.
+- Forte variation annuelle : 48,45 % en 2019, 6,18 % en 2024 pour ce même modèle.
+- Les deux extrêmes déjà formés ne représentent que 6 des 1 528 cibles connues ;
+  cette classe rare ne permet pas d'établir une calibration conditionnelle fiable.
+- La disponibilité des barres à leur clôture est supposée ; latence réelle et
+  vintages IV conservent les limites précédentes.
+- Niveaux de périodes avec prix de plusieurs contrats non ajustés ou données
+  inconnues : manquants. Aucun saut de rollover brut n'est utilisé comme cible.
+- La capture Λ_σ(MD) n'apporte pas d'équation opérationnelle ni de preuve du
+  taux annoncé ; les variables inspirées ne sont pas une reproduction de son algorithme.

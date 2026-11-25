@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261124-011",
+  "journals": 18,
+  "rows_verified": 27918,
+  "forecasts_verified": 27840,
+  "realized_states_verified": 18336,
+  "metric_recomputation": "passed",
+  "probability_recomputation": "passed",
+  "hashes": "passed",
+  "width_violations": 0,
+  "tick_violations": 0,
+  "publication_fence_violations": 0,
+  "holdout_price_rows_read": 0
+}

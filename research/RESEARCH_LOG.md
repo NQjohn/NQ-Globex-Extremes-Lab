@@ -96,3 +96,42 @@ sur de futurs modèles réentraînés. La mission de performance reste ouverte.
 métriques recalculés, zéro dépassement de cap/tick. Contrôle007reproduit006exactement ;
 009ne perd aucun ancien succès compatible. Voir reports/RESEARCH_BATCH_V6.md.
 
+# Modèles d'extension et capture utilisateur — bilan du 25 novembre 2026
+
+011/012 : 48 variantes supplémentaires, protocole et modèle gelés dans 7772e13
+avant les nouveaux scores. Même validation 2019–2024, 1 551 séances, 23 cibles
+inconnues, caps inchangés, aucun prix du test final NQ >=2025 décodé ou évalué.
+
+Cibles de minuit : extensions H/L non négatives depuis le préfixe, masse zéro
+explicite ; états 0/1/2/3. À 18h, distances futures signées à l'ancre passée.
+Nouvelles variables : parcours clôturé, ancienneté et révisions des extrêmes,
+volatilité et semi-volatilités, niveaux passés jour/semaine/mois et confluence.
+Niveaux non ajustés de contrats différents laissés manquants. La capture
+Λ_σ(MD) inspire ces hypothèses ; aucune formule ni précision de 95 % validée.
+
+Distributions par voisinage, forêts conditionnelles par feuilles, forêt de résidus,
+mélanges à quatre états par boosting/logit et sévérités conditionnelles. Probabilités
+évaluées par Brier/log-loss, cohortes d'extension séparées, métrique principale
+toujours conjointe globale. Les vrais états courants sont joints après prédiction.
+
+Incidents : export JSON des probabilités NumPy corrigé sans changer les modèles,
+puis contexte unique à un thread remplaçant les initialisations répétées. Les huit
+journaux initiaux et les douze journaux de forêt déjà terminés sont conservés et
+vérifiés à l'octet près. Test d'équivalence numérique de l'optimisation réussi.
+
+Résultats : meilleur W1 11,09 % à 18h (leaf_forest/path) et 17,09 % à minuit
+(leaf_forest/liquidity), contre 10,51 % / 16,05 % précédemment. IC des écarts
+incluent zéro. W2 : meilleurs du nouveau lot 2,97 % à 18h et 4,45 % à minuit.
+Le meilleur modèle minuit varie de 48,45 % en 2019 à 6,18 % en 2024.
+Les modèles hurdle explicites ne surpassent pas les forêts par feuilles dans ce lot.
+
+États mesurables à minuit : 6 deux déjà formés, 353 H s'étend seul, 240 L seul,
+929 les deux s'étendent. Les états inconnus restent pénalisés globalement.
+Brier du meilleur modèle de zones : 0,5164 contre 0,5501 pour la climatologie
+passée ; cela n'équivaut pas à une couverture HOD/LOD de 80 %.
+
+61 tests réussis ; 48 journaux, 74 448 lignes et 74 250 publications vérifiés,
+45 840 états réalisés contrôlés, métriques/probabilités recalculées. Aucun
+dépassement de cap/tick/cutoff ; réserve finale fermée. La mission de performance
+reste ouverte. Rapport : reports/EXTENSION_MODELS_V7.md.
+

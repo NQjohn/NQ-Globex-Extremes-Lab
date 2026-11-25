@@ -36,3 +36,15 @@ Total102journals,158,202rows,157,760forecasts;zero cap/tick violations.
 007base exactly reproduces006conditional zones;009 loses zero compatible prior successes.
 External snapshot augmentation preserves all original labels,anchors,and existing factors.
 Final NQ price rows>=2025decoded or evaluated:0. No production activation.
+
+2026-11-25 — 011/012, future extensions and formation states
+Frozen statistical model commit:7772e13; representation-only resume:e3be522;
+single-thread controller optimization:885e128, explicit numerical-equivalence test passed.
+pytest:61passed,1nonfatal physical-core-discovery warning,in13.20s,exit0.
+Feature augmentation:4130snapshots; original labels,anchors,eligibility,old factors unchanged.
+011:18journals,27918rows,27840forecasts,18336realized states verified.
+012:30journals,46530rows,46410forecasts,27504realized states verified.
+Total:48journals,74448rows,74250forecasts,45840realized states verified.
+Hashes,publication fences,metric recomputation and probability recomputation passed.
+Zero width violations,zero tick violations,zero cutoff violations,zero final NQ price rows read.
+Initial8journals and performance-resume12journals remain byte-identical to incident hashes.

@@ -42,3 +42,12 @@ de validation, contre319/323précédemment.31tests passent. Expérience002préen
 - Meilleurs joints W1 :10,51%à18h et16,05%àminuit ;80%non atteints.
 -53tests et158 202lignes de journaux vérifiés ; caps et réserve finale préservés.
 
+# 25 novembre 2026 — extrêmes formés et extensions futures
+
+- 48 variantes 011/012 : voisinages, distributions par feuilles et modèles hurdle.
+- Variables de parcours et de niveaux jour/semaine/mois connus, inspirées notamment
+  de la capture utilisateur, sans présumer le mécanisme ou son taux annoncé.
+- Meilleurs joints W1 : 11,09 % à 18h, 17,09 % à minuit ; 80 % non atteints.
+- 61 tests et 74 448 lignes vérifiés ; caps et test final inchangés.
+- Reprises d'export et de performance tracées ; journaux existants préservés.
+

@@ -1,0 +1,842 @@
+[
+  {
+    "comparison": "add_known_path",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "extension_neighbors__path",
+    "joint_delta": -0.009671179883945842,
+    "ci95": [
+      -0.021292714377820758,
+      0.0019342359767891683
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "extension_neighbors__path",
+    "joint_delta": 0.0,
+    "ci95": [
+      -0.0070921985815602835,
+      0.0070921985815602835
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "extension_neighbors__liquidity",
+    "joint_delta": -0.0025789813023855577,
+    "ci95": [
+      -0.015473887814313346,
+      0.009671179883945842
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "extension_neighbors__liquidity",
+    "joint_delta": 0.0012894906511927789,
+    "ci95": [
+      -0.006447453255963894,
+      0.008381689232753063
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "anchor_neighbors__market",
+    "candidate": "anchor_neighbors__path",
+    "joint_delta": -0.0012894906511927789,
+    "ci95": [
+      -0.012894906511927788,
+      0.01096067053513862
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "anchor_neighbors__market",
+    "candidate": "anchor_neighbors__path",
+    "joint_delta": 0.0019342359767891683,
+    "ci95": [
+      -0.006447453255963894,
+      0.01096067053513862
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "anchor_neighbors__path",
+    "candidate": "anchor_neighbors__liquidity",
+    "joint_delta": -0.01160541586073501,
+    "ci95": [
+      -0.027079303675048357,
+      0.0038684719535783366
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "anchor_neighbors__path",
+    "candidate": "anchor_neighbors__liquidity",
+    "joint_delta": -0.0012894906511927789,
+    "ci95": [
+      -0.012250161186331399,
+      0.010315925209542231
+    ]
+  },
+  {
+    "comparison": "extension_target_vs_anchor_target",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "anchor_neighbors__market",
+    "candidate": "extension_neighbors__market",
+    "joint_delta": -0.0019342359767891683,
+    "ci95": [
+      -0.014829142488716958,
+      0.01160541586073501
+    ]
+  },
+  {
+    "comparison": "extension_target_vs_anchor_target",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "anchor_neighbors__market",
+    "candidate": "extension_neighbors__market",
+    "joint_delta": -0.008381689232753063,
+    "ci95": [
+      -0.019342359767891684,
+      0.0025789813023855577
+    ]
+  },
+  {
+    "comparison": "extension_target_vs_anchor_target",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "anchor_neighbors__path",
+    "candidate": "extension_neighbors__path",
+    "joint_delta": -0.009026434558349452,
+    "ci95": [
+      -0.02321083172147002,
+      0.005802707930367505
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "extension_neighbors__path",
+    "joint_delta": -0.008381689232753063,
+    "ci95": [
+      -0.019987105093488073,
+      0.004513217279174726
+    ]
+  },
+  {
+    "comparison": "extension_target_vs_anchor_target",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "anchor_neighbors__path",
+    "candidate": "extension_neighbors__path",
+    "joint_delta": -0.009671179883945842,
+    "ci95": [
+      -0.02127659574468085,
+      0.0025789813023855577
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "extension_neighbors__path",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.006447453255963894,
+      0.008381689232753063
+    ]
+  },
+  {
+    "comparison": "extension_target_vs_anchor_target",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "anchor_neighbors__liquidity",
+    "candidate": "extension_neighbors__liquidity",
+    "joint_delta": 0.014184397163120567,
+    "ci95": [
+      -0.0006447453255963894,
+      0.029658284977433915
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "extension_neighbors__liquidity",
+    "joint_delta": 0.01160541586073501,
+    "ci95": [
+      -0.004513217279174726,
+      0.027740167633784566
+    ]
+  },
+  {
+    "comparison": "extension_target_vs_anchor_target",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "anchor_neighbors__liquidity",
+    "candidate": "extension_neighbors__liquidity",
+    "joint_delta": -0.006447453255963894,
+    "ci95": [
+      -0.018052869116698903,
+      0.005802707930367505
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "extension_neighbors__liquidity",
+    "joint_delta": 0.0019342359767891683,
+    "ci95": [
+      -0.008381689232753063,
+      0.01160541586073501
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "leaf_forest__market",
+    "joint_delta": -0.0025789813023855577,
+    "ci95": [
+      -0.016118633139909737,
+      0.01160541586073501
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "leaf_forest__market",
+    "joint_delta": 0.005802707930367505,
+    "ci95": [
+      -0.0025789813023855577,
+      0.013539651837524178
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "leaf_forest__market",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.009671179883945842,
+    "ci95": [
+      -0.0025789813023855577,
+      0.02192134107027724
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.016763378465506126,
+    "ci95": [
+      0.0025789813023855577,
+      0.030947775628626693
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "leaf_forest__market",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.0070921985815602835,
+      0.008397807865892885
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.006447453255963894,
+    "ci95": [
+      -0.0013056092843326877,
+      0.014184397163120567
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "leaf_forest__path",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": -0.009026434558349452,
+    "ci95": [
+      -0.018697614442295292,
+      0.0
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": 0.010315925209542231,
+    "ci95": [
+      -0.0019342359767891683,
+      0.02192134107027724
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "leaf_forest__path",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": -0.005802707930367505,
+    "ci95": [
+      -0.012894906511927788,
+      0.0012894906511927789
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": -0.0006447453255963894,
+    "ci95": [
+      -0.009026434558349452,
+      0.0070921985815602835
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "residual_forest__market",
+    "joint_delta": 0.0051579626047711154,
+    "ci95": [
+      -0.008381689232753063,
+      0.018697614442295292
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "residual_forest__market",
+    "joint_delta": 0.009671179883945842,
+    "ci95": [
+      -0.0006447453255963894,
+      0.019987105093488073
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "residual_forest__market",
+    "candidate": "residual_forest__path",
+    "joint_delta": -0.008381689232753063,
+    "ci95": [
+      -0.02192134107027724,
+      0.0051579626047711154
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "residual_forest__path",
+    "joint_delta": 0.006447453255963894,
+    "ci95": [
+      -0.009026434558349452,
+      0.02127659574468085
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "residual_forest__market",
+    "candidate": "residual_forest__path",
+    "joint_delta": -0.012250161186331399,
+    "ci95": [
+      -0.02192134107027724,
+      -0.0025789813023855577
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "residual_forest__path",
+    "joint_delta": -0.0025789813023855577,
+    "ci95": [
+      -0.01096067053513862,
+      0.005802707930367505
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "residual_forest__path",
+    "candidate": "residual_forest__liquidity",
+    "joint_delta": 0.0070921985815602835,
+    "ci95": [
+      -0.0070921985815602835,
+      0.02192134107027724
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "residual_forest__liquidity",
+    "joint_delta": 0.016118633139909737,
+    "ci95": [
+      0.0006447453255963894,
+      0.03159252095422308
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "residual_forest__path",
+    "candidate": "residual_forest__liquidity",
+    "joint_delta": 0.0025789813023855577,
+    "ci95": [
+      -0.005802707930367505,
+      0.01096067053513862
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "globex_open",
+    "width_model": "W2",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "residual_forest__liquidity",
+    "joint_delta": -0.0012894906511927789,
+    "ci95": [
+      -0.01096067053513862,
+      0.009026434558349452
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "leaf_forest__market",
+    "joint_delta": 0.012894906511927788,
+    "ci95": [
+      0.0,
+      0.02645067698259179
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "leaf_forest__market",
+    "joint_delta": 0.007736943907156673,
+    "ci95": [
+      -0.0019342359767891683,
+      0.017408123791102514
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "leaf_forest__market",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.009671179883945842,
+      0.01160541586073501
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.02192134107027724,
+    "ci95": [
+      0.0038684719535783366,
+      0.039974210186976146
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "leaf_forest__market",
+    "candidate": "leaf_forest__path",
+    "joint_delta": -0.0038684719535783366,
+    "ci95": [
+      -0.012250161186331399,
+      0.004513217279174726
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.003223726627981947,
+    "ci95": [
+      -0.0070921985815602835,
+      0.013539651837524178
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "leaf_forest__path",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": 0.0025789813023855577,
+    "ci95": [
+      -0.008381689232753063,
+      0.014184397163120567
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": 0.012894906511927788,
+    "ci95": [
+      -0.003223726627981947,
+      0.029029658284977344
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "leaf_forest__path",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": -0.0006447453255963894,
+    "ci95": [
+      -0.009026434558349452,
+      0.007736943907156673
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.009671179883945842,
+      0.01096067053513862
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "hurdle_forest__market",
+    "joint_delta": -0.0006447453255963894,
+    "ci95": [
+      -0.016763378465506126,
+      0.014829142488716958
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "hurdle_forest__market",
+    "joint_delta": -0.0025789813023855577,
+    "ci95": [
+      -0.012894906511927788,
+      0.007736943907156673
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "hurdle_forest__market",
+    "candidate": "hurdle_forest__path",
+    "joint_delta": -0.007736943907156673,
+    "ci95": [
+      -0.020631850419084462,
+      0.0038684719535783366
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "hurdle_forest__path",
+    "joint_delta": 0.0,
+    "ci95": [
+      -0.016118633139909737,
+      0.016763378465506126
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "hurdle_forest__market",
+    "candidate": "hurdle_forest__path",
+    "joint_delta": -0.0006447453255963894,
+    "ci95": [
+      -0.009671179883945842,
+      0.007736943907156673
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "hurdle_forest__path",
+    "joint_delta": -0.0038684719535783366,
+    "ci95": [
+      -0.014184397163120567,
+      0.005802707930367505
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "hurdle_forest__path",
+    "candidate": "hurdle_forest__liquidity",
+    "joint_delta": 0.012250161186331399,
+    "ci95": [
+      0.0019342359767891683,
+      0.02321083172147002
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "hurdle_forest__liquidity",
+    "joint_delta": 0.0006447453255963894,
+    "ci95": [
+      -0.015473887814313346,
+      0.017408123791102514
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "hurdle_forest__path",
+    "candidate": "hurdle_forest__liquidity",
+    "joint_delta": 0.003223726627981947,
+    "ci95": [
+      -0.004513217279174726,
+      0.01096067053513862
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "hurdle_forest__liquidity",
+    "joint_delta": -0.0025789813023855577,
+    "ci95": [
+      -0.012266279819471308,
+      0.007736943907156673
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__market",
+    "candidate": "hurdle_logit_neighbors__market",
+    "joint_delta": -0.0025789813023855577,
+    "ci95": [
+      -0.017408123791102514,
+      0.012250161186331399
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__market",
+    "candidate": "hurdle_logit_neighbors__market",
+    "joint_delta": -0.0038684719535783366,
+    "ci95": [
+      -0.013539651837524178,
+      0.005802707930367505
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "hurdle_logit_neighbors__market",
+    "candidate": "hurdle_logit_neighbors__path",
+    "joint_delta": 0.003223726627981947,
+    "ci95": [
+      -0.008381689232753063,
+      0.015490006447453169
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__path",
+    "candidate": "hurdle_logit_neighbors__path",
+    "joint_delta": 0.009026434558349452,
+    "ci95": [
+      -0.008381689232753063,
+      0.025789813023855575
+    ]
+  },
+  {
+    "comparison": "add_known_path",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "hurdle_logit_neighbors__market",
+    "candidate": "hurdle_logit_neighbors__path",
+    "joint_delta": 0.0025789813023855577,
+    "ci95": [
+      -0.005802707930367505,
+      0.01096067053513862
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__path",
+    "candidate": "hurdle_logit_neighbors__path",
+    "joint_delta": -0.0019342359767891683,
+    "ci95": [
+      -0.010976789168278529,
+      0.007108317214700105
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "hurdle_logit_neighbors__path",
+    "candidate": "hurdle_logit_neighbors__liquidity",
+    "joint_delta": -0.006447453255963894,
+    "ci95": [
+      -0.02256608639587363,
+      0.009671179883945842
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "hurdle_logit_neighbors__liquidity",
+    "joint_delta": -0.009026434558349452,
+    "ci95": [
+      -0.02321083172147002,
+      0.005802707930367505
+    ]
+  },
+  {
+    "comparison": "add_known_period_levels",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "hurdle_logit_neighbors__path",
+    "candidate": "hurdle_logit_neighbors__liquidity",
+    "joint_delta": 0.0019342359767891683,
+    "ci95": [
+      -0.007736943907156673,
+      0.012250161186331399
+    ]
+  },
+  {
+    "comparison": "model_vs_extension_neighbors",
+    "mode": "midnight",
+    "width_model": "W2",
+    "reference": "extension_neighbors__liquidity",
+    "candidate": "hurdle_logit_neighbors__liquidity",
+    "joint_delta": -0.0019342359767891683,
+    "ci95": [
+      -0.012894906511927788,
+      0.009026434558349452
+    ]
+  },
+  {
+    "comparison": "selected_previous_best_descriptive",
+    "mode": "globex_open",
+    "width_model": "W1",
+    "reference": "quant",
+    "candidate": "leaf_forest__path",
+    "joint_delta": 0.005802707930367505,
+    "ci95": [
+      -0.009026434558349452,
+      0.020647969052224283
+    ]
+  },
+  {
+    "comparison": "selected_previous_best_descriptive",
+    "mode": "midnight",
+    "width_model": "W1",
+    "reference": "minus_josh",
+    "candidate": "leaf_forest__liquidity",
+    "joint_delta": 0.010315925209542231,
+    "ci95": [
+      -0.0051579626047711154,
+      0.025789813023855575
+    ]
+  }
+]
