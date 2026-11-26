@@ -1,0 +1,20 @@
+{
+  "rows_reconstructed": 2065,
+  "initial_reason_counts": {
+    "incomplete_or_non_grid": 6,
+    "invalid_ATR": 14,
+    "available": 2045
+  },
+  "future_reason_counts": {
+    "initial_invalid": 20,
+    "complete": 2019,
+    "training_invalid": 26
+  },
+  "initial_available": 2045,
+  "complete_closed_sources": 2019,
+  "exact_source_grid_and_block_ohlc": true,
+  "independently_reconstructed_G_C_U_D": true,
+  "source_footer_fences_before_price_decoding": true,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Calendar source and Arrow I/O shared; block segmentation, exact timestamp dictionaries, OHLC extrema, initial identities and paired normalized quadruples reconstructed independently; after-close lineage audit is not current-query gating"
+}

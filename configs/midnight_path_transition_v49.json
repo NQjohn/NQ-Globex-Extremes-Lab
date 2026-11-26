@@ -73,8 +73,8 @@
   "target_joint_coverage": 0.3,
   "archive": "data/processed/path_transition_archive_v49.json",
   "archive_manifest": "data/manifests/path_transition_archive_v49.json",
-  "path_archive_sha256": null,
-  "path_archive_manifest_sha256": null,
+  "path_archive_sha256": "2157343cd3bbb6b1e636551ef3a4f6535ce1a27dd283f32a99182459fe6f654e",
+  "path_archive_manifest_sha256": "a7452f4262bd52b4a450dcecb79134abeeb4d7d44a204dbb8afedfd04fe65ec6",
   "path_transition_model_sha256": "977a49e23580c9cc49b0d185ae5f83c3dab3f28e56d94ecd9baa65782b8419e9",
-  "archive_phase_a_freeze": null
+  "archive_phase_a_freeze": "ada4ba53dfec0334eca32a05ceedffb5e53e9755"
 }

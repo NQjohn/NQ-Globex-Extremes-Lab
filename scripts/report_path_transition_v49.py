@@ -26,6 +26,7 @@ def main():
              'The fixed512 scenarios are model predictions, never additional observed sessions. Common uniforms, canonical donor order and exact boundary ties constrain simulation artifacts.',
              'The source window is last504closed sessions before quality checks, without backfilling rejected dates. This differs from baseline022 training admission.',
              'Current future completeness never gates a forecast. Unsupported calendars, missing initial context or numerical failures copy the original022 publication.',
+             'If numerical fallback counts differ between methods, the contrast includes that fallback effect; it is not evidence solely about fully active Markov paths.',
              'All1551sessions remain, including original missing forecasts and unknown targets as failures. W1 priority does not suppress W2.', '',
              '| Comparison | Cap | Gained / lost | Changed zones | Joint delta pp | CI95 pp |',
              '|---|---|---:|---:|---:|---|']

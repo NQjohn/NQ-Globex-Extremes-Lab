@@ -4,9 +4,11 @@
   "latest_targeted_tests_passed": 29,
   "new_path_tests": 29,
   "synthetic_tests_only": true,
-  "archive_generated": false,
+  "archive_generated": true,
   "price_fits": 0,
   "predictive_metrics_calculated": false,
   "holdout_price_rows_read": 0,
-  "independent_audit_tests": 16
+  "independent_audit_tests": 16,
+  "independent_archive_rows_verified": 2065,
+  "actual_constructor_without_fits_passed": true
 }
