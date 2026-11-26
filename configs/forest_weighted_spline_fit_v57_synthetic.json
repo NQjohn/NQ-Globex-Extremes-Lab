@@ -1,0 +1,92 @@
+{
+  "schema": "FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FIT",
+  "synthetic_only": true,
+  "historical_fit_authorized": false,
+  "x_knots": [
+    -3,
+    -1,
+    1,
+    3
+  ],
+  "scalar_coordinate_order": [
+    "y0",
+    "h0",
+    "h1",
+    "h2",
+    "d0",
+    "d1",
+    "d2",
+    "d3"
+  ],
+  "scalar_bounds": [
+    [
+      -6,
+      0
+    ],
+    [
+      0.05,
+      6
+    ],
+    [
+      0.05,
+      6
+    ],
+    [
+      0.05,
+      6
+    ],
+    [
+      0.05,
+      5
+    ],
+    [
+      0.05,
+      5
+    ],
+    [
+      0.05,
+      5
+    ],
+    [
+      0.05,
+      5
+    ]
+  ],
+  "c_bounds": [
+    -2,
+    2
+  ],
+  "penalty": 0.01,
+  "axis_min_positive_donors": 24,
+  "axis_min_neff": 20,
+  "state3_min_positive_donors": 48,
+  "state3_min_neff": 40,
+  "min_weighted_log_variance": 1e-06,
+  "max_abs_standardized_observation": 12,
+  "initial_scalar": [
+    -3,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "initial_c": 0,
+  "method": "L-BFGS-B",
+  "maxiter": 100,
+  "hard_objective_evaluations_per_state": 200,
+  "maxfun": 200,
+  "maxls": 20,
+  "ftol": 1e-10,
+  "gtol": 1e-06,
+  "projected_gradient": "theta-clip(theta-gradient,lower,upper)",
+  "threads": 1,
+  "max_donors": 504,
+  "global_sum_arithmetic_allowance_eps": 64,
+  "gradient_reference_freeze": "d3ea5ea236acabde6a831a33b5cb4405184c9953",
+  "proposal": "docs/FOREST_WEIGHTED_SPLINE_V57_STATISTICAL_DESIGN_PROPOSAL.md",
+  "review": "docs/FOREST_WEIGHTED_SPLINE_V57_INDEPENDENT_STATISTICAL_DESIGN_REVIEW.md",
+  "admission": "docs/FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FIT_ADMISSION.md"
+}
