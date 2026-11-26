@@ -372,3 +372,7 @@ Active278/67 successes W1/W2 versus exact022andzero controls291/76. NegativeW1co
 ## 052 — initial planned GDP/Personal Income and Outlays dates
 
 Calendar287/72 successes W1/W2 versus availability283/66, blank284/75, exact022baseline291/76. Main contrasts +0.2579pp[-0.5803;+1.0961] and +0.3868pp[-0.3224;+1.0961] do not establish robust gains. Three initial OMB editions supply775/1551validation dates; no unknown years filled or actualreschedules substituted. All72date facts independently visually checked. No family/year/proximity search under052. Final2025+closed, widths unchanged, no production.
+
+## 053 — observed next-quarter NQ context
+
+Values285/85 W1/W2 versus quality286/73, blank284/75, exact022baseline291/76. Main W2 delta +0.7737pp CI95[0;+1.4829] touches zero and remains below best031at92. No robust primary gain or30percent. Context1543/1551, all sessions retained. Timing and sparse observations are explicit, no fake quotes/orderflow/full-prefix volumes. Stop source frequency/lag/coverage/value ablations under053; any distinct future stage test needs its own frozen hypothesis and selection caveat. Final2025+closed, widths unchanged, no production.

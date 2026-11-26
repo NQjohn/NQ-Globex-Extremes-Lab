@@ -1,0 +1,58 @@
+{
+  "config_sha256": "e16f6849e6f49353ebf5bd06dcb073ddda7d29c3a042954104b810e159f125e7",
+  "feature_input": "data\\processed\\next_curve_examples_v45.json",
+  "feature_input_sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba",
+  "feature_manifest": "data/manifests/next_curve_features_v45.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_baseline__curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "661a54995fe9f6d5a9d389442c31fb556269c702d39a3594e3edae6f5c7a44ad"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_baseline__curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "96c23a3bc0db65af176c7266082d928b166c17db085e39bd82a4350415aa327e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_blank__curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "af9208f7a10a862560ec9f3beb46f8f9bc889741ad62e7811c58f57dc86e8dc5"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_blank__curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d24ad63f2f211260df7d4b75f1ff2f6fbe299226b2eac9e7a08f5a011c0debf4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_quality__curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e05a9688d879a58e831a2e609c3d0ef1ff66945d30701576298f3a9bfced36d6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_quality__curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "1a2ab073d5694d3e6c6d695cc41cc217e4adab9bcab8beed3c3dbc9b72266bf8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_values__curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "f50c208284c313220f458ff50295bef86b4401ad356aa6e9a762dbfea0afaedd"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-053_midnight_curve_values__curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "27834dfb3ed94d4c3f72ead9baff628f64b67b25fe27658da7b493d1d5456e61"
+    }
+  ],
+  "model_source_manifests": []
+}
