@@ -8,8 +8,8 @@
     "W1",
     "W2"
   ],
-  "evaluations": 434,
-  "source_experiments": 59,
+  "evaluations": 442,
+  "source_experiments": 60,
   "best": {
     "W1": {
       "experiment_id": "EXP-20261125-022",
@@ -55,8 +55,15 @@
     }
   },
   "ranked_evaluations": 430,
-  "unranked_evaluations": 4,
+  "unranked_evaluations": 12,
   "additional_audit_gates": [
+    {
+      "experiment_id": "EXP-20261126-061",
+      "file": "results/FED_POLICY_PREDICTIONS_V54_INDEPENDENT_AUDIT.json",
+      "sha256": null,
+      "rank_eligible": false,
+      "status": "required_audit_pending"
+    },
     {
       "experiment_id": "EXP-20261126-062",
       "file": "results/CORRELATED_RENDERER_V55_INDEPENDENT_AUDIT.json",
@@ -365,6 +372,11 @@
       "evaluations": 8
     },
     {
+      "file": "results/EXP-20261126-061.json",
+      "sha256": "adfca81b4212afe44b05f0525ccffc1cae951aab9cb3ec40af187f9cdf3bf51c",
+      "evaluations": 8
+    },
+    {
       "file": "results/EXP-20261126-062.json",
       "sha256": "f6924158689531ba5d523b1d41e5f78e62d4a68de327d14444020a15d72a0e67",
       "evaluations": 4
@@ -377,7 +389,7 @@
     }
   ],
   "code": "scripts/build_exploratory_midnight_ranking.py",
-  "code_sha256": "0274eda11652b8231fa95871d197d7e7df80dccecc66506f2a53da472f214220",
+  "code_sha256": "9af709126be941adcae47d358e98793564d39602435ec1ae7420d177479bc97d",
   "price_rows_read": 0,
   "prediction_journals_read": 0,
   "holdout_price_rows_read": 0,

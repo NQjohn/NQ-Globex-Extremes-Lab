@@ -1,5 +1,7 @@
 # Historique
 
+26 novembre 2026 — producteur061 terminé : baseline291/76, blank285/74, quality285/74, values281/78 sur ALL1551. Audit général12408lignes/12360prévisions/4130variables passé, aucune violation ; replay prédictif indépendant en cours, huit évaluations non classables à ce checkpoint. Source conditionnelle, caps inchangés, final2025+ fermé. Artefacts publics Windows conservés octet pour octet par quatre règles ciblées.
+
 26 novembre 2026 — préparation prédictive Fed061 : source conditionnelle admise (77 versions / 2065 jointures), variables et audit indépendant validés (4130 lignes). Quatre méthodes, deux caps, ALL1551 ; configuration finale et 39 fichiers liés, 16 sources Phase A inchangées. Auditeur corrigé puis revu séparément : 74 tests synthétiques. Suite complète finale : 1944 tests passés, avertissement joblib connu. Aucun fit ni score Fed à ce checkpoint. Gel distant et suite complète requis avant lancement ; 30 % non atteints.
 
 26 novembre2026 — lot062 fige46eccb2, termine puis invalide globalement selon son audit :9ecarts de masse du controle de1–2ULP, zones/filiation identiques, neuf controles correles non atteints. Diagnostics291/79 contre291/76 ; aucun gain valide, aucun rerun ni assouplissement. Audit generique6204lignes/6180previsions sans violation ;1536requetes numeriques completes+6absences+9echecs. Suite complete1581tests, avertissement joblib connu.434evaluations archivees,430classables et4hors classement ; meilleurs291/96 inchanges,30 % non atteints. Caps et final2025+ inchanges. Rapport et incident conserves.

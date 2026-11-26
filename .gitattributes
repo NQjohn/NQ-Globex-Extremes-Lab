@@ -1,0 +1,6 @@
+# Preserve the exact immutable public producer/audit bytes for EXP061.
+# Windows CRLF output must not silently become a different Git artifact.
+results/EXP-20261126-061.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/manifests/EXP-20261126-061.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/EXP-20261126-061_VERIFICATION.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/EXP-20261126-061_LEADERBOARD.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

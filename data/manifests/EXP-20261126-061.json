@@ -1,0 +1,58 @@
+{
+  "config_sha256": "ae35ca7c24d021bc198d2e878c7d8008eeb326550497db56c5018b459e20a5db",
+  "feature_input": "data\\processed\\fed_policy_context_examples_v54.json",
+  "feature_input_sha256": "81ce51bc87fb1f9e1aac2af8409b74e1f24deaf6cf33d3332507c664d03e5f21",
+  "feature_manifest": "data/manifests/fed_policy_context_features_v54.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_baseline__fed_policy_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "6eb9722ea5ec2af165b176a891eed799af0631ace00fbff1eb5fd3d66bbd0dce"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_baseline__fed_policy_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ca3a7498047bc57ec6c25dd9c84f67d609d75638bc574fbc0d1f4a17a34c4918"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_blank__fed_policy_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "1029991eddc037cd8bb2ab5e6ea6cfc5379150d715d4687f2c64af25ee9c8eb4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_blank__fed_policy_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4a220665337983bcfb75b4aa9f1653010cbaa20c83195cc0a100d2084c6eafef"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_quality__fed_policy_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d9dbb1381ea8eae31d9283894527114ad38c023e9aa03f9e8e927534adf75ec1"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_quality__fed_policy_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "8911feef4d655aef10736e7e43f342e9f30caca7fe3f1f22c134f18cb30ae631"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_values__fed_policy_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "6826b3e95453ca95408526c12b2e30d71810efe639a57bc38d17b0678a308fb8"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-061_midnight_fed_values__fed_policy_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9fd3ca98ed14a17d3c63c168576a8e93e764bca38b149b85eb776bb6d22eab70"
+    }
+  ],
+  "model_source_manifests": []
+}
