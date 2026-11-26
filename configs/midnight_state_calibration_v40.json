@@ -77,5 +77,10 @@
   "target_joint_coverage": 0.3,
   "state_probability_archive": "data/processed/state_probability_archive_v40.json",
   "reference_experiment": "EXP-20261125-022",
-  "reference_experiment_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36"
+  "reference_experiment_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36",
+  "state_probability_archive_sha256": "baa06d386f0613d584e92c400029d9d66902b8ebe96fdf39faac42ac37f62ad6",
+  "state_probability_archive_manifest": "data/manifests/state_probability_archive_v40.json",
+  "state_probability_archive_manifest_sha256": "3d64e7e0072a617b1b94088f381a68df22f5a340ec123d49a5c38236a9658c69",
+  "archive_phase_a_freeze": "ed7a29bb7dfb47ae5cbfd2437adeb3a45125d820",
+  "state_calibration_model_sha256": "8957418a09da5c06629cc19d6d4f789b9eae7cb8a16d64aeb2f55337b04f6879"
 }

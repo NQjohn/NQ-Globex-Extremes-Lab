@@ -59,8 +59,10 @@ CONFIGS = {
     'EXP-20261125-045': 'configs/midnight_temporal_budget_v37.json',
     'EXP-20261126-046': 'configs/midnight_physical_context_v38.json',
     'EXP-20261126-047': 'configs/midnight_conditional_geometry_v39.json',
+    'EXP-20261126-048': 'configs/midnight_state_calibration_v40.json',
 }
 TIME_FIELDS = (
+    'state_calibration_fit_cutoff','state_calibration_latest_end',
     'temporal_fit_cutoff','temporal_fit_latest_end',
     'feature_source_latest', 'external_source_available_at', 'math_gjr_fit_end',
     'training_latest_end', 'model_fit_cutoff', 'selector_latest_end',
@@ -437,6 +439,41 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    state_archive=[];state_archive_sha=None;state_selection_cache={};state_base_references={}
+    if exp.endswith('048'):
+        assert sha('src/models/state_calibration_v40.py')==cfg['state_calibration_model_sha256']
+        assert cfg['reference_experiment']=='EXP-20261125-022'
+        assert sha('results/EXP-20261125-022.json')==cfg['reference_experiment_sha256']
+        assert sha(cfg['state_probability_archive_manifest'])==cfg['state_probability_archive_manifest_sha256']
+        state_archive_manifest=read(cfg['state_probability_archive_manifest'])
+        assert normalized(state_archive_manifest['archive_file'])==normalized(cfg['state_probability_archive'])
+        state_archive_sha=sha(cfg['state_probability_archive'])
+        assert state_archive_sha==cfg['state_probability_archive_sha256']==state_archive_manifest['archive_sha256']
+        for filename,digest in state_archive_manifest['source_files_sha256'].items():assert sha(filename)==digest
+        assert state_archive_manifest['rows']==2065 and not state_archive_manifest['receipt_times_certified']
+        assert state_archive_manifest['holdout_price_rows_read']==0 and not state_archive_manifest['predictive_metrics_calculated']
+        state_archive=read(cfg['state_probability_archive'])
+        assert len(state_archive)==2065 and len({r['session'] for r in state_archive})==2065
+        for ar in state_archive:
+            assert ar['mode']=='midnight' and ar['session']<'2025-01-01'
+            ac,ae=timestamp(ar['cutoff']),timestamp(ar['end'])
+            assert ac<ae and timestamp(ar['label_available_at'])==ae
+            assert timestamp(ar['forecast_available_at'])<=ac
+            for field in ['feature_source_latest','training_latest_end','model_fit_cutoff']:
+                if ar.get(field) is not None:assert timestamp(ar[field])<=ac
+            probability4(ar['state_probabilities'],('state archive',ar['session']))
+            assert ar['forecast_available']==(ar['state_probabilities'] is not None)
+            assert ar['state_certifiable']==(ar['realized_state'] is not None)
+            if ar['realized_state'] is not None:assert ar['realized_state'] in (0,1,2,3)
+            assert not set(ar)&{'hod','lod','anchor','atr','observed','features','hod_zone','lod_zone'}
+        state_base_references={wm:{r['session']:r for r in read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')} for wm in ['W1','W2']}
+        copied=[r for r in state_archive if r['session']>='2019-01-01'];assert len(copied)==1551
+        for ar in copied:
+            for wm in ['W1','W2']:
+                old=state_base_references[wm][ar['session']]
+                assert ar['state_probabilities']==old['state_probabilities']
+                for field in ['cutoff','end','feature_source_latest','training_latest_end','model_fit_cutoff']:
+                    assert ar.get(field) is None and old.get(field) is None or timestamp(ar[field])==timestamp(old[field])
     if exp.endswith(('046','047')):
         for filename,digest in cfg['frozen_source_sha256'].items():assert sha(filename)==digest
         if exp.endswith('047'):
@@ -562,6 +599,50 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('048'):
+                kind=row['model_family'].removeprefix('state_')
+                assert row['state_calibration_kind']==kind
+                if kind!='baseline':
+                    assert row['state_archive_sha256']==state_archive_sha
+                    assert row['state_calibration_log_epsilon']==1e-12
+                    assert row['state_calibration_parameter_count']==(3 if kind=='bias' else 15)
+                    assert row['state_calibration_mass_is_guaranteed_calibrated'] is False
+                    assert row['state_calibration_forecast_receipts_certified'] is False
+                    fit=timestamp(row['state_calibration_fit_cutoff'])
+                    assert fit<=cut and fit.strftime('%Y-%m')==sid[:7]
+                    if fit.value not in state_selection_cache:
+                        selected=[]
+                        for ar in state_archive:
+                            if timestamp(ar['end'])>fit or timestamp(ar['label_available_at'])>fit:continue
+                            if ar['forecast_available'] and ar['state_certifiable'] and ar['realized_state'] is not None:selected.append(ar)
+                        state_selection_cache[fit.value]=selected[-252:]
+                    selected=state_selection_cache[fit.value]
+                    assert row['state_calibration_samples']==row['calibration_samples']==len(selected)<=252
+                    digest=hashlib.sha256(json.dumps([r['session'] for r in selected],separators=(',',':')).encode()).hexdigest()
+                    assert row['state_calibration_sessions_sha256']==digest
+                    latest=max((timestamp(r['end']) for r in selected),default=None)
+                    assert latest is None and row['state_calibration_latest_end'] is None or timestamp(row['state_calibration_latest_end'])==latest<=fit
+                    base=np.asarray(row['state_calibration_base_probabilities'])
+                    assert np.allclose(base,state_base_references[wm][sid]['state_probabilities'],rtol=0,atol=1e-12)
+                    requested=np.asarray(row['state_calibration_unprojected_probabilities'])
+                    projected=np.asarray(row['state_calibration_projected_probabilities'])
+                    supported=np.asarray(row['state_calibration_supported_states'])
+                    for values in [base,requested,projected]:probability4(values.tolist(),context)
+                    assert np.array_equal(supported,base>0)
+                    assert abs(row['state_calibration_removed_mass']-requested[~supported].sum())<1e-12
+                    if row['state_calibration_fallback']:
+                        assert np.allclose(projected,base,rtol=0,atol=1e-12)
+                    else:
+                        assert len(selected)>=60 and row['state_calibration_parameters_finite']
+                        beta=np.asarray(row['state_calibration_beta']);lp=np.log(np.maximum(base,1e-12))
+                        x=np.ones(1) if kind=='bias' else np.r_[1.,lp]
+                        assert beta.shape==(len(x)*3,) and np.isfinite(beta).all()
+                        z=lp.copy();z[:3]+=x@beta.reshape(len(x),3)
+                        expected=np.exp(z-z.max());expected/=expected.sum()
+                        assert np.allclose(requested,expected,rtol=0,atol=1e-12)
+                        expected=np.where(supported,requested,0.);expected/=expected.sum()
+                        assert np.allclose(projected,expected,rtol=0,atol=1e-12)
+                    assert np.allclose(row['state_probabilities'],projected,rtol=0,atol=1e-12)
             if exp.endswith(('044','045','046','047')):
                 if exp.endswith(('046','047')):
                     geometry_kind=row['model_family'].removeprefix('conditional_' if exp.endswith('047') else 'geometry_')
@@ -942,8 +1023,15 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'temporal coverage baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('048') and model=='state_baseline__deviations':
+            previous=state_base_references[wm]
+            for new in rows:
+                old=previous[new['session']]
+                for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'state calibration baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
@@ -968,6 +1056,9 @@ def main(exp):
         width_violations=0, tick_violations=0, publication_fence_violations=0,
         target_contradictions=0, holdout_price_rows_read=0)
     if exp.endswith('040'):verification['sequence_support_and_mass_forecasts_recomputed']=sequence_support_forecasts
+    if exp.endswith('048'):
+        verification.update(state_archive_rows_verified=len(state_archive),state_archive_sha256=state_archive_sha,
+            distinct_closed_calibration_selections_verified=len(state_selection_cache))
     path(f'results/{exp}_VERIFICATION.json').write_text(json.dumps(verification, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(verification, indent=2))
 

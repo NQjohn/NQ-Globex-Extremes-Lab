@@ -1,0 +1,14 @@
+{
+  "phase_a_freeze": "ed7a29bb7dfb47ae5cbfd2437adeb3a45125d820",
+  "archive_sha256": "baa06d386f0613d584e92c400029d9d66902b8ebe96fdf39faac42ac37f62ad6",
+  "archive_manifest_sha256": "3d64e7e0072a617b1b94088f381a68df22f5a340ec123d49a5c38236a9658c69",
+  "rows_verified": 2065,
+  "first_eligible_valid_session": "2019-01-02",
+  "initial_closed_calibration_candidates": 252,
+  "latest_initial_calibration_end": "2018-12-31 22:00:00+00:00",
+  "source_file_hashes_verified": 12,
+  "raw_price_fields_present": false,
+  "new_calibration_models_fitted": 0,
+  "new_predictive_metrics_calculated": false,
+  "final_test_opened": false
+}
