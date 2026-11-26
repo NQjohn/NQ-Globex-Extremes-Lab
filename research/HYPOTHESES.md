@@ -255,3 +255,5 @@ H-v37-budget : le budget200 laisse167fits044 au plafond. Budget2000 unique, fige
 H-v37-budget resultat045 : hypothese numerique soutenue (288succes declares,162objectifs reduits) mais aucune amelioration predictive. Le manque de convergence au budget200 ne suffit pas a expliquer la faible couverture. Pas de budget supplementaire sous045 ni changement de044.
 
 H-v38-physical : les24canaux du CNN ne codent ni largeur/ATR ni barrieres exactes. Tester leur contenu en comparant physical914 a blank914, pas une nouvelle information universelle :018/022 utilisent deja largeur/geometrie. L addition est lineaire au head, sans interactions ni monotonie imposees. Aucun gain suppose, aucune recherche de grille ou retuning apres scores.
+
+H-v38-physical resultat046 : omission reelle du CNN mais correction additive ne gagne pas. Perte W1 face au blank avec IC95 excluant0 ; petite hausse W2 incertaine. Blank reproduit exactement zones045 ; tousfits declares reussis. Pas de conclusion universelle sur interactions geometrie-chemin, pas de retuning de046.

@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot046 : geometrie connue ajoutee au head, aucun nouveau maximum.
+269 tests,9306 lignes auditees,6180 sorties et144 paires matched reconstruites.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport046](reports/MIDNIGHT_PHYSICAL_CONTEXT_V38.md).
+
 Dernier lot045 : budget2000, optimisation amelioree sans gain de couverture.
 259 tests,9306 lignes auditees,6180 sorties reconstruites ;288 fits declares reussis.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

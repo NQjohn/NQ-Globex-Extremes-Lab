@@ -1,0 +1,46 @@
+{
+  "config_sha256": "fb83b13d9e2db3abb0a5b7e7f43af550b03c360a43caf383b7b739de239ff58a",
+  "feature_input": "data\\processed\\hourly_prefix_examples_v13.json",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-046_midnight_geometry_baseline__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5f5a3d356fe02c946e8bd792f881af33cb177677ad66cc22f08a6cad6539baae"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-046_midnight_geometry_baseline__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5d2d814877f9d315b3059869eeada1a51145387d6ad526ea9f47389e8bab1126"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-046_midnight_geometry_blank__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "fcc30f7f470239de11beb25db62eb02e838943c27a50536c5dfc66d9da57490c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-046_midnight_geometry_blank__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "fd691ca68728f4d7312c89939ed9753967ab272d889110744978c71f86020768"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-046_midnight_geometry_physical__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e0eaae5082d5c98b27af5cc4704f2f19c92462655febc5be062c9082ce944168"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-046_midnight_geometry_physical__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5c0f7b0abe5177910c8c75ad39b26d5ae26aa267483daceae24ca903f784ae65"
+    }
+  ],
+  "model_source_manifests": []
+}
