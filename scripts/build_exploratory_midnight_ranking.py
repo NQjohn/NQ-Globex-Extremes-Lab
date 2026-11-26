@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PREFIX = 'results/EXPLORATORY_MIDNIGHT_RANKING'
 CODE = 'scripts/build_exploratory_midnight_ranking.py'
 ADDITIONAL_AUDIT_GATES = {
+    'EXP-20261126-061': 'results/FED_POLICY_PREDICTIONS_V54_INDEPENDENT_AUDIT.json',
     'EXP-20261126-062': 'results/CORRELATED_RENDERER_V55_INDEPENDENT_AUDIT.json',
 }
 
@@ -31,8 +32,13 @@ def main(through):
             gate_path = ROOT/audit_gate
             if gate_path.exists():
                 gate = json.loads(gate_path.read_text(encoding='utf-8'))
-                assert gate['freeze_commit'] == source['code_commit']
-                rank_eligible = gate.get('audit_passed') is True and not gate.get('failures')
+                if path.stem == 'EXP-20261126-061':
+                    assert gate['schema'] == 'FED_POLICY_PREDICTIONS_V54_INDEPENDENT_AUDIT'
+                    assert gate['final_freeze'] == source['code_commit']
+                    rank_eligible = gate.get('audit_passed') is True and gate.get('errors') == []
+                else:
+                    assert gate['freeze_commit'] == source['code_commit']
+                    rank_eligible = gate.get('audit_passed') is True and not gate.get('failures')
                 audit_gates.append(dict(experiment_id=path.stem, file=audit_gate,
                     sha256=sha(gate_path), rank_eligible=rank_eligible))
             else:
@@ -95,7 +101,7 @@ def main(through):
         holdout_price_rows_read=0, production_allowed=False)
     (ROOT/f'{PREFIX}.json').write_text(json.dumps(summary, indent=2)+'\n', encoding='utf-8')
     lines = ['# Saved exploratory midnight evaluations', '',
-        f'Through {through}: {len(rows)} evaluations from {len(sources)} saved experiment files, each with1551sessions and2019–2024bounds.',
+        f'Through {through}: {len(rows)} evaluations from {len(sources)} saved experiment files, each with1551sessions and2019â€“2024bounds.',
         'This is a permanent aggregate ranking, including controls and repeated models. Evaluations are not independent experiments.',
         f'{len(ranked)} evaluations remain rank-eligible;{len(rows)-len(ranked)} failed/pending evaluations are preserved in the CSV but excluded from best scores and the30% target.',
         'Only saved aggregate results were read; no price, forecast journal or final-test data was opened.',

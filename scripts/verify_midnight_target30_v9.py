@@ -72,9 +72,11 @@ CONFIGS = {
     'EXP-20261126-058': 'configs/midnight_cpi_context_v51_frozen.json',
     'EXP-20261126-059': 'configs/midnight_prior_extrema_clock_v52.json',
     'EXP-20261126-060': 'configs/midnight_close_drawdown_v53.json',
+    'EXP-20261126-061': 'configs/midnight_fed_policy_context_v54.json',
     'EXP-20261126-062': 'configs/midnight_correlated_renderer_v55.json',
 }
 TIME_FIELDS = (
+    'fed_policy_available_at','fed_policy_active_target_available_at',
     'close_drawdown_source_latest','close_drawdown_available_at',
     'close_drawdown_grid_start','close_drawdown_grid_end',
     'cpi_available_at',
@@ -192,6 +194,8 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest'])=='data/manifests/fed_policy_context_features_v54.json':
+        return verify_fed_features(manifest,fm)
     if normalized(manifest['feature_manifest'])=='data/manifests/close_drawdown_features_v53.json':
         from scripts.audit_close_drawdown_v53 import verify_feature_lineage
         adapted,adapted_fm=manifest,fm
@@ -273,6 +277,28 @@ def verify_features(manifest):
     assert len(eligible) == 1551
     assert len({p['session'] for p in eligible}) == 1551
     return fm, eligible
+
+
+def verify_fed_features(manifest,fm):
+    from scripts.audit_fed_policy_context_v54 import preflight as feature_preflight,audit_features
+    cfg=read('configs/midnight_fed_policy_context_v54.json')
+    binding=cfg['feature_audit_bindings']
+    bound,qa=feature_preflight(ROOT,binding['path'],binding['sha256'])
+    assert bound['freeze_commit']==cfg['source_phase_a_freeze']==fm['source_phase_a_freeze']
+    assert normalized(manifest['feature_input'])==normalized(fm['output'])
+    assert sha(fm['output'])==fm['output_sha256']==manifest['feature_input_sha256']
+    parent_manifest=fm['frozen_inputs']['parent_manifest']['path']
+    verify_features(dict(feature_manifest=parent_manifest,feature_input=fm['input'],
+        feature_input_sha256=fm['input_sha256'],holdout_price_rows_read=0))
+    parent=read(fm['input']);new=read(fm['output'])
+    ledger=read(fm['frozen_inputs']['private_ledger']['path'])
+    audit=audit_features(parent,new,ledger,global_audit_passed=qa['global_audit_passed'],
+        conditional_r1_documentary_review_passed=qa['conditional_r1_documentary_review_passed'])
+    assert audit['rows']==4130 and audit['midnight_rows']==2065 and audit['validation_rows']==1551
+    assert audit['all_legacy_fields_and_cutoffs_preserved'] is True
+    eligible=[r for r in new if r['mode']=='midnight' and '2019-01-01'<=r['session']<='2024-12-31']
+    assert len(eligible)==len({r['session'] for r in eligible})==1551
+    return fm,eligible
 
 
 def verify_hourly_features(manifest, fm):
@@ -538,6 +564,17 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('061'):
+        assert cfg['implementation_only'] is False and cfg['global_source_audit_passed'] is True
+        assert cfg['methods_by_mode']['midnight']==['fed_baseline','fed_blank','fed_quality','fed_values']
+        assert cfg['train_window']==504 and cfg['min_train']==60
+        assert cfg['control_predictive_mass_abs_tolerance']==1e-12
+        assert manifest['feature_input_sha256']==cfg['feature_input_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['feature_manifest_sha256']
+        assert sha(cfg['feature_groups_file'])==cfg['feature_groups_sha256']
+        assert sha(cfg['external_verification']['path'])==cfg['external_verification']['sha256']
+        assert sha(cfg['feature_audit']['path'])==cfg['feature_audit']['sha256']
+        for source_file,digest in cfg['frozen_code_hashes'].items():assert sha(source_file)==digest
     if exp.endswith('062'):
         assert cfg['implementation_only'] is False
         assert cfg['methods_by_mode']['midnight']==['original022_identity','correlated_pearson']
@@ -1319,6 +1356,16 @@ def main(exp):
             for old,new in zip(previous,rows):
                 assert baseline_row(old)==baseline_row(new),(exp,wm,new['session'],'full022 close DD/DU baseline row parity')
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_all_legacy_snapshot_and_forecast_fields_excluding_new_close_provenance_and_method_identity'))
+        if exp.endswith('061') and model=='fed_baseline__fed_policy_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology']:
+                    same_field(old,new,field,(exp,wm,'Fed baseline exact published-field parity'))
+                a,b=old.get('predictive_rectangle_mass'),new.get('predictive_rectangle_mass')
+                assert (a is None and b is None) or (a is not None and b is not None and abs(a-b)<=1e-12)
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',
+                parity='exact_zones_probabilities_climatology_mass_absolute_tolerance1e-12_predeclared'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1334,6 +1381,7 @@ def main(exp):
     if exp.endswith('059'):assert len(controls)==2
     if exp.endswith('058'):assert len(controls)==2
     if exp.endswith('060'):assert len(controls)==2
+    if exp.endswith('061'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}
