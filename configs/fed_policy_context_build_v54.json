@@ -1,0 +1,32 @@
+{
+  "schema": "FED_POLICY_CONTEXT_BUILD_CONFIG_V54",
+  "implementation_only": false,
+  "external_verification": {
+    "path": "results/FED_POLICY_SOURCE_GLOBAL_VERIFICATION_V54.json",
+    "sha256": "98dd85d085a7ddae17a71d73a14de6eaef83c373532d4b788caffbfe239279c0"
+  },
+  "canonical_external_verification_path": "results/FED_POLICY_SOURCE_GLOBAL_VERIFICATION_V54.json",
+  "new_columns": [
+    "fed_policy_available",
+    "fed_policy_target_upper_pct",
+    "fed_policy_change_age_days"
+  ],
+  "source_ledger": "data/processed/fed_source_candidate_versions_v54.json",
+  "source_proof": "data/manifests/fed_source_independent_proof_v54.json",
+  "parent_input": "data/processed/market_math_examples_v8.json",
+  "parent_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "parent_rows": 4130,
+  "midnight_rows": 2065,
+  "training_midnights": 514,
+  "validation_rows": 1551,
+  "source_versions": 77,
+  "source_announcements": 75,
+  "retain_globex_rows": true,
+  "globex_values": [
+    0.0,
+    null,
+    null
+  ],
+  "promote_to_production": false,
+  "protocol": "docs/FED_POLICY_CONTEXT_BUILD_V54_PROTOCOL.md"
+}
