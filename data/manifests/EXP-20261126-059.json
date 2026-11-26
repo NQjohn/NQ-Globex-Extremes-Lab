@@ -1,0 +1,58 @@
+{
+  "config_sha256": "06dfb18eca8b42253904fdf13e892b4a6b634144252dde36fcc435c18b4ea16a",
+  "feature_input": "data\\processed\\prior_extrema_clock_examples_v52.json",
+  "feature_input_sha256": "d1efbec86350611c4401f0eaedcc9497b69c1c7b8b4ac96d21ff88050a310e05",
+  "feature_manifest": "data/manifests/prior_extrema_clock_features_v52.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_baseline__clock_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "aaf1598925a08d5c49b51078eb526d49ba9855b13b5e8a8b9a7cedcdeae8a051"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_baseline__clock_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d7cca050d044dca6031c2a5173270183711e7908f38ff3595ebf321746ea5250"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_blank__clock_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5c5076f76fc20c31402f3ef0143cda0f39feaeb00fb1dc7b862d951da62da02c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_blank__clock_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "40e920117e11915f1daa94026820ee8cf2a14beace18cf43b2bbfd5ee5a9af96"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_quality__clock_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a25e865156fc020698b5ab90287cb6e10c813ea333b5fe6332bc610c112f0cf2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_quality__clock_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "37351613cc55f55016df5f5cbcb8119a00f4dfe7fb561a7780a6c09dc5c2ed8c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_values__clock_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a34bff76ebd5bd8fbf9e291904d88f48c14e3413b83783e04a634efe53edef12"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-059_midnight_clock_values__clock_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "f06d7b91a81457f61fc649711658d559a9ecbb9b27a7ba1031d6f7fb1113aef0"
+    }
+  ],
+  "model_source_manifests": []
+}

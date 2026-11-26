@@ -2,7 +2,13 @@
 
 [Classement complet avec sources et commits](../reports/EXPLORATORY_MIDNIGHT_RANKING.md).
 
-Etat apres057 : 406 evaluations sauvegardees de55fichiers experiences, controles/repetitions compris ; aucune confirmation independante. Meilleurs inchanges W1=291/1551 (18,7621 %,022 Scott deviations), W2=96/1551 (6,1896 %,054 residual_curve_values).
+Dernier resultat audite059 : horloges des premiers bars extremes de la seance close precedente, branche negative close. Baseline022 exacte291/76 succes W1/W2 ; blank285/74 ; qualite288/75 ; valeurs282/75 (18,1818 %/4,8356 %), sur ALL1551. Valeurs moins qualite : -0,386847pp IC95[-1,225016;+0,451322] W1 et0pp[-0,773694;+0,838169] W2. Les deux intervalles incluent zero ; aucun nouveau maximum ni preuve de gain.
+
+Source059 :1989/2065contextes par mode, dont1506/1551validation ;45absences (24contrats differents,21priors invalides) ne retirent aucune publication. Les phases sont les rangs des premiers bars5m ex aequo exacts, (indice+0,5)/N actif, pas des heures de ticks. Selection du vrai prior calendrier avant qualite, grille/OHLC meme contrat et pauses controles independamment sur4130snapshots ;107profils avec ex aequo H et91 L. Audit generique12408lignes/12360previsions ;3102lignes de baseline022 exactement reproduites,9270sorties nouvelles et216controles mensuels rejoues, erreurs poids/CDF0. Six absences de prevision et23cibles inconnues restent echecs dans1551. Foret/Scott et calendrier partages, pas validation externe.
+
+Meilleurs inchanges W1=291/1551 (18,7621 %,022 Scott deviations), W2=96/1551 (6,1896 %,054 residual_curve_values).30 % nonatteints. Branche059 close sans grille de convention temporelle/lag/fenetre/cote/sous-groupe/stage ; calendrier/ATR/vintages/receipts et validation reutilisee restent limites. Caps inchanges, final2025+ferme, aucuneproduction. [Rapport059](../reports/MIDNIGHT_PRIOR_EXTREMA_CLOCK_V52.md).
+
+Consolidation sauvegardee encore arretee apres057 :406evaluations de55fichiers, controles/repetitions compris ;058CPI reste en calcul non audite et la consolidation058/059 attend leurs audits complets. Aucune confirmation independante ni resultat058 anticipe.
 
 057 / transitions sequentielles : controle exact022291/76 succes W1/W2 ; independant236/69 ; Markov259/69 (16,6989 %/4,4487 %), ALL1551. Main Markov moins independant : +1,4829pp IC95[+0,1289;+2,9658] W1, 0pp[-1,0961;+1,0961] W2. Markov reste sous Scott W1 de-2,0632pp[-3,9974;-0,1934], et sous meilleur054W2 de-1,7408pp[-3,2882;-0,2579]. Intervalles exploratoires apparies sans correction de selection, bootstrap circulaire blocs10,2000repetitions,seed271828.
 

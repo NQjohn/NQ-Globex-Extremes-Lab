@@ -1,0 +1,36 @@
+{
+  "experiment_id": "EXP-20261126-059",
+  "journals": 8,
+  "rows_verified": 12408,
+  "forecasts_verified": 12360,
+  "feature_rows_verified": 4130,
+  "eligible_sessions_per_journal": 1551,
+  "realized_states_verified": 12224,
+  "controls": [
+    {
+      "model": "clock_baseline__clock_context",
+      "width_model": "W1",
+      "reference": "EXP-20261125-022",
+      "parity": "exact_all_legacy_snapshot_and_forecast_fields_excluding_new_provenance_and_method_identity"
+    },
+    {
+      "model": "clock_baseline__clock_context",
+      "width_model": "W2",
+      "reference": "EXP-20261125-022",
+      "parity": "exact_all_legacy_snapshot_and_forecast_fields_excluding_new_provenance_and_method_identity"
+    }
+  ],
+  "immutable_expert_sources_verified": 0,
+  "selected_expert_copies_verified": 0,
+  "direct_forecasts_with_no_probability_mass": 0,
+  "metric_and_state_recomputation": "passed",
+  "annual_and_state_metrics_recomputed": true,
+  "future_only_metrics_recomputed": true,
+  "sha256": "passed",
+  "legacy_features_unchanged": true,
+  "width_violations": 0,
+  "tick_violations": 0,
+  "publication_fence_violations": 0,
+  "target_contradictions": 0,
+  "holdout_price_rows_read": 0
+}
