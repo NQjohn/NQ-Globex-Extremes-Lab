@@ -1,0 +1,44 @@
+{
+  "schema": "MIXED_AFFINE_V57_NUMERICAL_HISTORY",
+  "scope": "invented fixed affine partition fixture only",
+  "R0_status": "BLOCKED_BOUNDS_AND_BUDGET_POLICY",
+  "R1_status": "BOUNDED_ENGINEERING_REVIEW_PASSED",
+  "scalar_parent_freeze": "f3333a391a0b126e25cb303aff810ae84ace9099",
+  "scalar_parent_sha256": "e7f915099505f84e1c7d1a1b22b93de1106509ad6aaf1ec7717925fa77d254ca",
+  "learned_flow_authorized": false,
+  "historical_fit_authorized": false,
+  "market_rows_read": 0,
+  "fits": 0,
+  "floating_point_enclosure_certified": false,
+  "root_R1_tests": {
+    "passed": 42,
+    "seconds": 5.64
+  },
+  "independent_oracles": 200,
+  "paired_benchmark": {
+    "candidates": 4802,
+    "normal_interval_requests": 9604,
+    "intersections": 4802,
+    "cells": 1,
+    "independent_seconds": 3.4048,
+    "traced_peak_bytes": 3041177,
+    "accounted_diagnostic_bytes": 19673088,
+    "scope": "one invented cell; trace excludes input construction; accounting is not process memory certification"
+  },
+  "artifacts": {
+    "docs/MIXED_AUTOREGRESSIVE_V57_2D_FEASIBILITY_PROPOSAL.md": "4aadece155747020e27f5ef9d037c0071c93ec98cd6c26aa6fe598a2aab0e7b9",
+    "docs/MIXED_AUTOREGRESSIVE_V57_2D_INDEPENDENT_REVIEW_PREPARATION.md": "515aa4d1f6596b419e618fd670dd138cf275ced3dc44e099f49c44379d667555",
+    "docs/MIXED_AFFINE_V57_SYNTHETIC_PROTOCOL.md": "58189b7c28c48f321120a9b9a2091de1b15cc7c6e51452c32e51ce9f4837be6b",
+    "docs/MIXED_AFFINE_V57_INDEPENDENT_NUMERICAL_REVIEW.md": "e15896ea0f0492a136ace55ef38dd9394cb77fbc6ac49ea7870e7f739054dc4a",
+    "docs/MIXED_AFFINE_V57R1_CORRECTION_PROTOCOL.md": "56e3e9673a73d40542361476c41183ff79b89a2e9896020a0429436db19e94e8",
+    "docs/MIXED_AFFINE_V57R1_INDEPENDENT_NUMERICAL_REVIEW.md": "11cfcc5f9273d637a4611a08644fa18e6a41f00a6fc73965f1b0f6b4e828b0ed",
+    "docs/CONTINUOUS_AUTOREGRESSIVE_V57_SUBFAMILY_REVIEW.md": "84a42bdbe2d623a07d81cbe0e00e98473b2c9195ac694ff4ea3de8cf0d7e71cc",
+    "src/numerics/mixed_affine_v57.py": "3cdb3d6733e5ce8a5f6768318bae905d263d1e81b61fdefd72161f9efa25bf74",
+    "src/numerics/mixed_affine_v57r1.py": "9651cc7bbfc9ed0ead7376c9554e25f4e80f214ad5100b8530b041830954948f",
+    "tests/test_mixed_affine_v57.py": "52df39f2e9ee483de13ad0016790feb47c0d29971cc1e0b253b49a66b65fede1",
+    "tests/test_mixed_affine_v57r1.py": "a639a57b4777d46fa55f7695798ac51a13a8c7337eda653071ef475de971fe67",
+    "docs/SPLINE_V57_COMPLEX_STEP_GRADIENT_FEASIBILITY_REVIEW.md": "8c420e0ab2fbf9737e132e3e233e783d422a6ec9888f8a3b959a829c2abb634f"
+  },
+  "active_predictive_freeze_unchanged": "053ae4c1f79204b1af7e6477cd1e8f02ee36c183",
+  "final_nq_2025plus_opened": false
+}
