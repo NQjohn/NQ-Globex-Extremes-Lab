@@ -1,0 +1,2419 @@
+{
+  "schema": "FED_STATEMENT_URL_INVENTORY_2016_2019_V54",
+  "source_contract_commit": "f31cda54be118d7951d6c02f11a212c242f94af8",
+  "source_contract_sha256": "13c43b1b9721eb2e6e3e4f7145b48bafe682cbd355506d667e3f464c0fbd7c19",
+  "readiness": false,
+  "global_audit_passed": false,
+  "phase": "metadata_only",
+  "actual_announcement_budget": [
+    "2016-01-01",
+    "2019-12-31"
+  ],
+  "observed_statement_rows": 33,
+  "observed_by_year": {
+    "2016": 8,
+    "2017": 8,
+    "2018": 8,
+    "2019": 9
+  },
+  "expected_count": null,
+  "rows": [
+    {
+      "announcement_date": "2016-01-27",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160127a1.pdf?source=news_body_link",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+          "line": 1161,
+          "label": "\u3010205\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "205",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-01-28T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160127a1.pdf?source=news_body_link",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-03-16",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160316a1.pdf?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+          "line": 1014,
+          "label": "\u3010179\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "179",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-03-17T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160316a1.pdf?mod=article_inline",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-04-27",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_7.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160427a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_7.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160427a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+          "line": 883,
+          "label": "\u3010156\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "156",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-04-28T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160427a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-06-15",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160615a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+          "line": 723,
+          "label": "\u3010128\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "128",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+          "line": 723,
+          "label": "\u3010128\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "128",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-06-16T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160615a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-07-27",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160727a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+          "line": 570,
+          "label": "\u3010101\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "101",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+          "line": 570,
+          "label": "\u3010101\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "101",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-07-28T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160727a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-09-21",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160921a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+          "line": 382,
+          "label": "\u301068\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "68",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-09-22T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20160921a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-11-02",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20161102a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20161102.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20161102a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20161102.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20161102a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+          "line": 233,
+          "label": "\u301042\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "42",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-11-03T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20161102a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2016-12-14",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20161214a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+          "line": 97,
+          "label": "\u301018\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "18",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2016-12-15T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20161214a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-02-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170201a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170201a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20161102.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170201a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/source_kind_primary_resolution.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+          "line": 1213,
+          "label": "\u3010214\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "214",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-02-02T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170201a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-03-15",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170315a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+          "line": 1065,
+          "label": "\u3010188\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "188",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-03-16T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170315a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-05-03",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170503a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170503a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20161102.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/remaining_html_2017.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+          "line": 917,
+          "label": "\u3010162\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "162",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-05-04T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170503a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-06-14",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170614a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+          "line": 780,
+          "label": "\u3010138\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "138",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+          "line": 780,
+          "label": "\u3010138\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "138",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-06-15T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170614a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-07-26",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170726a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+          "line": 621,
+          "label": "\u3010110\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "110",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+          "line": 621,
+          "label": "\u3010110\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "110",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-07-27T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170726a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-09-20",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170920a1.pdf?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+          "line": 427,
+          "label": "\u301076\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "76",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-09-21T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20170920a1.pdf?mod=article_inline",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-11-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20171101a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20161102.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20171101a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_a.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/source_kind_primary_resolution.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+          "line": 274,
+          "label": "\u301049\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "49",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-11-02T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20171101a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2017-12-13",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20171213a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+          "line": 75,
+          "label": "\u301014\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "14",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2017-12-14T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20171213a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-01-31",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+          "line": 1149,
+          "label": "\u3010203\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "203",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-02-01T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-03-21",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm?item=AF4131F9-66D8-488D-846C-C713E1837965",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm?item=AF4131F9-66D8-488D-846C-C713E1837965"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm?item=AF4131F9-66D8-488D-846C-C713E1837965",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180321a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180321a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+          "line": 996,
+          "label": "\u3010176\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "176",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-03-22T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180321a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-05-02",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180502a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+          "line": 859,
+          "label": "\u3010152\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "152",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-05-03T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180502a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-06-13",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm?item=F8DAF3C7-2FC0-4177-A9A2-8E41DD0A3493",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm?item=F8DAF3C7-2FC0-4177-A9A2-8E41DD0A3493"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm?item=F8DAF3C7-2FC0-4177-A9A2-8E41DD0A3493",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180613a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_0.tool.json",
+          "line": 745,
+          "label": "\u3010132\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "132",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+          "line": 745,
+          "label": "\u3010132\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "132",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-06-14T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180613a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-08-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180801a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180801a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180801a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_b.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/source_kind_primary_resolution.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_0.tool.json",
+          "line": 569,
+          "label": "\u3010101\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "101",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+          "line": 569,
+          "label": "\u3010101\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "101",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-08-02T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180801a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-09-26",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm?item=5AB56DA5-B74B-4A6B-9298-2607FC339F9E",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm?item=5AB56DA5-B74B-4A6B-9298-2607FC339F9E"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm?item=5AB56DA5-B74B-4A6B-9298-2607FC339F9E",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180926a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_0.tool.json",
+          "line": 376,
+          "label": "\u301067\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "67",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-09-27T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180926a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-11-08",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm?source=content_type%3Areact%7Cfirst_level_url%3Anews%7Csection%3Amain_content%7Cbutton%3Abody_link",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm?source=content_type%3Areact%7Cfirst_level_url%3Anews%7Csection%3Amain_content%7Cbutton%3Abody_link"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm?source=content_type%3Areact%7Cfirst_level_url%3Anews%7Csection%3Amain_content%7Cbutton%3Abody_link",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_0.tool.json",
+          "line": 222,
+          "label": "\u301040\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "40",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-11-09T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2018-12-19",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20181219a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_0.tool.json",
+          "line": 81,
+          "label": "\u301015\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "15",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2018-12-20T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20181219a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-01-30",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm?mod=article_inline",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm?mod=article_inline"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190130a1.pdf?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+          "line": 1051,
+          "label": "\u3010186\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "186",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+          "line": 1062,
+          "label": "\u3010188\u2020Statement Regarding Monetary Policy Implementation and Balance Sheet Normalization\u3011",
+          "href_link_id": "188",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-01-31T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190130a1.pdf?mod=article_inline",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-03-20",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190320a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+          "line": 880,
+          "label": "\u3010156\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "156",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-03-21T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190320a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-05-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_b.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 734,
+          "label": "\u3010130\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "130",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+          "line": 734,
+          "label": "\u3010130\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "130",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-05-02T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190501a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-06-19",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 570,
+          "label": "\u3010101\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "101",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+          "line": 570,
+          "label": "\u3010101\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "101",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-06-20T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf?mod=article_inline",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190619a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-07-31",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190731a1.pdf?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 449,
+          "label": "\u301080\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "80",
+          "href_destination_visible": false
+        },
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+          "line": 449,
+          "label": "\u301080\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "80",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-08-01T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190731a1.pdf?mod=article_inline",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-09-18",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm?mod=article_inline",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm?mod=article_inline"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm?mod=article_inline",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190918a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 370,
+          "label": "\u301066\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "66",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-09-19T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20190918a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-10-11",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_html_final.tool.json",
+          "title": "Federal Reserve Board - Statement Regarding Monetary Policy Implementation",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_b.tool.json",
+          "title": "Federal Reserve Board - Statement Regarding Monetary Policy Implementation",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 290,
+          "label": "\u301052\u2020Statement Regarding Monetary Policy Implementation\u3011",
+          "href_link_id": "52",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": "2019-10-04",
+      "conservative_first_available_ny": "2019-10-12T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-10-30",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm?ftag=MSFd61514f",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm?ftag=MSFd61514f"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm?ftag=MSFd61514f",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191030a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        },
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm?ftag=MSFd61514f",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 216,
+          "label": "\u301039\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "39",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-10-31T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191030a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    },
+    {
+      "announcement_date": "2019-12-11",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+      "observed_url_variants": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm"
+      ],
+      "url_discovery": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_7.tool.json",
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "resource_role": "candidate_statement_primary_pending_body_scope"
+        },
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191211a1.pdf",
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_7.tool.json",
+          "title": "Federal Reserve issues FOMC statement",
+          "resource_role": "companion_not_primary"
+        }
+      ],
+      "annual_index_evidence": [
+        {
+          "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+          "line": 92,
+          "label": "\u301017\u2020Federal Reserve issues FOMC statement\u3011",
+          "href_link_id": "17",
+          "href_destination_visible": false
+        }
+      ],
+      "target_scope": "unknown_pending_statement_body_review",
+      "target_change_status": "not_extracted",
+      "metadata_status": "official_search_url_and_annual_date_confirmed",
+      "html_url_status": "observed_in_primary_search",
+      "unscheduled_private_meeting_date": null,
+      "conservative_first_available_ny": "2019-12-12T00:00:00 America/New_York",
+      "body_fetched": false,
+      "companion_resource_metadata": [
+        {
+          "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191211a1.pdf",
+          "source_kind": "implementation_or_unknown_not_primary",
+          "primary_eligible": false
+        }
+      ],
+      "primary_source_kind_proof": "pending_positive_statement_body_review"
+    }
+  ],
+  "index_coverage": [
+    {
+      "year": 2016,
+      "kind": "historical",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm",
+      "total_reported_lines": 218,
+      "captured_union_count": 218,
+      "gaps": [],
+      "overlap_line_count": 0,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2016,
+      "kind": "annual",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2016-press.htm",
+      "total_reported_lines": 1235,
+      "captured_union_count": 1235,
+      "gaps": [],
+      "overlap_line_count": 440,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2017,
+      "kind": "historical",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm",
+      "total_reported_lines": 220,
+      "captured_union_count": 220,
+      "gaps": [],
+      "overlap_line_count": 0,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2017,
+      "kind": "annual",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2017-press.htm",
+      "total_reported_lines": 1321,
+      "captured_union_count": 1321,
+      "gaps": [],
+      "overlap_line_count": 344,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2018,
+      "kind": "historical",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm",
+      "total_reported_lines": 220,
+      "captured_union_count": 220,
+      "gaps": [],
+      "overlap_line_count": 0,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2018,
+      "kind": "annual",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2018-press.htm",
+      "total_reported_lines": 1302,
+      "captured_union_count": 1302,
+      "gaps": [],
+      "overlap_line_count": 349,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2019,
+      "kind": "historical",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm",
+      "total_reported_lines": 250,
+      "captured_union_count": 250,
+      "gaps": [],
+      "overlap_line_count": 0,
+      "complete_rendered_line_coverage": true
+    },
+    {
+      "year": 2019,
+      "kind": "annual",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2019-press.htm",
+      "total_reported_lines": 1193,
+      "captured_union_count": 1193,
+      "gaps": [],
+      "overlap_line_count": 470,
+      "complete_rendered_line_coverage": true
+    }
+  ],
+  "historical_statement_link_observations": [
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L19: \u301011\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L41: \u301023\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L66: \u301036\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L85: \u301046\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L108: \u301059\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L127: \u301069\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L152: \u301082\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "line_text": "L171: \u301092\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L19: \u301011\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L40: \u301023\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L65: \u301036\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L84: \u301046\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L111: \u301060\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L130: \u301070\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L155: \u301083\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "line_text": "L174: \u301093\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L19: \u301011\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L40: \u301023\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L65: \u301036\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L84: \u301046\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L109: \u301059\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L128: \u301069\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L153: \u301082\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "line_text": "L173: \u301092\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L19: \u301011\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L44: \u301026\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L72: \u301041\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L94: \u301053\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L120: \u301067\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L142: \u301079\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L162: \u301088\u2020Statement\u3011 (Released October 11, 2019)"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L181: \u301097\u2020Statement\u3011"
+    },
+    {
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "line_text": "L203: \u3010109\u2020Statement\u3011"
+    }
+  ],
+  "other_policy_or_correction_metadata": [
+    {
+      "announcement_date": "2016-07-06",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+      "line": 638,
+      "label": "\u3010113\u2020Technical error occurred during release of June FOMC minutes\u3011",
+      "href_link_id": "113",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2016-07-06",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+      "line": 638,
+      "label": "\u3010113\u2020Technical error occurred during release of June FOMC minutes\u3011",
+      "href_link_id": "113",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2016-01-27",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+      "line": 1155,
+      "label": "\u3010204\u2020Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"\u3011",
+      "href_link_id": "204",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2017-06-14",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+      "line": 786,
+      "label": "\u3010139\u2020FOMC issues addendum to the Policy Normalization Principles and Plans\u3011",
+      "href_link_id": "139",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2017-06-14",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+      "line": 786,
+      "label": "\u3010139\u2020FOMC issues addendum to the Policy Normalization Principles and Plans\u3011",
+      "href_link_id": "139",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2017-02-10",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+      "line": 1167,
+      "label": "\u3010206\u2020Federal Reserve Board issues revised macroeconomic scenarios for its 2017 stress testing program to correct a data series error\u3011",
+      "href_link_id": "206",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2018-01-31",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+      "line": 1155,
+      "label": "\u3010204\u2020Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"\u3011",
+      "href_link_id": "204",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2019-03-20",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "line": 875,
+      "label": "\u3010155\u2020Balance Sheet Normalization Principles and Plans\u3011",
+      "href_link_id": "155",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2019-02-13",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "line": 994,
+      "label": "\u3010176\u2020Federal Reserve Board identifies error in historical dataset used in its 2019 stress tests and issues correction\u3011",
+      "href_link_id": "176",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    },
+    {
+      "announcement_date": "2019-01-30",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "line": 1057,
+      "label": "\u3010187\u2020Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"\u3011",
+      "href_link_id": "187",
+      "href_destination_visible": false,
+      "target_scope": "unknown_pending_positive_scope_review"
+    }
+  ],
+  "captures": [
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+      "wrapper_sha256": "c4b092b68786e0b1a7c91dfdd1441a26a785a85f8085b2851039662be4e9b91d",
+      "tool_string_sha256": "848b99fd5a595d80edc5621a927e3814d59ba194324068da6b4d440c2f0823c4",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2016-press.htm",
+      "total_reported_lines": 1235,
+      "actual_range": [
+        0,
+        854
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+      "wrapper_sha256": "49e003ad163d050dfe584f0e392ed95d3a6b2f1017556b2cfefa961a1d3a00fb",
+      "tool_string_sha256": "ddfaffc5876f29ed00f1bd7a2ecdcae7cc9018d1fb45461ee4b460bb3362d301",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2016-press.htm",
+      "total_reported_lines": 1235,
+      "actual_range": [
+        400,
+        1234
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+      "wrapper_sha256": "900bc1a00f0eb7dd1fb2739464c746cb3460d96fbd76ee868ea6364f00ac0890",
+      "tool_string_sha256": "d4c5398529326e7728ec1d6665c66c4a681d3c734c01e6b8d0425e73830f8ec2",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2017-press.htm",
+      "total_reported_lines": 1321,
+      "actual_range": [
+        0,
+        851
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+      "wrapper_sha256": "2159ce42653ee8c18527e3d38d3976e797fbc3e2eaf304960cdb5d5993afb52f",
+      "tool_string_sha256": "656477ddf293a8ec495e079365d50d961c2675bf51aaff0252082b72c0d8c8fd",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2017-press.htm",
+      "total_reported_lines": 1321,
+      "actual_range": [
+        501,
+        1320
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_0.tool.json",
+      "wrapper_sha256": "e69809705a00260925188532322b6ac4c423e9b3a78854d212a5c45fa3f0e9fb",
+      "tool_string_sha256": "c6432a308175c33b2047e4bc648abc4a178488689ddc7419f3268d7b5f10bef0",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2018-press.htm",
+      "total_reported_lines": 1302,
+      "actual_range": [
+        0,
+        849
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+      "wrapper_sha256": "6a2ef051ee7732bd11591c172ed9c0d229d4ee6f4cc4d9243eb011fa0a1ef7d4",
+      "tool_string_sha256": "184cc656e8720b06f3fdfdbd48b8c077c63ee623b9b630696a6b013d0e52ce71",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2018-press.htm",
+      "total_reported_lines": 1302,
+      "actual_range": [
+        501,
+        1301
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_0.tool.json",
+      "wrapper_sha256": "6ef38c99f177f733c8799cc8e13d29cdec736535b6395d02353f14b4269045ad",
+      "tool_string_sha256": "9553c87128a9f551014bd787548d61a63457334407f2815bb32f3aadb64555fc",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2019-press.htm",
+      "total_reported_lines": 1193,
+      "actual_range": [
+        0,
+        845
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "wrapper_sha256": "83349766a54db27630b458b16b6f24622f8dbae987db13c0a2a5bc61960e7f80",
+      "tool_string_sha256": "8d70d348008b39bada6f17e626c758e7b5d30cfeedd6e414e85c2c3820075a02",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2019-press.htm",
+      "total_reported_lines": 1193,
+      "actual_range": [
+        375,
+        1192
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_0.tool.json",
+      "wrapper_sha256": "bf0796b85e98f5a261f9d4117d1c20642733085b71b2a6c5d8675efd5a7cd1c4",
+      "tool_string_sha256": "e74177f518c4c60c13885dc15d64fb70cabc1d0c2984eb9fe83d856788a722ca",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_1.tool.json",
+      "wrapper_sha256": "917f0b37c48553d58c45c1980bf1ea3cd72fef21f1b6b239708f0f332e055dd7",
+      "tool_string_sha256": "21cd1e01e39fff0f170d6d0bc048b8ee0903534091f2234d234efa14b3d4f275",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_2.tool.json",
+      "wrapper_sha256": "c3d6fe91e47c0b3b5c80ad2e30158a8625dedf6503aecbc483b87f3d723ea30f",
+      "tool_string_sha256": "94a5bfb47dbe01b6b585e0ac50c3595f849631f80a72613f991f7c2e9800dbcf",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_3.tool.json",
+      "wrapper_sha256": "8e7986f39a79111d4b0487e9db921d562805b1dd6d9e3ce3b601ee396e20fc0a",
+      "tool_string_sha256": "73c3ec0c4858668bc8ad1774224d91a2c020c3f0b05248847609c8f7dc13ffa8",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_4.tool.json",
+      "wrapper_sha256": "9b0d87c48b00711fdc431f6422865967b1f61cce0a1989199cec7e78442c1611",
+      "tool_string_sha256": "8321f1e1d230f7057ef2dbe4442b6c61dac8b88801e135ef3bab9c79834f1247",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_5.tool.json",
+      "wrapper_sha256": "c9d438a0e131b27b08a1b8e659c485a95e810ed8b7bb478bc5ce5fc9613d9165",
+      "tool_string_sha256": "08068b8ce1a615d3f3ad308e3a883da1061a829aee8e7701a05655df240555ea",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_6.tool.json",
+      "wrapper_sha256": "0850d08c2499e44625772ee3ca981580fdf0811b7fd0c6382430164558b0a5ba",
+      "tool_string_sha256": "6d53d41f7fa146768d02b348cdee2d176fa9fd180f0a1844c9a325020e7ff310",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/dates_batch_7.tool.json",
+      "wrapper_sha256": "83844ea12b05b54d4b8e7b974758436f0e7359d80baa440c847af574bfa62a20",
+      "tool_string_sha256": "3464ebdd8e250f4e97e2b21c5f82550ac0b9d43e006988348940cec4933e576d",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20161102.tool.json",
+      "wrapper_sha256": "6efac8a4f87b9eb99284fde24247b1868daba49516a9fdaa06be4a4834993afd",
+      "tool_string_sha256": "e89a8518eca7f58129dec576923700d712dad438c6d5d7ffb168dfbc8aae2205",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/exact_candidates_20180801.tool.json",
+      "wrapper_sha256": "8cd1828c27b7a52bab90f67add66d41adb84ca3f0b2149bbfab93b39ea2e0dec",
+      "tool_string_sha256": "5d73082e491854d3fa0c6b2beea98b189c2a9bb0aa93b8d7ef22df54db9bf727",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/exact_html_final.tool.json",
+      "wrapper_sha256": "f49eb10148334b44221fe789124a05d0f05f88c80e9c3c7cfe408c060fce08aa",
+      "tool_string_sha256": "76bebb4dd3d1e218d3dfd73063e48b1bad7110e8c1ecbd662b793935e673252c",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/historical_2016_0.tool.json",
+      "wrapper_sha256": "c7745ec4c86bccc2f0c7c673b0c565d7f8a6258c4a6fc9a60d18149ea6ecd8aa",
+      "tool_string_sha256": "bb92c1075f5ace3a013c4125781033618776d55ace66f79f4da263d86faeeafb",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2016.htm",
+      "total_reported_lines": 218,
+      "actual_range": [
+        0,
+        217
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/historical_2017_0.tool.json",
+      "wrapper_sha256": "fc077c01bcb32a02fc699ea30cfa702f868976f34d1d6f4c49e552e845ce27a6",
+      "tool_string_sha256": "4c563e15c53a127c2a662216d9b691f85dcf6c67c140673f0fb0ed0567716541",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2017.htm",
+      "total_reported_lines": 220,
+      "actual_range": [
+        0,
+        219
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/historical_2018_0.tool.json",
+      "wrapper_sha256": "253e72198f5dc6d09809b8b17ba7329c70c85db77e05086ca09da774531beaf6",
+      "tool_string_sha256": "269b52e7b9d304dff79044384a900b2a4a26a7bbc74aa1a0e8ec2d549b395525",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2018.htm",
+      "total_reported_lines": 220,
+      "actual_range": [
+        0,
+        219
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/historical_2019_0.tool.json",
+      "wrapper_sha256": "06c5e0959757b96817e11b07c67a8ce2fd6336dc2d0b3ef0d71aff5dbf3a5766",
+      "tool_string_sha256": "c5407d7abde47f651a7fee8c563352f8c92d6d9d97468f530cbbf6022de8a4bf",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2019.htm",
+      "total_reported_lines": 250,
+      "actual_range": [
+        0,
+        249
+      ]
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_a.tool.json",
+      "wrapper_sha256": "2bdf084277f417057e3c8e227099e54966a568e5a6271a692fc88ade47baa659",
+      "tool_string_sha256": "27799ad2bc62bc14e6766874c46fc7e1779a71e3bf45d75bdaf3d604a00b9d92",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/missing_dates_b.tool.json",
+      "wrapper_sha256": "2794ea729641fd97629af1315dfc8fe9deeb1d6c87ab0442c1e8834db75c3d55",
+      "tool_string_sha256": "555b81a3d12060cf3b2882da90ef59ba749951e6c38d5dfd851158b9ab0a7cd1",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/remaining_html_2017.tool.json",
+      "wrapper_sha256": "fd57c3bcd96861b68d21dc2ab4e046572607203093b5c4cf666b6c1dbb837f23",
+      "tool_string_sha256": "9b976fa7adaa50f82b228a303fd2d0c43367984b187d9edaa223e3836570399a",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/search_2016a.tool.json",
+      "wrapper_sha256": "eb9570c8f788b8029369b178312eae9c699f6b0b88baa09da90b431c11356852",
+      "tool_string_sha256": "b454bf9dc41ee2f1b23efd78d674c443944a2ec0f005ad66591a108c78d82b83",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "wrapper_sha256": "d8f97f7b85784b072540ae3f5008fd57c3366298d149413c4de75ee03a393130",
+      "tool_string_sha256": "654f5f5c9cd8f0a488e4a5675a59e70aaf9468cea8fb3fbc833eb047c0bb90fe",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata_final.tool.json",
+      "wrapper_sha256": "587be93aa5a4b703affbed59ea95ef698f8ef061f44cc7def163c571feb41a9b",
+      "tool_string_sha256": "8b64c3b997ee148b13ddf60a91e7f518c86fc76f6d275381fdbb1d2ab62054f0",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2016_0.tool.json",
+      "wrapper_sha256": "81964ab00a9efc1a3aad321e7c4a33101206e20485e6a315c348b7d869c895e1",
+      "tool_string_sha256": "bf1db3ac4bdafc114405aabe3e74db36c0b09f381cc67292e0f49b6ce2eb7b9f",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2016-press-fomc.htm",
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2017_0.tool.json",
+      "wrapper_sha256": "7457876b4b0d923f8d3783b8134f4a42d3f550ce017bbd5c9ba4ade354de0f3f",
+      "tool_string_sha256": "bf8eb5d559183bf638b286c2208ae5f9ded4862186e9654cef2e170f35985a32",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2017-press-fomc.htm",
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2018_0.tool.json",
+      "wrapper_sha256": "0a4868494d2190d36138bf4fa24f97c9dc5d7a5d1b9ba2596d66b09d7e1987fe",
+      "tool_string_sha256": "4e974efa279eae3fef53bfc815c9173b69f36d2100185a1465611a251d52980f",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2018-press-fomc.htm",
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2019_0.tool.json",
+      "wrapper_sha256": "81b6c4524050c29ee009635d33d2a18b4814a401421b3da9a6627dd0076c66ca",
+      "tool_string_sha256": "697af034ea253122734aa430f1f63e7d93603370510cf06226bc604fd23b165e",
+      "publisher_html_sha256": null,
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2019-press-fomc.htm",
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/source_kind_review.tool.json",
+      "wrapper_sha256": "035c8f1ecc519f1f4ab936b16f758905dad26099d22c83b98b569c6eeaa9a859",
+      "tool_string_sha256": "16ec7624db2ae01bffc621a7f02bf7da483925d597e602db957bc70f171833f1",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    },
+    {
+      "path": "data/raw/public_fed_v54/inventory_2016_2019/source_kind_primary_resolution.tool.json",
+      "wrapper_sha256": "218a5c25272d71ac3f364bea9e783d1982ee810016bfdb2c7b4426e968b74032",
+      "tool_string_sha256": "9f1f537e2266c59e4e80900980a56d123169f0a0fb3d08cf8cadccde619faa3d",
+      "publisher_html_sha256": null,
+      "url": null,
+      "total_reported_lines": null,
+      "actual_range": null
+    }
+  ],
+  "technical_failures": [
+    {
+      "operation": "normal CLI official historical2016 index read",
+      "default_result": "DNS getaddrinfo failed",
+      "approved_normal_network_result": "HTTP403 Forbidden",
+      "bypass_attempted": false
+    },
+    {
+      "operation": "public web guessed 2016-press-monetary index",
+      "result": "inaccessible; actual full-year press index used"
+    },
+    {
+      "operation": "public web dedicated annual monetary/FOMC index",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2016-press-fomc.htm",
+      "result": "tool inaccessible response; no rendered lines; full annual press index used",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2016_0.tool.json"
+    },
+    {
+      "operation": "public web dedicated annual monetary/FOMC index",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2017-press-fomc.htm",
+      "result": "tool inaccessible response; no rendered lines; full annual press index used",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2017_0.tool.json"
+    },
+    {
+      "operation": "public web dedicated annual monetary/FOMC index",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2018-press-fomc.htm",
+      "result": "tool inaccessible response; no rendered lines; full annual press index used",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2018_0.tool.json"
+    },
+    {
+      "operation": "public web dedicated annual monetary/FOMC index",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2019-press-fomc.htm",
+      "result": "tool inaccessible response; no rendered lines; full annual press index used",
+      "capture": "data/raw/public_fed_v54/inventory_2016_2019/monetary_2019_0.tool.json"
+    }
+  ],
+  "limitations": [
+    "Rendered link IDs do not expose destination hrefs; actual URLs independently discovered by official-domain search, not synthesized.",
+    "Ancillary longer-run/normalization records retained as metadata, actual destination URLs and scope not all resolved.",
+    "No statement or implementation body opened; search results may contain incidental body snippets, no numeric rate extraction.",
+    "Full correction catalogue/history completeness unproven; no original receipt or immutable publisher bytes certified.",
+    "All 33 observed historical Statement labels reconcile to 32 regular annual FOMC statement titles plus actual October11 2019 technical statement; numeric target scope remains unknown.",
+    "Jan30 2019 ancillary release shares a calendar date with regular statement: it remains a distinct additional URL, never merged numerically or terminal-day ordered by filename."
+  ],
+  "additional_policy_statement_url_metadata": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130c.htm?mod=article_inline",
+      "actual_url_date": "2019-01-30",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "title": "Federal Reserve Board - Statement Regarding Monetary Policy Implementation and Balance Sheet Normalization",
+      "target_scope": "unknown_pending_positive_body_review",
+      "body_fetched": false
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20190320c1.pdf",
+      "actual_url_date": "2019-03-20",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "title": "Balance Sheet Normalization Principles and Plans",
+      "target_scope": "unknown_pending_positive_body_review",
+      "body_fetched": false
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127b.htm",
+      "actual_url_date": "2016-01-27",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "title": "Federal Reserve Board - Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "target_scope": "unknown_pending_positive_body_review",
+      "body_fetched": false
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614c.htm",
+      "actual_url_date": "2017-06-14",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata_final.tool.json",
+      "title": "Federal Reserve Board - FOMC issues addendum to the Policy Normalization Principles and Plans",
+      "target_scope": "unknown_pending_positive_body_review",
+      "body_fetched": false
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131b.htm",
+      "actual_url_date": "2018-01-31",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata_final.tool.json",
+      "title": "Federal Reserve Board - Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "target_scope": "unknown_pending_positive_body_review",
+      "body_fetched": false
+    }
+  ],
+  "revision": "R1_source_kind_guard",
+  "source_kind_incident": {
+    "originals": [
+      {
+        "path": "data/manifests/fed_statement_url_inventory_2016_2019_v54.json",
+        "preserved_path": "data/manifests/fed_statement_url_inventory_2016_2019_v54_R0.json",
+        "sha256": "a89e78f2ffa0f1ccafa22125442f4a0b9b1d44e304271846ad0586908f4cda4c"
+      },
+      {
+        "path": "docs/FED_STATEMENT_METADATA_2016_2019_V54.md",
+        "preserved_path": "docs/FED_STATEMENT_METADATA_2016_2019_V54_R0.md",
+        "sha256": "79eb358b167b785f58c8761b48d60331bed979e862fbfe651c99093b7b2b0198"
+      }
+    ],
+    "issue": "a1 PDF filename family is ambiguous/implementation companion; search titles do not prove primary statement identity. Prior three PDF fallbacks withdrawn before body fetching or numeric extraction.",
+    "readiness": false,
+    "resolution": "Three actual HTML statement candidate URLs subsequently observed via official-domain search metadata; exact kind proof still pending body gate."
+  }
+}

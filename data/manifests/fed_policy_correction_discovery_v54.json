@@ -1,0 +1,53 @@
+{
+  "schema": "FED_POLICY_CORRECTION_DISCOVERY_V54",
+  "contract": "docs/FED_POLICY_PIT_SOURCE_CONTRACT_V54.md",
+  "capture_file": "data/raw/public_fed_v54/correction_discovery.tool.json",
+  "wrapper_sha256": "07ed5888337669d391a33c7a1a27b24547bc4b524b99600654ba74775629bdf9",
+  "decoded_string_sha256": "719a12a1d64c625cb9894906c43132a7c259925b4d67ad7d1206b30d83fc5609",
+  "capture_kind": "Exact public web search result string, not publisher HTML",
+  "requests": {
+    "search_query": [
+      {
+        "q": "site:federalreserve.gov/newsevents/pressreleases \"FOMC statement\" \"corrected\"",
+        "domains": [
+          "federalreserve.gov"
+        ]
+      },
+      {
+        "q": "site:federalreserve.gov/newsevents/pressreleases \"FOMC statement\" \"correction\"",
+        "domains": [
+          "federalreserve.gov"
+        ]
+      },
+      {
+        "q": "site:federalreserve.gov \"FOMC statement\" \"revised\" \"2019\"",
+        "domains": [
+          "federalreserve.gov"
+        ]
+      },
+      {
+        "q": "site:federalreserve.gov \"FOMC statement\" \"updated\" \"2020\"",
+        "domains": [
+          "federalreserve.gov"
+        ]
+      }
+    ],
+    "response_length": "long"
+  },
+  "announcement_bodies_fetched": 0,
+  "numerical_rates_extracted": 0,
+  "global_source_gate": false,
+  "correction_absence_proven": false,
+  "inventory_exhaustiveness_proven": false,
+  "findings": [
+    "Search hits about revised statement drafting, strategy reviews and housing correction are not established post-publication target errata.",
+    "Implementation-note update boilerplate is a genuine source mutability caveat, not proof of a changed original statement.",
+    "Delayed meeting transcripts/minutes cannot be backdated as public announcement evidence.",
+    "Out-of-budget discovery snippets, including an old2007statement and currentpressindex, remain unparsed metadata and are not candidate rate records."
+  ],
+  "remaining": [
+    "Complete applicable statement and ancillary scope inventory",
+    "Review each captured statement for dated corrections after separate extraction freeze",
+    "Positive target/version evidence and independent ALL2065midnight source proof"
+  ]
+}
