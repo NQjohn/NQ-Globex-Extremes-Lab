@@ -1,0 +1,173 @@
+{
+  "config_sha256": "1f45bc61bb7e58aacb3786f3a445291bad40db8bd3737e63ef1e6b278c3da877",
+  "feature_input": "data\\processed\\next_curve_examples_v45.json",
+  "feature_input_sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba",
+  "feature_manifest": "data/manifests/next_curve_features_v45.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_baseline__fixed_curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "70c1ded2770912047fad6baf2a53280fe04c0ba0b996c481b5a6bc1d994e1e73"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_baseline__fixed_curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "11d95ea826f50441ad261ec4d38156047793794d45aa1b327be3a8582689ff4e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_blank__fixed_curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "1d55d24669075d503a92e5cd10a5a8af90b1f6ad6477cce2b51ebb63ee715e21"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_blank__fixed_curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "2c64fb2ad9a0d404d05928fe04e2efe462c75c18371d8ddde71274ab6ed2398e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_quality__fixed_curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "3e35121675e771eb96a9944f728cba9ff6a1724bb82671acfc627563015c51e4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_quality__fixed_curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "da4feb371cb64a7e6a4923a94121aae0fb9999bb8626e01eeeb8c55daf4deadf"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_values__fixed_curve_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e46eac0dc709f4962cfdabfb41c16930b75695f1f5f37efcf252bd64b2c3314b"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-054_midnight_residual_curve_values__fixed_curve_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0c68e97ad0ccd34a0f75712189c361f010808d99ea32f1309181437f306c4317"
+    }
+  ],
+  "model_source_manifests": [
+    {
+      "library_sha256": "3d1ffc4939cf19a91c65008329ca83761755e7a36cbc5b2a76db75542549f994",
+      "model": "residual_curve_baseline__fixed_curve_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-022.json",
+          "origin_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+          "sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3"
+        },
+        {
+          "file": "data/processed/EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-027.json",
+          "origin_manifest_sha256": "c2514df24fca4f40af4c371ed595479dd4fae8024ba6f0b43004f7661077e7a4",
+          "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "origin_manifest": "data/manifests/market_math_features_v8.json",
+          "origin_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        }
+      ]
+    },
+    {
+      "library_sha256": "d44fe346714303f25bb9ef57e7d702d83de647e6d4d68d65b130ad4e2008ec64",
+      "model": "residual_curve_blank__fixed_curve_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-022.json",
+          "origin_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+          "sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3"
+        },
+        {
+          "file": "data/processed/EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-027.json",
+          "origin_manifest_sha256": "c2514df24fca4f40af4c371ed595479dd4fae8024ba6f0b43004f7661077e7a4",
+          "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "origin_manifest": "data/manifests/market_math_features_v8.json",
+          "origin_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        },
+        {
+          "file": "data/processed/next_curve_examples_v45.json",
+          "origin_manifest": "data/manifests/next_curve_features_v45.json",
+          "origin_manifest_sha256": "a6706ffa7a74d93f478eb191e5773f5288b1efdee392e4afb40ebac2e959f1bb",
+          "sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba"
+        }
+      ]
+    },
+    {
+      "library_sha256": "d44fe346714303f25bb9ef57e7d702d83de647e6d4d68d65b130ad4e2008ec64",
+      "model": "residual_curve_quality__fixed_curve_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-022.json",
+          "origin_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+          "sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3"
+        },
+        {
+          "file": "data/processed/EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-027.json",
+          "origin_manifest_sha256": "c2514df24fca4f40af4c371ed595479dd4fae8024ba6f0b43004f7661077e7a4",
+          "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "origin_manifest": "data/manifests/market_math_features_v8.json",
+          "origin_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        },
+        {
+          "file": "data/processed/next_curve_examples_v45.json",
+          "origin_manifest": "data/manifests/next_curve_features_v45.json",
+          "origin_manifest_sha256": "a6706ffa7a74d93f478eb191e5773f5288b1efdee392e4afb40ebac2e959f1bb",
+          "sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba"
+        }
+      ]
+    },
+    {
+      "library_sha256": "d44fe346714303f25bb9ef57e7d702d83de647e6d4d68d65b130ad4e2008ec64",
+      "model": "residual_curve_values__fixed_curve_context",
+      "sources": [
+        {
+          "file": "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-022.json",
+          "origin_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+          "sha256": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3"
+        },
+        {
+          "file": "data/processed/EXP-20261125-027_midnight_smooth_scott__native_compact_W2_journal.json",
+          "origin_manifest": "data/manifests/EXP-20261125-027.json",
+          "origin_manifest_sha256": "c2514df24fca4f40af4c371ed595479dd4fae8024ba6f0b43004f7661077e7a4",
+          "sha256": "e9cc11b9dbf3cae46cbf6093d528d11c4ca1b1ed60fa5f6aacf1cc5d4f8cedfd"
+        },
+        {
+          "file": "data/processed/market_math_examples_v8.json",
+          "origin_manifest": "data/manifests/market_math_features_v8.json",
+          "origin_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+          "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+        },
+        {
+          "file": "data/processed/next_curve_examples_v45.json",
+          "origin_manifest": "data/manifests/next_curve_features_v45.json",
+          "origin_manifest_sha256": "a6706ffa7a74d93f478eb191e5773f5288b1efdee392e4afb40ebac2e959f1bb",
+          "sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba"
+        }
+      ]
+    }
+  ]
+}

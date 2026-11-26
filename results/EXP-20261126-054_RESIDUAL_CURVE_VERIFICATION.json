@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261126-054",
+  "outputs_recomputed": 12360,
+  "baseline031_exact_outputs": 3090,
+  "vectors_reconstructed": 142024,
+  "monthly_source_supports_checked": 138,
+  "support_rows_checked": 2815656,
+  "max_leaf_weight_absolute_error": 0.0,
+  "max_rectangle_mass_error": 0.0,
+  "closed_truth_guard_before_access": true,
+  "support_dates_and_centres_and_residuals_unchanged031": true,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Source libraries and forest fits shared; closed support selection, publication joins, raw matrices/masks, imputation, leaf-weight arithmetic and Scott candidates/CDF independently checked; rendering uses original weights after tolerance comparison"
+}

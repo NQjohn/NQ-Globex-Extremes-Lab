@@ -296,3 +296,6 @@ H-v46-residual-stage (054, avant scores) : le bloc inter-échéances figé peut 
 
 
 H-v47 / EXP-20261126-055 before scores: signed same-contract intersession boundary gap may add information absent from current-prefix returns. Exact previous open calendar session chosen before quality; previous full grid and exact final/current first bars required. No last-good substitution or settlement claim. Three fields availability/closure hours/signed gap ATR; matched baseline/blank/quality/values, unchanged022 Scott and caps, ALL1551, final2025+closed. No gap threshold/year/weekend grid after outcome. Source-code freeze then audited feature freeze before scores.
+
+
+H-v46 outcome: values269/96 versus quality270/91, ALL1551. W2 exploratory best96, four net over031 but interval includes zero; W1 under022. No robust main contrast and no independent confirmation. Bounded curve/stage branch closed, no field/lag/frequency/stage grid. Goal30 not achieved.

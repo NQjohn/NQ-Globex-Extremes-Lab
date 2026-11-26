@@ -1,5 +1,9 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot 054 audite : contexte courbe au stade des erreurs archivees. Nouveau maximum exploratoire W2 **96/1551 = 6,19 %** ; W1 reste **291/1551 = 18,76 %** (022). Gain W2 vs031 +0,26pp, IC95[-0,32;+0,90] : pas de gain robuste etabli.
+12 408 lignes et12 360 previsions auditees ; poids/CDF reconstruits sans erreur. **30 % non atteints**, caps inchanges, test2025+ferme, aucune production.
+[Rapport054](reports/MIDNIGHT_RESIDUAL_CURVE_V46.md).
+
 Dernier lot 053 : contexte inter-échéances NQ ancré dans des buckets de cinq secondes, aucun nouveau maximum.
 406 tests réussis ; 12 408 lignes auditées et 9 270 nouvelles sorties reconstruites.
 Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**

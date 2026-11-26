@@ -13,7 +13,7 @@ STEM = 'MIDNIGHT_INTERSESSION_GAP_V47'
 
 def main():
     refs = {'W1': ('EXP-20261125-022', 'smooth_scott__deviations'),
-            'W2': ('EXP-20261125-031', 'residual_conditional__fixed_residual_context')}
+            'W2': ('EXP-20261126-054', 'residual_curve_values__fixed_curve_context')}
     base_report(EXP, STEM, 'Signed same-contract intersession gap — v47', refs,
                 report_date='26 novembre 2026')
     summary = read(f'results/{STEM}_SUMMARY.json')

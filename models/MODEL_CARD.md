@@ -1,5 +1,10 @@
 # Model card — modèles de recherche
 
+Etat apres054 : meilleurs exploratoires W1=291/1551 (18,7621 %,022 Scott deviations), W2=96/1551 (6,1896 %,054 residual_curve_values).
+W2 HOD22,6306 %,LOD31,5280 %,jointIC95[4,8985;7,4790] ;6absences/23ciblesinconnues restent echecs. Vs031 +0,2579pp IC95[-0,3224;+0,9026].
+Source/foret partagees,142024vecteurs et12360outputs reconstruits, poids/CDF0. Pas de gain robuste ou confirmation independante, validation repetee. Branche courbe/stage close. Caps immuables,testfinal2025+ferme,30 % nonatteints,aucuneproduction.
+[Rapport054](../reports/MIDNIGHT_RESIDUAL_CURVE_V46.md).
+
 Dernier lot040 : analogues des six heures observées, alignés ou DTW band1.
 Aligné242/1551W1 (15,6028 %),64/1551W2 (4,1264 %) ; DTW244/68
 (15,7318 %/4,3843 %), sous contrôle291/76 et meilleurs291/92.
