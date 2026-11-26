@@ -1,0 +1,4444 @@
+{
+  "schema": "cpi_errata_catalogue_coverage_v51",
+  "created_at": "2026-11-26T16:30:46.439933+00:00",
+  "scope": "Complete current BLS errata home and 2009-2019 archive rendered catalogue coverage; metadata only.",
+  "access_method": "Normal public webtool; one official URL per request; actual returned L ranges recorded, not requested ranges.",
+  "source_contract": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md",
+  "capture_count": 18,
+  "all_programme_row_count": 602,
+  "cpi_reference_row_count": 99,
+  "cpi_programme_row_count": 86,
+  "cross_programme_cpi_reference_row_count": 13,
+  "current_and_archive_page_coverage_complete": true,
+  "posting_dates_are_not_release_dates": true,
+  "actual_release_window": [
+    "2016-01-01",
+    "2024-12-31"
+  ],
+  "all_cpi_metadata_retained_for_audit": true,
+  "late_post_2024_cpi_entry_count": 12,
+  "release_scope_policy": "Catalogue posting date is never substituted for actual initial release date. All post-2024 CPI rows remain visible; historical or unspecified scope is retained as unknown for independent review. Historical pre-2016 metadata remain visible but cannot certify eligible releases.",
+  "limits": [
+    "Coverage proves complete rendered catalogue listing at retrieval, not historical catalogue completeness or no unlisted corrections.",
+    "Rendered link IDs are metadata, not resolved hrefs; unresolved resource URLs remain null. note_url points to the actual catalogue note.",
+    "No target numeric values, initial/terminal-day certification, historical receipt or append-only vintage proof follow from this listing.",
+    "Full catalogue plus release notices remain necessary but insufficient for positive ALL-midnight target-version evidence.",
+    "Any required unknown release/version blocks the WHOLE candidate; no retrospective day quarantine or row deletion."
+  ],
+  "readiness": false,
+  "global_candidate_status": "PENDING",
+  "all_midnight_versions_proven": false,
+  "raw_publisher_html_bytes_captured": false,
+  "numeric_cpi_values_extracted": 0,
+  "features_built": 0,
+  "masks_built": 0,
+  "models_fitted": 0,
+  "predictive_scores": 0,
+  "nq_2025_plus_price_rows_read": 0,
+  "pages": [
+    {
+      "url": "https://www.bls.gov/errata/home.htm",
+      "reported_total_lines": 682,
+      "covered_line_count": 682,
+      "covered_line_ranges": [
+        [
+          0,
+          681
+        ]
+      ],
+      "missing_line_ranges": [],
+      "overlapping_line_conflicts": [],
+      "complete_rendered_page_coverage": true,
+      "table_first_row_line": 162,
+      "table_last_row_line": 642,
+      "table_content_last_line": 646,
+      "all_programme_row_count": 222,
+      "cpi_reference_row_count": 50,
+      "archive_official_id_min": null,
+      "archive_official_id_max": null,
+      "archive_official_id_missing": null,
+      "capture_indices": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "reported_total_lines": 1127,
+      "covered_line_count": 1127,
+      "covered_line_ranges": [
+        [
+          0,
+          1126
+        ]
+      ],
+      "missing_line_ranges": [],
+      "overlapping_line_conflicts": [],
+      "complete_rendered_page_coverage": true,
+      "table_first_row_line": 176,
+      "table_last_row_line": 1091,
+      "table_content_last_line": 1092,
+      "all_programme_row_count": 380,
+      "cpi_reference_row_count": 49,
+      "archive_official_id_min": 1,
+      "archive_official_id_max": 380,
+      "archive_official_id_missing": [],
+      "capture_indices": [
+        1,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/home_01_L0.tool.json",
+      "url": "https://www.bls.gov/errata/home.htm",
+      "requested_lineno": 0,
+      "reported_total_lines": 682,
+      "actual_line_ranges": [
+        [
+          0,
+          261
+        ]
+      ],
+      "actual_line_count": 262,
+      "wrapper_file_sha256": "872c07ef4fe00231069719ba487d4e89e583216a1989c3bff9f59f454e3ecf35",
+      "decoded_tool_string_sha256": "ce98625ce0a17e16ebfe5e05e75ff819a0e009e5f7434dc4e9f5842f3b36b5fb",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:39 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_02_L0.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 0,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          0,
+          281
+        ]
+      ],
+      "actual_line_count": 282,
+      "wrapper_file_sha256": "3008bb7188bbc1d167a17394131cb6325e610ffe521687503287a8a9ff4cc38c",
+      "decoded_tool_string_sha256": "bdb768e23c7cf6f46344cd5a5eccd134a0d34796d3c8bbdc2c933eff9bf45c24",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:40 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/home_03_L240.tool.json",
+      "url": "https://www.bls.gov/errata/home.htm",
+      "requested_lineno": 240,
+      "reported_total_lines": 682,
+      "actual_line_ranges": [
+        [
+          183,
+          300
+        ]
+      ],
+      "actual_line_count": 118,
+      "wrapper_file_sha256": "9718d2c270f8ac320409343afb28fdb4d247155852c069dfd8ad638560a743a8",
+      "decoded_tool_string_sha256": "78c1d721ce30a0f3295df174fac3370e3d32c67ded1668d2f43cf9ff77665e1f",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:40 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/home_04_L480.tool.json",
+      "url": "https://www.bls.gov/errata/home.htm",
+      "requested_lineno": 480,
+      "reported_total_lines": 682,
+      "actual_line_ranges": [
+        [
+          428,
+          560
+        ]
+      ],
+      "actual_line_count": 133,
+      "wrapper_file_sha256": "a9d7dd9f0f19474d7dc964c66ccaffc412b3b1d3a277e365dc62f94a8334d6b6",
+      "decoded_tool_string_sha256": "d54674b8985d1faf0cf7ca58afec0bf3465d8d3a1d991df75dbd6de3109bed40",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:40 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/home_05_L650.tool.json",
+      "url": "https://www.bls.gov/errata/home.htm",
+      "requested_lineno": 650,
+      "reported_total_lines": 682,
+      "actual_line_ranges": [
+        [
+          551,
+          681
+        ]
+      ],
+      "actual_line_count": 131,
+      "wrapper_file_sha256": "26766a932a6d0d54d7e4dd224b5fe4dd11debd60e0268a115614360c2a858ce5",
+      "decoded_tool_string_sha256": "44ca35aed5966d0eac19c9a6c3c0eab23ce28206fd0dc9e7c90a7beae4012371",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:40 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_06_L260.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 260,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          207,
+          340
+        ]
+      ],
+      "actual_line_count": 134,
+      "wrapper_file_sha256": "57dd20ff50f6e88359f972ccf2192720f47bb4e1fb82a6fac42c391c755f89ea",
+      "decoded_tool_string_sha256": "d5810a46414ea8b96f09244af2bc80ba9f1d1a33969870ad7534311335a0854e",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:40 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/home_07_L340.tool.json",
+      "url": "https://www.bls.gov/errata/home.htm",
+      "requested_lineno": 340,
+      "reported_total_lines": 682,
+      "actual_line_ranges": [
+        [
+          291,
+          426
+        ]
+      ],
+      "actual_line_count": 136,
+      "wrapper_file_sha256": "4fe200dd0e65eb6fd6442dc5b0f2d7a66349ca8ab01c2e2564f78769de012479",
+      "decoded_tool_string_sha256": "60832264fef2ec0b18738be08740ba06a431e451047b27129e2f4b63f7868187",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:40 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/home_08_L410.tool.json",
+      "url": "https://www.bls.gov/errata/home.htm",
+      "requested_lineno": 410,
+      "reported_total_lines": 682,
+      "actual_line_ranges": [
+        [
+          373,
+          525
+        ]
+      ],
+      "actual_line_count": 153,
+      "wrapper_file_sha256": "fc6c05b331696b497f99dc790b8f468bf5da48b91b19adf468e25667ee85c81a",
+      "decoded_tool_string_sha256": "80f270ef179e96cc876be978a50fe758570dfa9f01559b0754a3001965c52ca6",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:41 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_09_L400.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 400,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          362,
+          465
+        ]
+      ],
+      "actual_line_count": 104,
+      "wrapper_file_sha256": "271aad112a0fb851f7700524fdedd44a015c076898a944a09fa985c85b88e164",
+      "decoded_tool_string_sha256": "fcaaae2328a57d766e70962262882a585126c47bb6f4a522421da602554ccfd5",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:41 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_10_L540.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 540,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          507,
+          613
+        ]
+      ],
+      "actual_line_count": 107,
+      "wrapper_file_sha256": "65f8310c9ded9deb1198c0a7bebdebb1d355d8ce894b77d7513d90b7e5a8ceae",
+      "decoded_tool_string_sha256": "022bed72f1dc850ff73701c5de2fe79f6142c8c3a55d482746eda16e20bfea9a",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:41 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_11_L350.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 350,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          317,
+          418
+        ]
+      ],
+      "actual_line_count": 102,
+      "wrapper_file_sha256": "d2c6504e4230a5bdea80382306555b83d742ad8e70bf91497432c9f8e2744045",
+      "decoded_tool_string_sha256": "984caa373c91ab0c506659e03c3a9cdba3cc12847cdd6a309b2ce4ca3653718e",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:41 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_12_L480.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 480,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          447,
+          556
+        ]
+      ],
+      "actual_line_count": 110,
+      "wrapper_file_sha256": "566aa42370394231b0dc7b5c473ee8e617d516b1151c038b02cbee1c13bc2010",
+      "decoded_tool_string_sha256": "ea4ede0a4fe0de765fcd9a162ada5e31894d0fd029fa2bcdf19aa77d5f60560e",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:41 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_13_L650.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 650,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          607,
+          714
+        ]
+      ],
+      "actual_line_count": 108,
+      "wrapper_file_sha256": "519de96a7677880e62580143f7ae4eeaf073b8a7bedbd6583f1c1ad771ebda67",
+      "decoded_tool_string_sha256": "fe06738955d9558066e2d3913b58e94fb85e913a550df9afcdeb80c003d7ebb2",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:42 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_14_L780.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 780,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          732,
+          889
+        ]
+      ],
+      "actual_line_count": 158,
+      "wrapper_file_sha256": "9facca9eaba6a94bc13c31831bafa9688c4914e678b49253a3feff84fccf3105",
+      "decoded_tool_string_sha256": "b51217fd8df729e70ebdc835b5c1030db6b0d073488d28ea3f7910395160defd",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:42 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_15_L720.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 720,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          690,
+          828
+        ]
+      ],
+      "actual_line_count": 139,
+      "wrapper_file_sha256": "4f10e36a7296741b04e400f8b08f20d5f5c057b78211b5320f7d739ed2daf22c",
+      "decoded_tool_string_sha256": "d3afc355824a27fc66985657328580ce91059d0bd034c3bb15a5150c2b0b6e01",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:42 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_16_L920.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 920,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          868,
+          1053
+        ]
+      ],
+      "actual_line_count": 186,
+      "wrapper_file_sha256": "f8d758cb174597a9ee4d037a42c23c1df5536e587095e880c17c3a3421431dbf",
+      "decoded_tool_string_sha256": "ed205aef2a684ac24b4d5aa7e05a5c9350617689c5535205cddd31ac7a63d790",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:42 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_17_L1030.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 1030,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          925,
+          1126
+        ]
+      ],
+      "actual_line_count": 202,
+      "wrapper_file_sha256": "bf65ea2d67ed632faaea55ce4fa63285d39330cb05a5db4fbcc106eddf9ef9ed",
+      "decoded_tool_string_sha256": "45b69c79fe0daedee97ac251c61165c90b2cc2abd15e29fe92e52052273bf7e8",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:42 UTC",
+      "individual_retrieval_time_recorded": false
+    },
+    {
+      "file": "data/raw/public_bls_v51/errata_catalogue/archive_18_L1110.tool.json",
+      "url": "https://www.bls.gov/errata/archive.htm",
+      "requested_lineno": 1110,
+      "reported_total_lines": 1127,
+      "actual_line_ranges": [
+        [
+          925,
+          1126
+        ]
+      ],
+      "actual_line_count": 202,
+      "wrapper_file_sha256": "c8131a807b926c9b644fde806dcffe7ef46b7e6067cd1bbc0529f3f61cdf2845",
+      "decoded_tool_string_sha256": "38f7d7c0d6ea86076841bf35211938afaf17680139c15f0f82acba50e1d9b57e",
+      "hash_identity": "exact received MCP result string UTF-8 / wrapper bytes; NOT publisher HTML bytes",
+      "publisher_html_sha256": null,
+      "persisted_at": "2026-11-26 16:28:42 UTC",
+      "individual_retrieval_time_recorded": false
+    }
+  ],
+  "entries": [
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L162",
+      "line_start": 162,
+      "line_end": 162,
+      "posted_date": "2026-11-23",
+      "programme": "Southeast Information Office",
+      "kind": "News release",
+      "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — August 2026Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — June 2026Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — April 2026Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — February 2026Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — December 2025Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — August 2025Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — June 2025Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — April 2025",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 144,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — August 2026",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 145,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — June 2026",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 146,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — April 2026",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 147,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — February 2026",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 148,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — December 2025",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 149,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — August 2025",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 150,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — June 2025",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 151,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach — April 2025",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-11-23",
+          "literal": "11/23/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2025",
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L164",
+      "line_start": 164,
+      "line_end": 168,
+      "posted_date": "2026-10-19",
+      "programme": "Consumer Price Index",
+      "kind": "Database; News release",
+      "title": "All Urban Consumers databaseUrban Wage Earners and Clerical Workers databaseConsumer Price Index, Baltimore-Columbia-Towson — August 2026Consumer Price Index, Baltimore-Columbia-Towson — June 2026",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 155,
+          "title": "Consumer Price Index, Baltimore-Columbia-Towson — August 2026",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 156,
+          "title": "Consumer Price Index, Baltimore-Columbia-Towson — June 2026",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-11-10",
+          "literal": "11/10/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L176",
+      "line_start": 176,
+      "line_end": 179,
+      "posted_date": "2026-07-22",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers databaseUrban Wage Earners and Clerical Workers database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-08-12",
+          "literal": "08/12/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L226",
+      "line_start": 226,
+      "line_end": 226,
+      "posted_date": "2026-05-15",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "Relative Importance and Weight Information for the Consumer Price Indexes",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 216,
+          "title": "Relative Importance and Weight Information for the Consumer Price Indexes",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-05-15",
+          "literal": "05/15/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2026-05-15",
+          "literal": "May 15, 2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020",
+        "2025",
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_explicit_2020_2025_correction",
+      "explicit_late_historical_scope": "2020 through 2025; relative importance for Dairy and related products, CPI-W",
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L227",
+      "line_start": 227,
+      "line_end": 227,
+      "posted_date": "2026-05-13",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "BLS handling of missing data to produce 2025 consumer spending estimates and use in price indexes products",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 217,
+          "title": "BLS handling of missing data to produce 2025 consumer spending estimates and use in price indexes products",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-05-13",
+          "literal": "05/13/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2025",
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L228",
+      "line_start": 228,
+      "line_end": 229,
+      "posted_date": "2026-05-07",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "BLS handling of missing data to produce 2025 consumer spending estimates and use in price indexes products",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 217,
+          "title": "BLS handling of missing data to produce 2025 consumer spending estimates and use in price indexes products",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-05-07",
+          "literal": "05/07/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2025",
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L233",
+      "line_start": 233,
+      "line_end": 233,
+      "posted_date": "2026-04-17",
+      "programme": "Mid-Atlantic Information Office",
+      "kind": "News release",
+      "title": "Consumer Price Index, Washington-Arlington-Alexandria — March 2026",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 219,
+          "title": "Consumer Price Index, Washington-Arlington-Alexandria — March 2026",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-04-17",
+          "literal": "04/17/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L235",
+      "line_start": 235,
+      "line_end": 236,
+      "posted_date": "2026-04-01",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-home.htm https://www.bls.gov/cpi/research-series/r-cpi-u-rs-allitems.xlsxhttps://www.bls.gov/cpi/research-series/r-cpi-u-rs-alllessfe.xlsxhttps://www.bls.gov/cpi/research-series/r-cpi-u-rs-changes.htm",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 222,
+          "title": "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-home.htm",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 223,
+          "title": "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-allitems.xlsx",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 224,
+          "title": "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-alllessfe.xlsx",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 225,
+          "title": "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-changes.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-home.htm",
+        "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-allitems.xlsx",
+        "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-alllessfe.xlsx",
+        "https://www.bls.gov/cpi/research-series/r-cpi-u-rs-changes.htm"
+      ],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-04-03",
+          "literal": "04/03/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2025",
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L239",
+      "line_start": 239,
+      "line_end": 244,
+      "posted_date": "2026-03-13",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers databaseUrban Wage Earners and Clerical Workers databaseConsumer Price Index, Washington-Arlington-Alexandria — January 2026",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 228,
+          "title": "Consumer Price Index, Washington-Arlington-Alexandria — January 2026",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-04-10",
+          "literal": "04/10/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L260",
+      "line_start": 260,
+      "line_end": 261,
+      "posted_date": "2026-01-16",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers databaseUrban Wage Earners and Clerical Workers database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2026-02-13",
+          "literal": "02/13/2026",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L269",
+      "line_start": 269,
+      "line_end": 269,
+      "posted_date": "2025-12-31",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "2025 federal government shutdown impact on the Consumer Price Index",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 241,
+          "title": "2025 federal government shutdown impact on the Consumer Price Index",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2025-12-31",
+          "literal": "12/31/2025",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2025",
+        "2026"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L284",
+      "line_start": 284,
+      "line_end": 284,
+      "posted_date": "2025-06-13",
+      "programme": "Office of Survey Methods Research",
+      "kind": "Other",
+      "title": "Household and establishment survey response rates",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 181,
+          "title": "Household and establishment survey response rates",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2025-06-25",
+          "literal": "06/25/2025",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2025"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_late_post_2024_scope_unknown_do_not_drop",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L318",
+      "line_start": 318,
+      "line_end": 318,
+      "posted_date": "2024-10-10",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "CPI-U News Release Companion File",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 280,
+          "title": "CPI-U News Release Companion File",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-10-10",
+          "literal": "10/10/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L323",
+      "line_start": 323,
+      "line_end": 342,
+      "posted_date": "2024-08-23",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database Urban Wage Earners and Clerical Workers database Average Price database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-09-20",
+          "literal": "09/20/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L343",
+      "line_start": 343,
+      "line_end": 344,
+      "posted_date": "2024-07-11",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — June 2024 CPI-U news release companion file",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 288,
+          "title": "Consumer Price Index — June 2024",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 280,
+          "title": "CPI-U news release companion file",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-07-11",
+          "literal": "07/11/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2024-07-11",
+          "literal": "July 11, 2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L348",
+      "line_start": 348,
+      "line_end": 348,
+      "posted_date": "2024-06-12",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — May 2024",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 289,
+          "title": "Consumer Price Index — May 2024",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-06-12",
+          "literal": "06/12/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2024-06-12",
+          "literal": "June 12, 2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L349",
+      "line_start": 349,
+      "line_end": 349,
+      "posted_date": "2024-05-29",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "CPI-U harmonized research series (R-HICP), December 1997-Present (XLSX)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 290,
+          "title": "CPI-U harmonized research series (R-HICP), December 1997-Present",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 291,
+          "title": "XLSX",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-05-29",
+          "literal": "May 29, 2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "1997",
+        "2023",
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L351",
+      "line_start": 351,
+      "line_end": 359,
+      "posted_date": "2024-05-02",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database; Urban Wage Earners and Clerical Workers database; Average Price database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-06-12",
+          "literal": "06/12/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L372",
+      "line_start": 372,
+      "line_end": 372,
+      "posted_date": "2024-02-12",
+      "programme": "Consumer Price Index",
+      "kind": "Database; Other",
+      "title": "12-month percentage change, Consumer Price Index, selected categories",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 304,
+          "title": "12-month percentage change, Consumer Price Index, selected categories",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-02-13",
+          "literal": "02/13/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L382",
+      "line_start": 382,
+      "line_end": 382,
+      "posted_date": "2023-12-06",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "Error discovered with Excel output of 'Multi-series table' data retrieval option",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-12-05",
+          "literal": "12/05/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L384",
+      "line_start": 384,
+      "line_end": 397,
+      "posted_date": "2023-12-05",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "Washington, D.C. area electricity indexes and average prices published in All Urban Consumers database from January through October 2023",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "Washington, D.C. area electricity indexes and average prices published in All Urban Consumers database from January through October 2023",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2024-02-13",
+          "literal": "02/13/2024",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2023",
+        "2024"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L410",
+      "line_start": 410,
+      "line_end": 410,
+      "posted_date": "2023-08-24",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "Improvements to the CPI Health Insurance Index",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 321,
+          "title": "Improvements to the CPI Health Insurance Index",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 322,
+          "title": "TTM sequential relative",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 323,
+          "title": "equation for the TTM retained earnings ratio",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-08-23",
+          "literal": "08/23/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L434",
+      "line_start": 434,
+      "line_end": 434,
+      "posted_date": "2023-04-24",
+      "programme": "Producer Price Indexes; Consumer Price Index",
+      "kind": "Monthly Labor Review",
+      "title": "Automotive dealerships 2019–22: dealer markup increases drive new-vehicle consumer inflation",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 337,
+          "title": "Automotive dealerships 2019–22: dealer markup increases drive new-vehicle consumer inflation",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-05-23",
+          "literal": "05/23/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2019",
+        "2022",
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L437",
+      "line_start": 437,
+      "line_end": 441,
+      "posted_date": "2023-04-12",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database; Urban Wage Earners and Clerical Workers database; Average Price database; list of series affected by this correction",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 338,
+          "title": "list of series affected by this correction",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-04-28",
+          "literal": "04/28/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L452",
+      "line_start": 452,
+      "line_end": 468,
+      "posted_date": "2023-03-13",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database; Urban Wage Earners and Clerical Workers database; Average Price database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-04-28",
+          "literal": "04/28/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L469",
+      "line_start": 469,
+      "line_end": 469,
+      "posted_date": "2023-02-23",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "Consumer Price Index Weight Comparison",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 342,
+          "title": "Consumer Price Index Weight Comparison",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-04-28",
+          "literal": "04/28/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L471",
+      "line_start": 471,
+      "line_end": 471,
+      "posted_date": "2023-01-20",
+      "programme": "Consumer Price Index",
+      "kind": "Spotlight on Statistics",
+      "title": "Inflation Experiences for Lower and Higher Income Households",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 344,
+          "title": "Inflation Experiences for Lower and Higher Income Households",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-01-20",
+          "literal": "01/20/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2018",
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L473",
+      "line_start": 473,
+      "line_end": 478,
+      "posted_date": "2023-01-10",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database; Urban Wage Earners and Clerical Workers database; Average Price database; list of series affected by this correction",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 346,
+          "title": "list of series affected by this correction",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2023-04-28",
+          "literal": "04/28/2023",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022",
+        "2023"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L479",
+      "line_start": 479,
+      "line_end": 479,
+      "posted_date": "2022-12-01",
+      "programme": "Consumer Price Index",
+      "kind": "Beyond the Numbers",
+      "title": "Exploring price increases in 2021 and previous periods of inflation",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 347,
+          "title": "Exploring price increases in 2021 and previous periods of inflation",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-12-01",
+          "literal": "12/01/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2021",
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L480",
+      "line_start": 480,
+      "line_end": 484,
+      "posted_date": "2022-11-30",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-11-30",
+          "literal": "11/30/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L486",
+      "line_start": 486,
+      "line_end": 494,
+      "posted_date": "2022-11-21",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database; Urban Wage Earners and Clerical Workers database; Average Price database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-11-21",
+          "literal": "11/21/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L496",
+      "line_start": 496,
+      "line_end": 500,
+      "posted_date": "2022-11-03",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database; Urban Wage Earners and Clerical Workers database; Average Price database; list of series affected by this correction",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 350,
+          "title": "list of series affected by this correction",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-11-21",
+          "literal": "11/21/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L501",
+      "line_start": 501,
+      "line_end": 501,
+      "posted_date": "2022-09-26",
+      "programme": "Consumer Price Index",
+      "kind": "Spotlight on Statistics",
+      "title": "Housing Leases in the U.S. Rental Market",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 351,
+          "title": "Housing Leases in the U.S. Rental Market",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-09-26",
+          "literal": "09/26/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L504",
+      "line_start": 504,
+      "line_end": 510,
+      "posted_date": "2022-09-07",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "Average Price database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 287,
+          "title": "Average Price database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-09-16",
+          "literal": "09/16/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L511",
+      "line_start": 511,
+      "line_end": 516,
+      "posted_date": "2022-08-11",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "All Urban Consumers database Urban Wage Earners and Clerical Workers database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 153,
+          "title": "All Urban Consumers database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 154,
+          "title": "Urban Wage Earners and Clerical Workers database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-08-11",
+          "literal": "08/11/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2022-08-11",
+          "literal": "August 11, 2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L529",
+      "line_start": 529,
+      "line_end": 529,
+      "posted_date": "2022-03-18",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "Consumer Price Index retroactive series using current methods",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 222,
+          "title": "Consumer Price Index retroactive series using current methods",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-03-16",
+          "literal": "03/16/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L532",
+      "line_start": 532,
+      "line_end": 532,
+      "posted_date": "2022-02-11",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — January 2022",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 366,
+          "title": "Consumer Price Index — January 2022",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-02-10",
+          "literal": "02/10/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2022-02-10",
+          "literal": "February 10, 2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L535",
+      "line_start": 535,
+      "line_end": 537,
+      "posted_date": "2022-02-10",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "Using Seasonally Adjusted and Unadjusted Data",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 368,
+          "title": "Using Seasonally Adjusted and Unadjusted Data",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 368,
+          "title": "Using Seasonally Adjusted and Unadjusted Data",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2022-02-10",
+          "literal": "02/10/2022",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2021",
+        "2022"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L551",
+      "line_start": 551,
+      "line_end": 551,
+      "posted_date": "2021-12-10",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — November 2021",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 381,
+          "title": "Consumer Price Index — November 2021",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-12-10",
+          "literal": "12/10/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "1982",
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L553",
+      "line_start": 553,
+      "line_end": 554,
+      "posted_date": "2021-11-22",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "Impact of the coronavirus (COVID-19) pandemic on Consumer Price Index data for October 2021Impact of the coronavirus (COVID-19) pandemic on Consumer Price Index data for September 2021Impact of the coronavirus (COVID-19) pandemic on Consumer Price Index data for August 2021",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 383,
+          "title": "Impact of the coronavirus (COVID-19) pandemic on Consumer Price Index data for October 2021",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 384,
+          "title": "Impact of the coronavirus (COVID-19) pandemic on Consumer Price Index data for September 2021",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 385,
+          "title": "Impact of the coronavirus (COVID-19) pandemic on Consumer Price Index data for August 2021",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-11-22",
+          "literal": "11/22/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L559",
+      "line_start": 559,
+      "line_end": 559,
+      "posted_date": "2021-08-27",
+      "programme": "Consumer Price Index",
+      "kind": "Monthly Labor Review",
+      "title": "Inflation expectations and inflation realities: a comparison of the Treasury Breakeven Inflation curve and the Consumer Price Index before, during, and after the Great Recession",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 390,
+          "title": "Inflation expectations and inflation realities: a comparison of the Treasury Breakeven Inflation curve and the Consumer Price Index before, during, and after the Great Recession",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-08-27",
+          "literal": "08/27/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L566",
+      "line_start": 566,
+      "line_end": 566,
+      "posted_date": "2021-06-14",
+      "programme": "Mountain-Plains Information Office",
+      "kind": "News release",
+      "title": "Consumer Price Index, Midwest Region – May 2021",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 400,
+          "title": "Consumer Price Index, Midwest Region – May 2021",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-06-11",
+          "literal": "06/11/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L581",
+      "line_start": 581,
+      "line_end": 581,
+      "posted_date": "2021-02-25",
+      "programme": "Southeast Information Office",
+      "kind": "News release",
+      "title": "Southeast News Releases Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach – December 2020 Consumer Price Index, Atlanta-Sandy Springs-Roswell – December 2020",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 411,
+          "title": "Southeast News Releases",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 412,
+          "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach – December 2020",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 413,
+          "title": "Consumer Price Index, Atlanta-Sandy Springs-Roswell – December 2020",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-02-25",
+          "literal": "02/25/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020",
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L585",
+      "line_start": 585,
+      "line_end": 585,
+      "posted_date": "2021-02-11",
+      "programme": "Consumer Price Index",
+      "kind": "Database; News release; Other",
+      "title": "Consumer Price Index — January 2021 (PDF)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 415,
+          "title": "Consumer Price Index — January 2021",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 416,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 417,
+          "title": "29 seasonally adjusted CPI-U special relative series",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 418,
+          "title": "database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 280,
+          "title": "CPI-U news release companion file",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-02-11",
+          "literal": "02/11/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L586",
+      "line_start": 586,
+      "line_end": 586,
+      "posted_date": "2021-01-15",
+      "programme": "Consumer Price Index",
+      "kind": "Database; News release; Other",
+      "title": "Consumer Price Index — December 2020 (PDF)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 419,
+          "title": "Consumer Price Index — December 2020",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 420,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 417,
+          "title": "29 seasonally adjusted CPI-U special relative series",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 418,
+          "title": "database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 280,
+          "title": "CPI-U news release companion file",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-01-19",
+          "literal": "01/19/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020",
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L587",
+      "line_start": 587,
+      "line_end": 587,
+      "posted_date": "2021-01-13",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — December 2020 (PDF)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 419,
+          "title": "Consumer Price Index — December 2020",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 420,
+          "title": "PDF",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2021-01-13",
+          "literal": "01/13/2021",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020",
+        "2021"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L591",
+      "line_start": 591,
+      "line_end": 592,
+      "posted_date": "2020-12-03",
+      "programme": "Consumer Price Index",
+      "kind": "Other",
+      "title": "October 2020 CPI collection information and response rates September 2020 CPI collection information and response rates August 2020 CPI collection information and response rates July 2020 CPI collection information and response rates June 2020 CPI collection information and response rates May 2020 CPI collection information and response rates April 2020 CPI collection information and response rates",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 424,
+          "title": "October 2020 CPI collection information and response rates",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 425,
+          "title": "September 2020 CPI collection information and response rates",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 426,
+          "title": "August 2020 CPI collection information and response rates",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 427,
+          "title": "July 2020 CPI collection information and response rates",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 428,
+          "title": "June 2020 CPI collection information and response rates",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 429,
+          "title": "May 2020 CPI collection information and response rates",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 430,
+          "title": "April 2020 CPI collection information and response rates",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2020-12-03",
+          "literal": "12/03/2020",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L609",
+      "line_start": 609,
+      "line_end": 609,
+      "posted_date": "2020-07-14",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — June 2020",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 445,
+          "title": "Consumer Price Index — June 2020",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2020-07-14",
+          "literal": "07/14/2020",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L630",
+      "line_start": 630,
+      "line_end": 630,
+      "posted_date": "2020-02-21",
+      "programme": "Consumer Price Index",
+      "kind": "The Economics Daily",
+      "title": "Consumer prices increase [numerical rate omitted] in the 12 months ending January 2020",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 460,
+          "title": "Consumer prices increase [numerical rate omitted] in the 12 months ending January 2020",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2020-02-21",
+          "literal": "02/21/2020",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2020-02-21",
+          "literal": "February 21, 2020",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2020"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/home.htm",
+      "note_url": "https://www.bls.gov/errata/home.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": null,
+      "local_locator_id": "home-L635",
+      "line_start": 635,
+      "line_end": 641,
+      "posted_date": "2020-01-13",
+      "programme": "Consumer Price Index",
+      "kind": "Database",
+      "title": "Consumer Price Index database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 418,
+          "title": "Consumer Price Index database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2020-01-13",
+          "literal": "01/13/2020",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2019",
+        "2020"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "367",
+      "local_locator_id": "archive-ID367",
+      "line_start": 207,
+      "line_end": 210,
+      "posted_date": "2019-03-06",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2018",
+        "2019"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "364",
+      "local_locator_id": "archive-ID364",
+      "line_start": 214,
+      "line_end": 214,
+      "posted_date": "2019-02-14",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — January 2019",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 172,
+          "title": "Consumer Price Index — January 2019",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2019"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "359",
+      "local_locator_id": "archive-ID359",
+      "line_start": 222,
+      "line_end": 229,
+      "posted_date": "2018-09-11",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2018"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "358",
+      "local_locator_id": "archive-ID358",
+      "line_start": 230,
+      "line_end": 234,
+      "posted_date": "2018-08-22",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2018"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "355",
+      "local_locator_id": "archive-ID355",
+      "line_start": 237,
+      "line_end": 237,
+      "posted_date": "2018-08-08",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 180,
+          "title": "https://www.bls.gov/bls/errata/cpi-errata-08082018.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/bls/errata/cpi-errata-08082018.htm"
+      ],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2018"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "353",
+      "local_locator_id": "archive-ID353",
+      "line_start": 239,
+      "line_end": 239,
+      "posted_date": "2018-07-17",
+      "programme": "Southeast Information Office",
+      "kind": "News release",
+      "title": "Consumer Price Index, Miami-Fort Lauderdale-West Palm Beach February 2018April 2018",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 181,
+          "title": "February 2018",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 182,
+          "title": "April 2018",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2018"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "339",
+      "local_locator_id": "archive-ID339",
+      "line_start": 274,
+      "line_end": 275,
+      "posted_date": "2018-01-12",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2015",
+        "2017",
+        "2018"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "320",
+      "local_locator_id": "archive-ID320",
+      "line_start": 316,
+      "line_end": 320,
+      "posted_date": "2017-05-25",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index – Average Price Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index – Average Price Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2016",
+        "2017"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "318",
+      "local_locator_id": "archive-ID318",
+      "line_start": 322,
+      "line_end": 322,
+      "posted_date": "2017-04-17",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index, South Region — February 2017",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 223,
+          "title": "Consumer Price Index, South Region — February 2017",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2015",
+        "2016",
+        "2017"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "311",
+      "local_locator_id": "archive-ID311",
+      "line_start": 330,
+      "line_end": 333,
+      "posted_date": "2017-01-27",
+      "programme": "The Economics Daily",
+      "kind": "Other publication",
+      "title": "CPI up [numerical rate omitted] over the 12 months ending December 2016",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 232,
+          "title": "CPI up [numerical rate omitted] over the 12 months ending December 2016",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2006",
+        "2016",
+        "2017"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "303",
+      "local_locator_id": "archive-ID303",
+      "line_start": 348,
+      "line_end": 348,
+      "posted_date": "2016-10-28",
+      "programme": "Employment Cost Index",
+      "kind": "Other publication",
+      "title": "Employment Cost Index Historical Listing — Volume IV (TXT) (PDF)",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 243,
+          "title": "TXT",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 244,
+          "title": "PDF",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "302",
+      "local_locator_id": "archive-ID302",
+      "line_start": 349,
+      "line_end": 349,
+      "posted_date": "2016-10-20",
+      "programme": "Current Population Survey",
+      "kind": "Time series",
+      "title": "Weekly and Hourly Earnings Database",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 245,
+          "title": "Weekly and Hourly Earnings Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "1982",
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "301",
+      "local_locator_id": "archive-ID301",
+      "line_start": 350,
+      "line_end": 350,
+      "posted_date": "2016-10-18",
+      "programme": "National Nonfarm Payroll Statistics (from the Current Employment Statistics Survey)",
+      "kind": "Time series",
+      "title": "Employment, Hours, and Earnings Database",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 246,
+          "title": "Employment, Hours, and Earnings Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "300",
+      "local_locator_id": "archive-ID300",
+      "line_start": 351,
+      "line_end": 351,
+      "posted_date": "2016-10-18",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 247,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 248,
+          "title": "https://www.bls.gov/bls/errata/cpi-price-corrections-10182016.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/bls/errata/cpi-price-corrections-10182016.htm"
+      ],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "292",
+      "local_locator_id": "archive-ID292",
+      "line_start": 361,
+      "line_end": 361,
+      "posted_date": "2016-04-14",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "286",
+      "local_locator_id": "archive-ID286",
+      "line_start": 376,
+      "line_end": 377,
+      "posted_date": "2016-02-19",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index news release, January 2016",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 264,
+          "title": "Consumer Price Index news release, January 2016",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "282",
+      "local_locator_id": "archive-ID282",
+      "line_start": 383,
+      "line_end": 386,
+      "posted_date": "2016-01-05",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Chained Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 269,
+          "title": "Chained Consumer Price Index Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 270,
+          "title": "www.bls.gov/bls/errata/cpi-weights-corrections-01052016.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2013",
+        "2015",
+        "2016"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "retain_for_actual_2016_24_release_scope_audit",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "281",
+      "local_locator_id": "archive-ID281",
+      "line_start": 387,
+      "line_end": 387,
+      "posted_date": "2015-12-18",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Average Price Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 271,
+          "title": "Average Price Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 272,
+          "title": "www.bls.gov/bls/errata/average-price- corrections-12172015.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2015"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "271",
+      "local_locator_id": "archive-ID271",
+      "line_start": 402,
+      "line_end": 403,
+      "posted_date": "2015-08-19",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Average Price Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 271,
+          "title": "Average Price Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2015"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "253",
+      "local_locator_id": "archive-ID253",
+      "line_start": 428,
+      "line_end": 428,
+      "posted_date": "2015-03-27",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index, Los Angeles area — February 2015 (HTML) (PDF)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 296,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 297,
+          "title": "PDF",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2015"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "237",
+      "local_locator_id": "archive-ID237",
+      "line_start": 460,
+      "line_end": 460,
+      "posted_date": "2014-10-27",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "Hedonic Quality Adjustment in the CPI",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 316,
+          "title": "Hedonic Quality Adjustment in the CPI",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2014"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "222",
+      "local_locator_id": "archive-ID222",
+      "line_start": 491,
+      "line_end": 494,
+      "posted_date": "2014-08-20",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Average Price Database; Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 271,
+          "title": "Average Price Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 247,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2014-08-19",
+          "literal": "August 19, 2014",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2014"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "211",
+      "local_locator_id": "archive-ID211",
+      "line_start": 514,
+      "line_end": 514,
+      "posted_date": "2014-04-18",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 247,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2014-04-15",
+          "literal": "April 15, 2014",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2014"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "198",
+      "local_locator_id": "archive-ID198",
+      "line_start": 536,
+      "line_end": 536,
+      "posted_date": "2013-10-30",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 271,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2013"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "197",
+      "local_locator_id": "archive-ID197",
+      "line_start": 537,
+      "line_end": 537,
+      "posted_date": "2013-10-30",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "September 2013 CPI Detailed Report",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2013"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "195",
+      "local_locator_id": "archive-ID195",
+      "line_start": 539,
+      "line_end": 539,
+      "posted_date": "2013-09-11",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "July 2013 CPI Detailed Report",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2013"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "194",
+      "local_locator_id": "archive-ID194",
+      "line_start": 540,
+      "line_end": 540,
+      "posted_date": "2013-09-11",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 271,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2013"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "163",
+      "local_locator_id": "archive-ID163",
+      "line_start": 607,
+      "line_end": 608,
+      "posted_date": "2013-03-18",
+      "programme": "National Nonfarm Payroll Statistics (from the Current Employment Statistics Survey)",
+      "kind": "News release",
+      "title": "Real Earnings — February 2013 (HTML) (PDF)",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 384,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 385,
+          "title": "PDF",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2013-03-15",
+          "literal": "March 15, 2013",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2013"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "147",
+      "local_locator_id": "archive-ID147",
+      "line_start": 649,
+      "line_end": 650,
+      "posted_date": "2012-11-19",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "Consumer Price Index for All Urban Consumers (CPI-U), U.S. city average, All items, 1982-84=100, table showing complete series from January 1913 to the most recent month, not seasonally adjusted. ftp://ftp.bls.gov/pub/special.requests/cpi/cpiai.txt",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 247,
+          "title": "CPI-U database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2012-11-16",
+          "literal": "November 16, 2012",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "1913",
+        "1982",
+        "2012"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "129",
+      "local_locator_id": "archive-ID129",
+      "line_start": 684,
+      "line_end": 685,
+      "posted_date": "2012-07-17",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Databases",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Databases",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2012"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "110",
+      "local_locator_id": "archive-ID110",
+      "line_start": 717,
+      "line_end": 717,
+      "posted_date": "2012-03-12",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "CPI Detailed Report — January 2012",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [
+        "https://www.bls.gov/cpi/cpid1201.pdf."
+      ],
+      "correction_dates_explicit": [
+        {
+          "date": "2012-03-12",
+          "literal": "March 12, 2012",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        },
+        {
+          "date": "2012-03-07",
+          "literal": "March 7, 2012",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "109",
+      "local_locator_id": "archive-ID109",
+      "line_start": 718,
+      "line_end": 719,
+      "posted_date": "2012-03-07",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — January 2012 (HTML) (PDF)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 424,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 425,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 426,
+          "title": "https://www.bls.gov/cpi/tables/relative-importance/2011.pdf",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/cpi/tables/relative-importance/2011.pdf"
+      ],
+      "correction_dates_explicit": [
+        {
+          "date": "2012-03-07",
+          "literal": "March 7, 2012",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2009",
+        "2010",
+        "2011",
+        "2012"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "101",
+      "local_locator_id": "archive-ID101",
+      "line_start": 735,
+      "line_end": 735,
+      "posted_date": "2012-02-02",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Databases",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Databases",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 435,
+          "title": "https://www.bls.gov/bls/errata/cpi_corrections_02022012.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/bls/errata/cpi_corrections_02022012.htm"
+      ],
+      "correction_dates_explicit": [
+        {
+          "date": "2012-02-02",
+          "literal": "February 2, 2012",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2011",
+        "2012"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "100",
+      "local_locator_id": "archive-ID100",
+      "line_start": 736,
+      "line_end": 736,
+      "posted_date": "2012-02-02",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "CPI Detailed Report — November 2011",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 435,
+          "title": "https://www.bls.gov/bls/errata/cpi_corrections_02022012.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/bls/errata/cpi_corrections_02022012.htm"
+      ],
+      "correction_dates_explicit": [
+        {
+          "date": "2012-02-02",
+          "literal": "February 2, 2012",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2011",
+        "2012"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "97",
+      "local_locator_id": "archive-ID97",
+      "line_start": 742,
+      "line_end": 743,
+      "posted_date": "2011-12-20",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index — November 2011 (HTML) (PDF)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 438,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 439,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 440,
+          "title": "https://www.bls.gov/news.release/cpi.t05.htm",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [
+        "https://www.bls.gov/news.release/cpi.t05.htm"
+      ],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "88",
+      "local_locator_id": "archive-ID88",
+      "line_start": 770,
+      "line_end": 773,
+      "posted_date": "2011-10-20",
+      "programme": "National Nonfarm Payroll Statistics (from the Current Employment Statistics Survey)",
+      "kind": "News release",
+      "title": "Real Earnings",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 451,
+          "title": "Real Earnings news release for October 19, 2011",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "86",
+      "local_locator_id": "archive-ID86",
+      "line_start": 792,
+      "line_end": 792,
+      "posted_date": "2011-08-18",
+      "programme": "Consumer Price Index",
+      "kind": "Time Series",
+      "title": "Consumer Price Index Databases",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Databases",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2011-08-18",
+          "literal": "August 18, 2011",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "85",
+      "local_locator_id": "archive-ID85",
+      "line_start": 793,
+      "line_end": 797,
+      "posted_date": "2011-08-18",
+      "programme": "Consumer Price Index",
+      "kind": "News Release",
+      "title": "Consumer Price Index",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 452,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 453,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 454,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 455,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 456,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 457,
+          "title": "PDF",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "84",
+      "local_locator_id": "archive-ID84",
+      "line_start": 798,
+      "line_end": 803,
+      "posted_date": "2011-08-18",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "CPI Detailed Report",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [
+        {
+          "date": "2011-08-18",
+          "literal": "August 18, 2011",
+          "relationship": "explicit correction/reissue wording in catalogue; timing/order not certified"
+        }
+      ],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "66",
+      "local_locator_id": "archive-ID66",
+      "line_start": 850,
+      "line_end": 852,
+      "posted_date": "2011-04-15",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "CPI Detailed Report — January 2011 and February 2011",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "65",
+      "local_locator_id": "archive-ID65",
+      "line_start": 853,
+      "line_end": 862,
+      "posted_date": "2011-04-15",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 167,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "64",
+      "local_locator_id": "archive-ID64",
+      "line_start": 863,
+      "line_end": 867,
+      "posted_date": "2011-04-15",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 478,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 479,
+          "title": "PDF",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 480,
+          "title": "HTML",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 481,
+          "title": "PDF",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "53",
+      "local_locator_id": "archive-ID53",
+      "line_start": 899,
+      "line_end": 899,
+      "posted_date": "2011-02-08",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index, Northeast Region—December 2010",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2010",
+        "2011"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "39",
+      "local_locator_id": "archive-ID39",
+      "line_start": 964,
+      "line_end": 964,
+      "posted_date": "2010-09-21",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index for All Urban Wage Earners and Clerical Workers, Tampa—St. Petersburg—Clearwater, First Half 2010",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2009",
+        "2010"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "34",
+      "local_locator_id": "archive-ID34",
+      "line_start": 969,
+      "line_end": 985,
+      "posted_date": "2010-07-20",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index—All Urban Consumers (Current Series) Database; Consumer Price Index—Urban Wage Earners and Clerical Workers (Current Series) Database; Consumer Price Index—All Urban Consumers (Chained CPI) Database; Consumer Price Index—Average Price Data Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 535,
+          "title": "Consumer Price Index—All Urban Consumers (Current Series) Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 536,
+          "title": "Consumer Price Index—Urban Wage Earners and Clerical Workers (Current Series) Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 537,
+          "title": "Consumer Price Index—All Urban Consumers (Chained CPI) Database",
+          "resolved_url": null
+        },
+        {
+          "rendered_link_id": 538,
+          "title": "Consumer Price Index—Average Price Data Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2010"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "33",
+      "local_locator_id": "archive-ID33",
+      "line_start": 986,
+      "line_end": 997,
+      "posted_date": "2010-07-20",
+      "programme": "Consumer Price Index",
+      "kind": "News release",
+      "title": "Consumer Price Index (January 2010 through May 2010)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 539,
+          "title": "Consumer Price Index",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2010"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "32",
+      "local_locator_id": "archive-ID32",
+      "line_start": 998,
+      "line_end": 1009,
+      "posted_date": "2010-07-20",
+      "programme": "Consumer Price Index",
+      "kind": "Other publication",
+      "title": "CPI Detailed Report (January 2010 through May 2010)",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 540,
+          "title": "CPI Detailed Report",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2010"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "27",
+      "local_locator_id": "archive-ID27",
+      "line_start": 1027,
+      "line_end": 1027,
+      "posted_date": "2010-06-18",
+      "programme": "Consumer Price Index",
+      "kind": "Time series",
+      "title": "Consumer Price Index Database",
+      "match_basis": "programme field",
+      "linked_resource_metadata": [
+        {
+          "rendered_link_id": 535,
+          "title": "Consumer Price Index Database",
+          "resolved_url": null
+        }
+      ],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2010"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    },
+    {
+      "catalogue_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url": "https://www.bls.gov/errata/archive.htm",
+      "note_url_identity": "The catalogue row itself is the erratum note; linked resource hrefs are not inferred from rendered IDs.",
+      "official_error_id": "18",
+      "local_locator_id": "archive-ID18",
+      "line_start": 1054,
+      "line_end": 1055,
+      "posted_date": "2010-04-14",
+      "programme": "National Nonfarm Payroll Statistics (from the Current Employment Statistics Survey)",
+      "kind": "News release",
+      "title": "Real Earnings",
+      "match_basis": "cross-programme CPI reference in full catalogue entry",
+      "linked_resource_metadata": [],
+      "explicit_url_literals": [],
+      "correction_dates_explicit": [],
+      "period_year_mentions": [
+        "2010"
+      ],
+      "actual_initial_release_date": null,
+      "release_window_proven": false,
+      "release_scope_status": "historical_before_2016_catalogue_entry_not_a_2016_24_release_certificate",
+      "explicit_late_historical_scope": null,
+      "readiness": false,
+      "target_text_version_proven": false
+    }
+  ]
+}

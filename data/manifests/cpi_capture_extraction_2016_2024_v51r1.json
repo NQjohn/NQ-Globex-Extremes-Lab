@@ -1,0 +1,4760 @@
+{
+  "version": "cpi_capture_extraction_2016_2024_v51r1",
+  "created_at": "2026-11-26T16:33:57.789355+00:00",
+  "freeze_commit": "6bee846fae8cc38d5f99cf89d7106806f4948375",
+  "frozen_artifact_hashes": {
+    "src/data/cpi_headline_v51r1.py": "3a05d2473cd0364c7f1f82d82b419b63acb5c2587912d2cbf9614c3857970190",
+    "src/data/cpi_headline_v51.py": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+    "scripts/collect_cpi_release_metadata_v51.py": "734b24d5a7f811bab6e598656f8584c4e191ac187676a6210a7bccd730fdfe1f",
+    "docs/CPI_HEADLINE_EXTRACTION_V51R1_PROTOCOL.md": "b59209a5382ac2e45e0af3431df381defca7e7f8c065c6c735dcdcb5c11566f9",
+    "data/manifests/cpi_capture_extraction_2016_2019_v51.json": "dee3409e85066611513fbf162e236ac6ecb9a33ab7ed422a1a1621ac21cb830c",
+    "data/manifests/cpi_capture_extraction_2020_2024_v51.json": "9b963968368e01d355c8466a16e5523c457d9214a2035c88fec76d3e0e47d9d3"
+  },
+  "reparse_script": "scripts/reparse_cpi_captures_v51r1.py",
+  "reparse_script_sha256": "3292f293d4d010b2b57a398a1c186950da19c1c8dd54a026d768d9e0a03dc4be",
+  "prior_freeze_commit": "46960a89a83e78ac099e642cde0ffa311073e8ca",
+  "counts": {
+    "captures_reused": 108,
+    "new_fetches": 0,
+    "parsed": 98,
+    "parse_failed": 10,
+    "original_successes_exact_parity": 32,
+    "original_failures_preserved_in_provenance": 76,
+    "wrapper_hashes_unchanged": 108,
+    "string_hashes_unchanged": 108,
+    "layout_warnings": 66,
+    "correction_literal_cases": 10
+  },
+  "parse_error_counts": {
+    "Missing or ambiguous opening all-items 12-month NSA target": 9,
+    "Incomplete or ambiguous printed header": 1
+  },
+  "private_candidates_file": "data/processed/cpi_release_candidates_2016_2024_v51r1.json",
+  "private_candidates_sha256": "7c26888c2141c486985c5a0b626ed9918731a0ed4f45c8b3ab10f04ac22aa4ab",
+  "readiness": false,
+  "status": "GLOBAL_ALL_MIDNIGHT_PIT_AUDIT_PENDING",
+  "source_limitations": [
+    "Parse success and a decoded separator are not positive historical daily-version proof.",
+    "Full applicable errata catalog and every needed terminal daily target version require independent global audit.",
+    "Rendered excerpts, local string/wrapper hashes and printed dates are not publisher HTML hashes or historical receipts.",
+    "Unknown required versions block the whole candidate; no retroactive quarantine, features or partial-year scoring."
+  ],
+  "features_built": 0,
+  "masks_created": 0,
+  "fits": 0,
+  "scores": 0,
+  "NQ_price_rows_read": 0,
+  "NQ_2025_plus_opened": false,
+  "records": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01202016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_01202016.tool.json",
+      "wrapper_file_sha256": "b2dbfa383feda7a4e48bb72c6f3fc04db32f7624843503aaa2d99d6d73fde38c",
+      "snapshot_string_sha256": "28b4f5b340de484ebf741f082f079371ca877cebd7a0eed0ebf67c202853f950",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2015-12",
+      "printed_release_date": "2016-01-20",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-16-0109",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "6ffee651af6c2143f3e63abf2ec023015a74f4e2e905d190e4764780d0e4dfb3",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02192016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_02192016.tool.json",
+      "wrapper_file_sha256": "8e58397c72742b202d997b4631d63ab3cca553b396e05d2781569f3286a59084",
+      "snapshot_string_sha256": "1fd007ecd1378f372d7be2b02323f68cfecea0c49b2134bf30715270e1be3374",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-01",
+      "printed_release_date": "2016-02-19",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-16-0328",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "02386f3d6ea159c95205cf2874b54827bb4dd08147e941e4161e3ff8c99f67aa",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03162016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_03162016.tool.json",
+      "wrapper_file_sha256": "e4c08cf963986f0e5338c9f07a7d3545c2ba618cf9702d0ea0963b1e11815de4",
+      "snapshot_string_sha256": "cc6f15db4ade78eec646db9d7746bc82783224d9213fa6ff06b8731a2c7e4879",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-02",
+      "printed_release_date": "2016-03-16",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-0517",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "cbfd5fc41c8382b8c1a9f5dfb050fa3730b9175f68c814ca0a00695f3f1fb8a5",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04142016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_04142016.tool.json",
+      "wrapper_file_sha256": "ae56dc1a19a17f1ffbc3c4ac8b1eedae4a27634359b089de858e54e033010c03",
+      "snapshot_string_sha256": "4b6ac7bd5065fcd0c036ff90f8ee7a882b334a282d531ec3ca3c0dcd8d71ffde",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-03",
+      "printed_release_date": "2016-04-14",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-0747",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "73aaed9489e2532f45e8dcd2b15b9feef2c5f95f992c11d7520250583939ad8d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05172016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_05172016.tool.json",
+      "wrapper_file_sha256": "135bd7ae646242827c861af54eaa4f02c754eb518cb3ba8b347f58729c4e46a6",
+      "snapshot_string_sha256": "5773ac8af881ff1d2763c6601dce67ee4707c0a3c0c839ce67e972953bc86239",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-04",
+      "printed_release_date": "2016-05-17",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-0986",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "4354d3a2abf2ee8a8842ee5d307dd84f5a2eb3be385c2c4cad2788d01fe5555d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06162016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_06162016.tool.json",
+      "wrapper_file_sha256": "6a2078a58a93a2cadee9de5dfc67029c99eae112a6687d9a0e1daee4934c5156",
+      "snapshot_string_sha256": "986c804b260db5523b0574aed42bfb054b4b2cd2b61f20a942fea6517e4cb66a",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-05",
+      "printed_release_date": "2016-06-16",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-1197",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          189
+        ],
+        "opening": [
+          191
+        ],
+        "target": [
+          193,
+          194
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "1544fbe10b853fcb45b87d556defaa4cd0cd41aab5598d166917ebebbf2bd0b9",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07152016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_07152016.tool.json",
+      "wrapper_file_sha256": "1923e403a52b8f6f585880ef69c975518713e3c390d0ebf1ae1050962c3542e9",
+      "snapshot_string_sha256": "e8329d17c3881aa37b158156a1199aeaab2ff48264e74cb190763ae479d0eb81",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-06",
+      "printed_release_date": "2016-07-15",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-1457",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          189
+        ],
+        "opening": [
+          191
+        ],
+        "target": [
+          193,
+          194
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "9eb3a5b62a54f45aaa5fe6f4444c51f3f7828bc4e541dcf0da6438cb47f22f4d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08162016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_08162016.tool.json",
+      "wrapper_file_sha256": "f4453d7db6055d46fb6af7a1e2785edd4b629e8398ab0a59de0b5dc64ff1c22a",
+      "snapshot_string_sha256": "5f4498e8880b37892785fe3a5602d6efef86439b4c1acaa25a810455e7d7bc21",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-07",
+      "printed_release_date": "2016-08-16",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-1684",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          188
+        ],
+        "opening": [
+          190
+        ],
+        "target": [
+          192,
+          193
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "7623d13e2efb93704df767797729d3fa3722d7ebf1a0d0b0140e4fa4164004f8",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09162016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_09162016.tool.json",
+      "wrapper_file_sha256": "2359f82ae3449480305834c807a2d255b71cb16107cedd42d3843a3cee7a9a79",
+      "snapshot_string_sha256": "6cdf22b264ad47278d72d1fc33572f317a99d2eeb97b21b395796ab27681f561",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-08",
+      "printed_release_date": "2016-09-16",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-1828",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          188
+        ],
+        "opening": [
+          190
+        ],
+        "target": [
+          192,
+          193
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "8c597cdd6117bfa30ebe426b7934c4ea68c43e84d7c2c516eed541de6a79b6f7",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10182016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_10182016.tool.json",
+      "wrapper_file_sha256": "12ad39f3f93dd6a872fabe6b0a4dd04eed37c83b2f5501744e9eb82bddb24be1",
+      "snapshot_string_sha256": "af4fe0d5c4275a981c34972b81bfb247fb05a67a26eacd7a078c30a8fdfc293b",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-09",
+      "printed_release_date": "2016-10-18",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-16-2023",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "ba9899f5dd3e3eb0ddfdaacd7e1670230c00d715ef317fd240be8e7d532e7a32",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11172016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_11172016.tool.json",
+      "wrapper_file_sha256": "09da46744bc8b6edaeadaa49c37db487d0e0d09fd376c0a3a67761917e8a9d29",
+      "snapshot_string_sha256": "9b0c37b50629296d62b6fe22b5a0db611f950aa7d599aae236ea664b35cb5706",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-10",
+      "printed_release_date": "2016-11-17",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-16-2166",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "6b81ee1f0768f941b13d312675bdf6b8e82dcce2ba9bac248098ec208a4e7fd3",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12152016.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_12152016.tool.json",
+      "wrapper_file_sha256": "835baf06f1172e09eb21ee5ce2635e56bd7f2ca20c4fcb2cc4e9d81066c1a7af",
+      "snapshot_string_sha256": "d38d9afc297531d80fdded49199d22ba54689ffa94f74bc351b73fcabb834c2a",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-11",
+      "printed_release_date": "2016-12-15",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-16-2302",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "139244b6dbf6b8bd223fb4b6c92e8deae476aa7a7933e4d2b3c35401b40037b7",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01182017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_01182017.tool.json",
+      "wrapper_file_sha256": "d4396c176398a7bfb8c0fdfd352df90a7c2c359c26041f8959ab9995bce54f96",
+      "snapshot_string_sha256": "d1aa5926250f51d85f4b2ba1f86733c0e037a8054260769ccfd49c63a0a82740",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2016-12",
+      "printed_release_date": "2017-01-18",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-17-0058",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "4c20f2ea6e50495f885b70613c309b0770a836c191ec3f887a21d46504ff6f99",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02152017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_02152017.tool.json",
+      "wrapper_file_sha256": "3d5f0997c74c82c8d1989cf1316548ff441f256f5a560340fe984305a54a9e31",
+      "snapshot_string_sha256": "7e7a1e296189de5bae26419484be7274329f710163013e227a45633ab2837dcb",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2017-01",
+      "printed_release_date": "2017-02-15",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-17-0216",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "123022d80e088e69cda3a8ed2b5eee9dffa0d095a4ce4332d6298641b0ef0a63",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03152017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_03152017.tool.json",
+      "wrapper_file_sha256": "437048ec9ca00cd59e87f5ba9e15d17bae38ef42532e60753269f8c6bd570b3e",
+      "snapshot_string_sha256": "ebf2a8c59f3d99be26817edb1d54f7998ff05eeed1e50dedd12ed6970470e17b",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2017-02",
+      "printed_release_date": "2017-03-15",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-17-0318",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "34b8324f5a21be0fa44123b9136a41f04f7f8baa547516540b8f1692572ca16f",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04142017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_04142017.tool.json",
+      "wrapper_file_sha256": "97df57245ee4033fe2c9f435fbe7913e2751d257673885db46b7928187ea6162",
+      "snapshot_string_sha256": "5ec228d72fd01e13e7ae70375e1c393d2fd40d0e275d9d2cd39bcdf259fe80e4",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2017-03",
+      "printed_release_date": "2017-04-14",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-17-0419",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "d8da4bccda45c343d52f592f7fb80a9a1d64ff24d772896f40009cef16733154",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_05122017.tool.json",
+      "wrapper_file_sha256": "c74b1f54cb99f040fc702a50a4aea0994d0b6002847ee1a010966d7b1e3d8aa3",
+      "snapshot_string_sha256": "520853bd50149bce3674a191181d9c566f771c931a1cdf14b139cd7607e277c6",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2017-04",
+      "printed_release_date": "2017-05-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-17-0593",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "61ad70e887375c4ea9ab9ae4a2be6f6b6f952d685190fc4be13ba837e31c2d20",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06142017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_06142017.tool.json",
+      "wrapper_file_sha256": "8eb05ed2742e597d3734e2650548246a6c0595d7c351ed30dc7d71bb19d4fd7b",
+      "snapshot_string_sha256": "a95bd5dcbbadf1bc767b9feba1ab16d29d23eca52cc962469e2219c64d2c5c13",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_07142017.tool.json",
+      "wrapper_file_sha256": "139a68779beb2ad7e0031a6fd3bba2f88b60cd00dc150fdcb2dd2aafa878cfd9",
+      "snapshot_string_sha256": "5eab9bc601e9d113b91bd299c4a681209271fb39d2f0d8f18427e320a8118d2b",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_08112017.tool.json",
+      "wrapper_file_sha256": "d4984b863580a3bb553ecb266f119bf761f2a1dded679ff9ea7e2bd6870f662b",
+      "snapshot_string_sha256": "a461ea3289b6d57985cd6feebda431b5e90e89f2355f5fa12d2016110aa9ee66",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_09142017.tool.json",
+      "wrapper_file_sha256": "8109987e65942f0c6e8142714d8e936fc278d0d6f69049fccaae2a84818e8cfa",
+      "snapshot_string_sha256": "c4e6a792d28da5ba0c0a092c132cefacce87e32106f29423ac9eeb2c67ac648d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_10132017.tool.json",
+      "wrapper_file_sha256": "c54e7af289c6aab2bf582c928cec54a08434c1fae8279393a59a1d2c9cfd62b3",
+      "snapshot_string_sha256": "500c332ec99507c9046235aea8bb8b16aea55b803ab6e58ce7f23c0697b098d3",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11152017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_11152017.tool.json",
+      "wrapper_file_sha256": "db3b198cc118b2ba0f73824548ea80674754219d23db1e72a1f08ef90a8f4784",
+      "snapshot_string_sha256": "0bc94ae9843f4dc30514398191b0d824d05a84ba55cf3be7507c969e77cda42a",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132017.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_12132017.tool.json",
+      "wrapper_file_sha256": "14ae46593be1f7b31e06a0204e1181574b29a2e8a0c0c521f38817c35a3f99ed",
+      "snapshot_string_sha256": "c0ffa01de2600007db93a5340e969e3980095dc338238ed2d7c2d8bd4271c545",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_01122018.tool.json",
+      "wrapper_file_sha256": "43ab6ec69d7ccb74093e9cc011b06e586a61ebb5ddcc8445e90b92e4cbfa9101",
+      "snapshot_string_sha256": "3bdd0ee4d7b4aee9a91182dc92557b54c7b11689931abd1db55e70dc40b1c746",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2017-12",
+      "printed_release_date": "2018-01-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-18-0039",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "30ecfb6eb467f1bbe6ad2628bee152987e986cd59e2717bf31cf419af981e53e",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02142018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_02142018.tool.json",
+      "wrapper_file_sha256": "b6b13993df38951af704aa7cf20e0a397bf4f4870fd5cfeca82548f9bf3499ef",
+      "snapshot_string_sha256": "3373bc598d9964e42134c86249bae5dabc8d1f648a99da9fff6223fc67b6e912",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-01",
+      "printed_release_date": "2018-02-14",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-18-0238",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "4dac50a6e4cb3bb03f40906f9bd07997103638c37e2df3b08ddc5fe42f2cfb53",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03132018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_03132018.tool.json",
+      "wrapper_file_sha256": "7aa3c2f363f1d1f16d275be327b69d0a63b939af66ad80e760f5525e84ee01a5",
+      "snapshot_string_sha256": "34eb85162b558d5605a67cdea4c705998cce2267f427997560c6c5848b014a50",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-02",
+      "printed_release_date": "2018-03-13",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-0373",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "c3e2fef597388353c5987d3d9547cab648b8298b76217f0ae0536126e2f862e3",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04112018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_04112018.tool.json",
+      "wrapper_file_sha256": "afc0fa1ffcc72e8c7f529c12aca7dad30f165d77928c098c1d1297ffa1e3accf",
+      "snapshot_string_sha256": "f804ea9fac673f392bc2f1b7b1b19337d3f6724f95d9625232affc6c9a49e8b9",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-03",
+      "printed_release_date": "2018-04-11",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-0542",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "c834aabadc5b46cb6c1b6be7790fb36dc213717aa98ee38548ce6b33b9e93d1b",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_05102018.tool.json",
+      "wrapper_file_sha256": "f535f99f177200a91032645156e2c127cb4d31b802991a56c291e5d966e2187f",
+      "snapshot_string_sha256": "b22945b6aef753b2448f6a15c93014ea843b9823687de7985e326d283deb41f5",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-04",
+      "printed_release_date": "2018-05-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-0744",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "19dfd7583b338446c2428d19cdc6870d526289c1ad9ef2a59650444fcc24dc27",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_06122018.tool.json",
+      "wrapper_file_sha256": "2981fab9852fb206e9bedb99113ce9c5a5d1bc70d7a331f3b660cafb9bc1b601",
+      "snapshot_string_sha256": "cc8f4734cd8b8dd827c61d595a3bb48125315570530b3542abae2abb02f8e2c8",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-05",
+      "printed_release_date": "2018-06-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-0995",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "1b33c8db82776493f22784e337c7daa08d4ffefbf0887448e3670e3c6d294a7a",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07122018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_07122018.tool.json",
+      "wrapper_file_sha256": "f10c43e63a2ace92d7b37a58b8d67df53aef2bc8b9e2cc070ea6608f805067f8",
+      "snapshot_string_sha256": "d6946093305d335442b06fae8f3b82ef2c8a0b8bece1859f4c5e87aaf9640b8e",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-06",
+      "printed_release_date": "2018-07-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-1143",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "006fb20deb4ddc3ec5e8672304178cc05733cd1b827aba04342e06955b5cc09d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_08102018.tool.json",
+      "wrapper_file_sha256": "d2254d5db46f913bf3a4188c77263fa844505dac5ba3ad210871fdf4bbcbb3f6",
+      "snapshot_string_sha256": "a471421c9eca78946d651b3e72dcd5009be4e8eff1189fb41068b3e41dd2f24d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-07",
+      "printed_release_date": "2018-08-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-1278",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "a475046bb91140d3040e6ec927090b1333857c638c1137ae74a6dee8fbd4b340",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_09132018.tool.json",
+      "wrapper_file_sha256": "e5036cf91e38e6da0a19661b5a673d3dad0d0f59c038cf5fa547189fec12ed63",
+      "snapshot_string_sha256": "9733ca51f98210cff1bec7593ca9e031b02de9a851aad7ba4cc3bfb19e598249",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-08",
+      "printed_release_date": "2018-09-13",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-1453",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "6222a228a656d09946559bff3f9e28fff2bccae3aa67be368ed96752ea903302",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10112018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_10112018.tool.json",
+      "wrapper_file_sha256": "4e75402f639c9f693828a4b231d924afdaa09fad5227a5ffacd801de28710366",
+      "snapshot_string_sha256": "92f2822a23e747057c4c37bbbae6e54fea2a6dcfa9af0e60e45cc90673cdd944",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-09",
+      "printed_release_date": "2018-10-11",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-18-1628",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "7558a533569db4bd46568665feb45147087b20242b3505375cb1fb0609e7f7af",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11142018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_11142018.tool.json",
+      "wrapper_file_sha256": "e02ab6b43d47aa7405ec0106d30cf1cb8be08fff192cc56c3bc1fef5496d2a98",
+      "snapshot_string_sha256": "fd4feee2ce08ea59e771f5d12a85161732f8ed6be4479b0f5a9af13e61ebbff9",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-10",
+      "printed_release_date": "2018-11-14",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-18-1823",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "c80bbb9944a7dd116b10db498a0d0fdf44a28c137c2a88139facf2fdb8812f2d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12122018.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_12122018.tool.json",
+      "wrapper_file_sha256": "704b13a40a0c827d0185816ac49e06da053a60b9027bb094ae86f552137293de",
+      "snapshot_string_sha256": "8ed0a3464e4f3d50c04a4f42c6d7858e4eda61e9b71b225bb25cd2d1013c0ff8",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-11",
+      "printed_release_date": "2018-12-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-18-1938",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "c88484a6590b76d69508dbce384537f15af53d06ebe79fcdfb2069479f7b8e7c",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01112019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_01112019.tool.json",
+      "wrapper_file_sha256": "4579330bc3cafae3a4118be172331eda3d2c620ae13e7acf4fbfe2e3a71e6081",
+      "snapshot_string_sha256": "67ee9e23153d6beea17ad4d1d6de70f97dd363b19e07a05dd1dba304b36fddcc",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2018-12",
+      "printed_release_date": "2019-01-11",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-19-0018",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "51af20ba66edfafca61f637f484b448029f0016af0fa9e95689b5f82efd29911",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_02132019.tool.json",
+      "wrapper_file_sha256": "14a498bbbd0a9887ac03d22dc560566293a602641c396dcf2931b6ee2b99c0fe",
+      "snapshot_string_sha256": "61f42eca5030cd7100355b03547b2e4f4710e909ba9d281a23af1b4d84f9d78d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Incomplete or ambiguous printed header",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-01",
+      "printed_release_date": "2019-02-13",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-19-0241",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          190
+        ],
+        "target": [
+          192,
+          193
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "09c949b570a4718770ab3637315ea1fd3b6b855b14c0ff2c6f3e02aa839d75f0",
+      "preamble_sha256": "d2d55f692b6c0062dbff70e69f10bfcae95a79d5b9354c32ef383a48df9ad489",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03122019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_03122019.tool.json",
+      "wrapper_file_sha256": "adb8a1b48e725c5f4b6741d3460262744bfff9f7ef1ff7fc8001f0a72c1d10d4",
+      "snapshot_string_sha256": "b9ff4ad6b7babda830176d9561ddee67141b8a1acec357009c6403e5d977ce98",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-02",
+      "printed_release_date": "2019-03-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-0399",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "d939093887d77aa3351a464e7ca4e8d951701f3469ba3475aa41025a71ba9b8a",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_04102019.tool.json",
+      "wrapper_file_sha256": "20550fa88e429eb03970f29b6fe5cecab55e334e757eb5dfa265147311a07104",
+      "snapshot_string_sha256": "9ea115ddc0224df2bc2643855ea067f899f9b6bd010dc8592fb6369f65270c49",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-03",
+      "printed_release_date": "2019-04-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-0611",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "958c611d050392ea6ae48400979b5b4c503e9e11ced7833d2d0ea2459e87d1b0",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_05102019.tool.json",
+      "wrapper_file_sha256": "9032a7733ec213dd76203889150c2520076415d8223718d561ab70eccb34f0d5",
+      "snapshot_string_sha256": "6bd7196eb22ec7fa294ed0a1fef92e7f979d5315f8b3948ff0b75f6bb0fe6ae2",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-04",
+      "printed_release_date": "2019-05-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-0776",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "57718b526f9bc330f5d87ae0fdeb894be9d64e6ccfac9003af9f5c75c4909bb3",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_06122019.tool.json",
+      "wrapper_file_sha256": "5d51ede70d7bc8d342594f5da79fd4a57a3c952993db0cb742783de3ecf1f5f0",
+      "snapshot_string_sha256": "8c07c356c59a8fa29eeab04e6ac915262040d551e16e646640b15088049e14cc",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-05",
+      "printed_release_date": "2019-06-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-0947",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188,
+          189
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "afdeb5f0e209eb81c539bce5e1942a4797a1665e49d54522528e2b7cdbb98362",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_07112019.tool.json",
+      "wrapper_file_sha256": "16168143177e05689065bcaa14d93339d5fb25ffebe41bc461438c58fbe41f86",
+      "snapshot_string_sha256": "24ca5a4e12d8501d69a7b554868f1a7eef5995d769e5b614f57c2e56f8236818",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-06",
+      "printed_release_date": "2019-07-11",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-1250",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "15e73ef653cc8fcf785ea976e58aaf86a7a97536b5f45d6c2c7b9ae5c89b5e1d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08132019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_08132019.tool.json",
+      "wrapper_file_sha256": "5103c6db80823fd18cf84df26f8a053ffc88e6b0f451bd241f7df626371835c7",
+      "snapshot_string_sha256": "3118f5fffcad54ebb1ed71a37a1b63304f491022308c22828f51b86238e96d20",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-07",
+      "printed_release_date": "2019-08-13",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-1473",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "9dc6a50d633bd58587d1b70310634d108247f7e69da1e41e3e85602103119da9",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09122019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_09122019.tool.json",
+      "wrapper_file_sha256": "db2ccfc38113e80b0589cfb69a143d169ff86e977929ad90ca41167f629b425a",
+      "snapshot_string_sha256": "fc99d5942b81da3816ca32612ab39668ed2577fdd2b6423e422b26df67812a9a",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-08",
+      "printed_release_date": "2019-09-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-1596",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "66c1655bcf95c5e34fd10a8b25d15e01199371d0707012abc3cb60638d798334",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10102019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_10102019.tool.json",
+      "wrapper_file_sha256": "a472445c632dfe739830fda42ae5f2598ce0f3e0320f636e43300d4c60912093",
+      "snapshot_string_sha256": "b347ee8176416d4d356b76004573cf2f33e662ce319c4c51610c67b9cc07f7c7",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-09",
+      "printed_release_date": "2019-10-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-19-1773",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "6449da7046faab78dc9670537a8ce420cb3c6e85e0a21bf6417fcd2d466bc1ed",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11132019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_11132019.tool.json",
+      "wrapper_file_sha256": "1a59738be4392a783473e5216b6e7e81a3ef4363936008775ac32fdb38f9457a",
+      "snapshot_string_sha256": "a06d58e770761cd2be423bf552ab6ee8c9c50a9d33d2910147e2873113321c3e",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-10",
+      "printed_release_date": "2019-11-13",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-19-1979",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "427e01529075663fb41b560bf725289bc41e24de6521ef53794e871311056444",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12112019.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2016_2019/cpi_12112019.tool.json",
+      "wrapper_file_sha256": "92b91c9acba10d171636bc4f0608b950303abdcc1721b9e18e610da995d1b32f",
+      "snapshot_string_sha256": "c18b4c182faaa29f7cd8f0fbf400cc371e37675a5e661598f6152fac8372b76d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-11",
+      "printed_release_date": "2019-12-11",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-19-2144",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "2b20d6bd18c607583226c7bbb8c317721d0c0a33fb2dcb2a32c7093bc613a141",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_01142020.tool.json",
+      "wrapper_file_sha256": "2b3a734bdea680d64446fb38ecabf99f599f176f99681cb504965e6fe3952b41",
+      "snapshot_string_sha256": "d7d90105182d732ccbd476f5a28722def8b5246c772ba474af62b29a2f7a0a05",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2019-12",
+      "printed_release_date": "2020-01-14",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-20-0044",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "fa7180345025c3ce358f4faa0846bcfd8b64a98b94313962bb2b8a934a32bb6b",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_02132020.tool.json",
+      "wrapper_file_sha256": "545d1b94afff2b9e913b238e41f57674acdd1e3b56f3743bf3bf895763d2ce17",
+      "snapshot_string_sha256": "097ed710994499229a4765a3ba0eeb8fae624c4e2d5617a6030286ff9729c7f0",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-01",
+      "printed_release_date": "2020-02-13",
+      "printed_time": "08:30",
+      "printed_timezone": "EST",
+      "usdl": "USDL-20-0245",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "93520eeebb85311ecf0a4cc1305fe11d016694e88423a75903aa4df1155b5c19",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_03112020.tool.json",
+      "wrapper_file_sha256": "f186b1de2c696b92d56648e5675e0d67d63bd00b045971693e29c0e4b327bfed",
+      "snapshot_string_sha256": "5c6ca4ef53ed8c0e62820ab81713be2c989188516fecab6a45ecd2f3e9298872",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-02",
+      "printed_release_date": "2020-03-11",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-20-0402",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "10b43e218bd2f9c15f56c708fbbb824241884737a9dc53f2a1956e1909578432",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_04102020.tool.json",
+      "wrapper_file_sha256": "804864b0d8c548c4c17cbe98f1e9ac5d7cac488715453fc038aed0c42f153766",
+      "snapshot_string_sha256": "bd501d1f172dd8bbe39ce60795d191f5ab8c4ce26e9ca7a7005749ec207ef09f",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-03",
+      "printed_release_date": "2020-04-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-20-0568",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "dbf99564762e94e093a18757443ff7095438af6a03a6d0ece1e394fdffd65149",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_05122020.tool.json",
+      "wrapper_file_sha256": "2bc0c8cc4c13d24afd609af9e1fdfcb58e221a9b63fd3880338c685f0a080ac4",
+      "snapshot_string_sha256": "d69c356818f2dd957518230841a59251ececc150b29c6f7d0585374bad68672d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-04",
+      "printed_release_date": "2020-05-12",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-20-0918",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "044fa1eb3e0de1bd7e3f639393dd76064445e9213f63a1d6aa1484f696e76bf1",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_06102020.tool.json",
+      "wrapper_file_sha256": "76dd6fe9e03b1e37caa31ef375128c1c2795a61a11403db104627422e573b82d",
+      "snapshot_string_sha256": "d1bb7f79ee49935b369d8231990eca8b2ab0da37d41207a8ad38bc50bbcf2eb7",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-05",
+      "printed_release_date": "2020-06-10",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-20-1186",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "51549df09009df0d9ff82978475212cb5c591cc3ee6a7a67ceea55fca7953f80",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_07142020.tool.json",
+      "wrapper_file_sha256": "5c6545baa3f189740ee9def2a8abe5a471f8e075bfbdc0b29c5088e09d0e31be",
+      "snapshot_string_sha256": "1966b83a8bcaba1cc8de40ce6aed3daacb37462dfbc8f43ca98e007beae5c9f5",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-06",
+      "printed_release_date": "2020-07-14",
+      "printed_time": "08:30",
+      "printed_timezone": "EDT",
+      "usdl": "USDL-20-1376",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "874c46e306f667890444b162dd2af2340f611cf4db1fe49bfc8e88839fe8a844",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_08122020.tool.json",
+      "wrapper_file_sha256": "455ddbf3ff75e2f5234ab84ed69665de0df0a749127b5db437038b9bd02c7019",
+      "snapshot_string_sha256": "f2e1791610808048a9776559cf65bda435e1f441e0afeadc7a839b544bcfda8d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-07",
+      "printed_release_date": "2020-08-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-20-1552",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "514ef9c9700b1f49d732ec8c6c9400363ff57a5a5e2b663573e9ee63f8883780",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_09112020.tool.json",
+      "wrapper_file_sha256": "400566efcd37b82461d5dee649444e405a9c50d6c18fa0a2e4c982f8d714c892",
+      "snapshot_string_sha256": "dd146a2a74b69fcb9874e40bce3e126c9d215a4f1df9dac75946479cdb5d92cc",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-08",
+      "printed_release_date": "2020-09-11",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-20-1693",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "3df978cb2eebc98d8bfa15f8a187dbf8979c5ab67618a60862528c07e04f42a7",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_10132020.tool.json",
+      "wrapper_file_sha256": "23a54f38fe69d56559a8188b23d65b68c1edcb3ac46b672564d2b2c26ec845f4",
+      "snapshot_string_sha256": "2ed552d3f7a91f82e33561990f7487b22fab1a045f9fb82f154410585bebd90e",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-09",
+      "printed_release_date": "2020-10-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-20-1925",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "d538337b3cb35a85d2d1f38e5aea051192be10df743e7663c4648d258d88ab94",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_11122020.tool.json",
+      "wrapper_file_sha256": "a14341b09eacb033486d40d66e1367573500a6df0a3342729b16abf5e39df12b",
+      "snapshot_string_sha256": "b079647dbeaff09d2aab0cee3a3a5d512fd06f7e5e52cf8645025a388f9247c3",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-10",
+      "printed_release_date": "2020-11-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-20-2089",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "12cd1db70d0c94fc12bcbe1ac59c37bf633b707ffc09d5ba3acdfdf5fa7c4fce",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_12102020.tool.json",
+      "wrapper_file_sha256": "2bd119a897b69bf36a05baa16aa86e33f53e65aa3ee9c64b8ab20d04b3f2933d",
+      "snapshot_string_sha256": "6c74b3a71b159651d0651f826f1b48756a239e06ae66bb2d4c7ec6474afc1d2e",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-11",
+      "printed_release_date": "2020-12-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-20-2218",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "5d2aa8e7f443345b429125999c648cb285335124ae47d3b820c6773dcdd349db",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_01132021.tool.json",
+      "wrapper_file_sha256": "7985384c2439393cb2082cfde3e50220d23e381270f0a5c3b1a81a81f8ba5212",
+      "snapshot_string_sha256": "d2ee75c48bcee366364bacba00764c705a6a28c63abd2438f29ad9756039c805",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Incomplete or ambiguous printed header",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2020-12",
+      "printed_release_date": "2021-01-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-0024",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          188
+        ],
+        "target": [
+          190,
+          191
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "0f9ecf4b17ba64ac4eef509aca9cb9fb7ca4bd2b7ac0b7875f2fceee037d0ec5",
+      "preamble_sha256": "3609a79a5bc20ee3946bba26066aba65e5cad2c482e678009b551b2c7843b1fd",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_02102021.tool.json",
+      "wrapper_file_sha256": "10558fb4a00d730c0e02b2010c63e359a938ab578ae74180d2df93aec25943f2",
+      "snapshot_string_sha256": "bf7941c9f324b9e0042b5af14e571a897fd735f3c7fae2bb2a8a2684c0dd8c3d",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Incomplete or ambiguous printed header",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-01",
+      "printed_release_date": "2021-02-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-0226",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          188
+        ],
+        "target": [
+          190,
+          191
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "64ba3a865543d730643f6b5dd7573e3d161076c0b72579bfca13db8127a079f8",
+      "preamble_sha256": "8838660080db78e9eb1068587c966cb8f390bc3c59cf1e5b76b32d18f2dcb987",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_03102021.tool.json",
+      "wrapper_file_sha256": "009715edc0343dbad417f3bf85a61d6422d4e478805b7c806bdf979322e3204a",
+      "snapshot_string_sha256": "3052c4817c78bcc74ca73a97de59660d44c031db6b42298654eed10084d33f09",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-02",
+      "printed_release_date": "2021-03-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-0390",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "5f92162c43a959237492457a7a5a64c715c25c885f64d0423890c8ad5d6f7bc9",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_04132021.tool.json",
+      "wrapper_file_sha256": "623816f6699991438bd96e0bc7cb2d3103e1420af52ec19c4618972b7f609972",
+      "snapshot_string_sha256": "95a8dad97453c7884f5d9e4993263f826a9a9d122cb7eba92ea4118e1f5888f2",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-03",
+      "printed_release_date": "2021-04-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-0651",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          188,
+          189
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "00d7f6b4f78736a113eefdf3561755ac4027c2a9ff29f94bf012396b5bdd3c37",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_05122021.tool.json",
+      "wrapper_file_sha256": "dfedb4c61bfb5dbe0df5b2467941c305ecb2edceb160fbababa7901f1380b18b",
+      "snapshot_string_sha256": "2b234d70d5d332c8401b9b29a1943995a4bafc2eb97c69676881b834319151c9",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-04",
+      "printed_release_date": "2021-05-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-0857",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "6390c0f310712fd3388a492b0b0a0a33f716fe56ff400d95d290e086a01dd6dc",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_06102021.tool.json",
+      "wrapper_file_sha256": "b506e77d34d3fa72f40b4fb8ff5e6d291eed8f0c158cbe3a45794df0dbf1ccc6",
+      "snapshot_string_sha256": "ce9b0c7f0b0ce053bf067de26fe5d5be1afb67c57f988dea68907f2e7853a466",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_07132021.tool.json",
+      "wrapper_file_sha256": "d8d3c1ee48c53ce6c8736b479c05a476262e906236e17e03d841ccd8933c9ad1",
+      "snapshot_string_sha256": "a8ee11697dccce873a15ef23fbf6ab8185091363a2e1b19b267d11cdbc2f995b",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Missing or ambiguous opening all-items 12-month NSA target"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_08112021.tool.json",
+      "wrapper_file_sha256": "1f34927afe16021cc9ae9dcf1ef6c2c4e2c26e0eb2ce377c9e974cd2bfa014c5",
+      "snapshot_string_sha256": "cdb09cb174f77eda63e69f56b1fa11cd1c6f0400c0ce73ccf4530ad9fb2b1abc",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parse_failed_global_pending",
+      "parse_error_type": "ValueError",
+      "parse_error": "Incomplete or ambiguous printed header"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_09142021.tool.json",
+      "wrapper_file_sha256": "d42e291db1d4c3b2c862d7b3d494732c109e6e98afb33f75c710122f4f2f3029",
+      "snapshot_string_sha256": "90ed92c3d8f453761f6b7b87bb721fd2dec65d21e540b8c58ea94b533c0f53cf",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-08",
+      "printed_release_date": "2021-09-14",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-1644",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "927883263fca374ef18d4d0091c69385578c892083b7dcc0608559988ed92a01",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_10132021.tool.json",
+      "wrapper_file_sha256": "7e9417c4ca97d9f1a1c04aec9b60a6c2277d2014537418782172848368c3f148",
+      "snapshot_string_sha256": "b8b0b28e455d7b9622dc616c40d641e7e7472d975edcf2cfb13a09465d5f87da",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-09",
+      "printed_release_date": "2021-10-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-1831",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "7ab1304abeb82a32b26733073e35849830aaebea8d62932099b3f69ff83329b8",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_11102021.tool.json",
+      "wrapper_file_sha256": "2d08574001e030253478f20ac1e57f664e9070de5c79fdc0f637f3d95daa2728",
+      "snapshot_string_sha256": "c0beb3b5d69c438e08a15ff8bc7163a20cd7b8762acda9f5b553df93934bea54",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-10",
+      "printed_release_date": "2021-11-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-1973",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "922a1c942427314d18ef03d7b202ba01d6b3efbb4ab9d72a80431f31d2f8f5ff",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_12102021.tool.json",
+      "wrapper_file_sha256": "d17a0a91b926cbbb2389358be18b3a8fe4bfee1c77f1fe4aca3cb40738b4a7f9",
+      "snapshot_string_sha256": "84941cc7454fe94d08b8b33e3fe722f306c0e88c3f2fe317750c57b4f4457634",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Incomplete or ambiguous printed header",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-11",
+      "printed_release_date": "2021-12-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-21-2101",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          190
+        ],
+        "target": [
+          192,
+          193
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": true,
+      "correction_notice_sha256": "ed718c2beaa16e537a8ce2cc9c35c6a7382127f1cca5b3236162a6b2a9f7a5f0",
+      "preamble_sha256": "10772c03e75545681bab0912a3bbe507761c9aa7d1fc188ba064e0e5857c0f71",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_01122022.tool.json",
+      "wrapper_file_sha256": "522fb181346af90d4d9c2931e774321289a32597e08247d1bf14c9e2a933c248",
+      "snapshot_string_sha256": "bf7ac50f232fad3680284555dcd3459bafd39f4c57200dd732cbd711c207419a",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2021-12",
+      "printed_release_date": "2022-01-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-0018",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "2173b10b1d5781d3912db26a365699a30cb46cfbd227fa930da05648cd236e85",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_02102022.tool.json",
+      "wrapper_file_sha256": "91d826e2028a78e097f68017e97ab959fa1137ea78c14e81ead105fa439bce7b",
+      "snapshot_string_sha256": "5b0eed2032f142052d0fa25ae78d2e5cd5563e86763f14b6471386b6212e9bbf",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-01",
+      "printed_release_date": "2022-02-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-0191",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "68f96b6632e91f79e4e698ec2acc48730452708eb6c3fb7302bafeee8ef54931",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_03102022.tool.json",
+      "wrapper_file_sha256": "092aa0a835f781a8389520a37867460bcc67c538a7cd20e24cc824c31ffb5597",
+      "snapshot_string_sha256": "99678826f91eb1536476d9ea194e8f4e534499fc0a0bc3cf9e18f80e36bc1553",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-02",
+      "printed_release_date": "2022-03-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-0415",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "8dd7f74160074e241f23bf0cea151b389cfa81d6c2ee8099225a3367a11be75f",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_04122022.tool.json",
+      "wrapper_file_sha256": "04130b32f03e7e2fd4cf276f962132924dac911c5aea7d7ea50d4477b8afa35f",
+      "snapshot_string_sha256": "db5a3f5e24a2f91e6029157a0a0c17c8a78348bdc97649bb1fd0facf2a77049c",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "failed",
+      "original_parse_error": "Missing or ambiguous reference title",
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-03",
+      "printed_release_date": "2022-04-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-0619",
+      "line_locators": {
+        "embargo": [
+          177
+        ],
+        "title": [
+          183
+        ],
+        "opening": [
+          185
+        ],
+        "target": [
+          187,
+          188
+        ]
+      },
+      "title_separator": "\ufffd",
+      "title_separator_codepoints": [
+        "U+FFFD"
+      ],
+      "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim",
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "456fc25969f902e7293772fac080067c958e6120257dcc794fbbbfbbc2c7064f",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_05112022.tool.json",
+      "wrapper_file_sha256": "be9c7b55c8163149b42c7b479ff7eb067d05e033b3038db408d8250054a488d7",
+      "snapshot_string_sha256": "eb03ae3b8d11e2ff4f607aae49119898684f8726a4c23d54c05ff6deb5a8b817",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-04",
+      "printed_release_date": "2022-05-11",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-0835",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          184
+        ],
+        "target": [
+          186,
+          187
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "a0b5363a1bb23181588a919a9ae005f7d247beac7401c6caf3477d98776cdf0a",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_06102022.tool.json",
+      "wrapper_file_sha256": "e49025c8eb60f68687020c233a333fa70672813e9112b1cf163894c52d67d0fc",
+      "snapshot_string_sha256": "e8e83df53be45f12e9d4fc95f166532e579c6aee3f5cefd8f90da55e55af4cdc",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-05",
+      "printed_release_date": "2022-06-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-1113",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "a99ffe33680741f2a14d9897f9348369d959d7fe84522f000b8b1c7be1777f5c",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_07132022.tool.json",
+      "wrapper_file_sha256": "557fb2b33a3a6d556b353cfe94c4f4f179f1ed38028e1bf6c4eb370ca945f372",
+      "snapshot_string_sha256": "6849ac494d11d4646e43523c4dd2d835fa0c53a8173f1a8da78cc12379c2b069",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-06",
+      "printed_release_date": "2022-07-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-1470",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "f2d328b4a8e0c7ce40d985fd23d623b862f07bff54e2841022bbb200d6901474",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_08102022.tool.json",
+      "wrapper_file_sha256": "948359feebe2f4e323d9f086a95d3f3f92c50bc3579fb51b31854eefc4778673",
+      "snapshot_string_sha256": "e3c7b978f5f0c0bc94babbfc7f8126223a836f5439ea4e415233c8f30cf6e9b8",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-07",
+      "printed_release_date": "2022-08-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-1625",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "7e32236d5285539541f68d998b0eea14030440e2bbf1250bb49f663d1d0a61a1",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_09132022.tool.json",
+      "wrapper_file_sha256": "1c3a772a150c9a7b3971e945cc61696aa71db399180408d8c3a98b7300d91759",
+      "snapshot_string_sha256": "503263d6cdf77343f156adaead480347090090e468821390d1a06f305f73e794",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-08",
+      "printed_release_date": "2022-09-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-1834",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "088eb3ca2d43124e2b5d13c6a8c980800abb020d6370969b4ed6b802dace2d9c",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_10132022.tool.json",
+      "wrapper_file_sha256": "bf7d1f2a43107f55b74e033b7011a0801cbaebb0d4a51bcd1f08eee2e2904b1e",
+      "snapshot_string_sha256": "85381efba6764e32352f8ba16558ef735faf9838094178bab4fbabd45a440221",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-09",
+      "printed_release_date": "2022-10-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-1990",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          184,
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "f08940d32f5e31abb41f69bd4f5dd6e7c67f8df1c032ac03280db57ac774bfb2",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_11102022.tool.json",
+      "wrapper_file_sha256": "047495ba980c880737dfc2b0ab8e88c5d7bb8f5b7129e8df41f0578eb056cd4e",
+      "snapshot_string_sha256": "35c790b9c38e924699b69063390401e687d9cccf0b0b6c64b731ed12a305ab68",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-10",
+      "printed_release_date": "2022-11-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-2140",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "26ddc593aa5175939e935247520bff97659162aeac9189daa19844546277a595",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_12132022.tool.json",
+      "wrapper_file_sha256": "05d8adb8c355219ff43c6502d60dc819326945db339a62499e73c13e283f571b",
+      "snapshot_string_sha256": "656791f03e4f97f66f4f8c923feed33239c5facddcf0cab85c2bf974a72afc81",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-11",
+      "printed_release_date": "2022-12-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-22-2304",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          184
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "c37df85c7a4f825414c05e20afc55770fadd8c91eafbde4fc542a251f8c35395",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_01122023.tool.json",
+      "wrapper_file_sha256": "d027d12d3df4f98e49d2b1db009a6c7b58e7a8fd71f55f4b81d58e7682f79165",
+      "snapshot_string_sha256": "bde3a0ecbd58cdccea1f0334be95fbc2265a70813f40573a9e4655da93245d88",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2022-12",
+      "printed_release_date": "2023-01-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-0017",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          184,
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "4346c5717d4c63a62fd04be2e0fd160c56ab078934cd34aaba89e51c5456be56",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_02142023.tool.json",
+      "wrapper_file_sha256": "9e42ce197bceddc473350f2d7b93d718ed60577e5d538f26c3fb4d9c9937d486",
+      "snapshot_string_sha256": "14ded6697eb1e792db46f19d41541ee7b96a8fe987c570b738d9157d957c48cd",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-01",
+      "printed_release_date": "2023-02-14",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-0277",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          184
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "4602de64e08bd9454f1c1156e0425b8b90096603b37ba5cd17dbe10ba686ea45",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_03142023.tool.json",
+      "wrapper_file_sha256": "5b14cba5200564a751b18bab357582404633ac5fe8c2fce0d133ccd64ac6a3c1",
+      "snapshot_string_sha256": "bb31ed79c3342986875a9132c37e7d023e946da38ccef1721afcd9ff22c173c0",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-02",
+      "printed_release_date": "2023-03-14",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-0484",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "e41df383d78d9fd5b46c820c9c25fc085df2c99f730a1f624b0e5bbb841e0920",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_04122023.tool.json",
+      "wrapper_file_sha256": "1ded7d4e6b4b0d8d88f83b6b011c588e2f8f12e59135c92883a9676dc50322e6",
+      "snapshot_string_sha256": "3737bac6ac53910fbf7bbdc54d2b441d634992ab2bfbfb290ac3e402c6009011",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-03",
+      "printed_release_date": "2023-04-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-0674",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "0d89b614acd03d1e3d2106801907f8271880e636ba00130b0b372eb26d4122d8",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_05102023.tool.json",
+      "wrapper_file_sha256": "0e4911d5795d4cc8ad9b80a81001096349273d26ebe4c029fb79663addcc0ee8",
+      "snapshot_string_sha256": "77d902b8876b18f439b21f9bc12cdce58e3699e305f1532b001cf1179dd34ee9",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-04",
+      "printed_release_date": "2023-05-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-0942",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          183,
+          184
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "97c9092c29ba735d4a1a3daa8ecac123ad1ea1270d24620aebb3f7c7f610173e",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_06132023.tool.json",
+      "wrapper_file_sha256": "277674cbcb3ff4bb3042095cb67ded55633ca88a3b97f18a8ec967319b993963",
+      "snapshot_string_sha256": "c4db63aee8d9a107b2c28291a1ce27db71ab07697421b5a742e45fefddf43764",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-05",
+      "printed_release_date": "2023-06-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-1301",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "b581ef678ab8ff10b9c3aaa92429ccfdb14b42a6c01fe813765cd38cac04e0cf",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_07122023.tool.json",
+      "wrapper_file_sha256": "7698a3d75b2acbc53cc7ea57f7c448fbc492cd4823467a1b2449024e7fed2cf0",
+      "snapshot_string_sha256": "6e10516e1daa7e03cd7e7aa9d2e958c351dbed464598d1e7061b8fc61b5d8b27",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-06",
+      "printed_release_date": "2023-07-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-1523",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "30b52dc8c6c8cca124d05eecffcdabff70c58cc2e739b8043dca649c2d54b852",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_08102023.tool.json",
+      "wrapper_file_sha256": "542c55c670a32c2eb5689397804fa6adb5b68c3f2ab05025a3256255c6f38f95",
+      "snapshot_string_sha256": "83945653d10ef5ae6c1fac45f623d6febee1acc75f7da5c4ad291b4f35b3744f",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-07",
+      "printed_release_date": "2023-08-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-1734",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "abb95310a370a6b6de2a87c0a7281328287b0d33f27e486303e1e10046ac48ec",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_09132023.tool.json",
+      "wrapper_file_sha256": "1b44357973ac7ba46ff35995560e51e723b3695ffbd0ecf63f3015d8694b3aff",
+      "snapshot_string_sha256": "91b6c3418cb5679e6f42dff6b5ee9681088bff0eb774590ee14cf8415434a423",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-08",
+      "printed_release_date": "2023-09-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-1972",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "0f3867e473b09cbb501d64633afb401facff983f51b45f5a9437db3f03e6598f",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_10122023.tool.json",
+      "wrapper_file_sha256": "e345a544a4185b37234e89db63cd89a3595dfc36fa4b5404ad626554845b4475",
+      "snapshot_string_sha256": "042ae7b8f498363fc0d08ed614893d29c831913efa83479371aa4ef9ee105d01",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-09",
+      "printed_release_date": "2023-10-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-2185",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "f22b6be0acd650b53a0519f3ca96a575b545f341cec04ad3f24396752ee784c0",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_11142023.tool.json",
+      "wrapper_file_sha256": "914dd54623d90a1cb02e2d54f1884e8f2c50a40be721fda70b58309904864c3f",
+      "snapshot_string_sha256": "0fd09c54d5865f041519c0a62332c4b7eca02a21eb49fb2d6624dc6ea503d0a5",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-10",
+      "printed_release_date": "2023-11-14",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-2421",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "ea686eb147766216ba3e42b53d99af2511b1eba2990e1862b1c4a9946805cb3b",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_12122023.tool.json",
+      "wrapper_file_sha256": "7e1dce371a11e1a0745f1ae14c2deef29dfc2dc9f2025d6739578fc243b93861",
+      "snapshot_string_sha256": "f10da5496775b1b4653377dd3b0b451d3688200a22096717dfa8057f2ba68233",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-11",
+      "printed_release_date": "2023-12-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-23-2563",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "011d7298f699e8db493af1c5736c7a4016f2c626cd16c3d1d4dd24fdfe1f58b6",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_01112024.tool.json",
+      "wrapper_file_sha256": "f345b7ea3dde0e54ec945cdf0adf968dc6cc343dcd5ee7f91f85116030b14b1b",
+      "snapshot_string_sha256": "52849f0446c3430ac424d7d8565fc744e52cecb79d67ed38771dd66cc14d4579",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2023-12",
+      "printed_release_date": "2024-01-11",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-0019",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "d81644734db32c281ecfc94c0ade211d1469b69c4842e9ded4040073070f08c6",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_02132024.tool.json",
+      "wrapper_file_sha256": "6169948ce505a18320fc8df632d51b030c5457f384c46c3ba93f31ed1c5a552d",
+      "snapshot_string_sha256": "256f83434f8e5bc743458af0d59796ae0ad2125b297aa75492bc47b57e4884aa",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-01",
+      "printed_release_date": "2024-02-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-0265",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "3616e41e941a261e647cfe798323d9aa29289055e1c197a9dd55f50cbc33eff0",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03122024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_03122024.tool.json",
+      "wrapper_file_sha256": "2b6769e14259e0ef587d785efb5c234949a33205fcbbc1b5186f5f716e2b7a41",
+      "snapshot_string_sha256": "aa424c079b35bd76dba7a4676d5d4dc6087f52ad2ce5292c4f59d3d9e6920146",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-02",
+      "printed_release_date": "2024-03-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-0483",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185,
+          186
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "2cb378dcd266db522919ffe9eacf0e5cf669669e9113d772ecde6c938c194f2d",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_04102024.tool.json",
+      "wrapper_file_sha256": "258b6ac6a52e734575014c1f51d9ef4228f16083abf444f88e0e393e2a943bbf",
+      "snapshot_string_sha256": "80653db1f439f29ee8c5d74887d691bfebbd30d2a133374fd09baceb6747dd9c",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-03",
+      "printed_release_date": "2024-04-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-0653",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "6093cd4003711e9e828118dca117e678d19de75bc7f3b6127f268e206fab9c7b",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_05152024.tool.json",
+      "wrapper_file_sha256": "9dc974e7f852a0bba1908e7962e4895cb4faf65d04d19833486f842462b61c3a",
+      "snapshot_string_sha256": "050bbddb2ae71e864b76c15293c27c329e3e77bed642ff90b274c33b11f95788",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-04",
+      "printed_release_date": "2024-05-15",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-0944",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "a44dc7c09f7e380fe9a547409bc4e4d419615a24959f7a5628aa6fd6bd22f924",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_06122024.tool.json",
+      "wrapper_file_sha256": "f660bff075c093cfed5837348fff9900012fecd3b14699fe990118a65e055ae1",
+      "snapshot_string_sha256": "fe6dd8e4d3568c0b7d4460dea8044c9dd4c9113cbc4b4b6e71cae776ac2debf9",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-05",
+      "printed_release_date": "2024-06-12",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-1123",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          188
+        ],
+        "target": [
+          189,
+          190
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": true,
+      "correction_notice_sha256": "c840904a5b9e9d8ca4c665f1260623949ee37c4f9d7b76a959d850928f78b5a5",
+      "preamble_sha256": "40e1683e8f16824ce994869e798e99c570c50f21bc9724d013c379d3fcaed86a",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_07112024.tool.json",
+      "wrapper_file_sha256": "6a4b31f5784a518dd4622508734e85bcf1b0b3f1609acece1cb3c591c7f85299",
+      "snapshot_string_sha256": "145bf3b7b47a9de8923eb7f60df67f53ffa6fcedd9a519773da7216a5c1a9306",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-06",
+      "printed_release_date": "2024-07-11",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-1325",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          187
+        ],
+        "target": [
+          188,
+          189
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": true,
+      "correction_notice_sha256": "7fabcce032c781a1a2d4a0367166f19b9a16a611aa7233c570fbb202319046c9",
+      "preamble_sha256": "de543b006412e7dd47e47390fa755a650ff59a295175f82e5dd326705758d70b",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08142024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_08142024.tool.json",
+      "wrapper_file_sha256": "3ca0d3ac96138893ae047bb0b2e06a09ad13e7f63f17fd46ff6ddbc5774f5b9c",
+      "snapshot_string_sha256": "49ae9ccb3c403dca6539bf60936af2997cb72942021ed557f972fa0948553a5a",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-07",
+      "printed_release_date": "2024-08-14",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-1662",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          184,
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "3749f48fd5c75fa3f7ad8e43075300d3d81092ed7b30768763daaee63e050ef7",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_09112024.tool.json",
+      "wrapper_file_sha256": "e2bc2250bbd52062b236ac4d426a44721d212c96b35e7653be1b19385c32719b",
+      "snapshot_string_sha256": "c7c8e1e2fd23e67abfcbc2f54c151798593b49b2fa50b0445695682834b8743b",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-08",
+      "printed_release_date": "2024-09-11",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-1864",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          184,
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "2ace4b8e2ceabb8c907dfc5b5f1057257058fd66a883c4136bad1a7339dbd9bb",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_10102024.tool.json",
+      "wrapper_file_sha256": "bcbd96fa9334d12ac28153e033dde4fb045bc245aee069943d31abca13780156",
+      "snapshot_string_sha256": "f9feb30a1559b18b22d6463eea0b41e8b2c19e9ede1c82fc4a6b4f361e03110b",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-09",
+      "printed_release_date": "2024-10-10",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-2101",
+      "line_locators": {
+        "embargo": [
+          176
+        ],
+        "title": [
+          182
+        ],
+        "opening": [
+          183
+        ],
+        "target": [
+          184,
+          185
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "7d4bff50cb320ed2d1a42d1eecfa73ea8c11d49437bac080901479fc10da0e2b",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_11132024.tool.json",
+      "wrapper_file_sha256": "0b076132fb717ae2e1b0b92a53ef3f46d4a165f0c17004fa2f565737d76d8b7a",
+      "snapshot_string_sha256": "5c4a7ba1099079e21738035874b91c0e1586a592e6769e16920aeb9f6fc05900",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-10",
+      "printed_release_date": "2024-11-13",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-2303",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          184
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "f3240df24e059d8ff9745d3d15333e57a5319ef5f8ebf69c6c5685bc9d4f0a1e",
+      "version_event_date": null,
+      "version_admissible_at": null
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+      "capture_file": "data/raw/public_bls_v51/captures_2020_2024/cpi_12112024.tool.json",
+      "wrapper_file_sha256": "fd787c1455971c1102b41072eadc17f83e1ea6a7b50dd26302dc9ff92bfe3fd5",
+      "snapshot_string_sha256": "ee87e6ee03c95afa072841d3c0eae5f8d163b14280b96c90eaa316dce86cdc19",
+      "original_wrapper_hash_unchanged": true,
+      "original_string_hash_unchanged": true,
+      "original_parse_status": "passed",
+      "original_parse_error": null,
+      "readiness": false,
+      "pit_version_proven": false,
+      "publisher_html_sha256": null,
+      "publisher_http_headers_known": false,
+      "historical_receipt_known": false,
+      "original_success_all_fields_exact_parity": true,
+      "parse_status": "parsed_pending_global_audit",
+      "reference_month": "2024-11",
+      "printed_release_date": "2024-12-11",
+      "printed_time": "08:30",
+      "printed_timezone": "ET",
+      "usdl": "USDL-24-2516",
+      "line_locators": {
+        "embargo": [
+          175
+        ],
+        "title": [
+          181
+        ],
+        "opening": [
+          182
+        ],
+        "target": [
+          184
+        ]
+      },
+      "title_separator": "-",
+      "title_separator_codepoints": [
+        "U+002D"
+      ],
+      "layout_warning": null,
+      "correction_literal_present": false,
+      "correction_notice_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "preamble_sha256": "44616df926ee4f64663bf8e02b1a44d2359a7c7a15ce982795634daa2bf7b2d5",
+      "version_event_date": null,
+      "version_admissible_at": null
+    }
+  ]
+}
