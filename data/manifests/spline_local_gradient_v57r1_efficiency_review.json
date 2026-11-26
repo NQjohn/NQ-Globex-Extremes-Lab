@@ -1,0 +1,44 @@
+{
+  "schema": "SPLINE_LOCAL_GRADIENT_V57R1_EFFICIENCY_REVIEW",
+  "scope": "invented parameter likelihood/Jacobian only",
+  "bounded_review_passed": true,
+  "floating_point_enclosure_certified": false,
+  "reference_gradient_freeze": "115d361d9fa70617202331cf8f4f99995a4b4f24",
+  "root_tests": {
+    "passed": 61,
+    "seconds": 2.9
+  },
+  "independent_decimal_queryscore": {
+    "precision": 90,
+    "admitted": 141,
+    "explicit_rejections": 9,
+    "max_normalized_error": 1.2393e-15
+  },
+  "independent_benchmark": {
+    "observations": 504,
+    "local_columns": 12,
+    "one_law_untraced_seconds": 0.021799,
+    "one_law_traced_seconds": 0.265074,
+    "one_law_traced_peak_bytes": 1066022,
+    "three_laws_untraced_seconds": 0.018726,
+    "three_laws_traced_seconds": 0.266694,
+    "three_laws_traced_peak_bytes": 1056548,
+    "scalar_admissions_per_batch": 504,
+    "scope": "supplied one/three unique-law fixtures, not full fitting or arbitrary unique laws"
+  },
+  "cache_scope": "content-keyed within one call only",
+  "real_query_domain": "log(min_positive_float64_subnormal) through log(max_finite_float64)",
+  "implicit_range_extension": false,
+  "optimizer_authorized": false,
+  "learned_model_authorized": false,
+  "fits": 0,
+  "parameter_updates": 0,
+  "market_rows_read": 0,
+  "final_nq_2025plus_opened": false,
+  "artifacts": {
+    "src/numerics/spline_local_gradient_v57r1.py": "e5b55b95e7c250a1813c53d4de1be0ddb254e2cc5d276bb3b70dfc604500c736",
+    "tests/test_spline_local_gradient_v57r1.py": "104b53816ed2344eb44cd91366b51038f09e33c750dd7bd5e47d5b5f82abbded",
+    "docs/SPLINE_LOCAL_GRADIENT_V57R1_EFFICIENCY_PROTOCOL.md": "7d0d20c3a3aadebf61c69d831df8a7dfac36c41aae9d3c99843d9990f98f4fb1",
+    "docs/SPLINE_LOCAL_GRADIENT_V57R1_INDEPENDENT_NUMERICAL_REVIEW.md": "be3f18f22ff69f15154405ac3a2cbcde8c6156815c390da5edc4d8e896d4c4ad"
+  }
+}
