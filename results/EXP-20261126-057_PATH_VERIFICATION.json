@@ -1,0 +1,15 @@
+{
+  "experiment_id": "EXP-20261126-057",
+  "baseline022_exact_rows": 3102,
+  "new_outputs_recomputed": 6180,
+  "active_outputs": 5856,
+  "fallback_outputs": 324,
+  "independent_scenario_batches": 2928,
+  "donor_choices_reconstructed": 51912704,
+  "monthly_closed_libraries": 72,
+  "max_rectangle_mass_error": 0.0,
+  "closed_future_guard_before_access": true,
+  "exact_tie_sorted_threshold_and_canonical_ids": true,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Calendar source, baseline forest and Scott replay shared; source OHLC/G-C-U-D, closed-before-quality windows, transition matrices/scalers, sorted-distance tie sets, flatnonzero sampling, paths and CDF checks independently reconstructed"
+}

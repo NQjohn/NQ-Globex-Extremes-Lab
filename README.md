@@ -1,6 +1,10 @@
 # NQ-Globex-Extremes-Lab
 
-[Classement permanent des evaluations a minuit](reports/EXPLORATORY_MIDNIGHT_RANKING.md) :400evaluations sauvegardees jusqu au lot056, controles compris.
+[Classement permanent des evaluations a minuit](reports/EXPLORATORY_MIDNIGHT_RANKING.md) : 406 evaluations sauvegardees jusqu au lot057, controles et modeles repetes compris ; ce ne sont pas 406 experiences independantes.
+
+Lot057 termine et audite : transitions de blocs futurs, branche close negative. Markov259/1551 W1 (16,6989 %) et69/1551 W2 (4,4487 %), contre independant236/69 et controle Scott022 exact291/76. Markov moins independant : +1,4829pp IC95[+0,1289;+2,9658] W1 ; 0pp[-1,0961;+1,0961] W2. Ce gain W1 ne depasse pas Scott : -2,0632pp[-3,9974;-0,1934]. Les81 replis causaux par methode/cap sont identiques et restent dans ALL1551 ; aucun repli numerique observe.
+Audit generique9306lignes ; reconstruction complete6180nouvelles sorties,72bibliotheques closes et51912704choix de donneurs, erreur de masse0. Meilleurs inchanges : **291/1551 = 18,76 % W1 /96/1551 = 6,19 % W2**. **30 % non atteints** ; aucune grille supplementaire etat/K/seed/paths/signatures/noyau/cap. Validation repetee exploratoire, caps figes, test2025+ferme, aucune production.
+[Rapport057](reports/MIDNIGHT_PATH_TRANSITION_V49.md).
 
 Dernier lot056 audite : activite des records OHLCV1s, aucun gain etabli. Valeurs18,12 % W1 /4,58 % W2 ;12 408 lignes auditees,9 270 nouvelles sorties reconstruites sans erreur de masse.
 Meilleurs exploratoires : **18,76 % W1 /6,19 % W2**. **30 % non atteints**, caps inchanges, test2025+ferme, aucune production.

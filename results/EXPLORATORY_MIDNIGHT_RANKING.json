@@ -1,5 +1,5 @@
 {
-  "through_experiment": "EXP-20261126-056",
+  "through_experiment": "EXP-20261126-057",
   "eligible_sessions": 1551,
   "evaluation_start": "2019-01-01",
   "evaluation_end": "2024-12-31",
@@ -8,8 +8,8 @@
     "W1",
     "W2"
   ],
-  "evaluations": 400,
-  "source_experiments": 54,
+  "evaluations": 406,
+  "source_experiments": 55,
   "best": {
     "W1": {
       "experiment_id": "EXP-20261125-022",
@@ -329,6 +329,11 @@
       "file": "results/EXP-20261126-056.json",
       "sha256": "6aa5a6bc991d392e7cd81837c261c2d0bb60db1fa67f13ca7fd011104c6ae4e0",
       "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-057.json",
+      "sha256": "6aa9b52de238a8aca67670a89b97ce5bc058c17e49e5945134d1f06b1051d9c9",
+      "evaluations": 6
     }
   ],
   "excluded_source_files": [

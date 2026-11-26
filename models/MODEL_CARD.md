@@ -2,7 +2,14 @@
 
 [Classement complet avec sources et commits](../reports/EXPLORATORY_MIDNIGHT_RANKING.md).
 
-Etat apres054 : meilleurs exploratoires W1=291/1551 (18,7621 %,022 Scott deviations), W2=96/1551 (6,1896 %,054 residual_curve_values).
+Etat apres057 : 406 evaluations sauvegardees de55fichiers experiences, controles/repetitions compris ; aucune confirmation independante. Meilleurs inchanges W1=291/1551 (18,7621 %,022 Scott deviations), W2=96/1551 (6,1896 %,054 residual_curve_values).
+
+057 / transitions sequentielles : controle exact022291/76 succes W1/W2 ; independant236/69 ; Markov259/69 (16,6989 %/4,4487 %), ALL1551. Main Markov moins independant : +1,4829pp IC95[+0,1289;+2,9658] W1, 0pp[-1,0961;+1,0961] W2. Markov reste sous Scott W1 de-2,0632pp[-3,9974;-0,1934], et sous meilleur054W2 de-1,7408pp[-3,2882;-0,2579]. Intervalles exploratoires apparies sans correction de selection, bootstrap circulaire blocs10,2000repetitions,seed271828.
+
+Chaque methode/cap publie1545fois :1464sorties actives et81replis pour support insuffisant, sans repli numerique ; six absences et23cibles inconnues restent des echecs dans1551. Ces replis identiques font partie du traitement, aucune selection des seuls jours actifs. Audit generique9306lignes/9270previsions,3102controles022exacts et6180nouvelles sorties integralement reconstruites (5856actives/324replis),72bibliotheques mensuelles,51912704choix donneurs, erreur de masse0. Calendrier/foret/Scott partages explicites ; reconstruction independante ne vaut pas validation externe. Branche057close negative sans grille etat/K/seed/budget/signature/noyau/cap. Caps immuables, testfinal2025+ferme,30 % nonatteints, aucuneproduction.
+[Rapport057](../reports/MIDNIGHT_PATH_TRANSITION_V49.md).
+
+Historique054 : meilleurs exploratoires W1=291/1551 (18,7621 %,022 Scott deviations), W2=96/1551 (6,1896 %,054 residual_curve_values).
 W2 HOD22,6306 %,LOD31,5280 %,jointIC95[4,8985;7,4790] ;6absences/23ciblesinconnues restent echecs. Vs031 +0,2579pp IC95[-0,3224;+0,9026].
 Source/foret partagees,142024vecteurs et12360outputs reconstruits, poids/CDF0. Pas de gain robuste ou confirmation independante, validation repetee. Branche courbe/stage close. Caps immuables,testfinal2025+ferme,30 % nonatteints,aucuneproduction.
 [Rapport054](../reports/MIDNIGHT_RESIDUAL_CURVE_V46.md).
