@@ -1,0 +1,87 @@
+{
+  "experiment_id": "EXP-20261126-050",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_PRIOR_PHASE_V42_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/prior_phase_examples_v42.json",
+  "feature_groups_file": "configs/prior_phase_feature_groups_v42.json",
+  "feature_manifest": "data/manifests/prior_phase_features_v42.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "prior_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "prior_phase"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "phase_baseline",
+      "phase_blank",
+      "phase_availability",
+      "phase_values"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "Last closed OPEN session selected before quality checks; no older admissible-session substitution",
+    "Only same current outright contract and admissible closed prior source, otherwise explicit missing context",
+    "PriorRV uses existing gap-safe log_increments; three shares describe last-profile timing, not new target normalization",
+    "NYphase boundaries are feature definitions, not certified cash-exchange session hours",
+    "Baseline drops4columns, blank masks4, availability zeroesknownshares but retainsmissingflags and trueavailability",
+    "Main values-minus-availability contrast keeps dimensions and missingness identical",
+    "No extra age, volume, ridge, temporal architecture or alpha reweighting covariates",
+    "Feature generation only after phaseA freeze, hashes frozen before phaseB scores"
+  ],
+  "model_factories": {
+    "phase_baseline": {
+      "module": "src.models.prior_phase_v42",
+      "class": "PriorPhaseRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "phase_blank": {
+      "module": "src.models.prior_phase_v42",
+      "class": "PriorPhaseRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "phase_availability": {
+      "module": "src.models.prior_phase_v42",
+      "class": "PriorPhaseRectangle",
+      "kwargs": {
+        "kind": "availability"
+      }
+    },
+    "phase_values": {
+      "module": "src.models.prior_phase_v42",
+      "class": "PriorPhaseRectangle",
+      "kwargs": {
+        "kind": "values"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "prior_phase_feature_sha256": null,
+  "prior_phase_manifest_sha256": null,
+  "prior_phase_model_sha256": null,
+  "feature_phase_a_freeze": null
+}

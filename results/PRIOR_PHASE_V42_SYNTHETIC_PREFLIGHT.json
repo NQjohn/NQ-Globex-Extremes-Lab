@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP-20261126-050",
+  "phase": "synthetic_preflight_before_feature_generation",
+  "synthetic_bars": 273,
+  "source_calendar_session": "2018-01-02",
+  "manual_increment_and_phase_share_agreement_max_error": 0.0,
+  "share_formula": "squared same-contract adjacent5m returns, otherwise current close/open; phase RV / total RV",
+  "holdout_price_rows_read": 0,
+  "new_validation_coverage_calculated": false,
+  "full_tests_before_feature_generation": 343,
+  "new_tests": 21
+}
