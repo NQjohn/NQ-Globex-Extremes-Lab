@@ -80,9 +80,9 @@
     }
   },
   "target_joint_coverage": 0.3,
-  "intersession_gap_feature_sha256": null,
-  "intersession_gap_manifest_sha256": null,
+  "intersession_gap_feature_sha256": "b4ffea449c85acc19c19ae4707a750b2347d54a4f32cde110affec64ccfb8f1e",
+  "intersession_gap_manifest_sha256": "fc32547123c06102499a8a5cbbf84be2af248a740e29f759453fcc518f78e8b2",
   "intersession_gap_model_sha256": "7bbe608289179860271e380595144834ee6be0512df9fb09d11c9d080e837117",
-  "feature_phase_a_freeze": null,
+  "feature_phase_a_freeze": "8479e1355c38e97790545e14ba587b713796f792",
   "source_revision": 1
 }

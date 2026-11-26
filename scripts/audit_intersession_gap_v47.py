@@ -80,12 +80,13 @@ def reference_features(current, calendar, bars, daily):
     visible = [r for r in bars if r.contract == contract and r.available_at <= cut]
     old = [r for r in visible if r.timestamp >= pd.Timestamp(prior['start']) and r.available_at <= end]
     grid = independent_grid(prior)
+    grid_instants = set(grid)
     segments = sorted(prior['segments'], key=lambda pair: pair[0])
     pauses = [(pd.Timestamp(left), pd.Timestamp(right)) for (_, left), (right, _) in zip(segments, segments[1:])]
-    if any(r.timestamp not in grid and not any(left <= r.timestamp < right for left, right in pauses) for r in old):
+    if any(r.timestamp not in grid_instants and not any(left <= r.timestamp < right for left, right in pauses) for r in old):
         meta['intersession_gap_reason'] = 'prior_duplicate_or_unexpected'
         return f, meta
-    old = sorted([r for r in old if r.timestamp in grid], key=lambda r: r.timestamp)
+    old = sorted([r for r in old if r.timestamp in grid_instants], key=lambda r: r.timestamp)
     lookup = {r.timestamp: r for r in old}
     if len(lookup) != len(old):
         meta['intersession_gap_reason'] = 'prior_duplicate_or_unexpected'

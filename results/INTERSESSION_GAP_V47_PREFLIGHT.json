@@ -2,8 +2,14 @@
   "experiment_id": "EXP-20261126-055",
   "tests_passed": 450,
   "new_tests": 22,
-  "cache_generated": false,
+  "cache_generated": true,
   "price_fits": 0,
   "predictive_metrics_calculated": false,
-  "holdout_price_rows_read": 0
+  "holdout_price_rows_read": 0,
+  "source_revision": 1,
+  "revision_targeted_tests": 25,
+  "audit_tests_after_membership_optimization": 9,
+  "feature_audit_passed": true,
+  "feature_rows": 4130,
+  "validation_available": 1506
 }

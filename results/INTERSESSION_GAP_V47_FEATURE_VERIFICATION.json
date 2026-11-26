@@ -1,0 +1,32 @@
+{
+  "rows_reconstructed": 4130,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available": 0,
+      "reasons": {
+        "no_prior_session": 1,
+        "prior_training_invalid": 45,
+        "current_open_bar_missing_or_duplicate": 1989,
+        "contract_mismatch": 30
+      }
+    },
+    "midnight": {
+      "rows": 2065,
+      "available": 1988,
+      "reasons": {
+        "no_prior_session": 1,
+        "prior_training_invalid": 45,
+        "available": 1988,
+        "contract_mismatch": 30,
+        "current_open_bar_missing_or_duplicate": 1
+      }
+    }
+  },
+  "max_feature_absolute_error": 0.0,
+  "selection_before_quality_without_backfill": true,
+  "independent_segment_grid": true,
+  "source_footer_fences_before_price_decoding": true,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Calendar generation and Arrow I/O shared; latest calendar choice, grid expansion, boundary selection, arithmetic and metadata independently reconstructed"
+}
