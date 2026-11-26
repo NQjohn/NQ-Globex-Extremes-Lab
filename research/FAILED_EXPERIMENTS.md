@@ -413,3 +413,15 @@ All4130legacy/source rows independently verified, seven source columns admitted 
 
 Branch closed without alternative timing/tie conventions, lag/window, side/subgroup, model-stage, seed/kernel or width grids. Thirty percent not reached; final2025+closed and fixed caps unchanged. CPI058 is still calculating and not audited; existing aggregate406through057 remains pending consolidation, not retroactively expanded from unfinished scores. Evidence: MIDNIGHT_PRIOR_EXTREMA_CLOCK_V52 report/summary, PRIOR_EXTREMA_CLOCK_V52_FEATURE_VERIFICATION, EXP-20261126-059_VERIFICATION and EXP-20261126-059_CLOCK_VERIFICATION.
 
+
+
+## 058 — last-published national CPI annual rate and initial-release age
+
+Negative bounded numeric-context test. Baseline022exact291/76 joint successes W1/W2; blank and quality285/74 with exactly identical zones; values286/77 (18.4397%/4.9645%) on ALL1551. Primary values-quality: +0.0644745pp CI95[-0.709220;+0.838169] W1 and+0.1934236pp[-0.515796;+0.902643] W2. Neither interval excludes zero and no new best is reached; unchanged references022W1=291/1551,054W2=96/1551. Values changes998/1252zone pairs, with21gains/20losses W1 and20/17 W2. The control zeros BOTH present age and rate while preserving dimensions/flag/missingness, so this is not an isolated annual-rate test.
+
+ConditionalR1source proof covers108captures,97required initial releases,99append-only events and2065joins; all2065source/1551validation contexts remain available. Next civil NY midnight availability, original initial-release age and version resolution within each month before newest-month selection preserve temporal causality. Historical dated-content evidence is not immutable publisher HTML,08:30bytes or certified receipts. No retrospective missing-day mask or older-good substitution is introduced. Each cap/method has1545forecasts; six absences and23unknown-target failures stay in1551.
+
+Full independent2065source/legacy/identity audit passed; generic12408rows/12360forecasts with zero violations and3102exact022baseline rows;9270new outputs/216monthly matrix checks replayed with zero weight/CDF error. Forest fitting/coreScott shared explicitly; no external validation. The preserved Windows-path generic-adapter incident did not change frozen source auditor, source/model/cache or journals; normalized manifest copies only, final generic audit passed. Full997test checkpoint058/059 and23post-fix targeted tests passed;060101targeted is a separate checkpoint.
+
+Predictive freeze8023b40ec0a4f6479a7b2668c2e6465c434d73c1 and all source/proof/layout failure revisions remain preserved. Close058 without age-only/rate-only/core/trend/surprise/threshold/stage grids, no30percent, no production; final2025+closed and caps unchanged. See MIDNIGHT_CPI_CONTEXT_V51 report/summary and source/generic/CPI verification artifacts. Consolidation now422saved evaluations from57files through059, controls/repetitions included, superseding the earlier pending406status. Live060under7fc7871 is excluded until its audits and has no outcome asserted here.
+

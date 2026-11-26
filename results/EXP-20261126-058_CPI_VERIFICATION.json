@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP-20261126-058",
+  "matched_outputs_recomputed": 9270,
+  "ready_model_queries": 4635,
+  "baseline022_exact_all_rows": 3102,
+  "monthly_matrix_checks": 216,
+  "max_rectangle_mass_error": 0.0,
+  "max_leaf_weight_error": 0.0,
+  "holdout_price_rows_read": 0,
+  "feature_verification_sha256": "d2cb94f8c65ca75a22b41bb8dfb7c951f16d383407044b3727893f081e0bd57f",
+  "disclosure": "Forest fitting/core Scott replay shared; masks, imputation, support targets, leaf weights, bandwidth, candidate grid and CDF scores independently reconstructed."
+}

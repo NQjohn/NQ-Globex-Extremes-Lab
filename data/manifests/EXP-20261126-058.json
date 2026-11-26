@@ -1,0 +1,58 @@
+{
+  "config_sha256": "8490970a849a4be4fec84cef07fb8fac5fec07ac280fb189173ec38744e6f3ca",
+  "feature_input": "data\\processed\\cpi_context_examples_v51.json",
+  "feature_input_sha256": "ec68147ac8a41f04e000c9ca4811b392b0553ea6834ba4b0c9071f3419626df0",
+  "feature_manifest": "data/manifests/cpi_context_features_v51.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_baseline__cpi_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "06e362c17f95c0f65ed4a3d1c3b1044d696ce547e1a4c01ebb1cda4c130164da"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_baseline__cpi_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7f264963c04e2e7e2074965acbf61652366018c151b1470411779428d86eaa59"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_blank__cpi_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "38b06a4d24e5aac43bb89aa9c546b746cdc763201213df4ed5e03481dd5a1983"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_blank__cpi_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d40bffa2f968e0649cf88fce9703658e64ad961629c1cee061759494b1561ff6"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_quality__cpi_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "8617ed5e1fe8011774c39513396396c3c2fc412783bb00c2f7e7028b248b6dff"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_quality__cpi_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "66a9e0a77857a8d856864d1eeebb8bd595946071aca1849717264953743b64a9"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_values__cpi_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5a37b95b2bae9c7171ecb7906b83e06fd0efd02cb0f1355f8ee0b8c9abb2110a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-058_midnight_cpi_values__cpi_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0102b15277a79f5cf08d7ba8cf6f04818f0e076c52385e0171756cb974c9f4fa"
+    }
+  ],
+  "model_source_manifests": []
+}

@@ -1,6 +1,6 @@
 # Saved exploratory midnight evaluations
 
-Through EXP-20261126-057: 406 evaluations from 55 saved experiment files, each with1551sessions and2019–2024bounds.
+Through EXP-20261126-059: 422 evaluations from 57 saved experiment files, each with1551sessions and2019–2024bounds.
 This is a permanent aggregate ranking, including controls and repeated models. Evaluations are not independent experiments.
 Only saved aggregate results were read; no price, forecast journal or final-test data was opened.
 Missing forecasts and unknown targets remain failures in the saved all-session metrics. Widths and cohorts inherit each source audit.
