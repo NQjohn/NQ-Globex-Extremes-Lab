@@ -1,0 +1,13 @@
+{
+  "phase_a_freeze": "92d29e24ac7c60e45673eefeb8414a3891552139",
+  "remote_sha_verified": true,
+  "tests_passed": 406,
+  "new_validation_coverage_calculated": false,
+  "source_files_sha256": {
+    "scripts/build_next_curve_v45.py": "4cb175b28bff52a8eaa321feabf04e5af946ddfeb66a4651e48cf9c1deb4ffae",
+    "src/features/next_curve_v45.py": "d160388e212d7b26c2a9bdc71c1aaf5171da2d3223b4d6be04f2086a0311882e",
+    "src/models/next_curve_v45.py": "be0b1b84c5de99a1c261daa9cfcb21b29c228bb96a8ee3a74f13b47fc63e6f45",
+    "docs/NEXT_CURVE_V45_PROTOCOL.md": "c7630fb13fd283ff2a941300f3b9c817a5f5d069766e7e82d5af774f0f6ff30f",
+    "docs/MIDNIGHT_NEXT_CURVE_V45_PROTOCOL.md": "e970bb0c512de2a294af96c8968a872f24d6569e567db3d794a4878ae73df3c7"
+  }
+}

@@ -83,8 +83,8 @@
     }
   },
   "target_joint_coverage": 0.3,
-  "next_curve_feature_sha256": null,
-  "next_curve_manifest_sha256": null,
-  "next_curve_model_sha256": null,
-  "feature_phase_a_freeze": null
+  "next_curve_feature_sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba",
+  "next_curve_manifest_sha256": "a6706ffa7a74d93f478eb191e5773f5288b1efdee392e4afb40ebac2e959f1bb",
+  "next_curve_model_sha256": "be0b1b84c5de99a1c261daa9cfcb21b29c228bb96a8ee3a74f13b47fc63e6f45",
+  "feature_phase_a_freeze": "92d29e24ac7c60e45673eefeb8414a3891552139"
 }

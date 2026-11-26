@@ -1,0 +1,23 @@
+{
+  "rows_reconstructed": 4130,
+  "available_rows": 2029,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available_rows": 0
+    },
+    "midnight": {
+      "rows": 2065,
+      "available_rows": 2029
+    }
+  },
+  "independently_selected_native_keys": 46216,
+  "max_feature_absolute_error": 4.440892098500626e-16,
+  "independent_dictionary_selection": true,
+  "raw_unadjusted_pair_policy": true,
+  "source_footer_fences_before_price_decoding": true,
+  "assumed_delivery_lag_seconds": 60,
+  "receive_time_certified": false,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Existing expiry parser and Arrow I/O shared; dictionary event-key selection, bucket availability, arithmetic gaps and observed-sample volume ratios independently reconstructed"
+}

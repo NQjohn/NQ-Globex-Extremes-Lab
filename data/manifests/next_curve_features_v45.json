@@ -1,0 +1,68 @@
+{
+  "input": "data/processed/market_math_examples_v8.json",
+  "input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "output": "data/processed/next_curve_examples_v45.json",
+  "output_sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba",
+  "parent_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "parent_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "bar_cache": "data/processed/databento_5m_all_contracts_2017_2024.parquet",
+  "bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "native_cache": "data/processed/databento_primary_5s_2017_2024.parquet",
+  "native_cache_sha256": "31d236f32e27107434a5fb8cdc848f1e3e0b0f0b88e61bf75c0f1bc49a6ada94",
+  "source_rows": 873000,
+  "native_source_rows": 28284993,
+  "native_requested_keys": 46216,
+  "native_returned_rows": 43648,
+  "calendar": "configs/cme_nq_calendar_2017_2024_v2.csv",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "feature_groups": "configs/next_curve_feature_groups_v45.json",
+  "feature_groups_sha256": "1c82b1565f1fcdb0d672344529012e6b7adc460faceba53088989a5fa47cff4d",
+  "new_columns": [
+    "next_curve_available",
+    "next_curve_pair_fraction",
+    "next_curve_bucket_age_minutes",
+    "next_curve_last_gap_atr",
+    "next_curve_mean_gap_atr",
+    "next_curve_gap_change_atr",
+    "next_curve_log_paired_volume_ratio"
+  ],
+  "parent_feature_groups": "configs/market_math_feature_groups_v8.json",
+  "parent_feature_groups_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+  "code_files_sha256": {
+    "scripts/build_next_curve_v45.py": "4cb175b28bff52a8eaa321feabf04e5af946ddfeb66a4651e48cf9c1deb4ffae",
+    "src/features/next_curve_v45.py": "d160388e212d7b26c2a9bdc71c1aaf5171da2d3223b4d6be04f2086a0311882e",
+    "src/data/rollovers.py": "2a434a0840f0e3c8f93677461c74e7edb7178b9549b42232e73d7b31374c1aae"
+  },
+  "evidence_files_sha256": {
+    "data/manifests/next_quarter_feasibility_v45.json": "0b4c702b86f4e10ee4f4029a7086ff2533e4d3789b9664adf599281360c11cf2",
+    "data/manifests/next_quarter_event_timing_v45.json": "bf897794b185f69e0128d9d10dbfc23c59cc92e5d3f91b242100f7c46f6ca7ef",
+    "data/manifests/native_preholdout_v4.json": "fa21142ed307a8aef6ea53c9f075a05dee99f1848ea2adeddf75768bef19f410"
+  },
+  "protocol": "docs/NEXT_CURVE_V45_PROTOCOL.md",
+  "protocol_sha256": "c7630fb13fd283ff2a941300f3b9c817a5f5d069766e7e82d5af774f0f6ff30f",
+  "rows": 4130,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available_rows": 0
+    },
+    "midnight": {
+      "rows": 2065,
+      "available_rows": 2029
+    }
+  },
+  "reason_counts": {
+    "available": 2029,
+    "invalid_atr": 13,
+    "invalid_front_contract": 1,
+    "native_anchor_absent": 2,
+    "next_absent": 20,
+    "no_current_closed_prefix": 2065
+  },
+  "legacy_rows_and_values_preserved": true,
+  "assumed_lag_seconds": 60,
+  "receive_time_certified": false,
+  "holdout_price_rows_read": 0,
+  "adjustment_policy": "Raw same-contract prices; no cross-roll return or adjustment",
+  "policy": "Next quarter exactexpiry+3; observed-prefix-only mapping; same5m records; front native5s at next last1s bucket; no fill or coverage threshold"
+}

@@ -834,3 +834,8 @@ Further metadata cross-check : five-minute last-event skew median95s/max299s sho
 053 phase A avant generation : donnees inter-echeances deja locales, selection exacte nextlabel+3mois parmi prefixe observable, front5s ancre au bucket next.last_event. Gauges available_at+60 etbarstart+6min toutesdeux imposees, nativebucket+65<=cut. Aucune fausse quote synchrone : borne de bucket5s sousconventionOHLC, pasreceiptmesure. Pasdefill, coveragepartielle explicite, invalidite conservequalite mais valeurs manquantes, aucunfiltre surtargetcourante.
 
 406tests passent dont30nouveaux ; deuxsources873000/28284993rows prouveespre2025 parfooters AVANTdecodageprix. Comparaison independante synthetique2evenements features/meta exacte. Audit reference par dictionnaires et fsums, modele par masques independants et Scott/CDF pret. Aucun nouveauprixsource/volume/sourcefeature ou score calcule avant gel, pasdemodifications calendriercohorte oucaps. Cacheprive et deuxgels avant generation puis metriques.
+
+
+053 phaseB avant scores : generation sousgel92d29e2,4130lignes reconstruites independamment par selectiondictionnaires/metadonnees et calculs scalaires, anciencontenu preserve.46216keys natives demandees,43648rows retrouvees, contexte2029/2065midnight et0/opencommefixe. Aucunefuture2025decodage ; footers ethashes 873000/28284993rowscontroleesavantprix. Erreur feature max 4.440892098500626e-16.
+
+SHAcacheeab94492..., metadonnees publication/sourcecontracts/reasons etcasesinvalides recontroles ; aucuneassumption0trade surbarremanquant. Prixproxiesdansunbucket5s,nondiffusionquoteexacte, lag60suppose/nonreceiptcertifie. Aucunscore053calculeavantcegelfinal ; tous1551restent,caps etfinalNQ2025+inchanges.
