@@ -1,0 +1,110 @@
+{
+  "schema": "FED_STATEMENT_FORMAT_PROBE_V54",
+  "protocol": "docs/FED_POLICY_FORMAT_PROBE_V54_PROTOCOL.md",
+  "protocol_freeze_commit": "577c73656370ad34fd276490112fcffb10ec33bf",
+  "records": [
+    {
+      "announcement_date": "2016-12-14",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2016-12-14.tool.json",
+      "wrapper_sha256": "a89950a695652082057817596b6078f94c346ccc74d5e2b012c60426e4018c95",
+      "decoded_string_sha256": "947698cd2bf7e71ff4469aadab0e1dbd9f2adacd39881ecde46cfe3d8117ef37",
+      "rendered_lines": 51,
+      "first_line": 0,
+      "last_line": 50,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 6,
+      "rate_values_extracted": 0
+    },
+    {
+      "announcement_date": "2017-02-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2017-02-01.tool.json",
+      "wrapper_sha256": "7f96b6d33001ae7f5e4fb2ac6c6755def3694fd44ed22824960a8c88dbe69c09",
+      "decoded_string_sha256": "9ac10840ac8b136a1854b28e5254b8144e3ceb790d54494e268df2b16efb1df2",
+      "rendered_lines": 55,
+      "first_line": 0,
+      "last_line": 54,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 8,
+      "rate_values_extracted": 0
+    },
+    {
+      "announcement_date": "2019-10-11",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2019-10-11.tool.json",
+      "wrapper_sha256": "bf014563ef53b2270968d3bd139b171cccdf4ffd6cd4f187ccd369ae1b0c2cfd",
+      "decoded_string_sha256": "9090127913d2a153b2a4f47696f2ef7a7715cd59997d6c2b59974521dfd8651d",
+      "rendered_lines": 63,
+      "first_line": 0,
+      "last_line": 62,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 8,
+      "rate_values_extracted": 0
+    },
+    {
+      "announcement_date": "2020-03-03",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-03.tool.json",
+      "wrapper_sha256": "850c6ebfa5ed7a9026dcfc61b5c2425f4f4b3865dcd40af540d8539fd782b785",
+      "decoded_string_sha256": "46ea8b27cd8b6ea92eccd61b1ec7a591e91d5709798b8d9b879d4aa3c9bb6b56",
+      "rendered_lines": 48,
+      "first_line": 0,
+      "last_line": 47,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 8,
+      "rate_values_extracted": 0
+    },
+    {
+      "announcement_date": "2020-03-15",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-15.tool.json",
+      "wrapper_sha256": "84a592c30a3fa85a7ed48797bde03aabc6121c80fed09b88de35f5a458fd7eae",
+      "decoded_string_sha256": "63c9628de5f9732a987be2ed050a48acc772d38c4dc039dd1ddbd3e7254b4c70",
+      "rendered_lines": 61,
+      "first_line": 0,
+      "last_line": 60,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 8,
+      "rate_values_extracted": 0
+    },
+    {
+      "announcement_date": "2020-03-23",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-23.tool.json",
+      "wrapper_sha256": "2911aceac684e98b0bc0eb1db67afc7ca0904829e100b0d4dbf6315b7faf8add",
+      "decoded_string_sha256": "252ef1ada6c895f01d457a465df72495ad44be184e3f8d2126ad0a83fa04c604",
+      "rendered_lines": 63,
+      "first_line": 0,
+      "last_line": 62,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 8,
+      "rate_values_extracted": 0
+    },
+    {
+      "announcement_date": "2024-12-18",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2024-12-18.tool.json",
+      "wrapper_sha256": "e23196500c299320328e84594a83ad4553b258c5e5e077e76aceb36c1e1bb66a",
+      "decoded_string_sha256": "fd7a85a0c7cceac645d0bb821dcdfc9680704dcb861897694d87c3d3a9fa816e",
+      "rendered_lines": 52,
+      "first_line": 0,
+      "last_line": 51,
+      "complete_rendered_body": true,
+      "printed_date_metadata_line": 8,
+      "rate_values_extracted": 0
+    }
+  ],
+  "announcement_bodies_captured": 7,
+  "numerical_rates_extracted": 0,
+  "features_built": 0,
+  "fits": 0,
+  "scores": 0,
+  "readiness": false,
+  "global_audit_passed": false,
+  "limits": [
+    "Current tool renderings, not historical publisher bytes or receipt.",
+    "Raw bodies contain rate literals but no numerical pair/event fields have been extracted.",
+    "Directive routes after voting require explicit Committee authorization; dissent preferences are not operative decisions."
+  ]
+}
