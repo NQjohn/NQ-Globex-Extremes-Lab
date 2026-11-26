@@ -1,0 +1,9 @@
+# Fed v54 R1 — operative keep grammar
+
+The original v54 parser and all extraction failures remain immutable. Twelve cached primary statements (September2020 through January2022) contain the explicit operative wording `Committee decided to keep the target range for the federal funds rate at … percent`. The original allowlist supports raise/lower/maintain only. This is a source grammar failure, not a missing announcement or permission to omit sessions.
+
+R1 adds only `keep` to that action alternation. Every other character of the parser function is retained; synthetic tests enforce this identity. URL/date guards, source identity, release clocks, voting boundary, quote authorization, exact fractions, agreement, locators, source hashes and readiness remain unchanged. Chronology resolver, PolicyEvent and availability helpers are imported by identity from frozen v54. No real cached body may be reparsed until this source/test/protocol is committed, pushed and remote SHA verified.
+
+After that freeze, reparse all75 immutable captures offline, retaining both earlier collectors and their initial serialization failures. Verify every wrapper and decoded string hash first. Require exact semantic parity with every earlier successfully parsed record under the same `json.dumps(default=str)` representation, including seven probes. Retain all new failures; no automatic source repair, alternative page, implementation fallback or partial-year admission. A successful parser run alone leaves global readiness false. Ancillary/correction reconciliation, target change seed and all2065 chronological joins remain separately required before features or prediction.
+
+No policy events, feature cache, model fit, NQ price access or scores are authorized by this parser freeze. Reserve2025+ remains closed.
