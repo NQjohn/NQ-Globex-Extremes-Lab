@@ -1,0 +1,36 @@
+{
+  "experiment_id": "EXP-20261126-057",
+  "former_process_handle": 23124,
+  "former_handle_status": "unknown_process_id_on_authoritative_poll",
+  "exit_cause": "not_observed",
+  "final_result_absent": true,
+  "frozen_commit": "e3c9869a4e050ce2994ef9b01645f0a3c357208a",
+  "config_sha256": "3c217ce093d0a3c45bacbc88a15d0543ec0c582de3752d0945a5a9b6c06dbaef",
+  "preserved_journals": [
+    {
+      "file": "data/processed/EXP-20261126-057_midnight_path_baseline__fixed_path_context_W1_journal.json",
+      "sha256": "db67ecd9def7dd7a2cadbfca1c7e440d9b1bfc80255b5a76935c7a50a1e39777",
+      "rows": 1551
+    },
+    {
+      "file": "data/processed/EXP-20261126-057_midnight_path_baseline__fixed_path_context_W2_journal.json",
+      "sha256": "70389c8aeb5250cf18536a5024c6024901b5f4789936533efa8b166822f73994",
+      "rows": 1551
+    },
+    {
+      "file": "data/processed/EXP-20261126-057_midnight_path_independent__fixed_path_context_W1_journal.json",
+      "sha256": "f8261afa26706b2d9be1544dc5b8bd47a6762dedf41c77090925859c17e84d7c",
+      "rows": 1551
+    },
+    {
+      "file": "data/processed/EXP-20261126-057_midnight_path_independent__fixed_path_context_W2_journal.json",
+      "sha256": "bb1f199c7ce89f50ba3ee0775150b354414e0bd9b2ba40a06e9f7d56326c18fa",
+      "rows": 1551
+    }
+  ],
+  "model_and_archive_hashes_unchanged": true,
+  "model_or_hyperparameters_changed": false,
+  "remaining_method": "path_markov",
+  "resume_policy": "same frozen runner skips complete paired journals and verifies immutable contents",
+  "holdout_price_rows_read": 0
+}

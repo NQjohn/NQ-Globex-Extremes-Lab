@@ -1,0 +1,53 @@
+{
+  "version": "cpi_release_metadata_v51",
+  "source_index": "https://www.bls.gov/bls/news-release/cpi.htm",
+  "index_http_status": 403,
+  "index_sha256": "8aad42df3d84ec899ea46c822e28525093e49ad1dd2710122b13d0ff4a329844",
+  "index_block_reason": "HTTP403",
+  "retrieved_at": "2026-11-26T15:23:12.677545+00:00",
+  "release_date_budget": [
+    "2016-01-01",
+    "2024-12-31"
+  ],
+  "inventory_release_count": 0,
+  "inventory_urls": {},
+  "sample_records": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "release_date": "2024-06-12",
+      "retrieved_at": "2026-11-26T15:23:12.562508+00:00",
+      "http_status": 403,
+      "final_url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "artifact_sha256": "db0228e4a7b1cc217b207a8222259768d11e4ea0eaf0f54607eb00dcc09f6908",
+      "content_type": "text/html",
+      "status": "access_blocked",
+      "block_reason": "HTTP403"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+      "release_date": "2024-07-11",
+      "retrieved_at": "2026-11-26T15:23:12.612655+00:00",
+      "http_status": 403,
+      "final_url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+      "artifact_sha256": "1318a11204dcebb9b0d9adb374630d5473a2e6c4cd7ce220505533f8f3bca73b",
+      "content_type": "text/html",
+      "status": "access_blocked",
+      "block_reason": "HTTP403"
+    }
+  ],
+  "global_candidate_readiness": "PENDING_ALL_FIRST_PRINTS_NOT_PROVEN",
+  "global_gate_only": true,
+  "retrospective_day_quarantine_forbidden": true,
+  "first_prints_globally_verified": false,
+  "headline_numeric_values_parsed": 0,
+  "features_built": 0,
+  "historical_masks_created": 0,
+  "fits": 0,
+  "predictive_scores": 0,
+  "NQ_price_rows_read": 0,
+  "final_NQ_opened": false,
+  "rights_source": "https://www.bls.gov/opub/copyright-information.htm",
+  "contract": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md",
+  "code": "scripts/collect_cpi_release_metadata_v51.py",
+  "code_sha256": "734b24d5a7f811bab6e598656f8584c4e191ac187676a6210a7bccd730fdfe1f"
+}

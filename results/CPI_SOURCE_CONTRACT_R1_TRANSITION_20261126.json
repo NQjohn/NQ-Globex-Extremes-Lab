@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-11-26T15:44:14.085485+00:00",
+  "r0": {
+    "file": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51_R0.md",
+    "sha256": "a4b49c7c50e979517d92a1817875058765f0007da20bd5d269286e9782d6b80c"
+  },
+  "r1": {
+    "file": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md",
+    "sha256": "c78bc8f88fa0d359c0b78a0d7474559776b1a4fb52a7941308cc4594c2bf599e"
+  },
+  "prior_metadata_manifest": {
+    "file": "data/manifests/cpi_release_metadata_v51.json",
+    "sha256": "209844ce4618a6029fc37d9942143e6b0a5057bc38d09d591beb141b983d0d31",
+    "contract_path_at_capture_referred_to": "R0; preserved verbatim at r0.file"
+  },
+  "reason": "Daily-midnight availability requires all admissible midnight vintages, not an unused intraday0830firstprint; uniform conservative day-bound chosen before CPI values/features/fits/scores",
+  "uniform_event_available_at": "next NY calendar date at midnight, not plus24UTC",
+  "global_midnight_version_gate": true,
+  "retrospective_day_masks_forbidden": true,
+  "late_correction_prior_versions_required": true,
+  "same_day_terminal_version_must_be_proven": true,
+  "exact_receipts_or_original_bytes_certified": false,
+  "CPI_features_built": 0,
+  "CPI_fits": 0,
+  "CPI_predictive_scores": 0,
+  "NQ_final_opened": false
+}

@@ -1,0 +1,84 @@
+{
+  "attempt_date": "2026-11-26",
+  "purpose": "Bounded public HTTP access checks for historical CME holiday PDFs; no product quotations or market data",
+  "attempts": [
+    {
+      "url": "https://www.cmegroup.com/trading-hours/files/thanksgiving-day-2024.pdf",
+      "method": "GET stream, first8bytes planned only after headers",
+      "execution_context": "sandbox",
+      "result": "DNS NameResolutionError / socket getaddrinfo failed",
+      "response_received": false,
+      "http_status": null,
+      "content_type": null,
+      "pdf_magic": null,
+      "document_sha256": null,
+      "body_saved": false
+    },
+    {
+      "url": "https://www.cmegroup.com/trading-hours/files/thanksgiving-day-2024.pdf",
+      "method": "GET stream, timeout20seconds",
+      "execution_context": "public-read network escalation authorized",
+      "result": "ReadTimeout before HTTP headers",
+      "response_received": false,
+      "http_status": null,
+      "content_type": null,
+      "pdf_magic": null,
+      "document_sha256": null,
+      "body_saved": false
+    },
+    {
+      "url": "https://www.cmegroup.com/trading-hours/files/thanksgiving-day-2024.pdf",
+      "method": "HEAD, connect timeout8seconds/read timeout10seconds",
+      "execution_context": "public-read network escalation authorized",
+      "result": "ReadTimeout",
+      "response_received": false,
+      "http_status": null,
+      "content_type": null,
+      "pdf_magic": null,
+      "document_sha256": null,
+      "body_saved": false
+    },
+    {
+      "url": "https://www.cmegroup.com/trading-hours/files/christmas-day-2024.pdf",
+      "method": "HEAD, connect timeout8seconds/read timeout10seconds",
+      "execution_context": "public-read network escalation authorized",
+      "result": "ReadTimeout",
+      "response_received": false,
+      "http_status": null,
+      "content_type": null,
+      "pdf_magic": null,
+      "document_sha256": null,
+      "body_saved": false
+    },
+    {
+      "url": "https://www.cmegroup.com/trading-hours/files/christmas-day-2023.pdf",
+      "method": "HEAD, connect timeout8seconds/read timeout10seconds",
+      "execution_context": "public-read network escalation authorized",
+      "result": "ReadTimeout",
+      "response_received": false,
+      "http_status": null,
+      "content_type": null,
+      "pdf_magic": null,
+      "document_sha256": null,
+      "body_saved": false,
+      "control": "This2023document was accessible by the web extraction tool in the preceding source review; directHTTP timeout is therefore not evidence of404 or documentary absence"
+    }
+  ],
+  "private_cache_directory_checked_ignored": "data/raw/cme_holidays_20261126/",
+  "files_downloaded": 0,
+  "pdf_headers_or_magic_obtained": false,
+  "http404_observed": false,
+  "historical_publication_identity_certified": false,
+  "license_or_reuse_permission_inferred": false,
+  "calendar_flags_changed": false,
+  "cohort_changed": false,
+  "holdout_price_rows_read": 0,
+  "predictive_scores_calculated": false,
+  "limitations": [
+    "Timeouts and DNS failure do not establish document absence or incorrect candidate URLs",
+    "No response headers, Content-Type, PDF signature or remote byte hash were obtained",
+    "No authenticated access, purchase or bypass was attempted",
+    "No2023schedule was extrapolated to2024 and no settlement time was treated as a Globex close",
+    "No frozen057 file or calendar/admission file was modified"
+  ]
+}
