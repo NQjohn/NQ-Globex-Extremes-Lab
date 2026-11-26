@@ -1,0 +1,33 @@
+{
+  "rows_reconstructed": 4130,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available": 0,
+      "reasons": {
+        "no_current_closed_prefix": 2065
+      }
+    },
+    "midnight": {
+      "rows": 2065,
+      "available": 2055,
+      "reasons": {
+        "incomplete_grid": 10,
+        "available": 2055
+      }
+    }
+  },
+  "max_feature_absolute_error": 0.0,
+  "independent_dictionary_grid": true,
+  "count_values_read_after_grid_guards": true,
+  "decoded_market_columns": [
+    "timestamp",
+    "available_at",
+    "contract",
+    "printed_seconds"
+  ],
+  "price_columns_decoded": 0,
+  "volume_columns_decoded": 0,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Arrow I/O shared; exact dictionary grid, coverage, count validation, scalar sums/squares, masks and source metadata independently reconstructed; counts are OHLCV1s records, not trades"
+}

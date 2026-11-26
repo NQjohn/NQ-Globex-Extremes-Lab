@@ -136,13 +136,13 @@ def masked(row, kind):
 
 def verify_feature_lineage(manifest, fm):
     from src.data.cme_calendar import build_calendar, calendar_rows_for_csv
-    from scripts.verify_midnight_target30_v9 import verify_features, check_fences, timestamp
+    from scripts.verify_midnight_target30_v9 import verify_features, check_fences, timestamp, normalized
     assert fm['rows'] == 4130 and fm['new_columns'] == FIELDS
     assert fm['holdout_price_rows_read'] == manifest['holdout_price_rows_read'] == 0
     assert fm['receive_time_certified'] is False and fm['is_official_settlement'] is False
     assert sha(fm['input']) == fm['input_sha256']
     assert sha(fm['output']) == fm['output_sha256'] == manifest['feature_input_sha256']
-    assert fm['output'] == manifest['feature_input']
+    assert normalized(fm['output']) == normalized(manifest['feature_input'])
     assert sha(fm['parent_feature_manifest']) == fm['parent_manifest_sha256']
     verify_features(dict(feature_manifest=fm['parent_feature_manifest'], feature_input=fm['input'],
         feature_input_sha256=fm['input_sha256'], holdout_price_rows_read=0))

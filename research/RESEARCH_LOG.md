@@ -870,3 +870,9 @@ Audit generique12408lignes/12360previsions,4130features, zero violations largeur
 
 
 056 source phaseA: metadata feasibility recorded count variation without prices/outcomes/metrics. Fixedmeanlevel/CV2concentration of72barcounts, counts0..300, no filling. Source helper reads only4metadata/count columns after parenthash/footerreserveguard. Legacy4130rows preserved. 481tests passed including28new activitytests; source/model/audit/report+generic reviewed. Two unrelated inherited categorical/autoregressive config limitations removed before freeze. No056cache/fit/score before thissourcefreeze, no027extras or gap/courve/stage crossing. Finalclosed, capsunchanged.
+
+
+055 postscore audit-only incident: runner stores Windows backslash path but source manifest uses forward slashes. Raw string output/input comparison stopped before lineage reconstruction; all frozen journal SHA matched. Normalize separators only in055 and, before finalfeaturefreeze,056 audit. No paths changed, hashes/admissions/forecasts/models/scores unchanged.22audit tests pass. Generic055 relaunched with same frozen outputs. Separate incident INTERSESSION_GAP_V47_AUDIT_PATH_INCIDENT.json.
+
+
+056 feature freeze after independent source audit: cache69395cdf6662290064fc1c15f5bc804ba9a26a7dc111f7b4f9811f3db1dff850. All4130features/metadata and original v8 lineage rebuilt with exact counts, availability2055/2065midnight and1545/1551validation; globexopen0. Header/footer sourceproof before4metadata/count columns, no price/volume/helpertargets used. Twoformula/arithmetic inputs independently checked; unavailable rows retained. Actual cache/manifest/modelSHA and sourcephaseAc3c3f67 frozen before any056fit/score. Audit path normalization fixed before feature freeze; models/controls unchanged. 481suite then22targeted audit tests passed.

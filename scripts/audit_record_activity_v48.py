@@ -112,7 +112,7 @@ def verify_feature_lineage(manifest, fm):
     assert read(fm['feasibility'])['source_sha256'] == fm['bar_cache_sha256']
     assert sha(fm['input']) == fm['input_sha256']
     assert sha(fm['output']) == fm['output_sha256'] == manifest['feature_input_sha256']
-    assert fm['output'] == manifest['feature_input']
+    assert str(Path(fm['output'])).replace('\\', '/') == str(Path(manifest['feature_input'])).replace('\\', '/')
     assert sha(fm['parent_feature_manifest']) == fm['parent_manifest_sha256']
     verify_features(dict(feature_manifest=fm['parent_feature_manifest'], feature_input=fm['input'],
         feature_input_sha256=fm['input_sha256'], holdout_price_rows_read=0))

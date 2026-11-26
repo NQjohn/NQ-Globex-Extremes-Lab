@@ -2,8 +2,12 @@
   "experiment_id": "EXP-20261126-056",
   "tests_passed_before_source_build": 481,
   "new_tests": 28,
-  "cache_generated": false,
+  "cache_generated": true,
   "price_fits": 0,
   "predictive_metrics_calculated": false,
-  "holdout_price_rows_read": 0
+  "holdout_price_rows_read": 0,
+  "independent_feature_audit_passed": true,
+  "feature_rows": 4130,
+  "validation_available": 1545,
+  "audit_tests_after_path_normalization": 22
 }

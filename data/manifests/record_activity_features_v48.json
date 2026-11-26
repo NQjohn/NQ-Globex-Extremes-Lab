@@ -1,0 +1,75 @@
+{
+  "input": "data/processed/market_math_examples_v8.json",
+  "input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "output": "data/processed/record_activity_examples_v48.json",
+  "output_sha256": "69395cdf6662290064fc1c15f5bc804ba9a26a7dc111f7b4f9811f3db1dff850",
+  "parent_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "parent_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "bar_cache": "data/processed/databento_5m_all_contracts_2017_2024.parquet",
+  "bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "source_rows": 873000,
+  "decoded_columns": [
+    "timestamp",
+    "available_at",
+    "contract",
+    "printed_seconds"
+  ],
+  "price_columns_decoded": 0,
+  "volume_columns_decoded": 0,
+  "target_fields_used_for_features": 0,
+  "feature_groups": "configs/record_activity_feature_groups_v48.json",
+  "feature_groups_sha256": "cf5c02926ec408cc3e33b745c98ede64d074e6188844697571161779b164dbfb",
+  "new_columns": [
+    "record_activity_available",
+    "record_activity_coverage",
+    "record_activity_level",
+    "record_activity_concentration"
+  ],
+  "rows": 4130,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available": 0,
+      "reasons": {
+        "no_current_closed_prefix": 2065
+      }
+    },
+    "midnight": {
+      "rows": 2065,
+      "available": 2055,
+      "reasons": {
+        "incomplete_grid": 10,
+        "available": 2055
+      }
+    }
+  },
+  "parent_feature_groups": "configs/market_math_feature_groups_v8.json",
+  "parent_feature_groups_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+  "code_files_sha256": {
+    "scripts/build_record_activity_v48.py": "99587d4171f8e076775e4a9168a682e30f1d903e42660c69cada3abe8f283ef8",
+    "src/features/record_activity_v48.py": "0edad923cf0ac72efd34c5f80b5ea19564356cf741fb8964b3404fb645bff6a7",
+    "scripts/build_intersession_gap_v47.py": "b8f11e4029067449a8c85d99f4b59251f6d73b279ea6bae6e50a49da3f4222c2",
+    "scripts/build_prior_phase_v42.py": "87108212e9a7edd57aeb53e2d4e0f18928d8e8f4e4623e31f5a0f8e8d7c88759",
+    "src/cli.py": "e009c9177d77218535a8fc2cc51c3134571c9ac43d72102eada68b0d19d65a1d",
+    "scripts/rebuild_databento_preholdout.py": "0e6f1e65a4b2e10e0d100f593ceac0f786d996e72d060dda6dc82f1acbf32788"
+  },
+  "protocol": "docs/MIDNIGHT_RECORD_ACTIVITY_V48_PROTOCOL.md",
+  "protocol_sha256": "f9ba8b7d565dedd41c3c47a01659b45353333fa610c45b5a7a0d8f14c9959737",
+  "feasibility": "data/manifests/printed_seconds_feasibility_20261126.json",
+  "feasibility_sha256": "3a86e57ea8b2e46e7341292490060b79499d86776775b7e7621b64a8a613e8ac",
+  "source_footer_fences_before_decoding": true,
+  "holdout_price_rows_read": 0,
+  "feature_source_latest_preserved": true,
+  "legacy_rows_and_values_preserved": true,
+  "own_source_metadata_fences": true,
+  "count_interpretation": "retained_OHLCV1s_records_not_trades_or_unique_second_certification",
+  "grid_policy": "exact72_current_contract_closed5m_bars_cutoff_minus6hours_to_cutoff",
+  "missing_policy": "no_fill_full72_required_for_values_observed_unique_coverage_retained",
+  "available_at_policy": "original_nominal_barend_not_certified_receipt_no_new60second_lag",
+  "receive_time_certified": false,
+  "unique_seconds_certified": false,
+  "is_transaction_count": false,
+  "final_test_opened": false,
+  "predictive_metrics_calculated": false,
+  "production_allowed": false
+}

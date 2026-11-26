@@ -80,8 +80,8 @@
     }
   },
   "target_joint_coverage": 0.3,
-  "record_activity_feature_sha256": null,
-  "record_activity_manifest_sha256": null,
+  "record_activity_feature_sha256": "69395cdf6662290064fc1c15f5bc804ba9a26a7dc111f7b4f9811f3db1dff850",
+  "record_activity_manifest_sha256": "b8975b4aa63769d6f6d9d4d30b08140dd6e6e88d4ba561310c5419001b6f76e1",
   "record_activity_model_sha256": "9186d9639bea8b962306d710154cea9a27c562c595751929216a391f9fcfa9bc",
-  "feature_phase_a_freeze": null
+  "feature_phase_a_freeze": "c3c3f67d2b1ed9186d511b8f8ba5ef235d84367c"
 }

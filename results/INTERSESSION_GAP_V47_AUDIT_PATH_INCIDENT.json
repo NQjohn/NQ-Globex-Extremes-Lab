@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261126-055",
+  "stage": "postscore_lineage_audit",
+  "failure": "Raw output path string equality rejected equivalent Windows separators",
+  "feature_manifest_output": "data/processed/intersession_gap_examples_v47r1.json",
+  "runner_feature_input": "data\\processed\\intersession_gap_examples_v47r1.json",
+  "correction": "Normalize path separators only; all content hashes and source admissions remain required",
+  "all_frozen_journal_sha256_unchanged": true,
+  "model_changed": false,
+  "forecasts_changed": false,
+  "scores_recomputed_for_selection": false,
+  "also_fixed_before056featurefreeze": true,
+  "audit_tests_passed": 22
+}
