@@ -1,0 +1,81 @@
+{
+  "experiment_id": "EXP-20261126-048",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_STATE_CALIBRATION_V40_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "state_baseline",
+      "state_bias",
+      "state_matrix"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "Calibration uses genuinely prior source forecast probabilities and states only after source session closes",
+    "State calibration already exists in other hurdle models; this isolates archived022state mass correction",
+    "One calibrator shared across W1/W2 because source probabilities ignore width cap",
+    "Unsupported means strictlyzero original WEIGHTED state mass; projected learned probabilities are not guaranteed calibrated",
+    "Original empirical pairs and conditional intra-state ratios preserved; Scott bandwidth/neff/weightedgrid change with weights",
+    "Base probabilities are not grossly miscalibrated by assumption; stored022Brier0.515versusclimatology0.550is not independent calibration proof",
+    "Archive forecast availability at cutoff is a nominal assumption without receipt certification",
+    "Frozen15parameter or3parameter convex correction, ridge10 towardidentity, no covariate or hyperparameter grid",
+    "Finite optimizer outputs usable with recorded status; cold/errorfallback preserves original weights",
+    "Archive and manifest hashes must be frozen after phaseA before any048calibration scores"
+  ],
+  "model_factories": {
+    "state_baseline": {
+      "module": "src.models.state_calibration_v40",
+      "class": "StateCalibrationRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "state_bias": {
+      "module": "src.models.state_calibration_v40",
+      "class": "StateCalibrationRectangle",
+      "kwargs": {
+        "kind": "bias",
+        "archive_path": "data/processed/state_probability_archive_v40.json"
+      }
+    },
+    "state_matrix": {
+      "module": "src.models.state_calibration_v40",
+      "class": "StateCalibrationRectangle",
+      "kwargs": {
+        "kind": "matrix",
+        "archive_path": "data/processed/state_probability_archive_v40.json"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "state_probability_archive": "data/processed/state_probability_archive_v40.json",
+  "reference_experiment": "EXP-20261125-022",
+  "reference_experiment_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36"
+}
