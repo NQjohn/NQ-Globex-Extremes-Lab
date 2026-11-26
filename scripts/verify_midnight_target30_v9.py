@@ -187,7 +187,10 @@ def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
     if normalized(manifest['feature_manifest'])=='data/manifests/cpi_context_features_v51.json':
         from scripts.audit_cpi_feature_lineage_v51 import verify_feature_lineage
-        return verify_feature_lineage(manifest,fm)
+        adapted = manifest
+        if 'feature_input' in manifest and normalized(manifest['feature_input']) != manifest['feature_input']:
+            adapted = {**manifest,'feature_input':normalized(manifest['feature_input'])}
+        return verify_feature_lineage(adapted,fm)
     if normalized(manifest['feature_manifest'])=='data/manifests/prior_extrema_clock_features_v52.json':
         from scripts.audit_prior_extrema_clock_v52 import source_audit
         assert normalized(fm['output'])==normalized(manifest['feature_input'])

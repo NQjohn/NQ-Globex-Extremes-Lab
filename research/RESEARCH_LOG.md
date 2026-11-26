@@ -954,3 +954,6 @@ Shared full-suite verification after frozen058/059 implementations:997passed,one
 
 
 v53source/model preparation reviewed before any realpricecachedecode:60synthetic tests pass, acceptedsource review2383351fd29c86d6d582c3a3ec6503148f0737bd11698053b7d061b78a1bebd2 unchanged. Bounded CLOSE-only DD/DU summary, threefields, full72barcurrentprefix, no predictivegrid. Actualsourceavailability/outputhashunknown untilfrozenbuilder; no fabricatedcounts.997priorfullsuiteapplies058/059 only.
+
+
+EXP058generic-audit adapter incident: literal Windows feature-input separators differed from forward-slash feature manifest despite identicalfileSHA. Preserved originalfailure/codeSHA andall8journal/resultSHA in results/CPI_CONTEXT_V51_WINDOWS_PATH_AUDIT_INCIDENT.json. Repaironlygenericdispatcher normalizesdifferingpathseparators; frozen sourceauditor31107f...,model/config/cacheandforecastsunchanged.23targetedregressiontests pass,includingcanonical/missingdispatchcompatibility; repairedgenericrunpassed12408rows/12360forecasts/2065features withzero violations andexactbaseline3102rows. Fullmatched9270replaystillrunning; nooutcomeor30claimadvancedfromthisrepair.
