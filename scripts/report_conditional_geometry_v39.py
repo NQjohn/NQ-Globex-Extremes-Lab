@@ -16,6 +16,7 @@ def main():
     base_report(EXP,STEM,'Known geometry as conditional bias before tanh — v39',refs,report_date='26 novembre 2026')
     summary=read(f'results/{STEM}_SUMMARY.json')
     audit=read(f'results/{EXP}_CONDITIONAL_VERIFICATION.json')
+    incident=read('results/CONDITIONAL_GEOMETRY_V39_AUDIT_INCIDENT.json')
     lines=['','## Matched conditional-bias comparison','',
         'Both models have 728 parameters, original 722 indices and six zero-initialized conditional weights.',
         'Physical geometry adds a shared bias before tanh, not a multiplicative gate or a physical constraint.',
@@ -59,13 +60,14 @@ def main():
         its=' / '.join(f'{v:.0f}' for v in d['iteration_quantiles'])
         lines.append(f'| {d["method"]} | {d["width_model"]} | {d["fits"]} | {d["optimizer_reported_success"]} | {d["finite_nonconverged_fits"]} | {its} | {d["fallback_publications"]} |')
     lines+=['','Audit: EXP-20261126-047_CONDITIONAL_VERIFICATION.json. Shared fitting implementation is disclosed; forward and geometry checked separately.',
+        'Audit-reader incident: a wrong input-manifest key failed before replay. The reader was corrected and the full audit rerun; models/configuration/journals were unchanged.',
         'No original 045/046 model was refitted. No follow-up bias/gate-placement or architecture grid under 047.',
         'All 1551 sessions retained; missing predictions and unknown targets fail. Scores are uncalibrated, not density masses.',
         'Validation repeatedly reused; intervals do not correct selection. Calendar/ATR/receipt/vintage limits inherited.',
         'Final 2025+ closed; widths unchanged; no production.']
     with (ROOT/f'reports/{STEM}.md').open('a',encoding='utf-8') as f:f.write('\n'.join(lines)+'\n')
     summary.update(conditional_context_comparisons=comparisons,conditional_context_verification=audit,
-        numerical_diagnostics=diagnostics,original045_or046_models_refitted=False)
+        numerical_diagnostics=diagnostics,original045_or046_models_refitted=False,audit_reader_incident=incident)
     (ROOT/f'results/{STEM}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n')
 
 

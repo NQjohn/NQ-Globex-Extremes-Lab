@@ -1,0 +1,58 @@
+{
+  "experiment_id": "EXP-20261126-047",
+  "baseline022_controls_verified": 2,
+  "conditional_forecasts_recomputed": 6180,
+  "active_cnn_forecasts_verified": 6180,
+  "exact022_fallback_forecasts_verified": 0,
+  "monthly_cap_specific_fits_recomputed": 288,
+  "matched_blank_physical_support_scaler_initialization_pairs": 144,
+  "blank_parameter_fits_with_zero_G_verified": 144,
+  "finite_parameter_fits": 288,
+  "optimizer_reported_success_fits": 288,
+  "optimizer_nonconverged_usable_fits": 0,
+  "optimizer_status_counts": {
+    "blank/W1/0": 72,
+    "blank/W2/0": 72,
+    "physical/W1/0": 72,
+    "physical/W2/0": 72
+  },
+  "fallback_reason_counts": {},
+  "optimizer_iterations_min": 118,
+  "optimizer_iterations_max": 726,
+  "maximum_action_score_absolute_error": 2.220446049250313e-16,
+  "maximum_training_objective_absolute_error": 1.7763568394002505e-15,
+  "maximum_722_initial_logit_core_absolute_error": 0.0,
+  "manual_forward_argmax_roundoff_ties": 0,
+  "maximum_conditional_shift_absolute_error": 0.0,
+  "training_hidden_activation_counts": {
+    "blank": 725500,
+    "physical": 725500
+  },
+  "training_abs_tanh_above_099_counts": {
+    "blank": 80014,
+    "physical": 64296
+  },
+  "training_abs_tanh_above_099_rates": {
+    "blank": 0.11028807718814611,
+    "physical": 0.08862301860785665
+  },
+  "saturation_is_training_numerical_diagnostic_not_trading_metric": true,
+  "reconstructed_new_initial_objectives": 288,
+  "old_initial_objective_observed": false,
+  "reference045_models_refitted": 0,
+  "shared_frozen_fit_implementation": true,
+  "separate_geometry_scaling_rewards_forward_objective_rendering": true,
+  "external_validation": false,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "reference046_models_refitted": 0,
+  "immutable046_design_publications_verified": 6180,
+  "immutable046_design_monthly_fits_verified": 288,
+  "comparison_to914_is_multifactorial": true,
+  "freeze": "0718c818e28c38699a0c46aecad8653d8deeab8b",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "source_physical_geometry_vectors_recomputed": 4082,
+  "source_physical_geometry_scalars_recomputed": 12246,
+  "completed_experiment_sha256": "c274acaf3785ac9c42dd24e36504fc818b4c5fc345303bd425d2e18ed07484f3",
+  "immutable_reference_experiment_sha256": "444b17666afbbcc3aa930013bd0ca6160a0c046cd7ae093b0a9414672c3d5487"
+}

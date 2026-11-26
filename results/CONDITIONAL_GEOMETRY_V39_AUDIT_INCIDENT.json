@@ -1,0 +1,11 @@
+{
+  "experiment_id": "EXP-20261126-047",
+  "observed_on": "2026-11-26",
+  "audit_error": "KeyError: valid_midnight_conditional_rows",
+  "correct_manifest_key": "valid_midnight_geometry_rows",
+  "stage": "input manifest preflight before model replay",
+  "prior_audit_script_sha256": "fc945cead4e548f70b1ff30260ecacd7e78ecb0adb7da9e2b8c3002780e91882",
+  "model_or_config_changed": false,
+  "forecasts_recomputed_for_fix": false,
+  "final_test_opened": false
+}

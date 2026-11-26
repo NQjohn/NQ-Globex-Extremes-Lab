@@ -255,7 +255,7 @@ def main():
     assert all(r['session']<'2025-01-01' for r in source)
     midnight=[r for r in source if r['mode']=='midnight'];valid=[r for r in midnight if r['valid']]
     assert len(midnight)==input_audit['midnight_snapshots']==2065
-    assert len(valid)==input_audit['valid_midnight_conditional_rows']==2041
+    assert len(valid)==input_audit['valid_midnight_geometry_rows']==2041
     assert sum(r['session']>=cfg['evaluation_start'] for r in valid)==input_audit['eligible_valid_geometry_rows']==1545
     vectors=0;scalars=0
     for wm in ['W1','W2']:

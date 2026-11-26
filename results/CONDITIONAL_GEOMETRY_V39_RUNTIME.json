@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261126-047",
+  "freeze": "0718c818e28c38699a0c46aecad8653d8deeab8b",
+  "evaluations": 6,
+  "controls": 2,
+  "tests_before_scores": 279,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "conditional_forecasts_recomputed": 6180,
+  "matched_fit_pairs": 144,
+  "optimizer_success_fits": 288,
+  "audit_reader_key_fixed_after_failure": true,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

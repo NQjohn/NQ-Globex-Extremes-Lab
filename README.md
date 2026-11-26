@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot047 : biais conditionnel avant tanh, aucun nouveau maximum.
+279 tests,9306 lignes auditees,6180 sorties et144 paires matched reconstruites.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport047](reports/MIDNIGHT_CONDITIONAL_GEOMETRY_V39.md).
+
 Dernier lot046 : geometrie connue ajoutee au head, aucun nouveau maximum.
 269 tests,9306 lignes auditees,6180 sorties et144 paires matched reconstruites.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

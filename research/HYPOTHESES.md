@@ -259,3 +259,5 @@ H-v38-physical : les24canaux du CNN ne codent ni largeur/ATR ni barrieres exacte
 H-v38-physical resultat046 : omission reelle du CNN mais correction additive ne gagne pas. Perte W1 face au blank avec IC95 excluant0 ; petite hausse W2 incertaine. Blank reproduit exactement zones045 ; tousfits declares reussis. Pas de conclusion universelle sur interactions geometrie-chemin, pas de retuning de046.
 
 H-v39-conditional : biais partage avant tanh peut modifier sensibilite au chemin selon geometrie, contrairement au logit additif046. Un seul contraste physical728 moins blank728 de memes dimensions ; comparaison914 multifactorielle. Ce nest ni porte multiplicative ni contrainte physique et46negative ne prouve pas que cette interaction manque. Pas de gain suppose ni de nouvelle grille apres47.
+
+H-v39-conditional resultat047 : aucun gain robuste du biais avant tanh, pertes de compte W1/W2 face au blank. Gradient et sorties verifies, tousfits declares succes, saturation de training non accrue. Ce contraste unique est clos sans autres placements/filters/gates sur validation. Pas de conclusion universelle sur toutes interactions ou toute geometrie.
