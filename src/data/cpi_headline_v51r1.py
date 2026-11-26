@@ -1,0 +1,126 @@
+"""v51r1 layout-only revision. No real reparse authorized before a new freeze."""
+from __future__ import annotations
+
+from datetime import date, datetime, time
+from decimal import Decimal
+import hashlib
+import re
+
+# Frozen R1 source/causal mechanics remain unchanged.
+from src.data.cpi_headline_v51 import (
+    NY, MONTHS, MONTH_PATTERN, ReleaseEvent, admissible_at, release_date, resolve_headline,
+)
+
+
+def parse_snapshot(snapshot: str, url: str) -> dict:
+    """Parse one rendered tool STRING; never fetch, certify, or infer historical bytes."""
+    day = release_date(url)  # Validate budget before inspecting snapshot payload.
+    if not isinstance(snapshot, str):
+        raise ValueError("Expected decoded public web tool result string")
+    if not snapshot.splitlines() or f"({url})" not in snapshot.splitlines()[0]:
+        raise ValueError("Snapshot absolute source URL mismatch")
+    lines = [(int(m.group(1)), m.group(2)) for m in
+             re.finditer(r"^L(\d+): ?(.*)$", snapshot, re.MULTILINE)]
+    if not lines or lines[0][0] != 0 or len({n for n, _ in lines}) != len(lines):
+        raise ValueError("Missing or duplicate rendered line locators")
+    if any(b[0] != a[0] + 1 for a, b in zip(lines, lines[1:])):
+        raise ValueError("Noncontiguous rendered excerpt")
+    text = "\n".join(s for _, s in lines)
+    start_literal = "Transmission of material in this release is embargoed until"
+    def flexible(literal):
+        return re.escape(literal).replace(r"\ ", r"\s+")
+
+    starts = list(re.finditer(flexible(start_literal), text))
+    if len(starts) != 1:
+        raise ValueError("Missing or ambiguous embargo header")
+    start = starts[0].start()
+    opening_literal = "The Consumer Price Index for All Urban Consumers (CPI-U)"
+    opening_match = re.search(flexible(opening_literal), text[start:])
+    if opening_match is None:
+        raise ValueError("Missing national CPI-U opening narrative")
+    opening = start + opening_match.start()
+    preamble = text[:opening]  # Complete contiguous prefix, including pre-embargo notices.
+    title_pattern = r"CONSUMER\s+PRICE\s+INDEX\s*([\u2013\u2014\u2212\-\uFFFD])"
+    header_parts = re.split(r"\n\s*\n", text[start:opening], maxsplit=1)
+    if len(header_parts) != 2:
+        raise ValueError("Missing blank terminator for embargo block")
+    header = header_parts[0]
+    header = re.sub(r"\s+", " ", header)
+    clocks = re.findall(r"\b(\d{1,2}):(\d{2})\s*a\.m\.\s*\((ET|EST|EDT)\)", header)
+    dates = re.findall(r"\b(" + MONTH_PATTERN + r"\s+\d{1,2},\s+\d{4})", header)
+    identifiers = re.findall(r"\bUSDL-\d{2}-\d{4}\b", header)
+    if len(clocks) != 1 or len(dates) != 1 or len(identifiers) != 1:
+        raise ValueError("Incomplete or ambiguous printed header")
+    printed = datetime.strptime(dates[0], "%B %d, %Y").date()
+    if printed != day:
+        raise ValueError("Printed release date differs from URL")
+    hour, minute, zone = clocks[0]
+    if (int(hour), int(minute)) != (8, 30):
+        raise ValueError("Unexpected printed CPI release clock")
+    if zone in ("EST", "EDT") and datetime.combine(day, time(8, 30), NY).tzname() != zone:
+        raise ValueError("Printed timezone contradicts NY civil date")
+    titles = re.findall(title_pattern + r"\s*(" + MONTH_PATTERN + r")\s+(\d{4})", preamble, re.I)
+    if len(titles) != 1:
+        raise ValueError("Missing or ambiguous reference title")
+    separator, month_name, year = titles[0]
+    month = date(int(year), next(i for i, m in enumerate(MONTHS, 1) if m.lower() == month_name.lower()), 1)
+    if month >= day.replace(day=1):
+        raise ValueError("Reference month is not before actual release month")
+    # Opening paragraph only: exclude later core, CPI-W, chained, tables or repeats.
+    tail = text[opening:]
+    raw_paragraph = re.split(r"\n\s*\n", tail, maxsplit=1)[0]
+    paragraph = re.sub(r"\s+", " ", raw_paragraph)
+    annual_pattern = (
+        r"Over the last 12 months,\s*the all[ -]items index\s+"
+        r"(increased|rose|decreased|declined|fell)\s+([+-]?\d+\.\d)\s+percent\s+before seasonal adjustment\.")
+    annual = re.findall(annual_pattern, paragraph, re.I)
+    if len(annual) != 1:
+        raise ValueError("Missing or ambiguous opening all-items 12-month NSA target")
+    direction, literal = annual[0]
+    magnitude = Decimal(literal)
+    if magnitude < 0:
+        raise ValueError("Signed magnitude conflicts with direction grammar")
+    rate = -magnitude if direction.lower() in ("decreased", "declined", "fell") else magnitude
+    # Decimal unary minus drops a zero sign; preserve a declared declining zero.
+    if magnitude.is_zero() and direction.lower() in ("decreased", "declined", "fell"):
+        rate = Decimal("-0.0")
+    notice = preamble[preamble.find("(NOTE:"):] if "(NOTE:" in preamble else ""
+    correction = bool(re.search(r"reissued|re-issued|correct", preamble, re.I))
+    def span_lines(begin, end):
+        found, offset = [], 0
+        for n, s in lines:
+            if offset < end and offset + len(s) > begin:
+                found.append(n)
+            offset += len(s) + 1
+        return found
+
+    semantic_target = re.search(annual_pattern, paragraph, re.I)
+    raw_target = re.search(flexible(semantic_target.group(0)), raw_paragraph, re.I)
+    title_match = re.search(title_pattern, text, re.I)
+    locators = {
+        "embargo": span_lines(starts[0].start(), starts[0].end()),
+        "title": span_lines(title_match.start(), title_match.end()),
+        "opening": span_lines(opening, start + opening_match.end()),
+        "target": span_lines(opening + raw_target.start(), opening + raw_target.end()),
+    }
+    return {
+        "url": url, "initial_release_date": day, "reference_month": month.isoformat()[:7],
+        "title_separator": separator,
+        "title_separator_codepoints": [f"U+{ord(separator):04X}"],
+        "layout_warning": "Nonsemantic U+FFFD title separator preserved verbatim" if separator == "\uFFFD" else None,
+        "parser_revision": "v51r1",
+        "printed_release_date": printed, "printed_time": f"{int(hour):02d}:{minute}",
+        "printed_timezone": zone, "usdl": identifiers[0],
+        "initial_event_admissible_at_if_proven": admissible_at(day),
+        "headline_yoy_pct": rate, "correction_notice": notice,
+        "header_and_notice_preamble": preamble,
+        "correction_literal_present": correction,
+        "snapshot_string_sha256": hashlib.sha256(snapshot.encode("utf-8")).hexdigest(),
+        "hash_identity": "decoded tool result string UTF-8; NOT publisher HTML or wrapper-file bytes",
+        "line_locators": locators, "readiness": False,
+        "version_event_date": None,
+        "version_admissible_at": None,
+        "reason": "Independent global daily-version audit required; current text is not backdated.",
+    }
+
+

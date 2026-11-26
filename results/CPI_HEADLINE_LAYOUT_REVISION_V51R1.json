@@ -1,0 +1,111 @@
+{
+  "version": "CPI_HEADLINE_LAYOUT_REVISION_V51R1",
+  "status": "PREPARED_SYNTHETIC_ONLY_AWAITING_NEW_FREEZE",
+  "readiness": false,
+  "prior_freeze_commit": "46960a89a83e78ac099e642cde0ffa311073e8ca",
+  "prior_parser_sha256": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+  "prior_phase": {
+    "captures": 108,
+    "parsed": 32,
+    "failed": 76,
+    "source_manifests": [
+      {
+        "path": "data/manifests/cpi_capture_extraction_2016_2019_v51.json",
+        "sha256": "dee3409e85066611513fbf162e236ac6ecb9a33ab7ed422a1a1621ac21cb830c",
+        "captures": 48,
+        "parsed": 0,
+        "failed": 48
+      },
+      {
+        "path": "data/manifests/cpi_capture_extraction_2020_2024_v51.json",
+        "sha256": "9b963968368e01d355c8466a16e5523c457d9214a2035c88fec76d3e0e47d9d3",
+        "captures": 60,
+        "parsed": 32,
+        "failed": 28
+      }
+    ]
+  },
+  "files": {
+    "code": {
+      "path": "src/data/cpi_headline_v51r1.py",
+      "sha256": "3a05d2473cd0364c7f1f82d82b419b63acb5c2587912d2cbf9614c3857970190"
+    },
+    "tests": {
+      "path": "tests/test_cpi_headline_v51r1.py",
+      "sha256": "e5e7712124953f18021f9b0033e209750e88ec694053c91e805bcf69563b1d87"
+    },
+    "protocol": {
+      "path": "docs/CPI_HEADLINE_EXTRACTION_V51R1_PROTOCOL.md",
+      "sha256": "b59209a5382ac2e45e0af3431df381defca7e7f8c065c6c735dcdcb5c11566f9"
+    }
+  },
+  "changes": [
+    "Admit one U+FFFD solely as nonsemantic reference-title separator; preserve glyph/codepoint and flag warning; no semantic field repair.",
+    "Limit printed date/clock/USDL to embargo block ending at first blank; retain whole L0 prefix for notice metadata."
+  ],
+  "metadata_only_header_failure_inspection": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+      "embargo_line": 176,
+      "header_line": 177,
+      "blank_line": 178,
+      "title_line": 182,
+      "notice_lines": [
+        184,
+        185,
+        186
+      ]
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+      "embargo_line": 176,
+      "header_line": 177,
+      "blank_line": 178,
+      "title_line": 182,
+      "notice_lines": [
+        184,
+        185,
+        186
+      ]
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+      "embargo_line": 177,
+      "header_line": 178,
+      "blank_line": 179,
+      "title_line": 183,
+      "notice_lines": [
+        185,
+        186,
+        187,
+        188
+      ]
+    }
+  ],
+  "causality": "Frozen title-dependent header boundary did not recognize U+FFFD, allowing later correction-note dates into header scan. New first-blank boundary removes that dependency; this does not certify target values or daily versions.",
+  "validation": {
+    "command": "rtk python -m pytest tests/test_cpi_headline_v51r1.py tests/test_cpi_headline_v51.py tests/test_cpi_release_metadata_v51.py -q",
+    "passed": 58,
+    "synthetic_only": true,
+    "real_snapshots_reparsed": 0
+  },
+  "preservation": {
+    "old_parser_unchanged": true,
+    "old_protocol_unchanged": true,
+    "old_results_unchanged": true,
+    "raw_captures_unchanged": true,
+    "imported_frozen_causal_mechanics": true,
+    "retrospective_flags_created": false
+  },
+  "real_numeric_extractions_this_revision": 0,
+  "features_built": 0,
+  "masks_created": 0,
+  "fits": 0,
+  "scores": 0,
+  "final_NQ_prices_opened": false,
+  "blockers": [
+    "New root freeze required before any real reparse.",
+    "Global positive daily-version evidence and full applicable errata audit remain pending.",
+    "Unexpected further layout failures must be retained, not repaired outside this two-change revision."
+  ]
+}
