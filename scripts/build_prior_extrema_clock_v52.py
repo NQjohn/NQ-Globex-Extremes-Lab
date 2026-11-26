@@ -1,7 +1,9 @@
 """Immutable prior-extrema phase builder; require Phase-A freeze before source I/O."""
 import argparse
+import csv
 import hashlib
 import importlib.metadata
+import io
 import json
 from pathlib import Path
 import re
@@ -55,10 +57,30 @@ def verify_phase_a_freeze(commit):
     """No source cache is opened unless code, protocol and calendar match commit."""
     if not re.fullmatch(r'[0-9a-f]{40}', commit):
         raise ValueError('Explicit full Phase-A commit SHA required')
+    metadata_transport = {}
     for name in [*CODE_FILES, PROTOCOL, CALENDAR, PARENT_GROUPS]:
         frozen = subprocess.check_output(['git', 'show', f'{commit}:{name}'], cwd=ROOT)
-        if (ROOT / name).read_bytes() != frozen:
+        working = (ROOT / name).read_bytes()
+        if name in (CALENDAR, PARENT_GROUPS):
+            # These two declared metadata files can be LF in Git and CRLF on Windows.
+            # No whitespace, quote, timestamp, flag, number or bare-CR repair.
+            same_bytes = frozen.replace(b'\r\n', b'\n') == working.replace(b'\r\n', b'\n')
+            if name == CALENDAR:
+                parsed_frozen = list(csv.reader(io.StringIO(frozen.decode('utf-8'), newline=''), strict=True))
+                parsed_working = list(csv.reader(io.StringIO(working.decode('utf-8'), newline=''), strict=True))
+            else:
+                parsed_frozen, parsed_working = json.loads(frozen), json.loads(working)
+            matches = same_bytes and parsed_frozen == parsed_working
+            metadata_transport[name] = dict(git_blob_sha256=hashlib.sha256(frozen).hexdigest(),
+                                            working_file_sha256=hashlib.sha256(working).hexdigest(),
+                                            raw_bytes_exact=frozen == working,
+                                            CRLF_to_LF_bytes_equal=same_bytes,
+                                            parsed_contents_exact=parsed_frozen == parsed_working)
+        else:
+            matches = working == frozen
+        if not matches:
             raise ValueError('Phase-A frozen artifact differs: ' + name)
+    return metadata_transport
 
 
 def preflight_source(filename):
@@ -119,7 +141,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--phase-a-freeze', required=True)
     args = parser.parse_args()
-    verify_phase_a_freeze(args.phase_a_freeze)
+    metadata_transport = verify_phase_a_freeze(args.phase_a_freeze)
     parent = read(PARENT)
     assert sha(INPUT) == parent['output_sha256']
     assert sha(BARS) == parent['bar_cache_sha256']
@@ -148,6 +170,9 @@ def main():
                     parent_feature_groups_sha256=sha(PARENT_GROUPS), new_columns=COLUMNS,
                     rows=len(output), **audit, code_files_sha256={name: sha(name) for name in CODE_FILES},
                     calendar=CALENDAR, calendar_sha256=sha(CALENDAR), protocol=PROTOCOL,
+                    calendar_freeze_comparison='CRLF_to_LF_only_for_exact_calendar_CSV_plus_exact_parsed_rows_and_cells',
+                    parent_groups_freeze_comparison='CRLF_to_LF_only_for_exact_parent_groups_JSON_plus_exact_parsed_contents',
+                    metadata_freeze_transport=metadata_transport,
                     protocol_sha256=sha(PROTOCOL),
                     dependency_versions={name: importlib.metadata.version(name) for name in
                                          ['numpy', 'pandas', 'pyarrow', 'pandas-market-calendars']},

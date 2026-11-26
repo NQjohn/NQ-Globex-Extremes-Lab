@@ -284,3 +284,60 @@ def test_immutable_writes_and_pre2025_reconstruct_guard(tmp_path, monkeypatch):
     assert json.loads(raw)['features'] == missing_features()
     with pytest.raises(ValueError, match='Final reserve'):
         builder.reconstruct([], bars(calendar('2025-01-01')), [])
+
+
+@pytest.mark.parametrize('change,accepted', [
+    ('metadata_LF', True),
+    ('calendar_CRLF', True), ('calendar_value', False), ('calendar_bare_CR', False),
+    ('calendar_space', False), ('calendar_quote_only', False),
+    ('code_CRLF', False), ('protocol_CRLF', False), ('groups_CRLF', True),
+    ('groups_value', False), ('groups_space_only', False), ('groups_bare_CR', False),
+])
+def test_freeze_line_endings_exception_is_only_two_declared_metadata_files(tmp_path, monkeypatch, change, accepted):
+    monkeypatch.setattr(builder, 'ROOT', tmp_path)
+    monkeypatch.setattr(builder, 'CODE_FILES', ['helper.py'])
+    monkeypatch.setattr(builder, 'PROTOCOL', 'protocol.md')
+    monkeypatch.setattr(builder, 'PARENT_GROUPS', 'groups.json')
+    frozen = {'helper.py': b'pass\n', 'protocol.md': b'Frozen protocol\n',
+              'groups.json': b'{"group": ["x"]}\n',
+              builder.CALENDAR: b'session,verified\n2022-01-03,True\n'}
+    for name, raw in frozen.items():
+        path = tmp_path / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(raw)
+    calendar_path = tmp_path / builder.CALENDAR
+    if change == 'metadata_LF':
+        pass
+    elif change == 'calendar_CRLF':
+        calendar_path.write_bytes(frozen[builder.CALENDAR].replace(b'\n', b'\r\n'))
+    elif change == 'calendar_value':
+        calendar_path.write_bytes(frozen[builder.CALENDAR].replace(b'True', b'False'))
+    elif change == 'calendar_bare_CR':
+        calendar_path.write_bytes(frozen[builder.CALENDAR].replace(b'\n', b'\r'))
+    elif change == 'calendar_space':
+        calendar_path.write_bytes(frozen[builder.CALENDAR].replace(b'True', b' True'))
+    elif change == 'calendar_quote_only':
+        # Parsed cells agree, but quote normalization is NOT authorized.
+        calendar_path.write_bytes(frozen[builder.CALENDAR].replace(b'True', b'"True"'))
+    elif change == 'groups_value':
+        (tmp_path / 'groups.json').write_bytes(frozen['groups.json'].replace(b'"x"', b'"y"'))
+    elif change == 'groups_space_only':
+        # JSON semantic equivalence alone cannot authorize different bytes.
+        (tmp_path / 'groups.json').write_bytes(frozen['groups.json'].replace(b': ', b':  '))
+    elif change == 'groups_bare_CR':
+        (tmp_path / 'groups.json').write_bytes(frozen['groups.json'].replace(b'\n', b'\r'))
+    else:
+        name = {'code_CRLF': 'helper.py', 'protocol_CRLF': 'protocol.md', 'groups_CRLF': 'groups.json'}[change]
+        (tmp_path / name).write_bytes(frozen[name].replace(b'\n', b'\r\n'))
+    def git_blob(command, cwd):
+        assert command[:2] == ['git', 'show'] and cwd == tmp_path
+        return frozen[command[2].split(':', 1)[1]]
+    monkeypatch.setattr(builder.subprocess, 'check_output', git_blob)
+    if accepted:
+        transport = builder.verify_phase_a_freeze('a' * 40)
+        assert set(transport) == {builder.CALENDAR, builder.PARENT_GROUPS}
+        assert all(record['CRLF_to_LF_bytes_equal'] and record['parsed_contents_exact'] for record in transport.values())
+        assert all(len(record['git_blob_sha256']) == len(record['working_file_sha256']) == 64 for record in transport.values())
+    else:
+        with pytest.raises(ValueError, match='Phase-A frozen artifact differs'):
+            builder.verify_phase_a_freeze('a' * 40)

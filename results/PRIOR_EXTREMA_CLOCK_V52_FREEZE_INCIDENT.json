@@ -1,0 +1,60 @@
+{
+  "schema": "prior_extrema_clock_v52_freeze_incident",
+  "recorded_date": "2026-11-26",
+  "experiment_id": "EXP-20261126-059",
+  "source_phase": "A",
+  "attempted_freeze_commit": "279894a61cfa850a9d9ea4a4b5cb612a3a1e02d8",
+  "original_builder": "scripts/build_prior_extrema_clock_v52.py",
+  "original_builder_sha256": "84bc36bfbef9e304d36d5ccb5812d611234e55ba09b275c6f9392febdb0e6e39",
+  "reported_attempts": [
+    {
+      "phase_a_freeze_argument": "813dead",
+      "outcome": "Rejected by explicit full-40-hex SHA guard before source I/O",
+      "evidence_level": "Parent-reported invocation; not repeated as a real builder run"
+    },
+    {
+      "phase_a_freeze_argument": "279894a61cfa850a9d9ea4a4b5cb612a3a1e02d8",
+      "outcome": "Rejected by byte-exact calendar CSV freeze comparison before source cache I/O",
+      "evidence_level": "Parent-reported abort; independently reproduced byte/CSV comparison only"
+    }
+  ],
+  "differing_artifact": "configs/cme_nq_calendar_2017_2024_v2.csv",
+  "git_blob_sha256": "a151f102befb031e668080ece1ce177d2cdd5325f78d42a787b166baf650d92b",
+  "working_file_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "git_blob_CRLF_count": 0,
+  "working_file_CRLF_count": 3184,
+  "git_blob_LF_count": 3184,
+  "working_file_LF_count": 3184,
+  "calendar_csv_rows_including_header": 3184,
+  "equal_after_CRLF_to_LF_only": true,
+  "parsed_csv_rows_and_cells_exactly_equal": true,
+  "diagnosis": "Git blob LF versus Windows working CSV CRLF only; no calendar cell, timestamp, flag or source value difference",
+  "initial_requested_fix": "Calendar CSV path only, requiring CRLF-to-LF byte equivalence and exact parsed CSV cells",
+  "permitted_fix": "Exactly the declared CALENDAR CSV and PARENT_GROUPS JSON may compare CRLF-to-LF-normalized bytes, additionally requiring exact parsed CSV rows/cells or JSON contents; all other artifacts stay byte-exact",
+  "source_helper_model_formula_parameters_changed": false,
+  "price_cache_decoded": false,
+  "real_feature_cache_built": false,
+  "fits": 0,
+  "scores": 0,
+  "real_output_absence_verified": {
+    "data/processed/prior_extrema_clock_examples_v52.json": true,
+    "data/manifests/prior_extrema_clock_features_v52.json": true
+  },
+  "incident_is_predictive_failure": false,
+  "additional_metadata_only_preflight_observation": {
+    "artifact": "configs/market_math_feature_groups_v8.json",
+    "actual_builder_attempt_performed": false,
+    "git_blob_sha256": "e1a8b71faf310c24cf2708cf2269d457b72b310acf0bfdb858efcd1177bc14a6",
+    "working_file_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+    "git_blob_CRLF_count": 0,
+    "working_file_CRLF_count": 165,
+    "equal_after_CRLF_to_LF_only": true,
+    "parsed_JSON_contents_exactly_equal": true,
+    "calendar_only_fix_still_rejects_this_artifact": true,
+    "additional_exception_authorized": true,
+    "authorization": "Root explicitly authorized bounded equivalence for exactly CALENDAR and PARENT_GROUPS after independent byte and parsed-content proof",
+    "status": "Two-file metadata-only repair prepared for a new root freeze; no groups or source file rewritten"
+  },
+  "next_action": "New source-code/protocol/test freeze must be committed, pushed and remotely verified by root before another real builder attempt",
+  "final_NQ_2025_plus_opened": false
+}
