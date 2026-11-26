@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot 051 : transport local des scénarios avec exclusion LOO, aucun nouveau maximum.
+360 tests réussis ; 9 306 lignes auditées et 600 235 exclusions de réponse contrôlées.
+Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test 2025+ fermé, aucune activation.
+[Rapport 051](reports/MIDNIGHT_LOCAL_TRANSPORT_V43.md).
+
 Dernier lot 050 : parts de variance de la dernière séance clôturée, aucun nouveau maximum.
 343 tests réussis ; 12 408 lignes auditées et 9 270 sorties nouvelles reconstruites.
 Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**

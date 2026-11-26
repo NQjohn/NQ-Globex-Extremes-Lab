@@ -1,0 +1,28 @@
+{
+  "experiment_id": "EXP-20261126-051",
+  "source022_controls_verified": 4,
+  "zero_original_bitwise_queries": 1545,
+  "custom_forecasts_recomputed": 6180,
+  "active_forecasts_recomputed": 3090,
+  "monthly_support_fits_verified": 72,
+  "below180_fallback_queries": 0,
+  "explicit_other_row_exclusions_verified": 600235,
+  "explicit_4x4_ridge_solves_verified": 572920,
+  "whole_state_numeric_fallback_queries": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "max_support_absolute_error": 5.826450433232822e-13,
+  "max_rectangle_mass_error": 0.0,
+  "direct_neff_boundary_straddles": 0,
+  "max_direct_neff_absolute_error": 2.2737367544323206e-13,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "source_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "local_model_sha256": "d3a062da855cc295d60ed8ea98e6d48579b486382290535028dc020dda82a5f4",
+  "reference_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+  "reference_result_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36",
+  "completed_experiment_sha256": "83b2c71d37f892c00025ffa807e7137940583db958a4e237ba2c54e6402c3ebe",
+  "disclosure": "Source forest and frozen adapter replay shared; zero shares original sampler by injection; support/scaler/LOO explicit-intercept ridge independently reconstructed; Scott grids/CDF arithmetic independently checked on frozen transported support"
+}

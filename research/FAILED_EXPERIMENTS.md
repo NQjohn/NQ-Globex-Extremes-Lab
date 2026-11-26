@@ -364,3 +364,7 @@ Fixed half-mixture273/81 successes W1/W2; learned scalar268/82 on all1551 sessio
 ## 050 — prior closed-session variance phase shares
 
 Three RV shares plus availability did not improve the primary reference: values279/78 successes W1/W2, availability control285/73, blank282/69, exact022baseline291/76. Main contrasts have intervals including zero. Prior context available1506/1551 sessions; missing context did not exclude forecasts. This is a negative result for the frozen representation and method, not proof that every prior-session variable is useless. No further phase/window/feature tuning under050. Final2025+closed, caps unchanged, no production.
+
+## 051 — local state-preserving LOO severity transport
+
+Active278/67 successes W1/W2 versus exact022andzero controls291/76. NegativeW1contrast -0.8382pp, CI95[-1.6119;-0.1273], W2 -0.5803pp[-1.3540;+0.1934]. Weights/state masses/neff unchanged, but transported positions, bandwidth and dependency changed. Audit600235OTHERrowexclusions/572920explicit4x4solves, no numerical fallback. Finite severity displacement reached78.14ATR in an extreme support scenario; no postscore clipping, ridge or predictor grid. This single local transport hypothesis is closed negative, not universal rejection of conditional distributions. Final2025+closed, caps unchanged, no production.
