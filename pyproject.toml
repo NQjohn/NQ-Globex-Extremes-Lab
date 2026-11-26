@@ -12,7 +12,7 @@ dependencies = ["numpy>=1.26", "pandas>=2.1", "tzdata>=2024.1"]
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 ml = ["scikit-learn>=1.4"]
-research = ["pyarrow>=14", "pandas-market-calendars==5.4.0", "scikit-learn==1.9.0", "numba==0.67.0", "threadpoolctl>=3.5", "lightgbm==4.6.0", "scipy>=1.11"]
+research = ["pyarrow>=14", "pandas-market-calendars==5.4.0", "scikit-learn==1.9.0", "numba==0.67.0", "threadpoolctl>=3.5", "lightgbm==4.6.0", "scipy>=1.11", "requests>=2.31"]
 
 [project.scripts]
 nq-lab = "src.cli:main"
