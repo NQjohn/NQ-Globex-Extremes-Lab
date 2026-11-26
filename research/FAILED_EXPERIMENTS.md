@@ -368,3 +368,7 @@ Three RV shares plus availability did not improve the primary reference: values2
 ## 051 — local state-preserving LOO severity transport
 
 Active278/67 successes W1/W2 versus exact022andzero controls291/76. NegativeW1contrast -0.8382pp, CI95[-1.6119;-0.1273], W2 -0.5803pp[-1.3540;+0.1934]. Weights/state masses/neff unchanged, but transported positions, bandwidth and dependency changed. Audit600235OTHERrowexclusions/572920explicit4x4solves, no numerical fallback. Finite severity displacement reached78.14ATR in an extreme support scenario; no postscore clipping, ridge or predictor grid. This single local transport hypothesis is closed negative, not universal rejection of conditional distributions. Final2025+closed, caps unchanged, no production.
+
+## 052 — initial planned GDP/Personal Income and Outlays dates
+
+Calendar287/72 successes W1/W2 versus availability283/66, blank284/75, exact022baseline291/76. Main contrasts +0.2579pp[-0.5803;+1.0961] and +0.3868pp[-0.3224;+1.0961] do not establish robust gains. Three initial OMB editions supply775/1551validation dates; no unknown years filled or actualreschedules substituted. All72date facts independently visually checked. No family/year/proximity search under052. Final2025+closed, widths unchanged, no production.

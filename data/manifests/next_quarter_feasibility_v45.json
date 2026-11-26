@@ -1,0 +1,207 @@
+{
+  "version": "v45",
+  "purpose": "Metadata-only feasibility before price/value/performance analysis",
+  "source": "data/processed/databento_5m_all_contracts_2017_2024.parquet",
+  "source_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "source_rows": 873000,
+  "decoded_columns": [
+    "timestamp",
+    "available_at",
+    "contract"
+  ],
+  "source_schema": {
+    "timestamp": "timestamp[ns, tz=UTC]",
+    "contract": "large_string",
+    "instrument_id": "uint32",
+    "first_event": "timestamp[ns, tz=UTC]",
+    "last_event": "timestamp[ns, tz=UTC]",
+    "open": "double",
+    "high": "double",
+    "low": "double",
+    "close": "double",
+    "volume": "uint64",
+    "printed_seconds": "int64",
+    "bar_end": "timestamp[ns, tz=UTC]",
+    "available_at": "timestamp[ns, tz=UTC]"
+  },
+  "source_first_timestamp": "2017-01-02T23:00:00+00:00",
+  "source_last_timestamp": "2024-12-30T09:30:00+00:00",
+  "source_all_available_at_equals_timestamp_plus5min": true,
+  "source_manifest": "data/manifests/databento_preholdout_v2.json",
+  "source_manifest_sha256": "a2e2f8ae60d95381766c3e64d12b0219f9f75e5baaa8ac82144c39a26099f51d",
+  "snapshots": "data/processed/market_math_examples_v8.json",
+  "snapshots_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "snapshot_fields_used": [
+    "session",
+    "mode",
+    "contract",
+    "cutoff"
+  ],
+  "calendar": "configs/cme_nq_calendar_2017_2024_v2.csv",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "parser": "src/data/rollovers.py",
+  "parser_sha256": "2a434a0840f0e3c8f93677461c74e7edb7178b9549b42232e73d7b31374c1aae",
+  "code": "scripts/audit_next_quarter_feasibility_v45.py",
+  "code_sha256": "08078ac4ea158eebfe74fb6a215e91fc57d44c8aba0a045ea65b239fe6315b73",
+  "cohort_sessions": 1551,
+  "cohort_period": "2019-01-01 <= session < 2025-01-01; all frozen v8 midnight snapshots",
+  "mapping": "Existing expiry_key(front, cutoff)+3 calendar months; next symbol must occur in eligible observed prefix; not volume-selected",
+  "mapping_limits": "NQ[HMUZ] plus1/2digits; year resolved by as_of-relative nearest candidate in year-2..year+7; no certified instrument-definition security master; no-alias result limited to observed eligible prefixes",
+  "prefix": "Calendar session minimum segment start (18NY) to midnight; timestamp grid5min; both source available_at<=cutoff and timestamp+5min+assumed_lag<=cutoff",
+  "lag_variant": "60s research assumption borrowed from native research convention; not measured receipt latency; chosen before price/value/performance analysis",
+  "modes": {
+    "bar_end": {
+      "assumed_delivery_lag_seconds": 0,
+      "last_eligible_bar_start_ny": "23:55",
+      "sessions": 1551,
+      "expected_slots_per_session": {
+        "72": 1551
+      },
+      "expected_slot_total": 111672,
+      "front_any": 1550,
+      "front_full": 1545,
+      "next_any": 1543,
+      "paired_any": 1543,
+      "paired_full": 57,
+      "paired_last_eligible_slot": 380,
+      "paired_slot_total": 36500,
+      "paired_slot_quantiles": {
+        "0.0": 0.0,
+        "0.25": 11.0,
+        "0.5": 19.0,
+        "0.75": 30.0,
+        "1.0": 72.0
+      },
+      "ambiguous_next_alias_sessions": 0,
+      "duplicate_front_next_timestamp_rows": 0,
+      "mapping_errors": 0,
+      "by_year": {
+        "2019": {
+          "sessions": 258,
+          "paired_any": 253,
+          "paired_full": 5,
+          "paired_last_eligible_slot": 48,
+          "paired_slot_total": 4820
+        },
+        "2020": {
+          "sessions": 259,
+          "paired_any": 259,
+          "paired_full": 14,
+          "paired_last_eligible_slot": 69,
+          "paired_slot_total": 6216
+        },
+        "2021": {
+          "sessions": 259,
+          "paired_any": 259,
+          "paired_full": 10,
+          "paired_last_eligible_slot": 53,
+          "paired_slot_total": 6263
+        },
+        "2022": {
+          "sessions": 258,
+          "paired_any": 258,
+          "paired_full": 10,
+          "paired_last_eligible_slot": 79,
+          "paired_slot_total": 6846
+        },
+        "2023": {
+          "sessions": 258,
+          "paired_any": 257,
+          "paired_full": 8,
+          "paired_last_eligible_slot": 58,
+          "paired_slot_total": 5694
+        },
+        "2024": {
+          "sessions": 259,
+          "paired_any": 257,
+          "paired_full": 10,
+          "paired_last_eligible_slot": 73,
+          "paired_slot_total": 6661
+        }
+      }
+    },
+    "bar_end_plus_60s": {
+      "assumed_delivery_lag_seconds": 60,
+      "last_eligible_bar_start_ny": "23:50",
+      "sessions": 1551,
+      "expected_slots_per_session": {
+        "71": 1551
+      },
+      "expected_slot_total": 110121,
+      "front_any": 1550,
+      "front_full": 1545,
+      "next_any": 1543,
+      "paired_any": 1543,
+      "paired_full": 57,
+      "paired_last_eligible_slot": 358,
+      "paired_slot_total": 36120,
+      "paired_slot_quantiles": {
+        "0.0": 0.0,
+        "0.25": 11.0,
+        "0.5": 18.0,
+        "0.75": 30.0,
+        "1.0": 71.0
+      },
+      "ambiguous_next_alias_sessions": 0,
+      "duplicate_front_next_timestamp_rows": 0,
+      "mapping_errors": 0,
+      "by_year": {
+        "2019": {
+          "sessions": 258,
+          "paired_any": 253,
+          "paired_full": 5,
+          "paired_last_eligible_slot": 40,
+          "paired_slot_total": 4772
+        },
+        "2020": {
+          "sessions": 259,
+          "paired_any": 259,
+          "paired_full": 14,
+          "paired_last_eligible_slot": 68,
+          "paired_slot_total": 6147
+        },
+        "2021": {
+          "sessions": 259,
+          "paired_any": 259,
+          "paired_full": 10,
+          "paired_last_eligible_slot": 61,
+          "paired_slot_total": 6210
+        },
+        "2022": {
+          "sessions": 258,
+          "paired_any": 258,
+          "paired_full": 10,
+          "paired_last_eligible_slot": 69,
+          "paired_slot_total": 6767
+        },
+        "2023": {
+          "sessions": 258,
+          "paired_any": 257,
+          "paired_full": 8,
+          "paired_last_eligible_slot": 59,
+          "paired_slot_total": 5636
+        },
+        "2024": {
+          "sessions": 259,
+          "paired_any": 257,
+          "paired_full": 10,
+          "paired_last_eligible_slot": 61,
+          "paired_slot_total": 6588
+        }
+      }
+    }
+  },
+  "price_columns_decoded": 0,
+  "volume_columns_decoded": 0,
+  "target_fields_used": 0,
+  "holdout_price_rows_read": 0,
+  "fits": 0,
+  "performance_calculations": 0,
+  "limitations": [
+    "Missing bars are not zero trades or proof of capture failure",
+    "Raw unadjusted outright symbols; no continuous-series or rollover return adjustment inferred",
+    "Maturities2025 observed during2024 allowed; no timestamp2025+ decoded",
+    "Slot pairing establishes metadata coexistence, not synchronous last-trade price quality",
+    "Full source schema from footer only; raw licensed rows never exported"
+  ]
+}

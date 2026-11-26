@@ -817,3 +817,15 @@ Foret/adapteur partages exposes ; scalers, alignement, LOO avec intercept, grill
 
 
 052 phaseB avant scores :4130lignes nouvelles reconstruites independamment,72dates controlees contre tablesPDFvisuelles, touschamps/v aleursv8preserves. Source connue775fois par mode, annees2019/2021/2022 uniquement. SHA cache b11526c4..., editioninitiale/nonreschedule et octetshistoriquesnoncertifies explicitement conserves. Distancesdirections sans evenement restentNone ; sourcepublicationcompareecut avant datearrays. Aucun score nouveau, cachepriveignoreGit. Empreintesmodele/manifeste/cache inscrites avant secondgel. Les1551seances restent, caps ettestfinal inchanges.
+
+
+052 termine, gels97ff2e9 puisfe4a697 : calendrier initial GDP/Personal Income and Outlays sans nouveau maximum. Baselineexact022291/76,blank284/75,disponibilite283/66,calendrier287/72 succes W1/W2 (18.5042 %/4.6422 %). Calendrier moins disponibilite : +0.2579 pp IC95 [-0.5803;+1.0961] W1, +0.3868 pp [-0.3224;+1.0961] W2 ; aucun gain robuste.27gains/23pertes et998zoneschangees W1 ;20/14et1250 W2. Les deux scores restent sous leurs references globales.
+
+376tests reussis ;12408lignes/12360previsions auditees,9270sorties nouvelles et4635queries rejouees, erreur CDF0.4130lignes de variables preservees/reconstruites et72dates verifiees contre pages3PDF rendues ; known775/1551envalidation. Mois vides/doubles et directions absentes en annee connue preserves, all1551seances conservees. Octets historiques exacts restent noncertifies, initialplan seulement : aucune publication effective, reschedule, heure, surprise ou valeur GDP/PIO inventee.
+
+Foret/Scott partages discloses, masques/missingness, faitsvisuels, calendrier causal/bandes/grilles/CDF controles independamment. Aucun retuning famille/annee/proximite sous052, aucune validation externe. References022W1/031W2 conservees,30 %nonatteints, caps etfinalNQ2025+fermes/inchanges,aucuneproduction. Rapport MIDNIGHT_PLANNED_BEA_V44.
+
+
+Source feasibility v45, metadata only before values/models : existing all-contract5m cache873000rows is pre2025unadjusted outright data, same sourceSHA02a710...05353. Exact next-quarter label via existing expiry_key(front,cut)+3months, no volume selection or ambiguous observed alias. Across1551sessions, +60s assumed delivery leaves71slots;1543have paired data,57full,36120pairedslots. Missing slots are not zero trades or proof of capturefailure.
+
+Further metadata cross-check : five-minute last-event skew median95s/max299s shows closes must not be called synchronous. Existing primarynative5s cache can anchor front in floor(nextlast_event,5s) for34585/36120pairs across1543sessions, without any price/volume/target use. All bucket+5s+60s<=cut. This is a same5s-bucket proxy, not exact synchronous quotes or certified receipts/securitymaster. Both feasibility scripts/manifests preserved, no feature/model/performance constructed in these audits. No sourcepair selection or threshold chosen from performance.

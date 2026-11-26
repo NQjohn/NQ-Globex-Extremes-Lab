@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot 052 : dates initialement planifiées GDP/PIO, aucun nouveau maximum.
+376 tests réussis ; 12 408 lignes auditées, 72 dates et 9 270 nouvelles sorties reconstruites.
+Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test 2025+ fermé, aucune activation.
+[Rapport 052](reports/MIDNIGHT_PLANNED_BEA_V44.md).
+
 Dernier lot 051 : transport local des scénarios avec exclusion LOO, aucun nouveau maximum.
 360 tests réussis ; 9 306 lignes auditées et 600 235 exclusions de réponse contrôlées.
 Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**

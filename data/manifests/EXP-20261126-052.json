@@ -1,0 +1,58 @@
+{
+  "config_sha256": "9be58a7450a4714f9655d882d5433a5e635b2800c08eff793bde601b45bb8b73",
+  "feature_input": "data\\processed\\planned_bea_examples_v44.json",
+  "feature_input_sha256": "b11526c4f40b4730acbcb5f2c5e09f8b9e4285318b465c9eadda09c09465c5f2",
+  "feature_manifest": "data/manifests/planned_bea_features_v44.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_baseline__planned_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "716b286bbd0c111466be90edb9f225e5364829f6b54e0738fadbb4d0ee0ad532"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_baseline__planned_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "44f26c27aa2dd7152d7339137c8244bffa00a795fa6d9a3eda34ccf76ade653b"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_blank__planned_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "b9d9c51772f5750e82424ad7255b96143bb18ff8dcc0020581414a8b1b7d8282"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_blank__planned_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "228bb2e08a8e4438f5926ae7c4e555f674fac67b8a47eb31d7c1353183db1651"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_availability__planned_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "87a0a6d80a6161684bc38c53ca3168dadffbbf5f5b355da438ece5d5465290aa"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_availability__planned_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9d681dca40b6dc90a2d2d67bde59327df6887e22b7303933e3d5f052614155aa"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_calendar__planned_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e32379d6e9ec70042f9f36d4927d44a9c25d32c91601ee9530387e42980066ee"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-052_midnight_bea_calendar__planned_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "846e3650047e195d51815dac9891d395187c2e93e34d71b4907bfbb027661fa2"
+    }
+  ],
+  "model_source_manifests": []
+}
