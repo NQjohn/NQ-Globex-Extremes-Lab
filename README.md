@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot 050 : parts de variance de la dernière séance clôturée, aucun nouveau maximum.
+343 tests réussis ; 12 408 lignes auditées et 9 270 sorties nouvelles reconstruites.
+Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test 2025+ fermé, aucune activation.
+[Rapport 050](reports/MIDNIGHT_PRIOR_PHASE_V42.md).
+
 Dernier lot 049 : mélange de deux noyaux Scott conservés séparément, aucun nouveau maximum.
 322 tests réussis ; 12 408 lignes auditées, 6 180 sorties de mélange et 72 ajustements mensuels reconstruits.
 Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**

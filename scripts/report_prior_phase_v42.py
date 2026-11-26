@@ -1,5 +1,6 @@
 """Last closed session variance-shape experiment, all-session comparisons."""
 import json,sys
+from collections import Counter
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from scripts.report_honest_v11 import main as base_report,read,hits
@@ -15,10 +16,19 @@ def main():
     base_report(EXP,STEM,'Last closed session variance shares — v42',refs,report_date='26 novembre 2026')
     summary=read(f'results/{STEM}_SUMMARY.json')
     audit=read(f'results/{EXP}_PHASE_VERIFICATION.json')
+    feature_manifest=read('data/manifests/prior_phase_features_v42.json')
+    examples=[r for r in read(feature_manifest['output'])
+              if r['mode']=='midnight' and '2019-01-01'<=r['session']<='2024-12-31']
+    available=sum(r['features']['prior_phase_available']==1 for r in examples)
+    missing_reasons=dict(Counter(r['prior_phase_reason'] for r in examples if r['features']['prior_phase_available']==0))
+    assert len(examples)==1551
     lines=['','## Matched phase-profile comparisons','',
         'The main contrast values minus availability preserves source missingness and model dimension.',
         'Blank minus baseline measures the effect of added blank columns; availability minus blank adds source availability.',
+        'Availability minus blank changes the explicit flag and the three missing-value indicators carrying that same availability information; it is not a flag-only coefficient test.',
         'Three shares describe the last closed session, normalized by its total realized variance. The remaining share is implicit.',
+        f'The new context is available on {available} of 1551 eligible validation sessions; missing context uses the original imputation and does not omit publications.',
+        f'Context missing reasons on this same validation denominator: {json.dumps(missing_reasons,sort_keys=True)}.',
         'No current-session target or completed midnight-start bar is an input.','',
         '| Comparison | Cap | Gained / lost | Changed zones | Joint delta pp | CI95 pp |',
         '|---|---|---:|---:|---:|---|']
@@ -52,7 +62,9 @@ def main():
         'Final NQ2025+ closed, widths unchanged, no production activation.']
     with (ROOT/f'reports/{STEM}.md').open('a',encoding='utf-8') as f:f.write('\n'.join(lines)+'\n')
     summary.update(matched_comparisons=comparisons,annual_all_methods=annual,
-                   primary_coverage_denominator=1551,phase_verification=audit)
+                   primary_coverage_denominator=1551,phase_verification=audit,
+                   prior_context_available_validation_sessions=available,prior_context_missing_validation_reasons=missing_reasons,
+                   source_feature_manifest=feature_manifest)
     (ROOT/f'results/{STEM}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
 
 

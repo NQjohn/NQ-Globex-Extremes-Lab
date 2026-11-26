@@ -1,0 +1,8 @@
+{
+  "experiment_id": "EXP-20261126-050",
+  "matched_outputs_recomputed": 9270,
+  "ready_model_queries": 4635,
+  "max_rectangle_mass_error": 0.0,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Forest and Scott replay shared; input masking, bandwidth, candidate grid and CDF arithmetic independently checked"
+}

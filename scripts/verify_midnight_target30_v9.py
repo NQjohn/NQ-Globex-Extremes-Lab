@@ -75,6 +75,10 @@ TIME_FIELDS = (
     'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
+    'prior_phase_source_session','prior_phase_source_contract','prior_phase_source_end',
+    'prior_phase_source_latest','prior_phase_available_at','prior_phase_reason',
+    'prior_phase_expected_bars','prior_phase_observed_bars','prior_phase_outside_bars',
+    'prior_phase_ignored_pause_bars','prior_phase_calendar_verified',
     'session', 'mode', 'cutoff', 'end', 'contract', 'anchor', 'atr', 'valid',
     'training_valid', 'input_reason', 'volatility_missing_age', 'volatility_policy',
     'observed', 'hod', 'lod', 'future_hod', 'future_lod', 'feature_source_latest',

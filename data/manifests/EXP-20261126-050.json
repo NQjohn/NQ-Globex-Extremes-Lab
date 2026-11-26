@@ -1,0 +1,58 @@
+{
+  "config_sha256": "c6d95730c67ccdf7bf07859ffb6c71bc196de6b6ccb11ea670e5f6d5323501e2",
+  "feature_input": "data\\processed\\prior_phase_examples_v42.json",
+  "feature_input_sha256": "2cf9efddc747881be454e18d8cf494cb72bcb9ce3a04ef4fed9374b781492467",
+  "feature_manifest": "data/manifests/prior_phase_features_v42.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_baseline__prior_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "b8326a9cd813106ab9ee10a9ffd6d0ad4016d4da8dd1ac712fb74b07b388fd95"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_baseline__prior_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5edd1f678fa467f89852acc65fd8187bd71da7000751020d62fd6c75c84d5258"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_blank__prior_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ef15084d2dabab2e1e4c9a5c9ccf3d2359dcc8dd5863abcab947c4633e24e072"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_blank__prior_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d64689b1fd37c0d3413df4501094ab8b7bb6bf6dff8e2c16098240392ac0ccfb"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_availability__prior_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "24e6edcc93da1f294b4abb7ba9351fbb5cf6f8c8b1145b378025b1a0963d574e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_availability__prior_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "7d1055e2f24bf00e8584e71fddd0d49cfb7b10e4f3175438c927e5b86a240310"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_values__prior_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a7f8e7c75686a5a19d7982f060d434b08385a2f0f942f08b80b7385a013247e4"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-050_midnight_phase_values__prior_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "5f3fd0f68392c11e92ce71e9344394b9f56c96dc1f7c74bc35e5b34d083e58ea"
+    }
+  ],
+  "model_source_manifests": []
+}

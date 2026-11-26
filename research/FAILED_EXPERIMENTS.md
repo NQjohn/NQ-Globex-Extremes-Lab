@@ -360,3 +360,7 @@ Diagnostics sur1528ciblesconnues seulement : Brier brut0.51516226, biaisproj0.51
 ## 049 — separate original Scott kernels, archived scalar likelihood stacking
 
 Fixed half-mixture273/81 successes W1/W2; learned scalar268/82 on all1551 sessions. Original022control291/76, original027compact262/86. No new best and no30percent. Density objective need not align with fixed-cap joint coverage. Each source retained its own bandwidth/support; mixture candidate-grid union shared between fixed/learned. True structural zeros remained zero. Do not retune alpha window/ridge/source library under049. Source/model/calendar/receipt limitations and repeatedly reused validation remain. Final2025+closed, widths unchanged, no production.
+
+## 050 — prior closed-session variance phase shares
+
+Three RV shares plus availability did not improve the primary reference: values279/78 successes W1/W2, availability control285/73, blank282/69, exact022baseline291/76. Main contrasts have intervals including zero. Prior context available1506/1551 sessions; missing context did not exclude forecasts. This is a negative result for the frozen representation and method, not proof that every prior-session variable is useless. No further phase/window/feature tuning under050. Final2025+closed, caps unchanged, no production.

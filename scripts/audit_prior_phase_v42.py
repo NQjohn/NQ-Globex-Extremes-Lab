@@ -185,6 +185,7 @@ def main():
                 for key in ['hod_zone','lod_zone','width_cap','state_probabilities']:
                     assert np.array_equal(prediction[key],stored[key]),(kind,wm,current['session'],key)
                 bands=manual_bandwidth(model.y,model.w,current['atr'])
+                assert abs(float(1/np.sum(model.w**2))-stored['effective_support'])<1e-10
                 assert np.allclose(bands,stored['kernel_bandwidth_atr'],rtol=0,atol=1e-12)
                 high,low=manual_candidates(model.y,model.w,query,wm)
                 scores=manual_scores(model.y,model.w,bands,query,wm,high,low)

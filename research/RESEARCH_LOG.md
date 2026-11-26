@@ -785,3 +785,13 @@ Cadence du premier cutoff publiable mensuel, cache intra-mois, metadonnees de co
 
 
 050 phase B avant scores : nouvelles variables reconstruites independamment pour les 4130 lignes, tous champs et features historiques preserves. SHA cache 2cf9efdd... ;1989 profils disponibles par mode sur2065,76manquants (1sansprecedent,33contratsdifferents,42qualitepriorinvalide). Aucun recul vers une source ancienne ;2019 profils de source admis avant appariement de contrat courant. Grilles, pauses, increments, parts et metadonnees controles ;1551 seances de validation conservees, aucune nouvelle couverture calculee. Cache prive ignore Git. Empreintes source/manifeste/modele en configuration avant second gel.
+
+
+050 revue croisee pendant execution : audit seul renforce avant lancement pour parite des metadonnees source des journaux et verification du support effectif ; rapport distingue le flag explicite et les trois indicateurs de valeurs manquantes. Disponibilite rapportee sur les 1551 seances de validation, sans sous-cohorte de performance. Aucun modele, source, hyperparametre ou cache change apres gel. Resultats bruts : baseline291/76, blank282/69, disponibilite285/73, valeurs279/78 succes W1/W2. Audits en cours avant rapport definitif.
+
+
+050 termine, gels 0990ac0 puis a575613 : parts horaires de variance de la derniere seance cloturee sans nouveau maximum. Baseline exact022 :291/76 succes W1/W2 ; blank :282/69 ; disponibilite :285/73 ; valeurs :279/78 (17.9884 %/5.0290 %). Valeurs moins disponibilite : -0.3868 pp IC95 [-1.1622;+0.3868] W1, +0.3224 pp [-0.3868;+1.0316] W2. Aucun gain robuste. Les differences modifient1012/1270paires de zones, avec17gains/23pertes W1 et19/14 W2.
+
+343 tests reussis dont21nouveaux.4130lignes de variables reconstruites independamment, tous champs et valeurs historiques preserves. Sur1551seances de validation, contexte disponible1506fois ;45absences (24contratsdifferents,21qualitepriorinvalide). Aucune substitution ancienne ni omission de publication pour absence du contexte. Grille/pauses/domaine ferme avant qualite, increments sans gap ni roll, parts et metadonnees controles.
+
+Audit final :12408lignes,12360previsions,9270sorties nouvelles et4635queries de modele rejouees, erreur CDF maximale0. Baseline exact022, regles de caps/ticks/publication et metriques annuelles/etats/futur controles. Replay foret/Scott partage et masques/bandes/grilles/CDF independants explicites ; pas validation externe. Aucun retuning sous050, ni nouvelle certification du calendrier. References022W1/031W2 conservees,30 %nonatteints,test final2025+ferme,caps inchanges,aucune production. Rapport MIDNIGHT_PRIOR_PHASE_V42.
