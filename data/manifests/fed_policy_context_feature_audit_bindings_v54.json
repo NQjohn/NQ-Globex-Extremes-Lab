@@ -1,0 +1,64 @@
+{
+  "schema": "FED_POLICY_CONTEXT_FEATURE_AUDIT_BINDINGS_V54",
+  "freeze_commit": "d7cdf486e477345978585e4b3f7bc5cec08f8d46",
+  "inputs": {
+    "parent_input": {
+      "path": "data/processed/market_math_examples_v8.json",
+      "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+    },
+    "parent_manifest": {
+      "path": "data/manifests/market_math_features_v8.json",
+      "sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f"
+    },
+    "parent_groups": {
+      "path": "configs/market_math_feature_groups_v8.json",
+      "sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9"
+    },
+    "private_ledger": {
+      "path": "data/processed/fed_source_candidate_versions_v54.json",
+      "sha256": "366495c3c331328258e8d3a202bdfbe8a6f9f242606cfd19ed36c0e7af6e9288"
+    },
+    "ledger_proof": {
+      "path": "data/manifests/fed_source_independent_proof_v54.json",
+      "sha256": "c6f7f71dbaa396838955294b35bbfe3ebd6040164d3fe449c24934fad4c7a750"
+    },
+    "required_midnights": {
+      "path": "data/manifests/cpi_required_midnights_v51.json",
+      "sha256": "c19b0288e286c4d044e1d5f6b6a7b01a8817264709967d4bc6295ef14bd7980d"
+    },
+    "global_verification": {
+      "path": "results/FED_POLICY_SOURCE_GLOBAL_VERIFICATION_V54.json",
+      "sha256": "98dd85d085a7ddae17a71d73a14de6eaef83c373532d4b788caffbfe239279c0"
+    },
+    "features": {
+      "path": "data/processed/fed_policy_context_examples_v54.json",
+      "sha256": "81ce51bc87fb1f9e1aac2af8409b74e1f24deaf6cf33d3332507c664d03e5f21"
+    },
+    "feature_groups": {
+      "path": "configs/fed_policy_context_feature_groups_v54.json",
+      "sha256": "97c4f442a9bab22f7059929ca2ed385a8b4db0ab96fa3298a28090e4d4bf0cdf"
+    },
+    "feature_manifest": {
+      "path": "data/manifests/fed_policy_context_features_v54.json",
+      "sha256": "2f9df51a3142c1dc7f439fae2d23ee1e916356c25a80bbf965c699c50e7c940e"
+    }
+  },
+  "frozen_code_hashes": {
+    "src/data/fed_policy_v54.py": "b44252bf90756875decd6503dbfe24ba2df2e0b8aa1a6ed99994def7b52d502c",
+    "src/features/fed_policy_context_v54.py": "ace0c8b6e1db84bdb036cffbeb45522a042821eacfe04004f4cfd07237b75835",
+    "scripts/build_fed_policy_context_v54.py": "6765f215c10cf03d6c6c9e31a2c2a261db344e15baef1051308b6863d37abfb4",
+    "scripts/audit_fed_policy_context_v54.py": "c00ec6169d1bc54657a985405b14d106953fa10f09665b5e491c0432ca55adbc",
+    "tests/test_fed_policy_context_builder_v54.py": "fd30b1bac1305c6b8f156a89c43828a2bc557201e2bc089ee7c365527ddacf2e",
+    "tests/test_audit_fed_policy_context_v54.py": "6f7b03fc73ddb7c229ce547dc9d06189ac7c7ecf386b91ba3782bae37046db22",
+    "configs/fed_policy_context_build_v54.json": "85d275dd8d3c2a6099553c2f123c654e83d9810e68e585ba76fa2b18aae04980",
+    "docs/FED_POLICY_CONTEXT_BUILD_V54_PROTOCOL.md": "a0960e11a206b2690e9b26c945cc1843a41c5d98e86632f6f15af8a246571531",
+    "docs/FED_POLICY_CONTEXT_BUILD_V54_INDEPENDENT_REVIEW.md": "8e04da5bb5ef8f29b97b4c595b0f159ec1c5f2ea5cb0ec6fc00236542dee8e66",
+    "docs/FED_POLICY_SOURCE_ADMISSION_V54.md": "184817f3ce059f422c2ddabb3c3142de190beaf140d34f9052fa33084173e20e",
+    "scripts/audit_fed_source_v54.py": "96b55e6671ac2bf08f17600c336084439521af74bb2637b2f1ef370e2b029bbd",
+    "tests/test_audit_fed_source_v54.py": "4ca9bd5c867270b13de388763c09d833fa5048f26574b5acf46566622db52d78",
+    "docs/FED_POLICY_GLOBAL_SOURCE_AUDIT_V54_PROTOCOL.md": "0ff4838402b46293dca6185f2825906c6ed4ddc590fed2fd2afe48b28f54a3a5",
+    "scripts/verify_fed_source_proof_v54.py": "8f2995e0676149b7d1a07c369e88b60dd886616e7f6b7099c1fa34513dbd58d5",
+    "tests/test_verify_fed_source_proof_v54.py": "b905072f64b1d310ffbdb28496c70ed2e6f4ef666d7c00892cdd528c833cb860",
+    "docs/FED_POLICY_SOURCE_PROOF_VERIFIER_V54_PROTOCOL.md": "0fdffd5478c2e3cddf9c439754039c86e6cd56b599e35c4b4242de607d4eebf8"
+  }
+}

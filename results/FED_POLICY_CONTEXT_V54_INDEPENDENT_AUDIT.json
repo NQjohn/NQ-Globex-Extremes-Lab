@@ -1,0 +1,22 @@
+{
+  "schema": "FED_POLICY_CONTEXT_INDEPENDENT_AUDIT_V54",
+  "freeze_commit": "d7cdf486e477345978585e4b3f7bc5cec08f8d46",
+  "audit_passed": true,
+  "counts": {
+    "rows": 4130,
+    "midnight_rows": 2065,
+    "globex_rows": 2065,
+    "training_midnights": 514,
+    "validation_rows": 1551,
+    "all_legacy_fields_and_cutoffs_preserved": true
+  },
+  "errors": [],
+  "private_audit_sha256": "2b69dc4a374a5b2912054d54ccce01536a388e95cbb4e7dd16f154b5e23e7799",
+  "global_verification_sha256": "98dd85d085a7ddae17a71d73a14de6eaef83c373532d4b788caffbfe239279c0",
+  "evidence_level": "conditional dated-primary-text documentary support",
+  "historical_publisher_bytes_certified": false,
+  "visual_verification": "PENDING",
+  "fits": 0,
+  "scores": 0,
+  "production_allowed": false
+}
