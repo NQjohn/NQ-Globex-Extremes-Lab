@@ -1,0 +1,58 @@
+{
+  "config_sha256": "1da7d1c650563f47f2c95020ef8c544dd571ab20a49cedf43d0e1431bf46a20b",
+  "feature_input": "data\\processed\\close_drawdown_examples_v53.json",
+  "feature_input_sha256": "d9e01f9d634670200f81f3a46c91f4c039ccc9e96d728b76938ad3b75b8cd4f0",
+  "feature_manifest": "data/manifests/close_drawdown_features_v53.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_baseline__close_drawdown_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0b9d3fdffcef878014474ef2b460e98a89280445e8f71196fb4ba8c4be349b19"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_baseline__close_drawdown_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "77c61fde99aba97a06b537804373e3adfa873e3e9fa8bdeb18e89edf7a5bdc65"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_blank__close_drawdown_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "40077628b32c19ee5e5122e95385fba6e0c51923283f1fd6cb167d32628b6756"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_blank__close_drawdown_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "3997e50fc60a89b0bbace0952cc5ca6dbba9d07f58efcae6894596dcc2efcb3e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_quality__close_drawdown_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "3c7e66079bda66693a04db6f5324239a4207718361541d1e729f24bc2d3b9840"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_quality__close_drawdown_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e07b816c57aae5de8b6d92cd45b5b5dc517390c44be3d1d018ec075e9410bd30"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_values__close_drawdown_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "db5de184dea3510b3d0f24ea908b735234434d2a4962ea8488b441b86bf8a973"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-060_midnight_close_drawdown_values__close_drawdown_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "447920cd6838a2c15a708e155b0721a4f6981b2a3162c6f50eb8f0215d8412ec"
+    }
+  ],
+  "model_source_manifests": []
+}
