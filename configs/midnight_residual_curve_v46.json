@@ -1,0 +1,90 @@
+{
+  "experiment_id": "EXP-20261126-054",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_RESIDUAL_CURVE_V46_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/next_curve_examples_v45.json",
+  "feature_groups_file": "configs/next_curve_feature_groups_v45.json",
+  "feature_manifest": "data/manifests/next_curve_features_v45.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "fixed_curve_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "next_curve"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "residual_curve_baseline",
+      "residual_curve_blank",
+      "residual_curve_quality",
+      "residual_curve_values"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Only closed source forecast errors calibrate current bands; source references chosen on consulted validation",
+    "W2 source inherits native60s delay assumption, historical receipts not certified",
+    "New residual scenarios are model distributions, not fabricated observations; original zones unchanged",
+    "One distinct residual-conditioning stage hypothesis, crossing already consulted031 and053 trials; not independent confirmation or new market information",
+    "Current-prefix next-maturity proxy has fixed assumed60second latency; no certified receipt times or security master",
+    "Historical curve context joins each original022W1/027W2 source at its own publication; no recursive031 sources or invented pre2019 forecasts",
+    "Main contrast values minus quality preserves complete missingness, flag, pair fraction and age; no further curve or stage ablation if negative"
+  ],
+  "model_factories": {
+    "residual_curve_baseline": {
+      "module": "src.models.residual_curve_v46",
+      "class": "ResidualCurveCalibration",
+      "pass_columns": false,
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "residual_curve_blank": {
+      "module": "src.models.residual_curve_v46",
+      "class": "ResidualCurveCalibration",
+      "pass_columns": false,
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "residual_curve_quality": {
+      "module": "src.models.residual_curve_v46",
+      "class": "ResidualCurveCalibration",
+      "pass_columns": false,
+      "kwargs": {
+        "kind": "quality"
+      }
+    },
+    "residual_curve_values": {
+      "module": "src.models.residual_curve_v46",
+      "class": "ResidualCurveCalibration",
+      "pass_columns": false,
+      "kwargs": {
+        "kind": "values"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "reference_experiment": "EXP-20261125-031",
+  "reference_experiment_sha256": "9e52db4d6bb66f18bb49fedc95bcd03a650e776102799c896b90b230beea8b73",
+  "next_curve_feature_sha256": "eab944923ca3c78a224b5ec81b3771c558cca2b06dd11b597b3dad7cead632ba",
+  "next_curve_manifest_sha256": "a6706ffa7a74d93f478eb191e5773f5288b1efdee392e4afb40ebac2e959f1bb",
+  "residual_curve_model_sha256": "0ef01abe2dcf492fbcb7daed36e4aa81f2475f1b0834864c287e177ae6ab2ab9"
+}

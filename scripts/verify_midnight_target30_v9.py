@@ -65,6 +65,7 @@ CONFIGS = {
     'EXP-20261126-051': 'configs/midnight_local_transport_v43.json',
     'EXP-20261126-052': 'configs/midnight_planned_bea_v44.json',
     'EXP-20261126-053': 'configs/midnight_next_curve_v45.json',
+    'EXP-20261126-054': 'configs/midnight_residual_curve_v46.json',
 }
 TIME_FIELDS = (
     'next_curve_source_latest','next_curve_source_available_at',
@@ -415,7 +416,8 @@ def source_libraries(manifest):
         permitted = set()
         for source in entries:
             filename = normalized(source['file'])
-            context_cache = filename == 'data/processed/market_math_examples_v8.json'
+            current_input=normalized(manifest['feature_input'])
+            context_cache = filename in {'data/processed/market_math_examples_v8.json',current_input}
             if source.get('origin_manifest') is not None:
                 assert sha(source['origin_manifest'])==source['origin_manifest_sha256']
                 origin=read(source['origin_manifest'])
@@ -431,7 +433,14 @@ def source_libraries(manifest):
             hashes[filename] = source['sha256']
             permitted.add(filename)
             if context_cache:
-                assert source['sha256'] == manifest['feature_input_sha256'], 'Unrecognized publication context source'
+                if filename==current_input:
+                    assert source['sha256']==manifest['feature_input_sha256']
+                else:
+                    # A frozen augmented input may retain the original v8 context
+                    # used by its archived forecaster; verify that exact ancestry.
+                    feature_spec=read(manifest['feature_manifest'])
+                    assert normalized(feature_spec['input'])==filename
+                    assert feature_spec['input_sha256']==source['sha256']
                 continue
             if filename not in source_rows:
                 rows = read(source['file'])
@@ -463,6 +472,11 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('054'):
+        assert sha('src/models/residual_curve_v46.py')==cfg['residual_curve_model_sha256']
+        assert manifest['feature_input_sha256']==cfg['next_curve_feature_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['next_curve_manifest_sha256']
+        assert sha('results/EXP-20261125-031.json')==cfg['reference_experiment_sha256']
     if exp.endswith('053'):
         assert sha('src/models/next_curve_v45.py')==cfg['next_curve_model_sha256']
         assert manifest['feature_input_sha256']==cfg['next_curve_feature_sha256']
@@ -593,13 +607,13 @@ def main(exp):
         for feature in feature_sets
         if feature in cfg.get('features_for_method', {}).get(method, [feature])
         for wm in cfg['width_models']}
-    if copied_expert_experiment or exp.endswith('031'):
+    if copied_expert_experiment or exp.endswith(('031','054')):
         assert set(libraries) == {model for model, _ in expected_keys}
         assert source_hashes, 'Direct expert selection requires a hashed source library'
     else:
         assert not libraries
     residual_ends={}
-    if exp.endswith('031'):
+    if exp.endswith(('031','054')):
         for filename,records in sources.items():
             residual_ends[filename]=np.array([timestamp(r['end']).value for sid,r in sorted(records.items())
                 if r.get('hod') is not None and r.get('lod') is not None and r.get('hod_zone') is not None and r.get('lod_zone') is not None],dtype=np.int64)
@@ -896,7 +910,7 @@ def main(exp):
                 if not row.get('fallback'):
                     assert row['pool_uniform_prior_share']==.05
                     assert 1-1e-9<=row['pool_effective_support']<=row['training_samples']+1e-8
-            if exp.endswith('031'):
+            if exp.endswith(('031','054')):
                 assert row['expert_library_sha256']==libraries[model]['sha256']
                 source_exp,source_model=row['source_residual_reference'].split('/',1)
                 filename=f'data/processed/{source_exp}_midnight_{source_model}_{wm}_journal.json'
@@ -1126,6 +1140,13 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'next-maturity baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('054') and model=='residual_curve_baseline__fixed_curve_context':
+            previous=read(f'data/processed/EXP-20261125-031_midnight_residual_conditional__fixed_residual_context_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'residual conditional031 baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-031',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1134,6 +1155,7 @@ def main(exp):
     if exp.endswith('051'):assert len(controls)==4
     if exp.endswith('052'):assert len(controls)==2
     if exp.endswith('053'):assert len(controls)==2
+    if exp.endswith('054'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}

@@ -1,0 +1,13 @@
+{
+  "experiment_id": "EXP-20261126-054",
+  "tests_passed_before_scores": 428,
+  "new_tests": 22,
+  "original_source_libraries_checked": 2,
+  "original_source_files": 3,
+  "augmented_source_files": 4,
+  "source_forecast_journals": 2,
+  "ancestry_preflight": "passed",
+  "forecasts_generated": 0,
+  "holdout_price_rows_read": 0,
+  "new_validation_coverage_calculated": false
+}
