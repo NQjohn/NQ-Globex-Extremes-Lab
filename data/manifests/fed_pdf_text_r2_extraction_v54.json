@@ -1,0 +1,1120 @@
+{
+  "schema": "FED_PDF_TEXT_R2_EXTRACTION_V54",
+  "freeze_commit": "c22afa256126e56a31d2ae65668ab600ce008a50",
+  "pdf_r0_freeze": "67b897106f0b1b88d0c4cc2cf20ee251119e5645",
+  "input_hashes": {
+    "src/data/fed_policy_pdf_v54.py": "dc6d07dd867e5014c4e1596c89786047868c4d4539c1195b947daff0099164d0",
+    "src/data/fed_policy_v54.py": "b44252bf90756875decd6503dbfe24ba2df2e0b8aa1a6ed99994def7b52d502c",
+    "data/manifests/fed_policy_version_pdf_format_review_v54.json": "239c225c2085500e5e04a700af05e33f61418ee2bcedc18bbd45669db55f52c9",
+    "data/processed/fed_primary_candidates_2016_2024_v54r1_comparator_R2.json": "5076bdd46d90a7002c6d33c29400dabeb624ea7b6ed9ca923396883bcc6a5c18",
+    "data/manifests/fed_primary_extraction_2016_2024_v54r1_comparator_R2.json": "339749798c9431c919ff9282e10f9c1504212dc213f6e75c9a847ee439928730"
+  },
+  "evidence_level": "conditional dated-primary-text documentary support",
+  "visual_verification": "PENDING",
+  "layout_certificate": false,
+  "historical_bytes_certificate": false,
+  "readiness": false,
+  "global_audit_passed": false,
+  "policy_events_built": 0,
+  "features_built": false,
+  "fits": 0,
+  "scores": 0,
+  "records": [
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+      "announcement_date": "2018-01-31",
+      "capture_file": "data/raw/public_fed_v54/version_review/20180131_official_pdf_scope.tool.json",
+      "wrapper_sha256": "9749d9b38182165430297e45bfb63ed1d6b8f7bd93449d57400834ebe8bb6041",
+      "decoded_string_sha256": "8454df17b3d0dac9f043e64f7f202575dac6a227dd94e76fb20cc2b972d79a8d",
+      "readiness": false,
+      "visual_verification": "PENDING",
+      "independent_field_review": "PENDING",
+      "status": "pair_agrees_pending_independent_proof",
+      "both_bound_pair_agreement": true,
+      "source_kind": "combined_statement_then_mutable_implementation",
+      "route": "primary_statement_operative",
+      "route_locators": [
+        {
+          "line": 16,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 17,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 18,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        }
+      ],
+      "printed_header_locators": [
+        {
+          "line": 0,
+          "page": 0
+        },
+        {
+          "line": 25,
+          "page": 0
+        },
+        {
+          "line": 37,
+          "page": 1
+        },
+        {
+          "line": 70,
+          "page": 2
+        }
+      ],
+      "rendered_page_spans": [
+        {
+          "line": 0,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 1,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 2,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 3,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 4,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 5,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 6,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 7,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 8,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 9,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 10,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 11,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 12,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 13,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 14,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 15,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 16,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 17,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 18,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 19,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 20,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 21,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 22,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 23,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 24,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 25,
+          "start_page": 0,
+          "end_page": 1
+        },
+        {
+          "line": 26,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 27,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 28,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 29,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 30,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 31,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 32,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 33,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 34,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 35,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 36,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 37,
+          "start_page": 1,
+          "end_page": 2
+        },
+        {
+          "line": 38,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 39,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 40,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 41,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 42,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 43,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 44,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 45,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 46,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 47,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 48,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 49,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 50,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 51,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 52,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 53,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 54,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 55,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 56,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 57,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 58,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 59,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 60,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 61,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 62,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 63,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 64,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 65,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 66,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 67,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 68,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 69,
+          "start_page": 2,
+          "end_page": 2
+        },
+        {
+          "line": 70,
+          "start_page": 2,
+          "end_page": 3
+        },
+        {
+          "line": 71,
+          "start_page": 3,
+          "end_page": 3
+        },
+        {
+          "line": 72,
+          "start_page": 3,
+          "end_page": 3
+        },
+        {
+          "line": 73,
+          "start_page": 3,
+          "end_page": 3
+        },
+        {
+          "line": 74,
+          "start_page": 3,
+          "end_page": 3
+        },
+        {
+          "line": 75,
+          "start_page": 3,
+          "end_page": 3
+        },
+        {
+          "line": 76,
+          "start_page": 3,
+          "end_page": 3
+        }
+      ],
+      "pages": 4,
+      "lines": 77,
+      "provenance": {
+        "initial_pdf_candidate": {
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+          "event_date": "2018-01-31",
+          "admissible_at": "2018-02-01T00:00:00-05:00",
+          "evidence": "conditional dated primary text"
+        },
+        "later_html_update_candidate": {
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+          "event_date": "2018-02-01",
+          "admissible_at": "2018-02-02T00:00:00-05:00",
+          "explanation": "unknown; not asserted target correction"
+        },
+        "directive_effective_date": null,
+        "policy_events_constructed": false
+      },
+      "html_wrapper_sha256": "ab85fbc9dba2c6396e737b6b99ae8714e3f10f0878ba16912dc29187f4f31de5",
+      "html_decoded_string_sha256": "4c67bc11078c4c7f20912b03ab33ad1ba3db58a05dc693193ead481308970dd3"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191011a1.pdf",
+      "announcement_date": "2019-10-11",
+      "capture_file": "data/raw/public_fed_v54/version_review/20191011_official_pdf_scope.tool.json",
+      "wrapper_sha256": "40639d62f90bd8f9c3e2d8ea9f0e9f40e5db2c16cc61ad890b9d914a70467588",
+      "decoded_string_sha256": "bc36213c157cf3bdc1ca192917d8aed01f8d5d57940374d8ec3e8bd4ec6cd0a6",
+      "readiness": false,
+      "visual_verification": "PENDING",
+      "independent_field_review": "PENDING",
+      "status": "pair_agrees_pending_independent_proof",
+      "both_bound_pair_agreement": true,
+      "source_kind": "primary_technical_statement",
+      "route": "primary_authorized_domestic_directive",
+      "route_locators": [
+        {
+          "line": 25,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 26,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 27,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 28,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 29,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 30,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 31,
+          "page": 0,
+          "page_span": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 32,
+          "page": 0,
+          "page_span": [
+            0,
+            1
+          ]
+        },
+        {
+          "line": 33,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 34,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 35,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 36,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 37,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 38,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 39,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 40,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 41,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 42,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 43,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 44,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 45,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 46,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 47,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 48,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 49,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 50,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 51,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 52,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 53,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 54,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 55,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 56,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 57,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        },
+        {
+          "line": 58,
+          "page": 1,
+          "page_span": [
+            1,
+            1
+          ]
+        }
+      ],
+      "printed_header_locators": [
+        {
+          "line": 1,
+          "page": 0
+        }
+      ],
+      "rendered_page_spans": [
+        {
+          "line": 0,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 1,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 2,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 3,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 4,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 5,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 6,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 7,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 8,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 9,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 10,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 11,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 12,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 13,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 14,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 15,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 16,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 17,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 18,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 19,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 20,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 21,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 22,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 23,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 24,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 25,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 26,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 27,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 28,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 29,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 30,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 31,
+          "start_page": 0,
+          "end_page": 0
+        },
+        {
+          "line": 32,
+          "start_page": 0,
+          "end_page": 1
+        },
+        {
+          "line": 33,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 34,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 35,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 36,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 37,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 38,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 39,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 40,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 41,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 42,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 43,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 44,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 45,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 46,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 47,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 48,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 49,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 50,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 51,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 52,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 53,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 54,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 55,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 56,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 57,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 58,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 59,
+          "start_page": 1,
+          "end_page": 1
+        },
+        {
+          "line": 60,
+          "start_page": 1,
+          "end_page": 1
+        }
+      ],
+      "pages": 2,
+      "lines": 61,
+      "provenance": {
+        "initial_pdf_candidate": {
+          "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191011a1.pdf",
+          "event_date": "2019-10-11",
+          "admissible_at": "2019-10-12T00:00:00-04:00",
+          "evidence": "conditional dated primary text"
+        },
+        "later_html_update_candidate": {
+          "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+          "event_date": "2019-10-15",
+          "admissible_at": "2019-10-16T00:00:00-04:00",
+          "explanation": "unknown; not asserted target correction"
+        },
+        "directive_effective_date": "2019-10-15",
+        "policy_events_constructed": false
+      },
+      "html_wrapper_sha256": "bf014563ef53b2270968d3bd139b171cccdf4ffd6cd4f187ccd369ae1b0c2cfd",
+      "html_decoded_string_sha256": "9090127913d2a153b2a4f47696f2ef7a7715cd59997d6c2b59974521dfd8651d"
+    }
+  ],
+  "private_sha256": "afc1c50450459c999b3e6fac78028f83ffb94a82957fd22f3d2ec3acee0ec7de",
+  "script_sha256": "2dde1b6aadafee31bc04c3320824c132e94e98d580492fc806c8de30fecfe297",
+  "attempted": 2,
+  "agreed": 2,
+  "failed": 0,
+  "limitations": [
+    "No layout/publisher-byte/receipt certificate.",
+    "HTML updates unexplained; no absence claim.",
+    "Independent field identity, applicable correction review and ALL2065 joins remain pending."
+  ]
+}

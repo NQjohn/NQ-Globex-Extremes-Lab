@@ -1,0 +1,1341 @@
+{
+  "schema": "FED_SOURCE_AUDIT_MASKED_LEADIN_FORMAT_V54",
+  "purpose": "Root-authorized format-only scan of already captured75 primaryHTML sources; no rate parsing or source-audit invocation",
+  "digits_masked_before_output": true,
+  "numerical_target_suffixes_included": false,
+  "rate_fields_cast": 0,
+  "source_count": 75,
+  "operative_anchors": 73,
+  "authorization_anchors": 2,
+  "unique_full_prefix_groups": [
+    {
+      "masked_prefix": "Given the economic outlook, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2016-01-27",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "masked_prefix": "Against this backdrop, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2016-03-16",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+          "line": 14
+        },
+        {
+          "date": "2016-04-27",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+          "line": 14
+        },
+        {
+          "date": "2016-06-15",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+          "line": 14
+        },
+        {
+          "date": "2016-07-27",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+          "line": 14
+        },
+        {
+          "date": "2016-09-21",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+          "line": 14
+        },
+        {
+          "date": "2016-11-02",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2016-12-14",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+          "line": 14
+        },
+        {
+          "date": "2017-03-15",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+          "line": 16
+        },
+        {
+          "date": "2017-06-14",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+          "line": 16
+        },
+        {
+          "date": "2017-12-13",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+          "line": 16
+        },
+        {
+          "date": "2018-03-21",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm",
+          "line": 16
+        },
+        {
+          "date": "2018-06-13",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm",
+          "line": 15
+        },
+        {
+          "date": "2018-09-26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm",
+          "line": 15
+        },
+        {
+          "date": "2018-12-19",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2017-02-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+          "line": 16
+        },
+        {
+          "date": "2017-05-03",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+          "line": 16
+        },
+        {
+          "date": "2017-07-26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+          "line": 16
+        },
+        {
+          "date": "2017-09-20",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+          "line": 17
+        },
+        {
+          "date": "2017-11-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+          "line": 17
+        },
+        {
+          "date": "2018-01-31",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+          "line": 16
+        },
+        {
+          "date": "2018-05-02",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+          "line": 15
+        },
+        {
+          "date": "2018-08-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+          "line": 15
+        },
+        {
+          "date": "2018-11-08",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In support of these goals, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2019-01-30",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+          "line": 14
+        },
+        {
+          "date": "2019-03-20",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+          "line": 14
+        },
+        {
+          "date": "2019-05-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+          "line": 14
+        },
+        {
+          "date": "2019-06-19",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "masked_prefix": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In light of the implications of global developments for the economic outlook as well as muted inflation pressures, the Committee decided to lower",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2019-07-31",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+          "line": 14
+        },
+        {
+          "date": "2019-09-18",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm",
+          "line": 14
+        },
+        {
+          "date": "2019-10-30",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In connection with these plans, the Federal Open Market Committee voted unanimously to authorize and direct",
+      "kind": "authorization",
+      "observations": [
+        {
+          "date": "2019-10-11",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "masked_prefix": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2019-12-11",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+          "line": 14
+        },
+        {
+          "date": "2020-01-29",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The fundamentals of the U.S. economy remain strong. However, the coronavirus poses evolving risks to economic activity. In light of these risks and in support of achieving its maximum employment and price stability goals, the Federal Open Market Committee decided today to lower",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2020-03-03",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "masked_prefix": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The effects of the coronavirus will weigh on economic activity in the near term and pose risks to the economic outlook. In light of these developments, the Committee decided to lower",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2020-03-15",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In connection with these plans, the Committee voted unanimously to authorize and direct",
+      "kind": "authorization",
+      "observations": [
+        {
+          "date": "2020-03-23",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2020-04-29",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+          "line": 16
+        },
+        {
+          "date": "2020-06-10",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The path of the economy will depend significantly on the course of the virus. The ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2020-07-29",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The Committee decided to keep",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2020-09-16",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+          "line": 18
+        },
+        {
+          "date": "2020-11-05",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+          "line": 17
+        },
+        {
+          "date": "2020-12-16",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm",
+          "line": 17
+        },
+        {
+          "date": "2021-01-27",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+          "line": 18
+        },
+        {
+          "date": "2021-03-17",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+          "line": 18
+        },
+        {
+          "date": "2021-04-28",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+          "line": 18
+        },
+        {
+          "date": "2021-06-16",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+          "line": 18
+        },
+        {
+          "date": "2021-07-28",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+          "line": 17
+        },
+        {
+          "date": "2021-09-22",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+          "line": 17
+        },
+        {
+          "date": "2021-11-03",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to keep",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2021-12-15",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+          "line": 17
+        },
+        {
+          "date": "2022-01-26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its # percent objective and the labor market to remain strong. In support of these goals, the Committee decided to raise",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2022-03-16",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+          "line": 15
+        },
+        {
+          "date": "2022-05-04",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2022-06-15",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+          "line": 15
+        },
+        {
+          "date": "2022-07-27",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+          "line": 15
+        },
+        {
+          "date": "2022-09-21",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+          "line": 15
+        },
+        {
+          "date": "2022-11-02",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+          "line": 15
+        },
+        {
+          "date": "2022-12-14",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+          "line": 15
+        },
+        {
+          "date": "2023-02-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+          "line": 16
+        },
+        {
+          "date": "2023-03-22",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+          "line": 15
+        },
+        {
+          "date": "2023-05-03",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+          "line": 15
+        },
+        {
+          "date": "2023-07-26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2023-06-14",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+          "line": 15
+        },
+        {
+          "date": "2023-09-20",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+          "line": 15
+        },
+        {
+          "date": "2023-11-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+          "line": 15
+        },
+        {
+          "date": "2023-12-13",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In support of its goals, the Committee decided to maintain",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2024-01-31",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+          "line": 15
+        },
+        {
+          "date": "2024-03-20",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+          "line": 15
+        },
+        {
+          "date": "2024-05-01",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+          "line": 15
+        },
+        {
+          "date": "2024-06-12",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+          "line": 15
+        },
+        {
+          "date": "2024-07-31",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In light of the progress on inflation and the balance of risks, the Committee decided to lower",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2024-09-18",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "masked_prefix": "In support of its goals, the Committee decided to lower",
+      "kind": "operative",
+      "observations": [
+        {
+          "date": "2024-11-07",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+          "line": 15
+        },
+        {
+          "date": "2024-12-18",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+          "line": 15
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+      "date": "2016-01-27",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Given the economic outlook, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+      "date": "2016-03-16",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Against this backdrop, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+      "date": "2016-04-27",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Against this backdrop, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+      "date": "2016-06-15",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Against this backdrop, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+      "date": "2016-07-27",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Against this backdrop, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+      "date": "2016-09-21",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Against this backdrop, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+      "date": "2016-11-02",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Against this backdrop, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+      "date": "2016-12-14",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+      "date": "2017-02-01",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+      "date": "2017-03-15",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+      "date": "2017-05-03",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+      "date": "2017-06-14",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+      "date": "2017-07-26",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+      "date": "2017-09-20",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+      "date": "2017-11-01",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+      "date": "2017-12-13",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+      "date": "2018-01-31",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm",
+      "date": "2018-03-21",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+      "date": "2018-05-02",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm",
+      "date": "2018-06-13",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+      "date": "2018-08-01",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm",
+      "date": "2018-09-26",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+      "date": "2018-11-08",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+      "date": "2018-12-19",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "In view of realized and expected labor market conditions and inflation, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+      "date": "2019-01-30",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+      "date": "2019-03-20",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+      "date": "2019-05-01",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+      "date": "2019-06-19",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+      "date": "2019-07-31",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In light of the implications of global developments for the economic outlook as well as muted inflation pressures, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm",
+      "date": "2019-09-18",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In light of the implications of global developments for the economic outlook as well as muted inflation pressures, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "date": "2019-10-11",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "In connection with these plans, the Federal Open Market Committee voted unanimously to authorize and direct",
+          "kind": "authorization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm",
+      "date": "2019-10-30",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In light of the implications of global developments for the economic outlook as well as muted inflation pressures, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+      "date": "2019-12-11",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm",
+      "date": "2020-01-29",
+      "lead_ins": [
+        {
+          "line": 14,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "date": "2020-03-03",
+      "lead_ins": [
+        {
+          "line": 12,
+          "masked_lead_in": "The fundamentals of the U.S. economy remain strong. However, the coronavirus poses evolving risks to economic activity. In light of these risks and in support of achieving its maximum employment and price stability goals, the Federal Open Market Committee decided today to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "date": "2020-03-15",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "Consistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The effects of the coronavirus will weigh on economic activity in the near term and pose risks to the economic outlook. In light of these developments, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+      "date": "2020-03-23",
+      "lead_ins": [
+        {
+          "line": 19,
+          "masked_lead_in": "In connection with these plans, the Committee voted unanimously to authorize and direct",
+          "kind": "authorization"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+      "date": "2020-04-29",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "The ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+      "date": "2020-06-10",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+      "date": "2020-07-29",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "The path of the economy will depend significantly on the course of the virus. The ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+      "date": "2020-09-16",
+      "lead_ins": [
+        {
+          "line": 18,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+      "date": "2020-11-05",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm",
+      "date": "2020-12-16",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+      "date": "2021-01-27",
+      "lead_ins": [
+        {
+          "line": 18,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+      "date": "2021-03-17",
+      "lead_ins": [
+        {
+          "line": 18,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+      "date": "2021-04-28",
+      "lead_ins": [
+        {
+          "line": 18,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+      "date": "2021-06-16",
+      "lead_ins": [
+        {
+          "line": 18,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+      "date": "2021-07-28",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+      "date": "2021-09-22",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+      "date": "2021-11-03",
+      "lead_ins": [
+        {
+          "line": 18,
+          "masked_lead_in": "The Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+      "date": "2021-12-15",
+      "lead_ins": [
+        {
+          "line": 17,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+      "date": "2022-01-26",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to keep",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+      "date": "2022-03-16",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its # percent objective and the labor market to remain strong. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+      "date": "2022-05-04",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its # percent objective and the labor market to remain strong. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+      "date": "2022-06-15",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+      "date": "2022-07-27",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+      "date": "2022-09-21",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+      "date": "2022-11-02",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+      "date": "2022-12-14",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+      "date": "2023-02-01",
+      "lead_ins": [
+        {
+          "line": 16,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+      "date": "2023-03-22",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+      "date": "2023-05-03",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+      "date": "2023-06-14",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+      "date": "2023-07-26",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to raise",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+      "date": "2023-09-20",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+      "date": "2023-11-01",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+      "date": "2023-12-13",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "The Committee seeks to achieve maximum employment and inflation at the rate of # percent over the longer run. In support of these goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+      "date": "2024-01-31",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+      "date": "2024-03-20",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+      "date": "2024-05-01",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+      "date": "2024-06-12",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+      "date": "2024-07-31",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to maintain",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+      "date": "2024-09-18",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In light of the progress on inflation and the balance of risks, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+      "date": "2024-11-07",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "date": "2024-12-18",
+      "lead_ins": [
+        {
+          "line": 15,
+          "masked_lead_in": "In support of its goals, the Committee decided to lower",
+          "kind": "operative"
+        }
+      ]
+    }
+  ],
+  "not_source_readiness_proof": true
+}
