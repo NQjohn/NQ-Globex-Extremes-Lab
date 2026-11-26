@@ -80,8 +80,8 @@
     }
   },
   "target_joint_coverage": 0.3,
-  "prior_phase_feature_sha256": null,
-  "prior_phase_manifest_sha256": null,
-  "prior_phase_model_sha256": null,
-  "feature_phase_a_freeze": null
+  "prior_phase_feature_sha256": "2cf9efddc747881be454e18d8cf494cb72bcb9ce3a04ef4fed9374b781492467",
+  "prior_phase_manifest_sha256": "f655cd1858d9cfd6c638042356017d622348778bc83e20d3bf240c34bd1c5590",
+  "prior_phase_model_sha256": "0abe3bb5a7a598bb8d3a597007b89c6d2b79bcc8fa5f216ac1cefea080e005b5",
+  "feature_phase_a_freeze": "0990ac0686e165438335b796901b958fe61c70e2"
 }

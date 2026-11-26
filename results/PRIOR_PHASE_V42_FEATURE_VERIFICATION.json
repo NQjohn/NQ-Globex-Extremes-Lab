@@ -1,0 +1,8 @@
+{
+  "rows_reconstructed": 4130,
+  "available_rows": 3978,
+  "source_profiles": 2065,
+  "legacy_fields_unchanged": true,
+  "phase_shares_recomputed_independently": true,
+  "holdout_price_rows_read": 0
+}
