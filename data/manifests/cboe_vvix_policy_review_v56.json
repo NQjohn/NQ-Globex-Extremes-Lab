@@ -1,0 +1,731 @@
+{
+  "schema": "CBOE_VVIX_V56_SOURCE_POLICY_REVIEW",
+  "phase": "policy_and_methodology_metadata_only",
+  "source_inventory_v50": {
+    "path": "data/manifests/cboe_vvix_source_v50.json",
+    "sha256": "8070aa144490bda17664651d4592cfd5c199116b84b38bde9c50c208c435c815",
+    "raw_series_opened_in_this_review": false
+  },
+  "readiness": false,
+  "global_pit_passed": false,
+  "private_derivative_analysis_and_storage_rights_established": false,
+  "historical_final_daily_publication_times_established": false,
+  "complete_historical_vvix_calendar_established": false,
+  "complete_correction_inventory_established": false,
+  "series_downloads": 0,
+  "vvix_numeric_values_converted": 0,
+  "new_features": 0,
+  "fits": 0,
+  "scores": 0,
+  "nq_prices_read": 0,
+  "captures": [
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/ai_advisory.tool.json",
+      "url": "https://cdn.cboe.com/resources/market_data/2026/Guidance-Regarding-Use-of-Cboe-Data-in-AI-Solutions.pdf",
+      "wrapper_sha256": "6bcc993c931fb3214312ca66e9f988d233001509d2fa2a4915dcc282dd815a19",
+      "tool_string_utf8_sha256": "7c7fbd3ac542ed2aa496466e3fe52a6a90c74786dad842596441926e8e5a4282",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 41,
+      "actual_range": [
+        0,
+        40
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/broad_method.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+      "wrapper_sha256": "debaca5c8b35d5f647a8dbd61cb67850be5ec5d4aa273573e9ab9e296bc529aa",
+      "tool_string_utf8_sha256": "4e15ba1e5a0a1eadd895f627517f84932ef8471bf32bc5e5beaf971eaf1d546f",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1025,
+      "actual_range": [
+        0,
+        428
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/broad_method_1000.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+      "wrapper_sha256": "9dd4abe306356fbb1f056ae468b2d34f36fe895466fafef887fe3c67591dce4e",
+      "tool_string_utf8_sha256": "16be666b0f285567880baf78dc6824de1421b57f440a8ad5c9f273411bbc0729",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1025,
+      "actual_range": [
+        696,
+        1024
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/broad_method_400.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+      "wrapper_sha256": "301c71a32e2de64acdd2c433cf8dd16911225a4eebfbee00eef076afb90d16f3",
+      "tool_string_utf8_sha256": "5a30e9b477348c3a5fe750d34bcb61c877ffde1021bbd6785a3959bb8eb5c48a",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1025,
+      "actual_range": [
+        278,
+        651
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/broad_method_800.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+      "wrapper_sha256": "0f77ed46f650ae690d8e007e921bd098af85a94d422ae7415bd4532da54e8dc4",
+      "tool_string_utf8_sha256": "711a72766db32d16fca05ad881c2a73196f062e40762207d31c1c1a2170eeea1",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1025,
+      "actual_range": [
+        632,
+        965
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_document_library.tool.json",
+      "url": "https://www.cboe.com/data/market-data-services/document-library",
+      "wrapper_sha256": "061d534135885512afc673339a5a5c4812d6cec4e49441c8e916c368fc4c34fc",
+      "tool_string_utf8_sha256": "c7ba9604d70d1b628008bfa6fdf0ceb6b1befb5249040707f025d56b259734cb",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 356,
+      "actual_range": [
+        0,
+        355
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_policies_1100.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "6820aab33ec3e54825037e387b6c899573855c0b077d3a4a9af4ab670d902df2",
+      "tool_string_utf8_sha256": "d3811e3c88e72e9e2e382239ede3b409a907a2dab70c4450e741b3d46d9b5623",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        1002,
+        1281
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_policies_1300.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "adddac54cf886530c46fa16b648366790bcd932006f30f063a8748dd6517dcd2",
+      "tool_string_utf8_sha256": "f9f0be76393fdc624eb67a9f3f80d2d9e0bb4481f1b4fb0d043efcc7f78dd4fd",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        1089,
+        1363
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_policies_150.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "8b3b58098a0dc644d102fc59dd540670c76dfa9bf868ed7b4ecd3b41411dad8e",
+      "tool_string_utf8_sha256": "07450fc6e76d04a9fd9717e2a9f35fec4f7ddf1ca89a22fd355ab143f4ac3105",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        44,
+        368
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_policies_450.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "7bed7cdaf0268fff01e01aba5c5c0b79882b9cdb9c13d122a6c89f1372d8a876",
+      "tool_string_utf8_sha256": "d1caa77487f2c6eb0991c6cc959a1ba5c511a6f0df0cc5138de8a22756521d63",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        341,
+        754
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_policies_700.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "34aabe60eecf127f44cbdbdf74b1a4090a55194bf276d5cfeb01c2be074e21b4",
+      "tool_string_utf8_sha256": "154ec35f72bbcb53147d118b989bc7af73f2d3059f02abf8c1bacf26ed540bcd",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        599,
+        898
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/data_policies_930.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "dda8a97535235beeb33061c05dda34c9db33cca564043738a9de42cc58ea3ee3",
+      "tool_string_utf8_sha256": "8294574cb6229d76c06a534b860c4a505a9629693c58f2f9b00179f7fbb01475",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        836,
+        1131
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/disclaimers.tool.json",
+      "url": "https://www.cboe.com/global-disclaimers",
+      "wrapper_sha256": "f8946719e4bfe0b7538fa8ab10a301a75eb043a5537bf3286863453f04919580",
+      "tool_string_utf8_sha256": "d881303da2ef1e14ee8f00fef46d7dadbfdcce1f799e6d363dba195c5d07094e",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 161,
+      "actual_range": [
+        0,
+        160
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/general_notices.tool.json",
+      "url": "https://www.cboe.com/indices/notices/general-notices",
+      "wrapper_sha256": "1a41aa83dc00b7c8f5d5cb7fb1ec626ac7eea47e245a4adb05a7c861256e1f7c",
+      "tool_string_utf8_sha256": "b76f97448363e57631e744e81418fb20a66ac4795075db1e074c7c5bcf610c7f",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 88,
+      "actual_range": [
+        0,
+        87
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/global_data_agreement.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Data_Agreement.pdf",
+      "wrapper_sha256": "7fcf5994c9f3558dbce867247cfd1949622855d8b78b4d40cae595f6e702918d",
+      "tool_string_utf8_sha256": "d556f177badced4140573642a5d0f55234fb8b90466af91c7146bf7e12627aa6",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 755,
+      "actual_range": [
+        0,
+        317
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/global_data_agreement_150.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Data_Agreement.pdf",
+      "wrapper_sha256": "43729e05fd542cab5cf84dddc5df8bb05235c1e4abd53da972d8ac7cdca21f38",
+      "tool_string_utf8_sha256": "dad234a3a403db901baa0b1e1a3f7db098dde76361f5b0db431e05aa3eff65c3",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 755,
+      "actual_range": [
+        32,
+        347
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/global_data_agreement_370.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Data_Agreement.pdf",
+      "wrapper_sha256": "aae4ba69bfec78ba6922277102570fea2b919c8ca89e2109ef8f419bed1d1537",
+      "tool_string_utf8_sha256": "e4673bc7fb8202a4bce5da1861e8cf7ea1049f4ff11e3c41ca823b51ed3d25d7",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 755,
+      "actual_range": [
+        275,
+        572
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/global_data_agreement_600.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Data_Agreement.pdf",
+      "wrapper_sha256": "9d533e7f8789ef6357b90e640ee515a797707771f098a8815cc2cfc22ed56c5f",
+      "tool_string_utf8_sha256": "6abd496bb97c12273c1c665f0fbe4149fa468f4dd41ed5a254ddd3ac8173434d",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 755,
+      "actual_range": [
+        384,
+        754
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/global_indices_notices.tool.json",
+      "url": "https://www.cboe.com/indices/notices/system",
+      "wrapper_sha256": "ea35095699539ec5d9e5b95461a8c036685e15cab801506e2b2165257d1a3a9a",
+      "tool_string_utf8_sha256": "faa7ccc5323539d36285a2a7e14e78442555b6164eb7e7e1c7cd2decb0ce47b6",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 86,
+      "actual_range": [
+        0,
+        85
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/hours_holidays.tool.json",
+      "url": "https://www.cboe.com/about/hours",
+      "wrapper_sha256": "4a5fdc146bc8a0059958242effbc15f095bb4903c9fc741c93577eca7d908798",
+      "tool_string_utf8_sha256": "31cef34f2b4251f7f34b20b0bd1808cfc577210d5508b1ec979982e77d67b9fa",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 115,
+      "actual_range": [
+        0,
+        114
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/index_policies.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Cboe_Index_Policies_Practices.pdf",
+      "wrapper_sha256": "939b40cf652cccac0886bd44453724de82d23ca51f8a5f25ef1cf1b6ab5847dc",
+      "tool_string_utf8_sha256": "b2fa17e3e5765dcfed1fb0c9be5ffbdf4c3f02e276390c18cc6796ebd06217cb",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 768,
+      "actual_range": [
+        0,
+        405
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/index_policies_350.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Cboe_Index_Policies_Practices.pdf",
+      "wrapper_sha256": "63d6183b6c2989932555818a1ed522c15c5a71c9bc30a92939a8ebb0519a2e41",
+      "tool_string_utf8_sha256": "f485198165604308b2e792f9ef471283eb14dbde8603972ecfc98b73e7f6f3e4",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 768,
+      "actual_range": [
+        221,
+        620
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/index_policies_650.tool.json",
+      "url": "https://cdn.cboe.com/resources/indices/governance/Cboe_Index_Policies_Practices.pdf",
+      "wrapper_sha256": "f9f7aa6cb83ec046ac1613e45d1c997cddb57c44915cdf83fccbacd2fffcb9d3",
+      "tool_string_utf8_sha256": "7bb75629d9712e74bda52b777ecb6ec19424857cb9e433444eaa2fad9db1c310",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 768,
+      "actual_range": [
+        426,
+        767
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/indices_faq.tool.json",
+      "url": "https://www.cboe.com/us/indices/faq",
+      "wrapper_sha256": "d9af95d2afcb097259ba25ab8ebc35f10d560eecbc71b4ed5d1e6952cd113e20",
+      "tool_string_utf8_sha256": "1ce6943ce9064dec94623ce137edb0bd098972e0d6015219ef3302de2f241b13",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 202,
+      "actual_range": [
+        0,
+        201
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/north_american_policies.tool.json",
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "wrapper_sha256": "bf14ae2792cb4605b21cbff52f5f78f897c3455c5f53709a513ef20375df8ff6",
+      "tool_string_utf8_sha256": "9122e641f175459dfce914092b830ea90a50ed02662a310dbedee0c8cf990d41",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 1364,
+      "actual_range": [
+        0,
+        333
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/options_hours.tool.json",
+      "url": "https://www.cboe.com/about/hours/us-options",
+      "wrapper_sha256": "20c084425d779f3559ad33f9fe767d7cb43ed0b743535266295fe2331d088d40",
+      "tool_string_utf8_sha256": "f37c53b71adcd7301f57c642acd620f09ec0274dbdf4ecb7c3a33e1c13514341",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 126,
+      "actual_range": [
+        0,
+        125
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/schedule_notices.tool.json",
+      "url": "https://www.cboe.com/indices/notices/schedule-update",
+      "wrapper_sha256": "2220acfcee594b5417bbb5b9516bfc04afd8875e56ff5ef26e19929a63ccf479",
+      "tool_string_utf8_sha256": "b10e016377ad11776ba9898dd28082eaf51d1eef136f16d04aad2754e447c38e",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 88,
+      "actual_range": [
+        0,
+        87
+      ]
+    },
+    {
+      "path": "data/raw/public_cboe_v56/policy_captures/terms.tool.json",
+      "url": "https://www.cboe.com/terms",
+      "wrapper_sha256": "e37af766466b88233ccfffe6959e082d993db73336032aa03a335d5e4e4c183e",
+      "tool_string_utf8_sha256": "072907d9356737274bf8f43eab234452e3f9c036f2485af0cf66f88d15b85648",
+      "publisher_bytes_sha256": null,
+      "reported_total_lines": 123,
+      "actual_range": [
+        0,
+        122
+      ]
+    }
+  ],
+  "current_document_rendered_line_coverage": [
+    {
+      "url": "https://cdn.cboe.com/resources/market_data/2026/Guidance-Regarding-Use-of-Cboe-Data-in-AI-Solutions.pdf",
+      "reported_total_lines": 41,
+      "captured_union_lines": 41,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Selected_Broad_Based_Index_Equity_and_ETF_Volatility_Indices.pdf",
+      "reported_total_lines": 1025,
+      "captured_union_lines": 1025,
+      "overlapping_line_count": 386,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/data/market-data-services/document-library",
+      "reported_total_lines": 356,
+      "captured_union_lines": 356,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://cdn.cboe.com/resources/membership/Market_Data_Policies.pdf",
+      "reported_total_lines": 1364,
+      "captured_union_lines": 1364,
+      "overlapping_line_count": 855,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/global-disclaimers",
+      "reported_total_lines": 161,
+      "captured_union_lines": 161,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/indices/notices/general-notices",
+      "reported_total_lines": 88,
+      "captured_union_lines": 88,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://cdn.cboe.com/resources/membership/Data_Agreement.pdf",
+      "reported_total_lines": 755,
+      "captured_union_lines": 755,
+      "overlapping_line_count": 545,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/indices/notices/system",
+      "reported_total_lines": 86,
+      "captured_union_lines": 86,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/about/hours",
+      "reported_total_lines": 115,
+      "captured_union_lines": 115,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://cdn.cboe.com/resources/indices/governance/Cboe_Index_Policies_Practices.pdf",
+      "reported_total_lines": 768,
+      "captured_union_lines": 768,
+      "overlapping_line_count": 374,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/us/indices/faq",
+      "reported_total_lines": 202,
+      "captured_union_lines": 202,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/about/hours/us-options",
+      "reported_total_lines": 126,
+      "captured_union_lines": 126,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/indices/notices/schedule-update",
+      "reported_total_lines": 88,
+      "captured_union_lines": 88,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    },
+    {
+      "url": "https://www.cboe.com/terms",
+      "reported_total_lines": 123,
+      "captured_union_lines": 123,
+      "overlapping_line_count": 0,
+      "missing_rendered_lines": [],
+      "rendered_line_coverage_complete": true,
+      "historical_archive_or_value_coverage_proven": false
+    }
+  ],
+  "clause_locators": {
+    "website_terms_personal_copy_and_other_uses": {
+      "capture": "terms.tool.json",
+      "lines": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    "global_data_agreement_internal_storage_and_scope": {
+      "capture": "global_data_agreement_150.tool.json",
+      "lines": [
+        145,
+        146,
+        147,
+        149,
+        150,
+        151,
+        152,
+        153,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        220
+      ]
+    },
+    "historical_data_and_derived_data": {
+      "captures": [
+        "data_policies_150.tool.json",
+        "data_policies_700.tool.json"
+      ],
+      "lines": [
+        [
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187
+        ],
+        [
+          858,
+          859,
+          860,
+          861,
+          862,
+          863,
+          864,
+          865,
+          866,
+          873,
+          874,
+          875,
+          876,
+          877,
+          878,
+          883,
+          884,
+          885
+        ]
+      ]
+    },
+    "machine_learning_usage": {
+      "capture": "ai_advisory.tool.json",
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    },
+    "end_of_day_restatements_and_email_distribution": {
+      "capture": "index_policies.tool.json",
+      "lines": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219
+      ]
+    },
+    "notices_and_minor_edits": {
+      "capture": "index_policies_350.tool.json",
+      "lines": [
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289
+      ]
+    },
+    "derivative_restatement_guidance_added_after_research_horizon": {
+      "capture": "index_policies_650.tool.json",
+      "lines": [
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658
+      ]
+    },
+    "vvix_rth_dissemination_and_shortened_sessions": {
+      "capture": "broad_method_400.tool.json",
+      "lines": [
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        456,
+        457,
+        500,
+        544,
+        545
+      ]
+    },
+    "current_options_calendar_not_historical_proof": {
+      "capture": "options_hours.tool.json",
+      "lines": [
+        39,
+        40,
+        41,
+        43,
+        48,
+        68,
+        71,
+        82,
+        83,
+        85
+      ]
+    }
+  },
+  "interpretive_limits": [
+    "Personal-copy permission already documented; no request repeated. Scope of existing user-specific agreement/consent or fair-use exception for this private ML research not established by reviewed artifacts.",
+    "log(VVIX) is invertible and is not automatically contractual Derived Data under the non-reconstructibility condition.",
+    "2026 policy and method versions are not proof of unchanged2016-2024 rules. Derivative restatement appendix was addedApril9,2025.",
+    "Two-business-day review guidance is not a hard publication/finality guarantee and is not established historically.",
+    "Notices pages rendered search shells without history entries; no absence-of-corrections claim or exhaustive historical-notice coverage.",
+    "Current dissemination window is not daily CSV initial posting time or historical receipt evidence.",
+    "Policy searches incidentally returned current dashboard snippets; no dashboard opened, no values parsed or retained in these policy captures.",
+    "No403 encountered in retained normal public web policy requests; no CLI/network or access-control bypass attempted."
+  ]
+}
