@@ -1,5 +1,9 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot 055 audite : gap inter-seances, aucun nouveau maximum. Valeurs18,63 % W1 /5,09 % W2 ;12 408 lignes auditees,9 270 sorties nouvelles reconstruites sans erreur de masse.
+Meilleurs exploratoires : **18,76 % W1 /6,19 % W2**. **30 % non atteints**, caps inchanges, test2025+ferme, aucune production.
+[Rapport055](reports/MIDNIGHT_INTERSESSION_GAP_V47.md).
+
 Dernier lot 054 audite : contexte courbe au stade des erreurs archivees. Nouveau maximum exploratoire W2 **96/1551 = 6,19 %** ; W1 reste **291/1551 = 18,76 %** (022). Gain W2 vs031 +0,26pp, IC95[-0,32;+0,90] : pas de gain robuste etabli.
 12 408 lignes et12 360 previsions auditees ; poids/CDF reconstruits sans erreur. **30 % non atteints**, caps inchanges, test2025+ferme, aucune production.
 [Rapport054](reports/MIDNIGHT_RESIDUAL_CURVE_V46.md).

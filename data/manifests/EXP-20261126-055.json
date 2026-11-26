@@ -1,0 +1,58 @@
+{
+  "config_sha256": "1a048aef5100d0ff654c7852c22111c70fae496fb58b5070c345b4746c81b980",
+  "feature_input": "data\\processed\\intersession_gap_examples_v47r1.json",
+  "feature_input_sha256": "b4ffea449c85acc19c19ae4707a750b2347d54a4f32cde110affec64ccfb8f1e",
+  "feature_manifest": "data/manifests/intersession_gap_features_v47r1.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_baseline__gap_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "13aa281cef16b52c494f35d92943180c064fc7f3d9e177cab98bbb025d94d1f5"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_baseline__gap_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "aa876d04cdc3aeef72094b4da3cb231f65bd3963349d03c7a2f0358eb7ced86d"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_blank__gap_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e6189ee00dedbf9ed38bd8d1426f33edc55e567584132c57dc68d16da817d7ea"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_blank__gap_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0a23608dfe962f6b6432735bfaed29563a7c3e961024220e06df3b69f1d10b9f"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_quality__gap_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "11e6e801c11f128f066f592c82edd61a42c7438178c6fcea9926b0f1dea4f6b0"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_quality__gap_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "2a966013c27849c00e7d4f4d326f4f2bb7a4ccee422d76356709b4b91e4a5c4e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_values__gap_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "a32e779c1ee8f997ec449f0e3a26e8031b004e62701aecc0c4b8d02e76d84b32"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-055_midnight_gap_values__gap_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "57251d4d57ca0d6f2ed5d0868aaa452b7d62b95c7d60d5978c73fd66c27d68c1"
+    }
+  ],
+  "model_source_manifests": []
+}

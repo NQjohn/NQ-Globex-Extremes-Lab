@@ -302,3 +302,6 @@ H-v46 outcome: values269/96 versus quality270/91, ALL1551. W2 exploratory best96
 
 
 H-v48 / EXP-20261126-056 before scores: OHLCV1s retained-record activity level and between5m concentration may add context beyond prices/volume. Fixed72complete current-contract bars at nominal availability; level=sum(n)/(72*300), concentration=72*sum(n*n)/sum(n)^2-1. Zero total level0/concentrationNone; missing bars never0. Fourfields availability/coverage/twovalues; baseline/blank/quality/values exact022Scott. Primary values-quality and W1 priority, bothcapsALL1551reported. Counts nottrades/uniquesecondcertification; possible overlapnativecoverage. Source+feature freezes, no windows/ratios/stage grids after negative.
+
+
+H-v47 outcome: signed gap values289/79, quality285/71, ALL1551. Neither matched interval excludes zero; no new maximum. Branch closed without gap thresholds, windows, sign or weekend subgroups. Original zero-context and audit path incidents preserved without model tuning. Goal30 not reached.
