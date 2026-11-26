@@ -1,0 +1,92 @@
+{
+  "version": "CPI_HEADLINE_LAYOUT_REVISION_V51R3",
+  "status": "PREPARED_SYNTHETIC_ONLY_AWAITING_NEW_FREEZE",
+  "readiness": false,
+  "prior_freeze_commit": "f4bb94c4d46e0dd4eee15882b0af40b9bff66143",
+  "prior_outcome": {
+    "captures": 108,
+    "parsed": 106,
+    "failed": 2,
+    "manifest": "data/manifests/cpi_capture_extraction_2016_2024_v51r2.json",
+    "sha256": "b58f94259870ca95ab9c68af437b7570e2b7c716053a1021405d2e5236d481da",
+    "reparse_script_sha256": "320c74c6bb8f8b0c3c1a20639b6bb4705fe0703ff4c8002c2c1d6445f3f402e0"
+  },
+  "failure_provenance": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132017.htm",
+      "error": "Ambiguous annual NSA corroboration clauses",
+      "NSA_heading_line": 310,
+      "CPIU_lines": [
+        312,
+        313,
+        314
+      ],
+      "CPIW_start_line": 315,
+      "first_blank_line": 319
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11152017.htm",
+      "error": "Ambiguous annual NSA corroboration clauses",
+      "NSA_heading_line": 307,
+      "CPIU_lines": [
+        309,
+        310,
+        311
+      ],
+      "CPIW_start_line": 312,
+      "first_blank_line": 316
+    }
+  ],
+  "diagnosis": "Shared rendered paragraph contains separate CPI-U and CPI-W annual statements because no blank separates the populations. No numeric disagreement is claimed or tested here.",
+  "files": {
+    "code": {
+      "path": "src/data/cpi_headline_v51r3.py",
+      "sha256": "721af1af64392eb6da8c3c1100b6735a13f541e31653d7abb1a1925d62f5a7d8"
+    },
+    "tests": {
+      "path": "tests/test_cpi_headline_v51r3.py",
+      "sha256": "fc8b37554fef417623387e3a7d099d1553582f2e8622b1f36d1912769cdb873c"
+    },
+    "protocol": {
+      "path": "docs/CPI_HEADLINE_EXTRACTION_V51R3_PROTOCOL.md",
+      "sha256": "8e8091c01bf2b5689feedeea18f56c0e16872dfa45a50a32081a8f447c7c242c"
+    }
+  },
+  "prior_parsers_unchanged": {
+    "src/data/cpi_headline_v51.py": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+    "src/data/cpi_headline_v51r1.py": "3a05d2473cd0364c7f1f82d82b419b63acb5c2587912d2cbf9614c3857970190",
+    "src/data/cpi_headline_v51r2.py": "ee167b92e72bc1119766eceb4bde733eec949cc6d9afce3b90445c04a37e5b07"
+  },
+  "change": "Bound corroboration to earliest blank or next full explicit CPI-W/C-CPI-U population identity BEFORE unchanged national grammar/count/signed equality; retain full-subsection duplicate-national-CPIU guard.",
+  "boundary_requirements": [
+    "Complete population name and acronym, whitespace flexible.",
+    "No semantic character repairs.",
+    "Different-population annual token is never parsed for national target corroboration.",
+    "Unknown/corrupted shared-paragraph boundary cannot be used to trim conflicting annual prose."
+  ],
+  "validation": {
+    "command": "rtk python -m pytest tests/test_cpi_headline_v51r3.py tests/test_cpi_headline_v51r2.py tests/test_cpi_headline_v51r1.py tests/test_cpi_headline_v51.py tests/test_cpi_release_metadata_v51.py -q",
+    "passed": 324,
+    "synthetic_clean_parity_cases": 98,
+    "additional_positive_layout_and_glyph_parity_cases": 10,
+    "parity_exclusion": "parser_revision only",
+    "real_snapshots_reparsed": 0,
+    "new_numeric_extractions": 0,
+    "new_fetches": 0
+  },
+  "invariants": {
+    "old_results_unchanged": true,
+    "raw_captures_unchanged": true,
+    "causal_object_identity_unchanged": true,
+    "readiness_always_false": true,
+    "required_failed_releases_not_silently_skipped": true,
+    "no_retrospective_flags": true
+  },
+  "real_reparse_authorized_after": "New root freeze and explicit offline reparse authorization only.",
+  "features_built": 0,
+  "masks_created": 0,
+  "fits": 0,
+  "scores": 0,
+  "NQ_price_rows_read": 0,
+  "global_source_gate": "PENDING_ALL_REQUIRED_MIDNIGHT_VERSIONS_AND_ERRATA_AUDIT"
+}
