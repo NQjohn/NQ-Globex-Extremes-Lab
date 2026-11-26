@@ -768,3 +768,12 @@ Diagnostics sur1528ciblesconnues seulement : Brier brut0.51516226, biaisproj0.51
 049 phaseA :322tests passent dont22nouveaux. Builderarchive, fonctionsdensite et protocolearchives revus ; aucunmain ni nouveau score. Reproductionexacte022/027 et doubleszeros serontcontroleespendantgeneration.
 
 049 phaseB avant scores : archive2065lignes generee sousgelbdb9938, SHA9943ca4f..., manifeste12355965... ;6204parites decontrole exactes pour022/027etW1/W2. Pre2019 :434previsions paires,431cibles connues, undoublezero structurel ; validation :1545paires,1528connues, unzero source022seule. Aucune couverture049calculee. Hashessources verifies, cachepriveignoreGit. Parametres inchanges, code modele cf1b4caf... ; audit CDF/densite/objectif independant et KKT prets. Gelefinalavant lancementhuit evaluations.
+
+049 revuecroisee pendantexecution : auditseul renforce avantsonpremierlancement pourcadencemensuelle premiercutoffpubliable et metadonneesdecomposantes/grilles. Aucunparametre de modele, protocole ouarchivechange ; sourcesetgelsrestentvalides. Controle022reproduit291/76, controle027262/86. Resultatsmixturesencoreencours.
+
+
+049 termine, gels bdb9938 puis 6f158e0 : deux lois Scott conservent leurs poids et bandes propres. Controles exacts 022 : 291/76 succes W1/W2 ; 027 compact : 262/86. Melange fixe : 273/81 (17.6015 %/5.2224 %) ; appris : 268/82 (17.2792 %/5.2869 %). Appris moins fixe : -0.3224 pp IC95 [-0.7092;0] W1, +0.0645 pp [-0.3868;+0.4513] W2. Aucun nouveau maximum, aucun retuning sous 049.
+
+322 tests reussis ; archive 2065 lignes avec 6204 parites exactes de sources. Audit final : 12408 lignes et 12360 previsions, 6180 sorties de melange reconstruites, 3056 densites source verifiees, 72 ajustements mensuels. Erreurs maximales masse 0, logdensite 7.11e-15, objectif 1.12e-15. Tous les optimiseurs declarent succes, aucun repli ; alpha min/mediane/max 0.309171/0.492890/0.905018, aucun endpoint. Aucun double-zero dans les fenetres effectivement utilisees par ces 72 fits ; un cas pre2019 reste conserve dans archive.
+
+Cadence du premier cutoff publiable mensuel, cache intra-mois, metadonnees de composants/grilles, objectifs et KKT controles. Replay de foret et optimisation partages explicitement ; selection closee, densite, bandes, grilles et CDF controles separement, sans validation externe. Les limites calendrier/ATR/vintages/receipts et validation reutilisee restent. References 022 W1 / 031 W2 conservees, 30 % non atteints ; test final 2025+ ferme, caps inchanges, aucune production. Rapport MIDNIGHT_KERNEL_MIXTURE_V41.

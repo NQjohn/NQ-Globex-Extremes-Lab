@@ -1,5 +1,6 @@
 """Matched kernel-mixture comparisons; every eligible session remains in scope."""
 import json,sys
+import numpy as np
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from scripts.report_honest_v11 import main as base_report,read,hits
@@ -17,6 +18,12 @@ def main():
     summary=read(f'results/{STEM}_SUMMARY.json')
     audit=read(f'results/{EXP}_KERNEL_VERIFICATION.json')
     archive=read('data/manifests/kernel_likelihood_archive_v41.json')
+    fits=list(audit['monthly_fits'].values());alphas=np.array([r['alpha'] for r in fits])
+    fit_summary=dict(monthly_fits=len(fits),alpha_min_median_max=np.quantile(alphas,[0,.5,1]).tolist(),
+        endpoint_zero=int((alphas==0).sum()),endpoint_one=int((alphas==1).sum()),
+        fallbacks=sum(r['fallback'] is not None for r in fits),
+        optimizer_successes=sum(r['optimizer_success'] for r in fits),
+        overlapping_double_zero_fit_rows=sum(r['double_zero_rows'] for r in fits))
     lines=['','## Matched comparisons','',
         'Each source keeps its original weights and Scott bandwidths. Mixtures use the union of both candidate grids.',
         'A mixture endpoint therefore need not select the original source zone. Learned versus fixed isolates the scalar weight.',
@@ -46,6 +53,11 @@ def main():
     for r in annual:
         lines.append(f'| {r["width_model"]} | {r["year"]} | {r["method"]} | {r["sessions"]} | {100*r["joint_accuracy"]:.4f} |')
     lines+=['','## Interpretation and limits','',
+        f'Monthly fits: {len(fits)}; alpha min / median / max: '+
+            ' / '.join(f'{v:.6f}' for v in fit_summary['alpha_min_median_max'])+'.',
+        f'Endpoint alpha=0: {fit_summary["endpoint_zero"]}; alpha=1: {fit_summary["endpoint_one"]}; fallbacks: {fit_summary["fallbacks"]}; reported optimizer successes: {fit_summary["optimizer_successes"]}.',
+        f'Double-zero fitting rows summed across windows: {fit_summary["overlapping_double_zero_fit_rows"]}.',
+        'Double-zero fitting counts sum overlapping monthly windows and are not unique sessions.',
         f'Independent arithmetic audit rebuilt {audit["mixture_outputs_recomputed"]} mixture outputs and checked {audit["closed_monthly_fits_verified"]} closed monthly fits.',
         audit['disclosure'],
         f'Source archive contains {archive["rows"]} rows; its public manifest preserves source parity and zero-density counts.',
@@ -58,7 +70,7 @@ def main():
         'Final NQ2025+ remains closed, W1/W2 unchanged, no production activation.']
     with (ROOT/f'reports/{STEM}.md').open('a',encoding='utf-8') as f:f.write('\n'.join(lines)+'\n')
     summary.update(matched_comparisons=comparisons,annual_all_methods=annual,primary_coverage_denominator=1551,
-                   kernel_verification=audit,source_archive_manifest=archive)
+                   kernel_verification=audit,source_archive_manifest=archive,alpha_fit_summary=fit_summary)
     (ROOT/f'results/{STEM}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
 
 

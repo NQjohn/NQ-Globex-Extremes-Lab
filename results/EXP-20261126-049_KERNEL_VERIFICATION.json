@@ -1,0 +1,590 @@
+{
+  "experiment_id": "EXP-20261126-049",
+  "mixture_outputs_recomputed": 6180,
+  "closed_monthly_fits_verified": 72,
+  "validation_source_log_densities_verified": 3056,
+  "max_rectangle_mass_error": 0.0,
+  "max_log_density_error": 7.105427357601002e-15,
+  "max_objective_error": 1.1102230246251565e-15,
+  "archive_sha256": "9943ca4fa6a648af7562d6fb444c2238fc5039f49a7d782d83d700fdfb601e23",
+  "monthly_fits": {
+    "2019-01-02T05:00:00+00:00": {
+      "alpha": 0.4059220458094438,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 22
+    },
+    "2019-02-01T05:00:00+00:00": {
+      "alpha": 0.4277324612242764,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 15
+    },
+    "2019-03-01T05:00:00+00:00": {
+      "alpha": 0.5039941823716564,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    },
+    "2019-04-01T04:00:00+00:00": {
+      "alpha": 0.4327716014598752,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 18
+    },
+    "2019-05-01T04:00:00+00:00": {
+      "alpha": 0.3451946617065457,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 17
+    },
+    "2019-06-03T04:00:00+00:00": {
+      "alpha": 0.37639983101509905,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 25
+    },
+    "2019-07-01T04:00:00+00:00": {
+      "alpha": 0.37143890641444943,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 9
+    },
+    "2019-08-01T04:00:00+00:00": {
+      "alpha": 0.45148977716061434,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 9
+    },
+    "2019-09-02T04:00:00+00:00": {
+      "alpha": 0.4880279486553752,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 22
+    },
+    "2019-10-01T04:00:00+00:00": {
+      "alpha": 0.5657122818370399,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2019-11-01T04:00:00+00:00": {
+      "alpha": 0.725980695988331,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 19
+    },
+    "2019-12-02T05:00:00+00:00": {
+      "alpha": 0.6440120759067669,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 17
+    },
+    "2020-01-02T05:00:00+00:00": {
+      "alpha": 0.6413891894114802,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2020-02-03T05:00:00+00:00": {
+      "alpha": 0.610797733696118,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2020-03-02T05:00:00+00:00": {
+      "alpha": 0.5818696628497009,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 23
+    },
+    "2020-04-01T04:00:00+00:00": {
+      "alpha": 0.5769823031211649,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    },
+    "2020-05-01T04:00:00+00:00": {
+      "alpha": 0.593815353760774,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 22
+    },
+    "2020-06-01T04:00:00+00:00": {
+      "alpha": 0.6470971911772905,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 15
+    },
+    "2020-07-02T04:00:00+00:00": {
+      "alpha": 0.6067722591762125,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 21
+    },
+    "2020-08-03T04:00:00+00:00": {
+      "alpha": 0.5238088175071072,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 21
+    },
+    "2020-09-01T04:00:00+00:00": {
+      "alpha": 0.49038266914551926,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2020-10-01T04:00:00+00:00": {
+      "alpha": 0.46520772773563784,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 11
+    },
+    "2020-11-02T05:00:00+00:00": {
+      "alpha": 0.42580868238391817,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 17
+    },
+    "2020-12-01T05:00:00+00:00": {
+      "alpha": 0.41224609798897593,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2021-01-04T05:00:00+00:00": {
+      "alpha": 0.5360553334072055,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 19
+    },
+    "2021-02-01T05:00:00+00:00": {
+      "alpha": 0.5546955385731166,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2021-03-01T05:00:00+00:00": {
+      "alpha": 0.5654345115042734,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 21
+    },
+    "2021-04-01T04:00:00+00:00": {
+      "alpha": 0.5832315278356601,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2021-05-03T04:00:00+00:00": {
+      "alpha": 0.5615835080927263,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2021-06-01T04:00:00+00:00": {
+      "alpha": 0.5642664996460075,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 10
+    },
+    "2021-07-01T04:00:00+00:00": {
+      "alpha": 0.6350578988100386,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 10
+    },
+    "2021-08-02T04:00:00+00:00": {
+      "alpha": 0.705127370840164,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2021-09-01T04:00:00+00:00": {
+      "alpha": 0.90501800916694,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2021-10-01T04:00:00+00:00": {
+      "alpha": 0.8048385579207137,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2021-11-01T04:00:00+00:00": {
+      "alpha": 0.7851137852877563,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2021-12-01T05:00:00+00:00": {
+      "alpha": 0.6838071153605182,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 18
+    },
+    "2022-01-03T05:00:00+00:00": {
+      "alpha": 0.7486430758208051,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 9
+    },
+    "2022-02-01T05:00:00+00:00": {
+      "alpha": 0.6979404050550022,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2022-03-01T05:00:00+00:00": {
+      "alpha": 0.6088357144494303,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 10
+    },
+    "2022-04-01T04:00:00+00:00": {
+      "alpha": 0.6210377700728433,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 9
+    },
+    "2022-05-02T04:00:00+00:00": {
+      "alpha": 0.6088607819961751,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 11
+    },
+    "2022-06-01T04:00:00+00:00": {
+      "alpha": 0.5242478928342859,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2022-07-01T04:00:00+00:00": {
+      "alpha": 0.47373576105616183,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 11
+    },
+    "2022-08-01T04:00:00+00:00": {
+      "alpha": 0.42585090923057084,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2022-09-01T04:00:00+00:00": {
+      "alpha": 0.3727061890035695,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    },
+    "2022-10-03T04:00:00+00:00": {
+      "alpha": 0.4734442726223628,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2022-11-01T04:00:00+00:00": {
+      "alpha": 0.45239703365992767,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2022-12-01T05:00:00+00:00": {
+      "alpha": 0.47649105844660905,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 18
+    },
+    "2023-01-03T05:00:00+00:00": {
+      "alpha": 0.3720663830845726,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    },
+    "2023-02-01T05:00:00+00:00": {
+      "alpha": 0.44458391412698,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2023-03-01T05:00:00+00:00": {
+      "alpha": 0.40549729750310165,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2023-04-03T04:00:00+00:00": {
+      "alpha": 0.4416386398496433,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 11
+    },
+    "2023-05-01T04:00:00+00:00": {
+      "alpha": 0.37992170360347194,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 19
+    },
+    "2023-06-01T04:00:00+00:00": {
+      "alpha": 0.39752093604198974,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2023-07-03T04:00:00+00:00": {
+      "alpha": 0.43223958953678565,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 13
+    },
+    "2023-08-01T04:00:00+00:00": {
+      "alpha": 0.4015687006768106,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 10
+    },
+    "2023-09-01T04:00:00+00:00": {
+      "alpha": 0.3957678463191198,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    },
+    "2023-10-02T04:00:00+00:00": {
+      "alpha": 0.3837889018478376,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2023-11-01T04:00:00+00:00": {
+      "alpha": 0.3894818849170842,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 11
+    },
+    "2023-12-01T05:00:00+00:00": {
+      "alpha": 0.3091712629321165,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 15
+    },
+    "2024-01-02T05:00:00+00:00": {
+      "alpha": 0.3662889360748562,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 24
+    },
+    "2024-02-01T05:00:00+00:00": {
+      "alpha": 0.4156946704713419,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 15
+    },
+    "2024-03-01T05:00:00+00:00": {
+      "alpha": 0.4133535374049113,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 20
+    },
+    "2024-04-01T04:00:00+00:00": {
+      "alpha": 0.44011718752164686,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 9
+    },
+    "2024-05-01T04:00:00+00:00": {
+      "alpha": 0.5035439333820126,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 9
+    },
+    "2024-06-03T04:00:00+00:00": {
+      "alpha": 0.6087468099336132,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 16
+    },
+    "2024-07-01T04:00:00+00:00": {
+      "alpha": 0.5000619746802787,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 15
+    },
+    "2024-08-01T04:00:00+00:00": {
+      "alpha": 0.5429981269439085,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    },
+    "2024-09-02T04:00:00+00:00": {
+      "alpha": 0.495396645298936,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2024-10-01T04:00:00+00:00": {
+      "alpha": 0.48044741304493,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 12
+    },
+    "2024-11-01T04:00:00+00:00": {
+      "alpha": 0.497643498497432,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 22
+    },
+    "2024-12-02T05:00:00+00:00": {
+      "alpha": 0.44400897904421727,
+      "samples": 252,
+      "fallback": null,
+      "double_zero_rows": 0,
+      "optimizer_success": true,
+      "optimizer_iterations": 14
+    }
+  },
+  "holdout_price_rows_read": 0,
+  "disclosure": "Forest and optimizer replay shared; closed selection, density, objective, bandwidth, grids and CDF arithmetic independently checked"
+}

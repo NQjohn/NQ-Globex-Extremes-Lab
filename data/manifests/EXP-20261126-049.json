@@ -1,0 +1,58 @@
+{
+  "config_sha256": "c7edd6739788df237198e099a867a016d4269f215c947c6c3517ea9680a152dc",
+  "feature_input": "data\\processed\\native_texture_examples_v18.json",
+  "feature_input_sha256": "7a7739f7a450782532734bc0ea6f3fc70b8dc7cf10cdf53a9b52e0b90d352195",
+  "feature_manifest": "data/manifests/native_texture_features_v18.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_reference__mixture_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e672561587c4ad73002f8f6923acf5521ba4a92fee2a0e247537438e013ad971"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_reference__mixture_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "d410da065cd16ed38686e1d8e36dd83e7726fea36c4602157803b17b8d4db6e3"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_native__mixture_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ba635541b4ffc096d8e847b73cf1661b6c77cb7fe635715554ddddda628874ee"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_native__mixture_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "0e02987f10e5cbd85f76c4d477bf6036e77cc4eb48a26bfcf1e0d3da8a4ca477"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_fixed__mixture_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "560e207868248ff3b79c9a67f2adb22bd5ca8677c9f4ca24af3f375a4dbc406d"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_fixed__mixture_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9d0d3665de64f5a90a64e20fffdd977842fd851d9b7aa527921c60aff452086a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_learned__mixture_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "fddebd8248edabeffee21fe8382052a531eca718ed5de3fae7a9e9591e6e4f15"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-049_midnight_mixture_learned__mixture_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "e72dcbcca15f04219514234c996a961215484f22cf112d7e0c1b0464cea07db2"
+    }
+  ],
+  "model_source_manifests": []
+}

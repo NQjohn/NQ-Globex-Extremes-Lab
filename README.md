@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot 049 : mélange de deux noyaux Scott conservés séparément, aucun nouveau maximum.
+322 tests réussis ; 12 408 lignes auditées, 6 180 sorties de mélange et 72 ajustements mensuels reconstruits.
+Références conservées : **18,76 % W1 / 5,93 % W2**. **30 % non atteints.**
+Caps inchangés, test 2025+ fermé, aucune activation.
+[Rapport 049](reports/MIDNIGHT_KERNEL_MIXTURE_V41.md).
+
 Dernier lot048 : calibration des etats sur previsions closes, aucun nouveau maximum.
 300 tests,9306 lignes auditees,6180 sorties et144 calibrations reconstruites.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

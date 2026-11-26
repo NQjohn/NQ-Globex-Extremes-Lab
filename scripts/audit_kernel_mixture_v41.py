@@ -102,6 +102,7 @@ def independently_closed(archive,cut):
 def main():
     from experiments.run_extensions_v7 import make_model,publication_query
     from src.models.extension_distributions import target_pairs
+    from src.cli import json_safe
     cfg=read('configs/midnight_kernel_mixture_v41.json')
     archive=read('data/processed/kernel_likelihood_archive_v41.json')
     archive_sha=sha('data/processed/kernel_likelihood_archive_v41.json')
@@ -125,18 +126,23 @@ def main():
     model=make_model('mixture_learned',columns,cfg)
     outputs={kind:{wm:{r['session']:r for r in read(f'data/processed/{EXP}_midnight_mixture_{kind}__mixture_context_{wm}_journal.json')}
                    for wm in ['W1','W2']} for kind in ['fixed','learned']}
-    fits={};count=0;density_checks=0;max_mass_error=0.;max_density_error=0.;max_objective_error=0.
+    fits={};monthly_first={};count=0;density_checks=0;max_mass_error=0.;max_density_error=0.;max_objective_error=0.
     for i,p in enumerate(data):
         if p['session']<cfg['evaluation_start']:continue
         history=[r for r in data[:i] if r['training_valid'] and r['end']<=p['cutoff']][-504:]
         if not p['valid'] or len(history)<60:continue
         query=publication_query(p)
+        monthly_first.setdefault(p['session'][:7],p['cutoff'])
         # Fit replay is shared with the frozen model; arithmetic below is independent.
         for wm in ['W1','W2']:
             prediction=model.forecast(history,query,wm)
             observed=outputs['learned'][wm][p['session']]
             assert prediction['metadata']['kernel_mixture_alpha']==observed['kernel_mixture_alpha']
             assert observed['kernel_mixture_alpha']==outputs['learned']['W1'][p['session']]['kernel_mixture_alpha']
+            assert pd.Timestamp(observed['kernel_alpha_fit_cutoff'])==monthly_first[p['session'][:7]]
+            replay_meta=json_safe(prediction['metadata'])
+            for field in replay_meta:
+                if field.startswith('kernel_alpha_'):assert replay_meta[field]==observed[field],(p['session'],field)
             for k in ['hod_zone','lod_zone']:
                 assert np.array_equal(prediction[k],observed[k]),(p['session'],wm,k)
             components=list(model.components.values())
@@ -149,6 +155,11 @@ def main():
                 masses.append(manual_scores(c['y'],c['w'],bands,query,wm,high,low))
             for kind in ['fixed','learned']:
                 r=outputs[kind][wm][p['session']];a=r['kernel_mixture_alpha']
+                for field in ['kernel_mixture_component_bandwidths','kernel_mixture_component_neff',
+                              'kernel_mixture_component_state_probabilities','kernel_mixture_component_payload_sha256',
+                              'kernel_mixture_union_candidate_counts']:
+                    assert r[field]==replay_meta[field],(p['session'],kind,wm,field)
+                assert r['kernel_mixture_union_candidate_counts']==dict(high=len(high),low=len(low))
                 assert 0<=a<=1 and (kind!='fixed' or a==.5)
                 score=a*masses[0]+(1-a)*masses[1]
                 u,v=np.unravel_index(np.argmax(score),score.shape)
@@ -170,6 +181,11 @@ def main():
                     assert fingerprint==r['kernel_alpha_sessions_sha256']
                     assert archive_sha==r['kernel_archive_sha256']
                     a=r['kernel_mixture_alpha'];values=np.array([v for _,v in closed])
+                    double_zero=np.isneginf(values).all(axis=1)
+                    assert int(double_zero.sum())==r['kernel_alpha_both_zero_rows']
+                    assert int((~double_zero).sum())==r['kernel_alpha_informative_rows']
+                    if not r['kernel_alpha_fallback_reason']:
+                        assert r['kernel_alpha_true_training_log_score_finite']==(not bool(double_zero.any()))
                     if 0<a<1 and len(closed)>=60 and not r['kernel_alpha_fallback_reason']:
                         value,gradient,zero=manual_alpha_objective(a,values)
                         err=abs(value-r['kernel_alpha_objective']);max_objective_error=max(max_objective_error,err)
@@ -181,11 +197,16 @@ def main():
                         kept=values[informative]
                         winner=kept[:,1] if a==0 else kept[:,0]
                         assert np.isfinite(winner).all(),('forbidden endpoint',fit_key,a)
+                        value=float((-winner.sum()-int(double_zero.sum())*np.log(1e-12)+5*(a-.5)**2)/len(values))
+                        err=abs(value-r['kernel_alpha_objective']);max_objective_error=max(max_objective_error,err)
+                        assert err<1e-9
                         with np.errstate(over='ignore'):
                             difference=np.exp(kept[:,0]-winner)-np.exp(kept[:,1]-winner)
                         gradient=float((-difference.sum()+10*(a-.5))/len(values))
                         assert (gradient>=-1e-6 if a==0 else gradient<=1e-6),('boundary KKT',fit_key,a,gradient)
-                    fits[fit_key]=dict(alpha=a,samples=len(closed),fallback=r['kernel_alpha_fallback_reason'])
+                    fits[fit_key]=dict(alpha=a,samples=len(closed),fallback=r['kernel_alpha_fallback_reason'],
+                        double_zero_rows=int(double_zero.sum()),optimizer_success=r['kernel_alpha_optimizer_success'],
+                        optimizer_iterations=r['kernel_alpha_optimizer_iterations'])
                 archived=by_session[p['session']]
                 if archived['target_certifiable']:
                     target=target_pairs([p])[0]
