@@ -1,0 +1,12 @@
+{
+  "experiment_id": "EXP-20261126-057",
+  "full_suite_tests_passed": 504,
+  "latest_targeted_tests_passed": 29,
+  "new_path_tests": 29,
+  "synthetic_tests_only": true,
+  "archive_generated": false,
+  "price_fits": 0,
+  "predictive_metrics_calculated": false,
+  "holdout_price_rows_read": 0,
+  "independent_audit_tests": 16
+}

@@ -68,8 +68,10 @@ CONFIGS = {
     'EXP-20261126-054': 'configs/midnight_residual_curve_v46.json',
     'EXP-20261126-055': 'configs/midnight_intersession_gap_v47.json',
     'EXP-20261126-056': 'configs/midnight_record_activity_v48.json',
+    'EXP-20261126-057': 'configs/midnight_path_transition_v49.json',
 }
 TIME_FIELDS = (
+    'path_fit_cutoff','path_training_latest_end','path_initial_source_latest',
     'record_activity_source_latest','record_activity_available_at',
     'intersession_gap_prior_end','intersession_gap_current_start',
     'intersession_gap_source_latest','intersession_gap_available_at',
@@ -167,6 +169,8 @@ def check_fences(row, cut, context):
         assert timestamp(row['copula_calibration_latest_end']) <= timestamp(row['model_fit_cutoff']), (context, 'copula chronology')
     if row.get('gate_fit_cutoff') is not None and row.get('selector_latest_end') is not None:
         assert timestamp(row['selector_latest_end']) <= timestamp(row['gate_fit_cutoff']), (context, 'gate chronology')
+    if row.get('path_fit_cutoff') is not None and row.get('path_training_latest_end') is not None:
+        assert timestamp(row['path_training_latest_end']) <= timestamp(row['path_fit_cutoff']), (context, 'path fit chronology')
 
 
 def verify_features(manifest):
@@ -489,6 +493,13 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('057'):
+        assert sha('src/models/path_transition_v49.py')==cfg['path_transition_model_sha256']
+        assert sha(cfg['archive'])==cfg['path_archive_sha256']
+        assert sha(cfg['archive_manifest'])==cfg['path_archive_manifest_sha256']
+        from scripts.audit_path_transition_v49 import verify_archive_lineage
+        path_archive_manifest,path_archive_rows=verify_archive_lineage(cfg)
+        assert len(path_archive_rows)==2065
     if exp.endswith('056'):
         assert sha('src/models/record_activity_v48.py')==cfg['record_activity_model_sha256']
         assert manifest['feature_input_sha256']==cfg['record_activity_feature_sha256']
@@ -692,6 +703,16 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
+            if exp.endswith('057'):
+                kind=row['model_family'].removeprefix('path_')
+                assert row['path_mode']==kind
+                if kind!='baseline':
+                    assert row['path_archive_sha256']==cfg['path_archive_sha256']
+                    assert row['path_archive_manifest_sha256']==cfg['path_archive_manifest_sha256']
+                    fit=timestamp(row['path_fit_cutoff'])
+                    assert fit<=cut and fit.strftime('%Y-%m')==sid[:7]
+                    if row.get('path_fallback_reason') is None:
+                        assert row['path_simulated_paths']==512
             if exp.endswith('048'):
                 kind=row['model_family'].removeprefix('state_')
                 assert row['state_calibration_kind']==kind
@@ -1186,6 +1207,13 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'record activity baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('057') and model=='path_baseline__fixed_path_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'path baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1197,6 +1225,7 @@ def main(exp):
     if exp.endswith('054'):assert len(controls)==2
     if exp.endswith('055'):assert len(controls)==2
     if exp.endswith('056'):assert len(controls)==2
+    if exp.endswith('057'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}
@@ -1224,6 +1253,10 @@ def main(exp):
         verification.update(state_archive_rows_verified=len(state_archive),state_archive_sha256=state_archive_sha,
             distinct_closed_calibration_selections_verified=len(state_selection_cache))
     if exp.endswith('051'):verification['source_state_mass_and_effective_support_unchanged']=True
+    if exp.endswith('057'):
+        verification.update(path_archive_rows_verified=len(path_archive_rows),
+            path_archive_lineage_sha256='passed',
+            path_archive_is_forecast_expert_journal=False)
     path(f'results/{exp}_VERIFICATION.json').write_text(json.dumps(verification, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(verification, indent=2))
 

@@ -1,0 +1,80 @@
+{
+  "experiment_id": "EXP-20261126-057",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_PATH_TRANSITION_V49_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "fixed_path_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "path_baseline",
+      "path_independent",
+      "path_markov"
+    ]
+  },
+  "limitations": [
+    "All1551eligible validation sessions retained, missing forecasts and23unknown targets fail; final2025+closed",
+    "W1/W2 immutable width caps and0.25ticks unchanged, no production activation",
+    "Single sequential empirical transition hypothesis, primaryMarkov versus independent with identical donors; no K/window/state/path/seed grid after scores",
+    "Separate intact022baseline forecast every publication maintains exact control and fallback cadence",
+    "Last504closed SOURCE sessions before quality, unlike022 last504valid training rows; no older good-session backfill",
+    "Same-contract G/C/U/D joint source blocks with separate reopening gaps, no raw-roll TR or interpolation through exchange closures",
+    "Monthly firstvalidforecast fits; at least60distinctsessions per exact previous-current calendar signature",
+    "Current price information only23to00initial; currentfuturecompleteness and outcomes never read",
+    "512paths fixed commonRandomState271828 tensor, exact squared-distance ties included, no redraw or clipping; whole-publication fallback on numeric failures",
+    "Archive2065private sources is not a1551expertjournal library; sourcecodefreeze before generation and archivehashfreeze before scores",
+    "Historical calendar/ATR/source-vintage and nominal availability limits inherited; receipt times uncertified",
+    "Synthetic recombined predictive scenarios are not observed market paths or calibrated success probabilities; blocks not independent days",
+    "Repeated consulted validation is exploratory; if negative this transition branch closes"
+  ],
+  "model_factories": {
+    "path_baseline": {
+      "module": "src.models.path_transition_v49",
+      "class": "PathTransitionRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "path_independent": {
+      "module": "src.models.path_transition_v49",
+      "class": "PathTransitionRectangle",
+      "kwargs": {
+        "kind": "independent"
+      }
+    },
+    "path_markov": {
+      "module": "src.models.path_transition_v49",
+      "class": "PathTransitionRectangle",
+      "kwargs": {
+        "kind": "markov"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "archive": "data/processed/path_transition_archive_v49.json",
+  "archive_manifest": "data/manifests/path_transition_archive_v49.json",
+  "path_archive_sha256": null,
+  "path_archive_manifest_sha256": null,
+  "path_transition_model_sha256": "977a49e23580c9cc49b0d185ae5f83c3dab3f28e56d94ecd9baa65782b8419e9",
+  "archive_phase_a_freeze": null
+}

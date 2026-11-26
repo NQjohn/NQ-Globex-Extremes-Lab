@@ -308,3 +308,6 @@ H-v47 outcome: signed gap values289/79, quality285/71, ALL1551. Neither matched 
 
 
 H-v48 outcome: record-activity values281/71 versus quality282/69, ALL1551; intervals include zero, no new maximum. Blank and quality zones identical after constant-feature partitioning. Branch closed without windows, count/volume ratios, thresholds or stage variants. Goal30 not reached.
+
+
+H-v49 / EXP-20261126-057 before source price generation: sequential future OHLC blocks can reveal dependence absent from a static paired-extrema distribution. Main Markov versus independent uses identical closed source dates, exact calendar transition pairs and512common uniform paths. Explicit paired G/C/U/D at donor00ATR, next state body/range excluding jump. Last504SOURCE closed dates before quality, min60 distinct donors; K=max60ceilN/4, IQRrule040, exact squared-distance ties all included then canonical sampling. Source archive private futures protected end<=fit, current initial/calendar only, no future completeness gate. Exact022 baseline and causal whole-publication fallbacks, no redraw/clipping. W1 priority, bothcapsALL1551, no post-negative transition grid, final2025+closed.
