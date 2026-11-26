@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP-20261126-055",
+  "tests_passed": 450,
+  "new_tests": 22,
+  "cache_generated": false,
+  "price_fits": 0,
+  "predictive_metrics_calculated": false,
+  "holdout_price_rows_read": 0
+}

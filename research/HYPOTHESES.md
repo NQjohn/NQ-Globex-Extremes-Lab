@@ -293,3 +293,6 @@ H-v45 résultat053 : valeurs inter-échéances285/85 contrequalité286/73. W1san
 
 
 H-v46-residual-stage (054, avant scores) : le bloc inter-échéances figé peut identifier un régime des erreurs des prévisions déjà émises, distinct du partitionnement des cibles brutes053. Ce croisement adaptatif de031et053 ne constitue ni nouvelle information de marché ni preuve indépendante. Contrôle exact031 à12dimensions, puis blank/qualité/valeurs à19 ; même252erreurs closes, min60, forêt>=180, paramètres/calendrier mensuel/Scott inchangés. Sources toujours022W1/027W2, aucune récursion de sorties031 ni historique pré2019 inventé. Jointure par publication et disponibilité historique propre ; pas de sélection cap/champ/fréquence/seuil après ce test borné.
+
+
+H-v47 / EXP-20261126-055 before scores: signed same-contract intersession boundary gap may add information absent from current-prefix returns. Exact previous open calendar session chosen before quality; previous full grid and exact final/current first bars required. No last-good substitution or settlement claim. Three fields availability/closure hours/signed gap ATR; matched baseline/blank/quality/values, unchanged022 Scott and caps, ALL1551, final2025+closed. No gap threshold/year/weekend grid after outcome. Source-code freeze then audited feature freeze before scores.

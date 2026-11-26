@@ -1,0 +1,87 @@
+{
+  "experiment_id": "EXP-20261126-055",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_INTERSESSION_GAP_V47_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/intersession_gap_examples_v47.json",
+  "feature_groups_file": "configs/intersession_gap_feature_groups_v47.json",
+  "feature_manifest": "data/manifests/intersession_gap_features_v47.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "gap_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "intersession_gap"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "gap_baseline",
+      "gap_blank",
+      "gap_quality",
+      "gap_values"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Signed opening minus prior close bar proxy, never official settlement",
+    "Same-contract exact current first and previous last5m bars, previous actual open calendar session chosen before quality; no older good-session substitution",
+    "Previous original globex training admission and exact full grid required; current first5m must be complete and available, so unavailable at globexopen",
+    "Known closure hours retained in quality control with value missingness; main values minus quality on all1551",
+    "Calendar and nominal bar-close availability inherited; no certified delivery receipts or new60second assumption",
+    "Source footer excludes2025 timestamps before price decoding; separate source and feature freezes before scores",
+    "No gap fill threshold, subperiod/weekend selection or parameter grid"
+  ],
+  "model_factories": {
+    "gap_baseline": {
+      "module": "src.models.intersession_gap_v47",
+      "class": "GapRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "gap_blank": {
+      "module": "src.models.intersession_gap_v47",
+      "class": "GapRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "gap_quality": {
+      "module": "src.models.intersession_gap_v47",
+      "class": "GapRectangle",
+      "kwargs": {
+        "kind": "quality"
+      }
+    },
+    "gap_values": {
+      "module": "src.models.intersession_gap_v47",
+      "class": "GapRectangle",
+      "kwargs": {
+        "kind": "values"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "intersession_gap_feature_sha256": null,
+  "intersession_gap_manifest_sha256": null,
+  "intersession_gap_model_sha256": "7bbe608289179860271e380595144834ee6be0512df9fb09d11c9d080e837117",
+  "feature_phase_a_freeze": null
+}

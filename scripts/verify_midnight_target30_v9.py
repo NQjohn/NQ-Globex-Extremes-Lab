@@ -66,8 +66,11 @@ CONFIGS = {
     'EXP-20261126-052': 'configs/midnight_planned_bea_v44.json',
     'EXP-20261126-053': 'configs/midnight_next_curve_v45.json',
     'EXP-20261126-054': 'configs/midnight_residual_curve_v46.json',
+    'EXP-20261126-055': 'configs/midnight_intersession_gap_v47.json',
 }
 TIME_FIELDS = (
+    'intersession_gap_prior_end','intersession_gap_current_start',
+    'intersession_gap_source_latest','intersession_gap_available_at',
     'next_curve_source_latest','next_curve_source_available_at',
     'planned_bea_source_known_at',
     'prior_phase_source_end','prior_phase_source_latest','prior_phase_available_at',
@@ -81,6 +84,10 @@ TIME_FIELDS = (
     'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
+    'intersession_gap_prior_session','intersession_gap_prior_contract',
+    'intersession_gap_prior_end','intersession_gap_current_start',
+    'intersession_gap_source_latest','intersession_gap_available_at',
+    'intersession_gap_calendar_verified','intersession_gap_reason',
     'next_curve_source_latest','next_curve_source_available_at','next_curve_next_contract',
     'next_curve_aligned_count','next_curve_expected_count','next_curve_reason',
     'planned_bea_source_known_at',
@@ -160,6 +167,9 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest'])=='data/manifests/intersession_gap_features_v47.json':
+        from scripts.audit_intersession_gap_v47 import verify_feature_lineage
+        return verify_feature_lineage(manifest,fm)
     if normalized(manifest['feature_manifest'])=='data/manifests/next_curve_features_v45.json':
         from scripts.audit_next_curve_v45 import verify_feature_lineage
         return verify_feature_lineage(manifest,fm)
@@ -472,6 +482,10 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('055'):
+        assert sha('src/models/intersession_gap_v47.py')==cfg['intersession_gap_model_sha256']
+        assert manifest['feature_input_sha256']==cfg['intersession_gap_feature_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['intersession_gap_manifest_sha256']
     if exp.endswith('054'):
         assert sha('src/models/residual_curve_v46.py')==cfg['residual_curve_model_sha256']
         assert manifest['feature_input_sha256']==cfg['next_curve_feature_sha256']
@@ -1147,6 +1161,13 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'residual conditional031 baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-031',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('055') and model=='gap_baseline__gap_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'intersession gap baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1156,6 +1177,7 @@ def main(exp):
     if exp.endswith('052'):assert len(controls)==2
     if exp.endswith('053'):assert len(controls)==2
     if exp.endswith('054'):assert len(controls)==2
+    if exp.endswith('055'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}
