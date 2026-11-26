@@ -1,0 +1,336 @@
+{
+  "schema": "FED_POLICY_VERSION_PDF_FORMAT_REVIEW_V54",
+  "review_date": "2026-11-26",
+  "phase": "format_and_version_metadata_only",
+  "source_contract": {
+    "path": "docs/FED_POLICY_PIT_SOURCE_CONTRACT_V54.md",
+    "sha256": "13c43b1b9721eb2e6e3e4f7145b48bafe682cbd355506d667e3f464c0fbd7c19"
+  },
+  "input_hashes": [
+    {
+      "path": "data/manifests/fed_primary_extraction_2016_2019_v54.json",
+      "sha256": "b375bbb403a313202d49560964ab89c89c7c9c78093baa3637acf18df190e4b5"
+    },
+    {
+      "path": "docs/FED_POLICY_PIT_SOURCE_CONTRACT_V54.md",
+      "sha256": "13c43b1b9721eb2e6e3e4f7145b48bafe682cbd355506d667e3f464c0fbd7c19"
+    }
+  ],
+  "readiness": false,
+  "global_source_gate": false,
+  "numerical_rate_extractions": 0,
+  "pair_comparisons": 0,
+  "source_events_built": 0,
+  "features_built": false,
+  "fits": 0,
+  "scores": 0,
+  "documentary_assumption": "Conditional historical-dated primary content; not immutable publisher bytes, historical receipts or exhaustive absence of unlisted edits",
+  "html_update_cases": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+      "announcement_date": "2018-01-31",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-01-31.tool.json",
+      "wrapper_sha256": "ab85fbc9dba2c6396e737b6b99ae8714e3f10f0878ba16912dc29187f4f31de5",
+      "decoded_string_sha256": "4c67bc11078c4c7f20912b03ab33ad1ba3db58a05dc693193ead481308970dd3",
+      "last_update_date": "2018-02-01",
+      "header_locators": [
+        8,
+        9,
+        11
+      ],
+      "target_locator_metadata": [
+        16
+      ],
+      "last_update_locator": 23,
+      "current_html_admissibility": "No current target text backdated across unexplained page-update notice",
+      "potential_civil_midnight_gap": [
+        "2018-02-01"
+      ],
+      "required_graph_intersection": "Must be determined by frozen required-midnight ledger, not inferred from a generic weekday calendar",
+      "status": "pending supplemental primary proof and separately frozen numerical parser"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "announcement_date": "2019-10-11",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2019-10-11.tool.json",
+      "wrapper_sha256": "bf014563ef53b2270968d3bd139b171cccdf4ffd6cd4f187ccd369ae1b0c2cfd",
+      "decoded_string_sha256": "9090127913d2a153b2a4f47696f2ef7a7715cd59997d6c2b59974521dfd8651d",
+      "last_update_date": "2019-10-15",
+      "header_locators": [
+        8,
+        9,
+        11
+      ],
+      "target_locator_metadata": [
+        18
+      ],
+      "last_update_locator": 35,
+      "current_html_admissibility": "No current target text backdated across unexplained page-update notice",
+      "potential_civil_midnight_gap": [
+        "2019-10-12",
+        "2019-10-13",
+        "2019-10-14",
+        "2019-10-15"
+      ],
+      "required_graph_intersection": "Must be determined by frozen required-midnight ledger; no day masks",
+      "status": "pending supplemental primary proof and separately frozen numerical parser"
+    }
+  ],
+  "supplemental_primary_documents": [
+    {
+      "id": "2018-01-31_pdf",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+      "discovery_capture": "data/raw/public_fed_v54/version_review/search_01.tool.json",
+      "printed_release_header": "For release at 2 p.m. EST January 31, 2018",
+      "printed_header_locators": [
+        0,
+        25,
+        37,
+        70
+      ],
+      "tool_catalog_title": "Federal Reserve issues FOMC statement",
+      "printed_title_in_main_statement": false,
+      "printed_main_title": null,
+      "primary_statement_pages_zero_based": [
+        0,
+        1
+      ],
+      "primary_statement_locator_range": [
+        0,
+        36
+      ],
+      "target_clause_locators": [
+        16,
+        17,
+        18
+      ],
+      "main_statement_identity": "Opening economic assessment, FOMC decision paragraph and voting roster preceding a separately headed implementation section",
+      "separate_implementation_pages_zero_based": [
+        2,
+        3
+      ],
+      "separate_implementation_heading_locator": 38,
+      "separate_implementation_heading": "Decisions Regarding Monetary Policy Implementation",
+      "mutable_implementation_boilerplate_locators": [
+        72,
+        73,
+        74
+      ],
+      "mutable_appendix_eligible_as_original_target_fallback": false,
+      "classification": "Combined packet: primary main-statement section plus separate mutable implementation appendix; a1 filename alone does not decide source kind",
+      "rate_values_cast": false,
+      "target_pair_compared": false,
+      "new_parser_freeze_required": true,
+      "capture": "data/raw/public_fed_v54/version_review/20180131_official_pdf_scope.tool.json",
+      "wrapper_sha256": "9749d9b38182165430297e45bfb63ed1d6b8f7bd93449d57400834ebe8bb6041",
+      "decoded_string_sha256": "8454df17b3d0dac9f043e64f7f202575dac6a227dd94e76fb20cc2b972d79a8d",
+      "total_pages": 4,
+      "total_rendered_lines": 77,
+      "rendered_lines_contiguous_from_zero": true,
+      "all_pdf_pages_text_covered": true,
+      "visual_screenshots_reviewed_by_this_task": false,
+      "update_history": "Unknown; dated release header is positive documentary content, not proof PDF never changed"
+    },
+    {
+      "id": "2019-10-11_pdf",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191011a1.pdf",
+      "discovery_capture": "data/raw/public_fed_v54/version_review/search_01.tool.json",
+      "printed_release_header": "For release at 11:00 a.m. EDT October 11, 2019",
+      "printed_header_locators": [
+        1
+      ],
+      "tool_catalog_title": "FEDERAL RESERVE press release (search metadata; body tool title blank)",
+      "printed_title_in_main_statement": true,
+      "printed_main_title": "Statement Regarding Monetary Policy Implementation",
+      "printed_title_locator": 2,
+      "primary_statement_pages_zero_based": [
+        0,
+        1
+      ],
+      "primary_statement_locator_range": [
+        0,
+        60
+      ],
+      "target_clause_locators": [
+        29,
+        30,
+        31
+      ],
+      "technical_not_stance_change_locators": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "separate_mutable_implementation_appendix": false,
+      "classification": "A named primary FOMC statement including its domestic-policy directive; not automatically an implementation-note companion because of its title or a1 filename",
+      "rate_values_cast": false,
+      "target_pair_compared": false,
+      "new_parser_freeze_required": true,
+      "capture": "data/raw/public_fed_v54/version_review/20191011_official_pdf_scope.tool.json",
+      "wrapper_sha256": "40639d62f90bd8f9c3e2d8ea9f0e9f40e5db2c16cc61ad890b9d914a70467588",
+      "decoded_string_sha256": "bc36213c157cf3bdc1ca192917d8aed01f8d5d57940374d8ec3e8bd4ec6cd0a6",
+      "total_pages": 2,
+      "total_rendered_lines": 61,
+      "rendered_lines_contiguous_from_zero": true,
+      "all_pdf_pages_text_covered": true,
+      "visual_screenshots_reviewed_by_this_task": false,
+      "nonsemantic_control_character_locator": 17,
+      "control_character_policy": "Preserve exact tool STRING; no repair of rate digits/letters",
+      "update_history": "Unknown; dated release header is positive documentary content, not proof PDF never changed"
+    }
+  ],
+  "nyfed_corroboration": {
+    "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_191011",
+    "discovery_capture": "data/raw/public_fed_v54/version_review/search_02.tool.json",
+    "printed_date": "2019-10-11",
+    "title": "Statement Regarding Treasury Bill Purchases and Repurchase Operations",
+    "scope_locators": [
+      191,
+      193,
+      194,
+      195,
+      196,
+      199
+    ],
+    "scope": "Dated Treasury-bill purchase and repo implementation announcement; links the FOMC directive but does not itself explicitly attest the target pair in captured rendered content",
+    "numeric_target_attestation_used": false,
+    "eligible_as_target_pair_proof": false,
+    "capture": "data/raw/public_fed_v54/version_review/20191011_nyfed_operating_policy_scope.tool.json",
+    "wrapper_sha256": "3a1b3db7d3ce786a6ca44bb73a548531c3f11355f19e8eb4f08feb938360f585",
+    "decoded_string_sha256": "a494458347cacec0e090635d1e77b34803ced756c3dc77e1f343e994d97cb7ee"
+  },
+  "capture_registry": [
+    {
+      "path": "data/raw/public_fed_v54/version_review/20180131_official_pdf_scope.tool.json",
+      "wrapper_sha256": "9749d9b38182165430297e45bfb63ed1d6b8f7bd93449d57400834ebe8bb6041",
+      "decoded_string_sha256": "8454df17b3d0dac9f043e64f7f202575dac6a227dd94e76fb20cc2b972d79a8d",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+      "total_lines": "77",
+      "pages": "4",
+      "first_locator": 0,
+      "last_locator": 76,
+      "locator_count": 77,
+      "complete_rendered_text": true,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/version_review/20191011_nyfed_operating_policy_scope.tool.json",
+      "wrapper_sha256": "3a1b3db7d3ce786a6ca44bb73a548531c3f11355f19e8eb4f08feb938360f585",
+      "decoded_string_sha256": "a494458347cacec0e090635d1e77b34803ced756c3dc77e1f343e994d97cb7ee",
+      "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_191011",
+      "total_lines": "219",
+      "pages": null,
+      "first_locator": 0,
+      "last_locator": 218,
+      "locator_count": 219,
+      "complete_rendered_text": true,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/version_review/20191011_official_pdf_scope.tool.json",
+      "wrapper_sha256": "40639d62f90bd8f9c3e2d8ea9f0e9f40e5db2c16cc61ad890b9d914a70467588",
+      "decoded_string_sha256": "bc36213c157cf3bdc1ca192917d8aed01f8d5d57940374d8ec3e8bd4ec6cd0a6",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191011a1.pdf",
+      "total_lines": "61",
+      "pages": "2",
+      "first_locator": 0,
+      "last_locator": 60,
+      "locator_count": 61,
+      "complete_rendered_text": true,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/version_review/search_01.tool.json",
+      "wrapper_sha256": "2c92f6c165c1d2f77ccb596763340c5ccca84dbe808571c0f7af77d607077402",
+      "decoded_string_sha256": "9fb43520066435b3c1920a6e94df5881b1681c7fe19ec4307a710707ac47b8dc",
+      "url": null,
+      "total_lines": null,
+      "pages": null,
+      "first_locator": null,
+      "last_locator": null,
+      "locator_count": 0,
+      "complete_rendered_text": false,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/version_review/search_02.tool.json",
+      "wrapper_sha256": "655f7c870a29aa14fdf4b2503f0a4bad43b1aca2cef14e44423042aa7cf06b17",
+      "decoded_string_sha256": "a4a4def88a0b30e8167d447ffcb4e589f77aee54826f460be566fd40e130b34c",
+      "url": null,
+      "total_lines": null,
+      "pages": null,
+      "first_locator": null,
+      "last_locator": null,
+      "locator_count": 0,
+      "complete_rendered_text": false,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/version_review/search_03.tool.json",
+      "wrapper_sha256": "e01216f15d8482aa2131358a028410a89e0dcf19a038253b246e2a28130f460d",
+      "decoded_string_sha256": "99eb77ddb9d8287f21fa3fa43df3d5f34a4d8ee9f52594e3c8195545b3b6f1d6",
+      "url": null,
+      "total_lines": null,
+      "pages": null,
+      "first_locator": null,
+      "last_locator": null,
+      "locator_count": 0,
+      "complete_rendered_text": false,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/version_review/search_04.tool.json",
+      "wrapper_sha256": "eeb8ef23e15c4f06edf81c08af98648abd9fbe085584c7fc991663b5425205f8",
+      "decoded_string_sha256": "de3aa2afd61a6c52746d412d321f1c2ff72b73d793856b6c598a7e032d6ad707",
+      "url": null,
+      "total_lines": null,
+      "pages": null,
+      "first_locator": null,
+      "last_locator": null,
+      "locator_count": 0,
+      "complete_rendered_text": false,
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    }
+  ],
+  "search_review": {
+    "exact_search_wrapper_count": 4,
+    "queries": 16,
+    "official_domains_only": [
+      "federalreserve.gov",
+      "newyorkfed.org"
+    ],
+    "explicit_target_correction_or_html_update_explanation_found": false,
+    "absence_exhaustive": false,
+    "excluded_leads": [
+      "Current mutable implementation-note text, including Jan2018 companion HTML, is not a numerical original-vintage fallback.",
+      "Annual Open Market Operations reports, delayed minutes, meeting presentation materials and Tealbooks cannot establish public knowledge at their private meeting/announcement date without actual contemporaneous release proof.",
+      "Current target/forward-guidance timelines and later/current rate-history material were not fetched or used.",
+      "No post2024 announcement body, reserve manifest or prices were opened."
+    ]
+  },
+  "potential_proof_route": "After root-reviewed format protocol/parser freeze, extract only primary statement sections, compare to already frozen parsed target identities and resolve versions under the explicit documentary assumption; never infer unchanged values from absence of notices alone.",
+  "unknowns": [
+    "No official explanation of either HTML Last Update mismatch was established by these bounded searches.",
+    "PDF publication-date headers and primary-section identity are positive evidence; original publisher bytes, historical receipts and unlisted PDF edits remain unknown.",
+    "No numeric target equality or intermediate-target proof has been performed in this metadata step.",
+    "Required-gap intersections, actual pair-change age and all2065 source/version joins remain pending independent ledger proof."
+  ],
+  "global_policy": "Unknown required proof holds entire candidate; no old-good substitution, retrospective quarantine, day mask, partial-year fit or session deletion"
+}
