@@ -1,0 +1,187 @@
+{
+  "schema": "FED_POLICY_PROBE_EXTRACTION_PUBLIC_V54",
+  "freeze_commit": "2945f8b2c2b386b0205e186d6c1c6115a685e027",
+  "parser_sha256": "b44252bf90756875decd6503dbfe24ba2df2e0b8aa1a6ed99994def7b52d502c",
+  "private_candidates_sha256": "f8e8107ef7253543ca927a599bfebf06db22a133e73dd5b26e8f2a5c4bac576e",
+  "captures": 7,
+  "parsed": 7,
+  "failed": 0,
+  "records": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2016-12-14.tool.json",
+      "wrapper_sha256": "a89950a695652082057817596b6078f94c346ccc74d5e2b012c60426e4018c95",
+      "decoded_string_sha256": "947698cd2bf7e71ff4469aadab0e1dbd9f2adacd39881ecde46cfe3d8117ef37",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2016-12-14",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "operative_committee_decision"
+      ],
+      "target_locators": [
+        [
+          14
+        ]
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2017-02-01.tool.json",
+      "wrapper_sha256": "7f96b6d33001ae7f5e4fb2ac6c6755def3694fd44ed22824960a8c88dbe69c09",
+      "decoded_string_sha256": "9ac10840ac8b136a1854b28e5254b8144e3ceb790d54494e268df2b16efb1df2",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2017-02-01",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "operative_committee_decision"
+      ],
+      "target_locators": [
+        [
+          16
+        ]
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2019-10-11.tool.json",
+      "wrapper_sha256": "bf014563ef53b2270968d3bd139b171cccdf4ffd6cd4f187ccd369ae1b0c2cfd",
+      "decoded_string_sha256": "9090127913d2a153b2a4f47696f2ef7a7715cd59997d6c2b59974521dfd8651d",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2019-10-11",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "committee_authorized_domestic_directive"
+      ],
+      "target_locators": [
+        [
+          18
+        ]
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-03.tool.json",
+      "wrapper_sha256": "850c6ebfa5ed7a9026dcfc61b5c2425f4f4b3865dcd40af540d8539fd782b785",
+      "decoded_string_sha256": "46ea8b27cd8b6ea92eccd61b1ec7a591e91d5709798b8d9b879d4aa3c9bb6b56",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2020-03-03",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "operative_committee_decision"
+      ],
+      "target_locators": [
+        [
+          12
+        ]
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-15.tool.json",
+      "wrapper_sha256": "84a592c30a3fa85a7ed48797bde03aabc6121c80fed09b88de35f5a458fd7eae",
+      "decoded_string_sha256": "63c9628de5f9732a987be2ed050a48acc772d38c4dc039dd1ddbd3e7254b4c70",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2020-03-15",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "operative_committee_decision"
+      ],
+      "target_locators": [
+        [
+          15
+        ]
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-23.tool.json",
+      "wrapper_sha256": "2911aceac684e98b0bc0eb1db67afc7ca0904829e100b0d4dbf6315b7faf8add",
+      "decoded_string_sha256": "252ef1ada6c895f01d457a465df72495ad44be184e3f8d2126ad0a83fa04c604",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2020-03-23",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "committee_authorized_domestic_directive"
+      ],
+      "target_locators": [
+        [
+          20
+        ]
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2024-12-18.tool.json",
+      "wrapper_sha256": "e23196500c299320328e84594a83ad4553b258c5e5e077e76aceb36c1e1bb66a",
+      "decoded_string_sha256": "fd7a85a0c7cceac645d0bb821dcdfc9680704dcb861897694d87c3d3a9fa816e",
+      "readiness": false,
+      "status": "parsed_pending_global_proof",
+      "announcement_date": "2024-12-18",
+      "source_kind": "official_main_statement_HTML",
+      "route_kinds": [
+        "operative_committee_decision"
+      ],
+      "target_locators": [
+        [
+          15
+        ]
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ]
+    }
+  ],
+  "readiness": false,
+  "global_audit_passed": false,
+  "policy_events_built": 0,
+  "feature_cache_built": 0,
+  "fits": 0,
+  "scores": 0,
+  "nq_2025_plus_price_rows_read": 0,
+  "limitation": "Seven format probes are not the complete policy chronology or all-midnight proof."
+}
