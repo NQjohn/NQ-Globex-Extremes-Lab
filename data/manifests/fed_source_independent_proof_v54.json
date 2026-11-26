@@ -1,0 +1,586 @@
+{
+  "schema": "FED_SOURCE_INDEPENDENT_PROOF_V54",
+  "freeze_commit": "fae1e1f05e7f4bbe0a61486a57b415e7faa73283",
+  "readiness": false,
+  "global_audit_passed": false,
+  "evidence_level": "conditional dated-primary-text documentary support",
+  "visual_verification": "PENDING",
+  "historical_bytes_certified": false,
+  "correction_absence_proven": false,
+  "independent_final_review": "PENDING",
+  "policy_events_built": 0,
+  "features_built": false,
+  "fits": 0,
+  "scores": 0,
+  "input_hashes": {
+    "data/manifests/fed_source_audit_masked_leadins_v54.json": "ec65f366938924ae7ccebdb149bec197e8da10a99b54861e6220e5429f683592",
+    "data/processed/fed_primary_candidates_2016_2024_v54r1_comparator_R2.json": "5076bdd46d90a7002c6d33c29400dabeb624ea7b6ed9ca923396883bcc6a5c18",
+    "data/manifests/fed_primary_extraction_2016_2024_v54r1_comparator_R2.json": "339749798c9431c919ff9282e10f9c1504212dc213f6e75c9a847ee439928730",
+    "data/processed/fed_pdf_text_r2_candidates_v54.json": "afc1c50450459c999b3e6fac78028f83ffb94a82957fd22f3d2ec3acee0ec7de",
+    "data/manifests/fed_pdf_text_r2_extraction_v54.json": "f3b494a5f99b76ab54c4ca865819679bf86323c3954da133e2364476ee4cca9d",
+    "data/manifests/fed_policy_version_pdf_format_review_v54.json": "239c225c2085500e5e04a700af05e33f61418ee2bcedc18bbd45669db55f52c9",
+    "data/manifests/fed_statement_url_inventory_2016_2024_v54.json": "7068f0850c4e57bba411c390e45a18da9898331a739bf566346acfd4b99b87cd",
+    "data/manifests/fed_statement_url_inventory_2016_2019_v54.json": "79f89ca62b5c8794bd5f0087e6f51c7ac7994df55a79e229c7dd17dd519b54e4",
+    "data/manifests/fed_statement_url_inventory_2020_2024_v54.json": "eccd68c2102000591961a374d3d1060ccfafb78a2e116a003781258ee6175cd0",
+    "data/manifests/fed_ancillary_scope_reconciliation_v54.json": "552363659a02349e86f1cfe186d8f6a386caeff50536af90bac2f03550b4bbaf",
+    "data/manifests/fed_policy_correction_discovery_v54.json": "504582512778e3ad1b5e73720a24502d117fff09443c36ccaa4d27bf20e9cfb1",
+    "data/manifests/cpi_required_midnights_v51.json": "c19b0288e286c4d044e1d5f6b6a7b01a8817264709967d4bc6295ef14bd7980d"
+  },
+  "html_sources": 75,
+  "pdf_sources": 2,
+  "positive_fields": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "authorized_directive"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "authorized_directive"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20180131a1.pdf",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "operative"
+      ]
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20191011a1.pdf",
+      "positive_identity_and_pair": true,
+      "route_kinds": [
+        "authorized_directive"
+      ]
+    }
+  ],
+  "candidate_versions": 77,
+  "required_midnights": 2065,
+  "joins_attempted": 2065,
+  "joins_reconstructed": 2065,
+  "errors": [],
+  "prejoin_blocked": false,
+  "prejoin_policy": "Any upstream source error blocks ALL joins; never use surviving versions as fallback.",
+  "private_sha256": "366495c3c331328258e8d3a202bdfbe8a6f9f242606cfd19ed36c0e7af6e9288",
+  "audit_code_sha256": "96b55e6671ac2bf08f17600c336084439521af74bb2637b2f1ef370e2b029bbd",
+  "unresolved": [
+    "Independent review of this candidate proof and declared documentary assumptions remains required.",
+    "No exhaustive errata catalogue or absence of unlisted edits is established.",
+    "Visual/layout/original-byte/historical-receipt certification remains unavailable."
+  ]
+}
