@@ -1,0 +1,1127 @@
+{
+  "schema_version": "cpi_release_url_inventory_v51_R1_metadata_only",
+  "retrieved_at": "2026-11-26T15:47:20Z",
+  "retrieved_at_scope": "inventory completion time; individual search receipt times not recorded",
+  "release_date_window": {
+    "start": "2016-01-01",
+    "end": "2019-12-31"
+  },
+  "source_contract": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md",
+  "archive_index": {
+    "url": "https://www.bls.gov/bls/news-release/cpi.htm",
+    "access": "public web tool open",
+    "proof": "official national CPI archive contains reference-month links, including December2015 through November2019; headings are not release dates",
+    "raw_bytes_sha256": null,
+    "raw_bytes_hash_blocker": "web tool supplied rendered content, not raw response bytes"
+  },
+  "method": "Only actual returned primary-domain HTML URL filenames were retained. Parsed MMDDYYYY as calendar date and filtered actual release date to window before any release-body fetch; no release bodies fetched in this inventory. Search snippets can contain incidental CPI numbers; no numbers were extracted or stored. Query batches can return unrelated dates; those were discarded.",
+  "candidate_global_status": "PENDING",
+  "candidate_ready": false,
+  "row_count": 48,
+  "coverage": {
+    "observed_release_months": 48,
+    "missing_release_months": [],
+    "reference_months_not_inferred": true,
+    "completeness_limitation": "One national CPI archive URL found in each calendar release month is metadata coverage only; it does not prove absence of additional correction events or all required midnight versions."
+  },
+  "blockers": [
+    "No release headers or correction histories audited by this inventory.",
+    "No terminal-day original/append-only version evidence audited; R1 global gate remains pending.",
+    "No raw artifact bytes or artifact hashes acquired.",
+    "Integrated browser inventory empty; no auth/WAF bypass attempted."
+  ],
+  "prohibited_work_performed": false,
+  "numeric_cpi_extraction_performed": false,
+  "features_masks_fits_scores_performed": false,
+  "nq_2025_plus_opened": false,
+  "rows": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01202016.htm",
+      "actual_release_date_from_filename": "2016-01-20",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "\"https://www.bls.gov/news.release/archives/cpi_11132019.htm\"",
+          "\"cpi_06162016.htm\"",
+          "\"cpi_01202016.htm\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02192016.htm",
+      "actual_release_date_from_filename": "2016-02-19",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2016 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03162016.htm",
+      "actual_release_date_from_filename": "2016-03-16",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04142016.htm",
+      "actual_release_date_from_filename": "2016-04-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05172016.htm",
+      "actual_release_date_from_filename": "2016-05-17",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2016 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06162016.htm",
+      "actual_release_date_from_filename": "2016-06-16",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "\"https://www.bls.gov/news.release/archives/cpi_11132019.htm\"",
+          "\"cpi_06162016.htm\"",
+          "\"cpi_01202016.htm\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07152016.htm",
+      "actual_release_date_from_filename": "2016-07-15",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08162016.htm",
+      "actual_release_date_from_filename": "2016-08-16",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2016 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09162016.htm",
+      "actual_release_date_from_filename": "2016-09-16",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2016 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10182016.htm",
+      "actual_release_date_from_filename": "2016-10-18",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2016 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11172016.htm",
+      "actual_release_date_from_filename": "2016-11-17",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12152016.htm",
+      "actual_release_date_from_filename": "2016-12-15",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2016 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2016 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01182017.htm",
+      "actual_release_date_from_filename": "2017-01-18",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "BLS CPI news release January 2017 archive December 2016",
+          "BLS CPI news release June 2016 archive May",
+          "BLS CPI news release November 2019 archive October"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02152017.htm",
+      "actual_release_date_from_filename": "2017-02-15",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03152017.htm",
+      "actual_release_date_from_filename": "2017-03-15",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04142017.htm",
+      "actual_release_date_from_filename": "2017-04-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2017 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122017.htm",
+      "actual_release_date_from_filename": "2017-05-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06142017.htm",
+      "actual_release_date_from_filename": "2017-06-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142017.htm",
+      "actual_release_date_from_filename": "2017-07-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2017 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112017.htm",
+      "actual_release_date_from_filename": "2017-08-11",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2017 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January 20, 2016\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"June\" \"2016\" \"8:30\"",
+          "site:bls.gov/news.release/archives/ \"cpi\" \"January\" \"2017\" \"8:30\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142017.htm",
+      "actual_release_date_from_filename": "2017-09-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132017.htm",
+      "actual_release_date_from_filename": "2017-10-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2017 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11152017.htm",
+      "actual_release_date_from_filename": "2017-11-15",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2017 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132017.htm",
+      "actual_release_date_from_filename": "2017-12-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2017 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2017 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122018.htm",
+      "actual_release_date_from_filename": "2018-01-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02142018.htm",
+      "actual_release_date_from_filename": "2018-02-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2018\" \"embargoed\"",
+          "BLS \"June 2016\" \"Consumer Price Index\" \"news.release/archives\"",
+          "BLS \"October 2019\" \"Consumer Price Index\" \"news.release/archives\"",
+          "BLS \"May 2016 CPI News release\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03132018.htm",
+      "actual_release_date_from_filename": "2018-03-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04112018.htm",
+      "actual_release_date_from_filename": "2018-04-11",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2018\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102018.htm",
+      "actual_release_date_from_filename": "2018-05-10",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2018\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122018.htm",
+      "actual_release_date_from_filename": "2018-06-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2018\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07122018.htm",
+      "actual_release_date_from_filename": "2018-07-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2018\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102018.htm",
+      "actual_release_date_from_filename": "2018-08-10",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"April\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2018\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2018\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132018.htm",
+      "actual_release_date_from_filename": "2018-09-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10112018.htm",
+      "actual_release_date_from_filename": "2018-10-11",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11142018.htm",
+      "actual_release_date_from_filename": "2018-11-14",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12122018.htm",
+      "actual_release_date_from_filename": "2018-12-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01112019.htm",
+      "actual_release_date_from_filename": "2019-01-11",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2018 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2018 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"July\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2016\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/cpi_06162016.htm",
+          "BLS CPI November 2019 \"embargoed\" \"October\"",
+          "BLS CPI October 2019 \"November 13\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132019.htm",
+      "actual_release_date_from_filename": "2019-02-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index"
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03122019.htm",
+      "actual_release_date_from_filename": "2019-03-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102019.htm",
+      "actual_release_date_from_filename": "2019-04-10",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102019.htm",
+      "actual_release_date_from_filename": "2019-05-10",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122019.htm",
+      "actual_release_date_from_filename": "2019-06-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112019.htm",
+      "actual_release_date_from_filename": "2019-07-11",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08132019.htm",
+      "actual_release_date_from_filename": "2019-08-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09122019.htm",
+      "actual_release_date_from_filename": "2019-09-12",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"January\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"February\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"March\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"September\" \"2017\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10102019.htm",
+      "actual_release_date_from_filename": "2019-10-10",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_06162016.htm",
+          "BLS CPI November 2019 \"embargoed\" \"October\"",
+          "BLS CPI October 2019 \"November 13\"",
+          "site:bls.gov/news.release/archives/ \"November 13, 2019\" CPI",
+          "site:bls.gov/news.release/archives/ \"cpi_11132019\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11132019.htm",
+      "actual_release_date_from_filename": "2019-11-13",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/ \"November 13, 2019\" CPI",
+          "site:bls.gov/news.release/archives/ \"cpi_11132019\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12112019.htm",
+      "actual_release_date_from_filename": "2019-12-11",
+      "discovery_source": {
+        "type": "public_web_search_primary_domain_result_url",
+        "primary_domain": "www.bls.gov",
+        "queries": [
+          "site:bls.gov/news.release/archives/cpi_ 2019 January February March Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 April May June Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 July August September Consumer Price Index",
+          "site:bls.gov/news.release/archives/cpi_ 2019 October November December Consumer Price Index",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"May\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"June\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/ \"Consumer Price Index\" \"November\" \"2019\" \"embargoed\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2017\"",
+          "site:bls.gov/news.release/archives/cpi_ \"June 2016\"",
+          "site:bls.gov/news.release/archives/cpi_ \"November 2019\"",
+          "site:bls.gov/news.release/archives/cpi_ \"January 2016\""
+        ]
+      },
+      "proof_status": "official_url_metadata_only_not_release_body_or_daily_version_proof",
+      "release_body_fetched": false,
+      "header_verified": false,
+      "correction_history_verified": false,
+      "midnight_version_proven": false
+    }
+  ]
+}

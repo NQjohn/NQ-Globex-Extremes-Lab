@@ -1,0 +1,1734 @@
+{
+  "schema_version": "cpi_release_url_inventory_v51_R1_metadata_only",
+  "created_at": "2026-11-26T15:45:37Z",
+  "scope": {
+    "actual_release_date_start": "2020-01-01",
+    "actual_release_date_end": "2024-12-31",
+    "national_cpi": true,
+    "metadata_only": true
+  },
+  "contract": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md",
+  "status": "URL_INVENTORY_COMPLETE_AT_MONTHLY_COUNT_LEVEL_GLOBAL_PIT_GATE_PENDING",
+  "counts": {
+    "records": 60,
+    "by_release_year": {
+      "2020": 12,
+      "2021": 12,
+      "2022": 12,
+      "2023": 12,
+      "2024": 12
+    }
+  },
+  "access": {
+    "method": "Public web search metadata, official www.bls.gov results; BLS public archive index opened without clicking release links.",
+    "index_url": "https://www.bls.gov/bls/news-release/cpi.htm",
+    "retrieved_at": "2026-11-26T15:45:37Z",
+    "bypass_attempted": false,
+    "raw_source_bytes_saved": false,
+    "remote_bytes_sha256": null,
+    "incidental_search_snippets": "Search responses incidentally contain release-body excerpts. No numeric CPI values were extracted into this artifact, no release-body fetch was issued, and no search payload body was persisted."
+  },
+  "rules": {
+    "release_date_filter": "Parse actual archive filename; require valid calendar date within scoped range before any future body fetch.",
+    "availability": "Every official event date D -> next NY calendar date at 00:00 America/New_York, uniformly for initial and correction events; no availability values or prediction masks generated here.",
+    "global_gate": "Entire candidate pending until all admissible midnights and target versions are positively evidenced. No partial-year fit or retroactive quarantine.",
+    "reference_month": "Not inferred or extracted in records. Index headings are reference periods, not actual release years.",
+    "excluded_boundary": "December 2024 reference period released January 2025 is outside actual release-date scope; no 2025 release body fetched.",
+    "forecast_scope": "No NQ prices, frozen057 changes, features, fits, scores or production activation."
+  },
+  "records": [
+    {
+      "release_date": "2020-01-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_01142020.htm"
+      ],
+      "discovery_batches": [
+        "s3"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-02-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+        "https://www.bls.gov/news.release/archives/cpi_02132020.pdf"
+      ],
+      "discovery_batches": [
+        "s12"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-03-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_03112020.htm"
+      ],
+      "discovery_batches": [
+        "search1"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-04-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+        "https://www.bls.gov/news.release/archives/cpi_04102020.pdf"
+      ],
+      "discovery_batches": [
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-05-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+        "https://www.bls.gov/news.release/archives/cpi_05122020.pdf"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s3",
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-06-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+        "https://www.bls.gov/news.release/archives/cpi_06102020.pdf"
+      ],
+      "discovery_batches": [
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-07-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_07142020.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_07142020.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s13",
+        "s14"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-08-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_08122020.htm"
+      ],
+      "discovery_batches": [
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-09-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_09112020.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-10-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_10132020.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s3",
+        "s12",
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-11-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+        "https://www.bls.gov/news.release/archives/cpi_11122020.pdf"
+      ],
+      "discovery_batches": [
+        "s13"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2020-12-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+        "https://www.bls.gov/news.release/archives/cpi_12102020.pdf"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s3"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-01-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_01132021.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_01132021.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s3"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-02-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+        "https://www.bls.gov/news.release/archives/cpi_02102021.pdf"
+      ],
+      "discovery_batches": [
+        "s11",
+        "s12"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-03-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_03102021.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_03102021.htm"
+      ],
+      "discovery_batches": [
+        "s12",
+        "s14"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-04-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+        "https://www.bls.gov/news.release/archives/cpi_04132021.pdf"
+      ],
+      "discovery_batches": [
+        "s14"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-05-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_05122021.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s11"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-06-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_06102021.htm"
+      ],
+      "discovery_batches": [
+        "s11"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-07-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_07132021.htm"
+      ],
+      "discovery_batches": [
+        "s3",
+        "s11"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-08-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_08112021.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s11",
+        "s12"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-09-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_09142021.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_09142021.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s11"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-10-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_10132021.htm"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s12",
+        "s14"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-11-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_11102021.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_11102021.htm"
+      ],
+      "discovery_batches": [
+        "s12"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2021-12-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_12102021.htm"
+      ],
+      "discovery_batches": [
+        "search1"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-01-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+        "https://www.bls.gov/news.release/archives/cpi_01122022.pdf"
+      ],
+      "discovery_batches": [
+        "search1",
+        "s3"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-02-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_02102022.htm",
+        "https://www.bls.gov/news.release/archives/cpi_02102022.pdf"
+      ],
+      "discovery_batches": [
+        "s9"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-03-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_03102022.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_03102022.htm"
+      ],
+      "discovery_batches": [
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-04-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_04122022.htm"
+      ],
+      "discovery_batches": [
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-05-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_05112022.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_05112022.htm"
+      ],
+      "discovery_batches": [
+        "s9"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-06-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_06102022.htm"
+      ],
+      "discovery_batches": [
+        "s9"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-07-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_07132022.htm"
+      ],
+      "discovery_batches": [
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-08-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_08102022.htm"
+      ],
+      "discovery_batches": [
+        "s9"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-09-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_09132022.htm"
+      ],
+      "discovery_batches": [
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-10-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+        "https://www.bls.gov/news.release/archives/cpi_10132022.pdf"
+      ],
+      "discovery_batches": [
+        "s11"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-11-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+        "https://www.bls.gov/news.release/archives/cpi_11102022.pdf"
+      ],
+      "discovery_batches": [
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2022-12-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_12132022.htm"
+      ],
+      "discovery_batches": [
+        "s8",
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-01-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+        "https://www.bls.gov/news.release/archives/cpi_01122023.pdf"
+      ],
+      "discovery_batches": [
+        "s8"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-02-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+        "https://www.bls.gov/news.release/archives/cpi_02142023.pdf"
+      ],
+      "discovery_batches": [
+        "s7"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-03-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+        "https://www.bls.gov/news.release/archives/cpi_03142023.pdf"
+      ],
+      "discovery_batches": [
+        "s8",
+        "s10"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-04-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_04122023.htm"
+      ],
+      "discovery_batches": [
+        "s7"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-05-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_05102023.htm"
+      ],
+      "discovery_batches": [
+        "s7"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-06-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_06132023.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_06132023.htm"
+      ],
+      "discovery_batches": [
+        "s8"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-07-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_07122023.htm"
+      ],
+      "discovery_batches": [
+        "s8"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-08-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_08102023.htm"
+      ],
+      "discovery_batches": [
+        "s7"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-09-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_09132023.htm"
+      ],
+      "discovery_batches": [
+        "s8"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-10-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_10122023.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_10122023.htm"
+      ],
+      "discovery_batches": [
+        "s9"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-11-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+        "https://www.bls.gov/news.release/archives/cpi_11142023.pdf"
+      ],
+      "discovery_batches": [
+        "s7",
+        "s9"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2023-12-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_12122023.htm"
+      ],
+      "discovery_batches": [
+        "s7"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-01-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_01112024.htm"
+      ],
+      "discovery_batches": [
+        "s5"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-02-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_02132024.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_02132024.htm"
+      ],
+      "discovery_batches": [
+        "s5",
+        "s6"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-03-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_03122024.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_03122024.htm"
+      ],
+      "discovery_batches": [
+        "s6"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_03122024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-04-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_04102024.htm"
+      ],
+      "discovery_batches": [
+        "s5"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-05-15",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+        "https://www.bls.gov/news.release/archives/cpi_05152024.pdf"
+      ],
+      "discovery_batches": [
+        "s5"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-06-12",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_06122024.htm"
+      ],
+      "discovery_batches": [
+        "s5"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-07-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+        "https://www.bls.gov/news.release/archives/cpi_07112024.pdf"
+      ],
+      "discovery_batches": [
+        "s14"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-08-14",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_08142024.htm"
+      ],
+      "discovery_batches": [
+        "s5"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_08142024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-09-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_09112024.htm"
+      ],
+      "discovery_batches": [
+        "s6"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-10-10",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_10102024.pdf",
+        "https://www.bls.gov/news.release/archives/cpi_10102024.htm"
+      ],
+      "discovery_batches": [
+        "s6"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-11-13",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+        "https://www.bls.gov/news.release/archives/cpi_11132024.pdf"
+      ],
+      "discovery_batches": [
+        "s5"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    },
+    {
+      "release_date": "2024-12-11",
+      "urls": [
+        "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+        "https://www.bls.gov/news.release/archives/cpi_12112024.pdf"
+      ],
+      "discovery_batches": [
+        "s6",
+        "s14"
+      ],
+      "url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+      "date_basis": "Actual MMDDYYYY archive URL filename observed in official-domain search result; no reference-month inference.",
+      "filename_date_gate_passed": true,
+      "release_body_fetched": false,
+      "release_body_sha256": null,
+      "pit_day_version_certified": false
+    }
+  ],
+  "discovery_evidence": [
+    {
+      "id": "search1",
+      "queries": [
+        "site:bls.gov/news.release/archives/cpi_ \"2020\" \"Consumer Price Index\"",
+        "site:bls.gov/news.release/archives/cpi_ \"2021\" \"Consumer Price Index\"",
+        "site:bls.gov/news.release/archives/cpi_ \"2022\" \"Consumer Price Index\"",
+        "site:bls.gov/news.release/archives/cpi_ \"2023\" \"Consumer Price Index\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index - December 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01132021.pdf",
+          "search_reference": "citeturn63search12"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+          "search_reference": "citeturn63search1"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2021 M12 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm?ftag=YHF4eb9d17",
+          "search_reference": "citeturn63search2"
+        },
+        {
+          "title": "Consumer Price Index - August 2021",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09142021.pdf",
+          "search_reference": "citeturn63search13"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+          "search_reference": "citeturn63search3"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+          "search_reference": "citeturn63search4"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+          "search_reference": "citeturn63search5"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+          "search_reference": "citeturn63search6"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+          "search_reference": "citeturn63search7"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+          "search_reference": "citeturn63search8"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+          "search_reference": "citeturn63search9"
+        },
+        {
+          "title": "Consumer Price Index - June 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07142020.pdf",
+          "search_reference": "citeturn63search15"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+          "search_reference": "citeturn63search10"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2021 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+          "search_reference": "citeturn63search11"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "queries": [
+        "site:bls.gov/news.release/archives/cpi 2022 Consumer Price Index release",
+        "site:bls.gov/news.release/archives/cpi 2023 Consumer Price Index release",
+        "site:bls.gov/news.release/archives/cpi 2024 Consumer Price Index release",
+        "site:bls.gov/news.release/archives/cpi 2020 January February April June August November"
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index - November 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102020.pdf",
+          "search_reference": "citeturn65search13"
+        },
+        {
+          "title": "Consumer Price Index - April 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05122020.pdf",
+          "search_reference": "citeturn65search14"
+        },
+        {
+          "title": "Consumer Price Index-December 2021",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01122022.pdf",
+          "search_reference": "citeturn65search15"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+          "search_reference": "citeturn65search3"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+          "search_reference": "citeturn65search5"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+          "search_reference": "citeturn65search6"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+          "search_reference": "citeturn65search7"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+          "search_reference": "citeturn65search10"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"January 2024\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"April 2024\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"July 2024\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"October 2024\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release - 2024 M04 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+          "search_reference": "citeturn67search0"
+        },
+        {
+          "title": "Consumer Price Index - January 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02132024.pdf",
+          "search_reference": "citeturn67search12"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M10 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+          "search_reference": "citeturn67search1"
+        },
+        {
+          "title": "Consumer Price Index - October 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11132024.pdf",
+          "search_reference": "citeturn67search13"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M07 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08142024.htm",
+          "search_reference": "citeturn67search3"
+        },
+        {
+          "title": "Consumer Price Index - April 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05152024.pdf",
+          "search_reference": "citeturn67search15"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M03 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04102024.htm",
+          "search_reference": "citeturn67search4"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M01 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+          "search_reference": "citeturn67search6"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M12 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+          "search_reference": "citeturn67search8"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M05 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+          "search_reference": "citeturn67search10"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"February 2024\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"August 2024\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"September 2024\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"November 2024\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release - 2024 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+          "search_reference": "citeturn68search0"
+        },
+        {
+          "title": "Consumer Price Index - February 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03122024.pdf",
+          "search_reference": "citeturn68search12"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M02 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03122024.htm",
+          "search_reference": "citeturn68search2"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M08 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09112024.htm",
+          "search_reference": "citeturn68search3"
+        },
+        {
+          "title": "Consumer Price Index - November 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12112024.pdf",
+          "search_reference": "citeturn68search14"
+        },
+        {
+          "title": "Consumer Price Index - September 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10102024.pdf",
+          "search_reference": "citeturn68search15"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M01 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+          "search_reference": "citeturn68search4"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2026 M02 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03112026.htm",
+          "search_reference": "citeturn68search5"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M09 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+          "search_reference": "citeturn68search7"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"January 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"April 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"July 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"October 2023\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release - 2023 M10 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+          "search_reference": "citeturn69search0"
+        },
+        {
+          "title": "Consumer Price Index - October 2023",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11142023.pdf",
+          "search_reference": "citeturn69search12"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M01 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+          "search_reference": "citeturn69search1"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M04 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+          "search_reference": "citeturn69search2"
+        },
+        {
+          "title": "Transmission of material in this release is embargoed until",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02142023.pdf?mod=article_inline",
+          "search_reference": "citeturn69search13"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M10 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm?eId=0a3bea27-0ee4-4428-985a-3658980c6f7b&eType=EmailBlastContent",
+          "search_reference": "citeturn69search3"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+          "search_reference": "citeturn69search5"
+        },
+        {
+          "title": "Consumer Price Index - January 2023",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02142023.pdf",
+          "search_reference": "citeturn69search15"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M07 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+          "search_reference": "citeturn69search6"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M03 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+          "search_reference": "citeturn69search9"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"February 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"May 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"August 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"December 2022\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release - 2022 M12 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm?_sp=d5eed9d3-c7ab-4040-a008-feedd996cc9c",
+          "search_reference": "citeturn70search0"
+        },
+        {
+          "title": "Consumer Price Index - May 2023",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06132023.pdf",
+          "search_reference": "citeturn70search12"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M12 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+          "search_reference": "citeturn70search1"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M05 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm?mod=article_inline",
+          "search_reference": "citeturn70search2"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M08 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+          "search_reference": "citeturn70search4"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M02 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+          "search_reference": "citeturn70search5"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M06 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+          "search_reference": "citeturn70search6"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M05 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+          "search_reference": "citeturn70search7"
+        },
+        {
+          "title": "Consumer Price Index - February 2023",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03142023.pdf",
+          "search_reference": "citeturn70search13"
+        },
+        {
+          "title": "Consumer Price Index - December 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01122023.pdf",
+          "search_reference": "citeturn70search14"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+          "search_reference": "citeturn70search11"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"September 2023\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"January 2022\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"April 2022\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"July 2022\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release - 2022 M01 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02102022.htm",
+          "search_reference": "citeturn71search0"
+        },
+        {
+          "title": "Consumer Price Index - September 2023",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10122023.pdf",
+          "search_reference": "citeturn71search12"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M09 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+          "search_reference": "citeturn71search2"
+        },
+        {
+          "title": "Consumer Price Index-April 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05112022.pdf",
+          "search_reference": "citeturn71search13"
+        },
+        {
+          "title": "Consumer Price Index - January 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02102022.pdf",
+          "search_reference": "citeturn71search14"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M04 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+          "search_reference": "citeturn71search4"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M07 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+          "search_reference": "citeturn71search5"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M05 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+          "search_reference": "citeturn71search7"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M10 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm?eId=0a3bea27-0ee4-4428-985a-3658980c6f7b&eType=EmailBlastContent",
+          "search_reference": "citeturn71search11"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"February 2022\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"March 2022\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"August 2022\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"October 2022\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release - 2022 M10 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+          "search_reference": "citeturn72search0"
+        },
+        {
+          "title": "Consumer Price Index - February 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03102022.pdf",
+          "search_reference": "citeturn72search12"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M02 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+          "search_reference": "citeturn72search2"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M03 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+          "search_reference": "citeturn72search3"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M08 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+          "search_reference": "citeturn72search4"
+        },
+        {
+          "title": "Consumer Price Index - October 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11102022.pdf",
+          "search_reference": "citeturn72search14"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M06 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+          "search_reference": "citeturn72search8"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+          "search_reference": "citeturn72search10"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2023 M02 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+          "search_reference": "citeturn72search11"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"September 2022\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"January 2021\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"March 2021\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"May 2021\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+          "search_reference": "citeturn74search0"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+          "search_reference": "citeturn74search1"
+        },
+        {
+          "title": "Consumer Price Index - January 2021",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02102021.pdf",
+          "search_reference": "citeturn74search12"
+        },
+        {
+          "title": "Transmission of material in this release is embargoed until",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02102021.pdf?_nlid=XJ36TgNEAq",
+          "search_reference": "citeturn74search13"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2022 M09 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+          "search_reference": "citeturn74search3"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+          "search_reference": "citeturn74search4"
+        },
+        {
+          "title": "Consumer Price Index - September 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132022.pdf",
+          "search_reference": "citeturn74search14"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+          "search_reference": "citeturn74search5"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+          "search_reference": "citeturn74search7"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+          "search_reference": "citeturn74search9"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"February 2021\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"March 2021\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"October 2021\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"January 2020\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index for February 2021",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03102021.pdf",
+          "search_reference": "citeturn75search12"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+          "search_reference": "citeturn75search0"
+        },
+        {
+          "title": "Consumer Price Index - January 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02132020.pdf",
+          "search_reference": "citeturn75search13"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+          "search_reference": "citeturn75search2"
+        },
+        {
+          "title": "Consumer Price Index-October 2021",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11102021.pdf",
+          "search_reference": "citeturn75search14"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+          "search_reference": "citeturn75search4"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+          "search_reference": "citeturn75search5"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+          "search_reference": "citeturn75search6"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2021 M10 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+          "search_reference": "citeturn75search10"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "queries": [
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"March 2020\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"May 2020\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"July 2020\"",
+        "site:bls.gov/news.release/archives \"Consumer Price Index\" \"October 2020\""
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+          "search_reference": "citeturn77search0"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+          "search_reference": "citeturn77search1"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+          "search_reference": "citeturn77search2"
+        },
+        {
+          "title": "Consumer Price Index - March 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04102020.pdf",
+          "search_reference": "citeturn77search12"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+          "search_reference": "citeturn77search3"
+        },
+        {
+          "title": "Consumer Price Index - October 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_11122020.pdf",
+          "search_reference": "citeturn77search13"
+        },
+        {
+          "title": "Consumer Price Index - May 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_06102020.pdf",
+          "search_reference": "citeturn77search14"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+          "search_reference": "citeturn77search5"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+          "search_reference": "citeturn77search6"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+          "search_reference": "citeturn77search7"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+          "search_reference": "citeturn77search8"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "queries": [
+        "site:bls.gov/news.release/archives/cpi_04132021.htm",
+        "site:bls.gov/news.release/archives/cpi_03102021.htm",
+        "site:bls.gov/news.release/archives/cpi_07112024.htm",
+        "site:bls.gov/news.release/archives/cpi_07142020.htm"
+      ],
+      "results": [
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+          "search_reference": "citeturn79search0"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+          "search_reference": "citeturn79search1"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+          "search_reference": "citeturn79search2"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M06 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+          "search_reference": "citeturn79search3"
+        },
+        {
+          "title": "Consumer Price Index - June 2024",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07112024.pdf",
+          "search_reference": "citeturn79search12"
+        },
+        {
+          "title": "Consumer Price Index - March 2021",
+          "url": "https://www.bls.gov/news.release/archives/cpi_04132021.pdf",
+          "search_reference": "citeturn79search13"
+        },
+        {
+          "title": "Consumer Price Index - June 2020",
+          "url": "https://www.bls.gov/news.release/archives/cpi_07142020.pdf",
+          "search_reference": "citeturn79search14"
+        },
+        {
+          "title": "Consumer Price Index News Release",
+          "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+          "search_reference": "citeturn79search6"
+        },
+        {
+          "title": "Consumer Price Index News Release - 2024 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+          "search_reference": "citeturn79search7"
+        }
+      ]
+    }
+  ],
+  "unresolved_gaps": [
+    "All release headers and correction histories still require approved metadata audit; URL filenames are discovery metadata, not immutable publication certificates.",
+    "No per-release body hashes, historical byte certificates, original/terminal day attestations or independent daily-version corroboration were obtained.",
+    "The 60 URL count is not a claim of 60 usable numeric observations or global ALL-midnight point-in-time readiness.",
+    "Exceptional corrections, including later-day target-value history and terminal same-day versions, remain to be audited under R1.",
+    "No actual-release URL gap remains at one release per month count level, but this inventory is not a complete correction-event inventory."
+  ]
+}

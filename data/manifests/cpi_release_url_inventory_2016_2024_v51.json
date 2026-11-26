@@ -1,0 +1,1117 @@
+{
+  "version": "cpi_release_url_inventory_2016_2024_v51",
+  "rows": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01202016.htm",
+      "release_date_from_filename": "2016-01-20",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 0,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02192016.htm",
+      "release_date_from_filename": "2016-02-19",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 1,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03162016.htm",
+      "release_date_from_filename": "2016-03-16",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 2,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04142016.htm",
+      "release_date_from_filename": "2016-04-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 3,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05172016.htm",
+      "release_date_from_filename": "2016-05-17",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 4,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06162016.htm",
+      "release_date_from_filename": "2016-06-16",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 5,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07152016.htm",
+      "release_date_from_filename": "2016-07-15",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 6,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08162016.htm",
+      "release_date_from_filename": "2016-08-16",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 7,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09162016.htm",
+      "release_date_from_filename": "2016-09-16",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 8,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10182016.htm",
+      "release_date_from_filename": "2016-10-18",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 9,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11172016.htm",
+      "release_date_from_filename": "2016-11-17",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 10,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12152016.htm",
+      "release_date_from_filename": "2016-12-15",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 11,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01182017.htm",
+      "release_date_from_filename": "2017-01-18",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 12,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02152017.htm",
+      "release_date_from_filename": "2017-02-15",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 13,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03152017.htm",
+      "release_date_from_filename": "2017-03-15",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 14,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04142017.htm",
+      "release_date_from_filename": "2017-04-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 15,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122017.htm",
+      "release_date_from_filename": "2017-05-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 16,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06142017.htm",
+      "release_date_from_filename": "2017-06-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 17,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142017.htm",
+      "release_date_from_filename": "2017-07-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 18,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112017.htm",
+      "release_date_from_filename": "2017-08-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 19,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142017.htm",
+      "release_date_from_filename": "2017-09-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 20,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132017.htm",
+      "release_date_from_filename": "2017-10-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 21,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11152017.htm",
+      "release_date_from_filename": "2017-11-15",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 22,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132017.htm",
+      "release_date_from_filename": "2017-12-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 23,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122018.htm",
+      "release_date_from_filename": "2018-01-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 24,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02142018.htm",
+      "release_date_from_filename": "2018-02-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 25,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03132018.htm",
+      "release_date_from_filename": "2018-03-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 26,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04112018.htm",
+      "release_date_from_filename": "2018-04-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 27,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102018.htm",
+      "release_date_from_filename": "2018-05-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 28,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122018.htm",
+      "release_date_from_filename": "2018-06-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 29,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07122018.htm",
+      "release_date_from_filename": "2018-07-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 30,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102018.htm",
+      "release_date_from_filename": "2018-08-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 31,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132018.htm",
+      "release_date_from_filename": "2018-09-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 32,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10112018.htm",
+      "release_date_from_filename": "2018-10-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 33,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11142018.htm",
+      "release_date_from_filename": "2018-11-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 34,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12122018.htm",
+      "release_date_from_filename": "2018-12-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 35,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01112019.htm",
+      "release_date_from_filename": "2019-01-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 36,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132019.htm",
+      "release_date_from_filename": "2019-02-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 37,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03122019.htm",
+      "release_date_from_filename": "2019-03-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 38,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102019.htm",
+      "release_date_from_filename": "2019-04-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 39,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102019.htm",
+      "release_date_from_filename": "2019-05-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 40,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122019.htm",
+      "release_date_from_filename": "2019-06-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 41,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112019.htm",
+      "release_date_from_filename": "2019-07-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 42,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08132019.htm",
+      "release_date_from_filename": "2019-08-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 43,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09122019.htm",
+      "release_date_from_filename": "2019-09-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 44,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10102019.htm",
+      "release_date_from_filename": "2019-10-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 45,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11132019.htm",
+      "release_date_from_filename": "2019-11-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 46,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12112019.htm",
+      "release_date_from_filename": "2019-12-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "source_record_index": 47,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+      "release_date_from_filename": "2020-01-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 0,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+      "release_date_from_filename": "2020-02-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 1,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+      "release_date_from_filename": "2020-03-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 2,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+      "release_date_from_filename": "2020-04-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 3,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+      "release_date_from_filename": "2020-05-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 4,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+      "release_date_from_filename": "2020-06-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 5,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+      "release_date_from_filename": "2020-07-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 6,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+      "release_date_from_filename": "2020-08-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 7,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+      "release_date_from_filename": "2020-09-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 8,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+      "release_date_from_filename": "2020-10-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 9,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+      "release_date_from_filename": "2020-11-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 10,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+      "release_date_from_filename": "2020-12-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 11,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+      "release_date_from_filename": "2021-01-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 12,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+      "release_date_from_filename": "2021-02-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 13,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+      "release_date_from_filename": "2021-03-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 14,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+      "release_date_from_filename": "2021-04-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 15,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+      "release_date_from_filename": "2021-05-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 16,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+      "release_date_from_filename": "2021-06-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 17,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+      "release_date_from_filename": "2021-07-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 18,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+      "release_date_from_filename": "2021-08-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 19,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+      "release_date_from_filename": "2021-09-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 20,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+      "release_date_from_filename": "2021-10-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 21,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+      "release_date_from_filename": "2021-11-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 22,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+      "release_date_from_filename": "2021-12-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 23,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+      "release_date_from_filename": "2022-01-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 24,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02102022.htm",
+      "release_date_from_filename": "2022-02-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 25,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+      "release_date_from_filename": "2022-03-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 26,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+      "release_date_from_filename": "2022-04-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 27,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+      "release_date_from_filename": "2022-05-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 28,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+      "release_date_from_filename": "2022-06-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 29,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+      "release_date_from_filename": "2022-07-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 30,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+      "release_date_from_filename": "2022-08-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 31,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+      "release_date_from_filename": "2022-09-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 32,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+      "release_date_from_filename": "2022-10-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 33,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+      "release_date_from_filename": "2022-11-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 34,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+      "release_date_from_filename": "2022-12-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 35,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+      "release_date_from_filename": "2023-01-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 36,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+      "release_date_from_filename": "2023-02-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 37,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+      "release_date_from_filename": "2023-03-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 38,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+      "release_date_from_filename": "2023-04-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 39,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+      "release_date_from_filename": "2023-05-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 40,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+      "release_date_from_filename": "2023-06-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 41,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+      "release_date_from_filename": "2023-07-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 42,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+      "release_date_from_filename": "2023-08-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 43,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+      "release_date_from_filename": "2023-09-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 44,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+      "release_date_from_filename": "2023-10-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 45,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+      "release_date_from_filename": "2023-11-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 46,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+      "release_date_from_filename": "2023-12-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 47,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_01112024.htm",
+      "release_date_from_filename": "2024-01-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 48,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+      "release_date_from_filename": "2024-02-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 49,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_03122024.htm",
+      "release_date_from_filename": "2024-03-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 50,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_04102024.htm",
+      "release_date_from_filename": "2024-04-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 51,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_05152024.htm",
+      "release_date_from_filename": "2024-05-15",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 52,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06122024.htm",
+      "release_date_from_filename": "2024-06-12",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 53,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+      "release_date_from_filename": "2024-07-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 54,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08142024.htm",
+      "release_date_from_filename": "2024-08-14",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 55,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09112024.htm",
+      "release_date_from_filename": "2024-09-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 56,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+      "release_date_from_filename": "2024-10-10",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 57,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11132024.htm",
+      "release_date_from_filename": "2024-11-13",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 58,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12112024.htm",
+      "release_date_from_filename": "2024-12-11",
+      "reference_month": null,
+      "source_inventory": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "source_record_index": 59,
+      "body_fetched": false,
+      "printed_header_verified": false,
+      "daily_vintage_proven": false
+    }
+  ],
+  "count": 108,
+  "release_date_budget": [
+    "2016-01-01",
+    "2024-12-31"
+  ],
+  "source_inventories": [
+    {
+      "file": "data/manifests/cpi_release_url_inventory_2016_2019_v51.json",
+      "sha256": "f55fb418ab2029b1033383fe36d385a2e1619e8b489995d0e12f9231a7599c14",
+      "records": 48
+    },
+    {
+      "file": "data/manifests/cpi_release_url_inventory_2020_2024_v51.json",
+      "sha256": "013dc1b3cd45d513ac0b153968be2fd90876afd5eb563d34a79b91aebc213d8e",
+      "records": 60
+    }
+  ],
+  "contract": "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md",
+  "contract_sha256": "c78bc8f88fa0d359c0b78a0d7474559776b1a4fb52a7941308cc4594c2bf599e",
+  "code": "scripts/merge_cpi_url_inventory_v51.py",
+  "code_sha256": "154c3ab61bd60d765034840cc12607b70fde27817ccd17f5c1ca75f5c02991b6",
+  "status": "PENDING_BODY_AND_DAILY_VERSION_AUDIT",
+  "candidate_ready": false,
+  "caveat": "Filename dates and search metadata do not prove printed dates, numerical values, correction history or daily vintages.",
+  "reference_months_inferred": false,
+  "bodies_fetched": 0,
+  "headline_values_extracted": 0,
+  "historical_masks_created": 0,
+  "features_built": 0,
+  "fits": 0,
+  "predictive_scores": 0,
+  "final_NQ_opened": false
+}

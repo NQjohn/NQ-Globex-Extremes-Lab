@@ -1,0 +1,55 @@
+{
+  "schema_version": "cpi_web_capture_feasibility_v51",
+  "scope": "One already inventoried BLS release; technical capture feasibility only",
+  "url": "https://www.bls.gov/news.release/archives/cpi_02132024.htm",
+  "actual_release_date_from_inventory": "2024-02-13",
+  "release_date_prefetch_gate": "passed",
+  "public_web_tool": {
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://www.bls.gov/news.release/archives/cpi_02132024.htm"
+        }
+      ],
+      "response_length": "long"
+    },
+    "result_type": "string",
+    "object_keys": null,
+    "string_codeunits": 27298,
+    "reference_id": "turn99view0",
+    "content_type_reported": "text/html",
+    "line_shape": {
+      "returned_line_count": 443,
+      "minimum_line": 0,
+      "maximum_line": 442,
+      "omitted_line_ranges": [],
+      "total_publisher_rendered_lines_reported": 1985
+    }
+  },
+  "snapshot": {
+    "path": "data/raw/public_bls_v51/web_capture_probe.json",
+    "git_ignored_verified": true,
+    "sha256": "724f3ccf20ee21e683b057b123996a702cb43e137cc05782946f38ba8ef762f7",
+    "bytes": 29157,
+    "hash_identity": "Serialized tool snapshot bytes only; NOT publisher HTML bytes."
+  },
+  "metadata_locators": {
+    "embargo": "L176",
+    "printed_time_and_usdl": "L177",
+    "reference_title": "L182",
+    "opening_headline_prose": "L183",
+    "other_cpi_u_narrative": "L301",
+    "correction_notice": "No reissued/corrected/NOTE marker found in returned excerpt; not proof no correction exists."
+  },
+  "limits": {
+    "raw_publisher_html_available": false,
+    "publisher_http_headers_available": false,
+    "publisher_byte_sha256": null,
+    "historical_publication_byte_proof": false,
+    "full_rendered_release_captured": false,
+    "missing_tail": "Returned lines 0-442 of reported 1985 lines. This bounded capture does not capture the full document.",
+    "historical_target_value_certified": false
+  },
+  "outcome": "Local replay of this captured rendered excerpt is possible; faithful raw HTML or complete historical source reproduction is not established.",
+  "restrictions": "No numeric CPI extraction/parsing, no additional release body fetch, no feature/mask/fit/score, no 403 bypass, no NQ prices, no frozen057/contracts/inventory edits."
+}

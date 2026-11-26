@@ -1,0 +1,23 @@
+{
+  "stage": "CPI source extraction code freeze before real numeric parsing",
+  "files_sha256": {
+    "src/data/cpi_headline_v51.py": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+    "docs/CPI_HEADLINE_EXTRACTION_V51_PROTOCOL.md": "429a558b9f476e65802570018a8f3cdf4842910a01a74b592271fab40094f403",
+    "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md": "c78bc8f88fa0d359c0b78a0d7474559776b1a4fb52a7941308cc4594c2bf599e",
+    "scripts/collect_cpi_release_metadata_v51.py": "734b24d5a7f811bab6e598656f8584c4e191ac187676a6210a7bccd730fdfe1f",
+    "data/manifests/cpi_release_url_inventory_2016_2024_v51.json": "3b103ba1258e18ae43c2d42866c73bdc8062a3d1aeb51862c94a229e4a9c10bc"
+  },
+  "latest_targeted_tests": 38,
+  "parser_tests": 27,
+  "checkpoint_transport_tests": 11,
+  "real_snapshots_numerically_parsed": 0,
+  "headline_values_extracted": 0,
+  "features_built": 0,
+  "CPI_models_fitted": 0,
+  "CPI_predictive_scores": 0,
+  "global_source_readiness": false,
+  "publication_grid": "NYmidnight_only",
+  "availability_policy": "uniformnextNYcivilmidnightofdatedevent_underdeclaredassumption",
+  "correction_daymask_forbidden": true,
+  "final_NQ_opened": false
+}
