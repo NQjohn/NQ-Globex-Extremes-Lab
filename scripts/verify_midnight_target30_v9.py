@@ -60,6 +60,7 @@ CONFIGS = {
     'EXP-20261126-046': 'configs/midnight_physical_context_v38.json',
     'EXP-20261126-047': 'configs/midnight_conditional_geometry_v39.json',
     'EXP-20261126-048': 'configs/midnight_state_calibration_v40.json',
+    'EXP-20261126-049': 'configs/midnight_kernel_mixture_v41.json',
 }
 TIME_FIELDS = (
     'state_calibration_fit_cutoff','state_calibration_latest_end',
@@ -439,6 +440,16 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('049'):
+        assert sha('src/models/kernel_mixture_v41.py')==cfg['kernel_mixture_model_sha256']
+        assert sha(cfg['kernel_archive'])==cfg['kernel_archive_sha256']
+        assert sha(cfg['kernel_archive_manifest'])==cfg['kernel_archive_manifest_sha256']
+        archive_manifest=read(cfg['kernel_archive_manifest'])
+        assert archive_manifest['archive_sha256']==cfg['kernel_archive_sha256']
+        assert archive_manifest['rows']==2065 and archive_manifest['holdout_price_rows_read']==0
+        assert archive_manifest['mixture_weights_fitted'] is False
+        assert archive_manifest['mixture_coverage_calculated'] is False
+        for filename,digest in archive_manifest['source_files_sha256'].items():assert sha(filename)==digest
     state_archive=[];state_archive_sha=None;state_selection_cache={};state_base_references={}
     if exp.endswith('048'):
         assert sha('src/models/state_calibration_v40.py')==cfg['state_calibration_model_sha256']
@@ -1030,9 +1041,19 @@ def main(exp):
                 for field in ['hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'state calibration baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('049') and model in ('mixture_reference__mixture_context','mixture_native__mixture_context'):
+            source_exp,source_model=(('EXP-20261125-022','smooth_scott__deviations')
+                if model=='mixture_reference__mixture_context' else ('EXP-20261125-027','smooth_scott__native_compact'))
+            previous=read(f'data/processed/{source_exp}_midnight_{source_model}_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,model,'source kernel control parity'))
+            controls.append(dict(model=model,width_model=wm,reference=source_exp,parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
+    if exp.endswith('049'):assert len(controls)==4
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}

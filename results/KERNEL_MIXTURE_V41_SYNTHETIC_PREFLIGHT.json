@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP-20261126-049",
+  "phase": "synthetic_preflight_before_archive",
+  "existing_tests_passed": 300,
+  "source_rows_aligned": 4130,
+  "source_common_fields": [
+    "session",
+    "mode",
+    "contract",
+    "cutoff",
+    "end",
+    "anchor",
+    "atr",
+    "observed",
+    "hod",
+    "lod",
+    "future_hod",
+    "future_lod",
+    "valid",
+    "training_valid"
+  ],
+  "mixed_measure_fixture": {
+    "expected_strata": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "integrated_total": 0.9999999992695696
+  },
+  "independent_density_cases": 5,
+  "max_log_density_error": 4.440892098500626e-16,
+  "max_objective_error": 0.0,
+  "max_gradient_error": 2.1960211427085596e-13,
+  "holdout_price_rows_read": 0,
+  "new_validation_coverage_calculated": false,
+  "limitation": "Synthetic numerical agreement and source geometry checks; not predictive performance",
+  "full_tests_before_archive": 322,
+  "new_model_and_archive_tests": 22
+}
