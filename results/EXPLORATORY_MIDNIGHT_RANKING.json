@@ -54,15 +54,14 @@
       "status": "exploratory_repeatedly_consulted_validation"
     }
   },
-  "ranked_evaluations": 430,
-  "unranked_evaluations": 12,
+  "ranked_evaluations": 438,
+  "unranked_evaluations": 4,
   "additional_audit_gates": [
     {
       "experiment_id": "EXP-20261126-061",
       "file": "results/FED_POLICY_PREDICTIONS_V54_INDEPENDENT_AUDIT.json",
-      "sha256": null,
-      "rank_eligible": false,
-      "status": "required_audit_pending"
+      "sha256": "02d3b3b80bb71724a5b8f816422d8e64fc45ec4df35b11730d40e659ccc51534",
+      "rank_eligible": true
     },
     {
       "experiment_id": "EXP-20261126-062",

@@ -1,5 +1,7 @@
 # Historique
 
+26 novembre 2026 — Fed061 audité et clos : values281/78 contre quality285/74 et baseline291/76 sur ALL1551. Replay indépendant12408comparaisons/3102contrôles/288reconstructions mensuelles passé, supports/poids/zones/probabilités exacts ; écart masse maximal1.39e-17 sous1e-12 préfixé. Rapports complets et IC exploratoires conservés.442évaluations,438classables/4invalidées062 ; meilleurs291/96 inchangés,30 % non atteint. Poursuite faisabilité spline, aucune architecture apprise encore admise.
+
 26 novembre 2026 — producteur061 terminé : baseline291/76, blank285/74, quality285/74, values281/78 sur ALL1551. Audit général12408lignes/12360prévisions/4130variables passé, aucune violation ; replay prédictif indépendant en cours, huit évaluations non classables à ce checkpoint. Source conditionnelle, caps inchangés, final2025+ fermé. Artefacts publics Windows conservés octet pour octet par quatre règles ciblées.
 
 26 novembre 2026 — préparation prédictive Fed061 : source conditionnelle admise (77 versions / 2065 jointures), variables et audit indépendant validés (4130 lignes). Quatre méthodes, deux caps, ALL1551 ; configuration finale et 39 fichiers liés, 16 sources Phase A inchangées. Auditeur corrigé puis revu séparément : 74 tests synthétiques. Suite complète finale : 1944 tests passés, avertissement joblib connu. Aucun fit ni score Fed à ce checkpoint. Gel distant et suite complète requis avant lancement ; 30 % non atteints.

@@ -1,8 +1,10 @@
 # Feuille de route
 
-26 novembre2026 — poursuivre vers30 % : meilleur W1 valide291/1551 (18,7621 %), W2 96/1551 (6,1896 %).434evaluations archivees dont4lot062 invalidees/hors classement ; aucun gain a promouvoir. Branche de correlation fermee apres echec de la parite numerique figee, sans rerun ni grille rho/bande/seed. Conserver toutes les sorties et l incident ; les classements excluent les audits echoues/en attente.
+26 novembre 2026 — poursuivre vers 30 % : meilleurs valides inchangés291/1551 W1 (18,7621 %) et96/1551 W2 (6,1896 %).442évaluations sauvegardées de60fichiers,438classables et4invalidées062. Contrôles et répétitions compris, pas442expériences indépendantes.
 
-Prochaine etape active : figer puis executer l audit documentaire independant Fedv54 sur77versions candidates et TOUS2065minuits. N admettre les variables niveau/age de changement qu apres preuve globale conditionnelle, audit independant et nouveau gel source/features ; aucune suppression de jour ou reprise d une ancienne bonne source. Test final2025+ferme et caps W1/W2 inchanges ; aucune production sans validations hors echantillon et prospective.
+Fed061 terminé et audité sous gel053ae4c : values281/78, quality285/74, baseline291/76. Audit général12408lignes/12360prévisions/4130variables et replay12408comparaisons/288reconstructions mensuelles passés. Contraste prioritaire W1 négatif ; les deux intervalles exploratoires values-quality incluent0. Branche niveau annoncé plus âge close sans variantes.062 reste invalidé sans rerun.
+
+Étape active : faisabilité d’une famille continue de sévérités par splines, avec primitives scalaires et banc mixte inventé séparément revus, incidents conservés, aucune architecture apprise ni fit historique encore admis. Démontrer gradients, domaines, normalisation, enveloppes tous candidats, causalité et coût avant nouveau gel statistique. VVIX reste non admis sur preuves droits/PIT insuffisantes. Final2025+ fermé, caps W1/W2 et ticks inchangés, aucune production.
 
 25 novembre 2026 — objectif utilisateur : 30 % de couverture conjointe à minuit.
 Trois agents ont étudié les densités conjointes, les quantiles/copules et la sélection

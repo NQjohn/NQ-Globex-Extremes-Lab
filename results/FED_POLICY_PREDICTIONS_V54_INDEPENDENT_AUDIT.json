@@ -1,0 +1,41 @@
+{
+  "schema": "FED_POLICY_PREDICTIONS_V54_INDEPENDENT_AUDIT",
+  "audit_passed": true,
+  "errors": [],
+  "comparisons": 12408,
+  "baseline_reference_rows": 3102,
+  "nonmissing_forecasts": 12360,
+  "missing_forecast_rows": 48,
+  "unknown_targets_by_journal": {
+    "fed_baseline:W1": 23,
+    "fed_baseline:W2": 23,
+    "fed_blank:W1": 23,
+    "fed_blank:W2": 23,
+    "fed_quality:W1": 23,
+    "fed_quality:W2": 23,
+    "fed_values:W1": 23,
+    "fed_values:W2": 23
+  },
+  "reference_unknown_targets": {
+    "W1": 23,
+    "W2": 23
+  },
+  "support_records_per_method": {
+    "fed_baseline": 1545,
+    "fed_blank": 1545,
+    "fed_quality": 1545,
+    "fed_values": 1545
+  },
+  "monthly_reconstructions": 288,
+  "max_absolute_mass_difference": 1.3877787807814457e-17,
+  "final_freeze": "053ae4c1f79204b1af7e6477cd1e8f02ee36c183",
+  "source_phase_a_freeze": "d7cdf486e477345978585e4b3f7bc5cec08f8d46",
+  "all_eligible_sessions": 1551,
+  "expected_journals": 8,
+  "private_audit_sha256": "cb95cc4f9cd4d84dd87b7572bc5e47988bc5376ae7ca3f6b5fbe0f9337f32191",
+  "binding_sha256": "c4f891f7849ab729ef35fb882d6af79ea81cc2d6ec9294d8ed69bc50b15bcb55",
+  "auditor_sha256": "25e0e106516e9e0efa8485d782a1bf2711155fb76b9280b60d7ef5169b3d70e5",
+  "mass_abs_tolerance": 1e-12,
+  "shared_forest_and_original_renderer": true,
+  "forensic_source_certificate": false
+}
