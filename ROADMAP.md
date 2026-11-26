@@ -1,5 +1,9 @@
 # Feuille de route
 
+26 novembre2026 — poursuivre vers30 % : meilleur W1 valide291/1551 (18,7621 %), W2 96/1551 (6,1896 %).434evaluations archivees dont4lot062 invalidees/hors classement ; aucun gain a promouvoir. Branche de correlation fermee apres echec de la parite numerique figee, sans rerun ni grille rho/bande/seed. Conserver toutes les sorties et l incident ; les classements excluent les audits echoues/en attente.
+
+Prochaine etape active : figer puis executer l audit documentaire independant Fedv54 sur77versions candidates et TOUS2065minuits. N admettre les variables niveau/age de changement qu apres preuve globale conditionnelle, audit independant et nouveau gel source/features ; aucune suppression de jour ou reprise d une ancienne bonne source. Test final2025+ferme et caps W1/W2 inchanges ; aucune production sans validations hors echantillon et prospective.
+
 25 novembre 2026 — objectif utilisateur : 30 % de couverture conjointe à minuit.
 Trois agents ont étudié les densités conjointes, les quantiles/copules et la sélection
 causale d’experts, puis les scores de couverture, la géométrie et les paires HOD/LOD.

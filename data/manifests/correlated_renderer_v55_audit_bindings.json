@@ -1,0 +1,18 @@
+{
+  "freeze_commit": "46eccb2f04931fbc9d2ad4d355dd4a465bfacd93",
+  "config_sha256": "890c9512ee81146f1c2b253330ed7c919e671885b6ec44d0f8dcfb421966092d",
+  "artifact_sha256": {
+    "data/processed/market_math_examples_v8.json": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+    "configs/market_math_feature_groups_v8.json": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+    "data/manifests/market_math_features_v8.json": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+    "data/manifests/EXP-20261125-022.json": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+    "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3",
+    "data/processed/EXP-20261126-062_midnight_original022_identity__deviations_W1_journal.json": "51c1a7a1966f1db4439ec7a9a1b5aa4c11e562f115ddf52d05f2e2e0cea2aa3b",
+    "data/processed/EXP-20261126-062_midnight_correlated_pearson__deviations_W1_journal.json": "a636240a44ef74c856fce451fcc6e5d93d4b0262dcd2213f31d3637fc82f2a37",
+    "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W2_journal.json": "4f5d4998538ae4550dac790692fdcd4ef2692158d7ccb5d2befbdfa841e64904",
+    "data/processed/EXP-20261126-062_midnight_original022_identity__deviations_W2_journal.json": "30a202f5029ac193fd8b7dbcd3e7c011ada7c86e4d6e28bc567ad69692cc3567",
+    "data/processed/EXP-20261126-062_midnight_correlated_pearson__deviations_W2_journal.json": "40a3bc643af35289ae1c1bdff5226ad8fc38e9287957455f479426153dbbb3a1",
+    "data/processed/EXP-20261126-062_original022_identity_numerical_audit.jsonl": "2489315a6d6464d16fb76a2f7ba31c99e42f5673639812775447d688ac97c4ee",
+    "data/processed/EXP-20261126-062_correlated_pearson_numerical_audit.jsonl": "870082cb1bda90489e5299fe4c1045b3ec6cac59bd7318aac579ceb4603ac448"
+  }
+}

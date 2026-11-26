@@ -1,5 +1,9 @@
 # Historique
 
+26 novembre2026 — lot062 fige46eccb2, termine puis invalide globalement selon son audit :9ecarts de masse du controle de1–2ULP, zones/filiation identiques, neuf controles correles non atteints. Diagnostics291/79 contre291/76 ; aucun gain valide, aucun rerun ni assouplissement. Audit generique6204lignes/6180previsions sans violation ;1536requetes numeriques completes+6absences+9echecs. Suite complete1581tests, avertissement joblib connu.434evaluations archivees,430classables et4hors classement ; meilleurs291/96 inchanges,30 % non atteints. Caps et final2025+ inchanges. Rapport et incident conserves.
+
+26 novembre2026 — Fedv54 :75captures principales, parseur R1 et echecs initiaux conserves ; deux documents primaires PDF concordent exactement sur les deux bornes avec les pages HTML mises a jour. Protocole textuel conditionnel distinct de la validation visuelle indisponible ; aucun certificat d octets historiques. Audit independant77versions/2065jointures prepare, pas encore execute ni admis globalement ; aucune variable ou prevision Fed construite.
+
 25 novembre 2026 — objectif utilisateur : 30 % de couverture conjointe à minuit.
 Trois agents ont étudié les densités conjointes, les quantiles/copules et la sélection
 causale d’experts, puis les scores de couverture, la géométrie et les paires HOD/LOD.

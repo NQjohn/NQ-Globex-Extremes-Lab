@@ -1,0 +1,195 @@
+{
+  "schema": "CORRELATED_RENDERER_V55_PARITY_INCIDENT",
+  "experiment_id": "EXP-20261126-062",
+  "freeze_commit": "46eccb2f04931fbc9d2ad4d355dd4a465bfacd93",
+  "global_status": "INVALID_UNRANKED",
+  "audit_exit_code": 1,
+  "attempted_research_sessions": 1551,
+  "complete_successful_query_audit_records": 1536,
+  "missing_query_diagnostics": 6,
+  "failing_queries": 9,
+  "failed_control_cap_comparisons": 9,
+  "failure_phase": "Exact ORIGINAL022_IDENTITY control comparison, after fresh-source/preserved022 parity and before correlated audit for each affected query.",
+  "failures": [
+    {
+      "session": "2022-06-30",
+      "width_model": "W1",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 2,
+      "absolute_mass_difference": 1.3877787807814457e-17,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2022-07-19",
+      "width_model": "W1",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 1,
+      "absolute_mass_difference": 6.938893903907228e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2019-01-11",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 1,
+      "absolute_mass_difference": 3.469446951953614e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2019-01-14",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 1,
+      "absolute_mass_difference": 3.469446951953614e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2019-01-28",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 2,
+      "absolute_mass_difference": 6.938893903907228e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2022-10-19",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 1,
+      "absolute_mass_difference": 3.469446951953614e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2022-11-25",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 1,
+      "absolute_mass_difference": 3.469446951953614e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2023-06-06",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 1,
+      "absolute_mass_difference": 6.938893903907228e-18,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    },
+    {
+      "session": "2024-09-19",
+      "width_model": "W2",
+      "method": "original022_identity",
+      "different_forecast_fields": [
+        "predictive_rectangle_mass"
+      ],
+      "mass_ulp_distance": 2,
+      "absolute_mass_difference": 1.3877787807814457e-17,
+      "zones_widths_state_probabilities_and_legacy_metadata_equal": true
+    }
+  ],
+  "correlated_queries_not_reached_after_control_failure": [
+    "2019-01-11",
+    "2019-01-14",
+    "2019-01-28",
+    "2022-06-30",
+    "2022-07-19",
+    "2022-10-19",
+    "2022-11-25",
+    "2023-06-06",
+    "2024-09-19"
+  ],
+  "maximum_absolute_mass_difference": 1.3877787807814457e-17,
+  "mass_ulp_histogram": {
+    "1": 6,
+    "2": 3
+  },
+  "observed_scope": "Only 1-2 ULP binary64 selected-mass scalars differ; no forecast zones, widths, state probabilities, bandwidths, effective support or inherited lineage metadata differ across the 3102 control cap rows.",
+  "root_cause_status": "Not isolated. Floating-point operation/copy/BLAS-route differences are a possible explanation, not a proven mechanism. No new fit or predictive rerun performed for diagnosis.",
+  "frozen_source_hash_matches": {
+    "src/models/correlated_renderer_v55.py": true,
+    "src/models/smooth_rectangle_v12.py": true,
+    "src/models/extension_distributions.py": true,
+    "src/models/indicator_research.py": true,
+    "src/models/market_math.py": true,
+    "src/numerics/correlated_selection_v55.py": true,
+    "src/numerics/correlated_kernel_v55.py": true,
+    "src/numerics/correlated_kernel_v55r1.py": true,
+    "src/prediction/zones.py": true,
+    "src/prediction/store.py": true,
+    "src/prediction/weighted_rectangle.py": true,
+    "src/evaluation/metrics.py": true,
+    "src/cli.py": true,
+    "experiments/run_extensions_v7.py": true,
+    "scripts/run_correlated_renderer_v55.py": true,
+    "scripts/audit_correlated_renderer_v55.py": true,
+    "scripts/verify_midnight_target30_v9.py": true,
+    "tests/test_correlated_renderer_v55.py": true,
+    "tests/test_correlated_renderer_transport_v55.py": true,
+    "tests/test_audit_correlated_renderer_v55.py": true,
+    "tests/test_correlated_selection_v55.py": true,
+    "tests/test_correlated_kernel_v55.py": true,
+    "tests/test_correlated_kernel_v55r1.py": true,
+    "docs/CORRELATED_KERNEL_SELECTION_V55_PROTOCOL.md": true,
+    "docs/CORRELATED_KERNEL_SELECTION_V55_INDEPENDENT_REVIEW.md": true,
+    "docs/CORRELATED_KERNEL_NUMERICS_V55R1.md": true,
+    "docs/CORRELATED_KERNEL_V55R1_INDEPENDENT_REVIEW.md": true,
+    "docs/CORRELATED_RENDERER_V55_STATISTICAL_PROTOCOL.md": true,
+    "docs/CORRELATED_RENDERER_V55_AUDIT_PROTOCOL.md": true,
+    "docs/CORRELATED_RENDERER_V55_INDEPENDENT_REVIEW.md": true,
+    "docs/CORRELATED_RENDERER_V55_AUDITOR_REVIEW.md": true,
+    "docs/CORRELATED_RENDERER_V55_IMPLEMENTATION.md": true,
+    "docs/CORRELATED_RENDERER_V55_FINAL_FREEZE.md": true,
+    "results/CORRELATED_RENDERER_V55_CONSTANT_AXIS_INCIDENT.json": true,
+    "results/CORRELATED_RENDERER_V55_CONSTANT_AXIS_INCIDENT_R0.json": true
+  },
+  "all_bound_artifact_hash_matches": {
+    "data/processed/market_math_examples_v8.json": true,
+    "configs/market_math_feature_groups_v8.json": true,
+    "data/manifests/market_math_features_v8.json": true,
+    "data/manifests/EXP-20261125-022.json": true,
+    "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json": true,
+    "data/processed/EXP-20261126-062_midnight_original022_identity__deviations_W1_journal.json": true,
+    "data/processed/EXP-20261126-062_midnight_correlated_pearson__deviations_W1_journal.json": true,
+    "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W2_journal.json": true,
+    "data/processed/EXP-20261126-062_midnight_original022_identity__deviations_W2_journal.json": true,
+    "data/processed/EXP-20261126-062_midnight_correlated_pearson__deviations_W2_journal.json": true,
+    "data/processed/EXP-20261126-062_original022_identity_numerical_audit.jsonl": true,
+    "data/processed/EXP-20261126-062_correlated_pearson_numerical_audit.jsonl": true
+  },
+  "config_sha256": "890c9512ee81146f1c2b253330ed7c919e671885b6ec44d0f8dcfb421966092d",
+  "config_equals_frozen_git_bytes": true,
+  "audit_bindings_sha256": "93c7025c66cbdf7d062cb05f937eeefb9306e9ce2162afdbcfa6fed43e65293d",
+  "public_audit_sha256": "c9fc4c3da1b640feb63d77dcb75252cf845ffa2f3e1938ef0f8ab608ff716a75",
+  "private_audit_sha256": "c9706f58c891f2c7966572351fbe86b20e96a02fab65c0aae007f5ebc094c5e5",
+  "failure_policy": "Global invalidation retained despite last-bit scope; no tolerance change, day deletion, selective replacement or rerun under062.",
+  "candidate_gain_claim_authorized": false,
+  "production_authorized": false,
+  "code_config_sources_changed": false,
+  "diagnostic_model_fits": 0,
+  "diagnostic_predictive_reruns": 0,
+  "nq_2025_plus_prices_read": 0
+}

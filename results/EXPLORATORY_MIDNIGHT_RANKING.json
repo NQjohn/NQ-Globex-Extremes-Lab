@@ -1,5 +1,5 @@
 {
-  "through_experiment": "EXP-20261126-060",
+  "through_experiment": "EXP-20261126-062",
   "eligible_sessions": 1551,
   "evaluation_start": "2019-01-01",
   "evaluation_end": "2024-12-31",
@@ -8,8 +8,8 @@
     "W1",
     "W2"
   ],
-  "evaluations": 430,
-  "source_experiments": 58,
+  "evaluations": 434,
+  "source_experiments": 59,
   "best": {
     "W1": {
       "experiment_id": "EXP-20261125-022",
@@ -28,6 +28,8 @@
       "source_result": "results/EXP-20261125-022.json",
       "source_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36",
       "verification_file": "results/EXP-20261125-022_VERIFICATION.json",
+      "rank_eligible": true,
+      "additional_audit_gate": null,
       "status": "exploratory_repeatedly_consulted_validation"
     },
     "W2": {
@@ -47,9 +49,21 @@
       "source_result": "results/EXP-20261126-054.json",
       "source_sha256": "4b6c5c94e0604c8b204f5e5cd82cfed6eecd45c24003f0e429b62cbece6a03ca",
       "verification_file": "results/EXP-20261126-054_VERIFICATION.json",
+      "rank_eligible": true,
+      "additional_audit_gate": null,
       "status": "exploratory_repeatedly_consulted_validation"
     }
   },
+  "ranked_evaluations": 430,
+  "unranked_evaluations": 4,
+  "additional_audit_gates": [
+    {
+      "experiment_id": "EXP-20261126-062",
+      "file": "results/CORRELATED_RENDERER_V55_INDEPENDENT_AUDIT.json",
+      "sha256": "c9fc4c3da1b640feb63d77dcb75252cf845ffa2f3e1938ef0f8ab608ff716a75",
+      "rank_eligible": false
+    }
+  ],
   "target30_observed": false,
   "controls_and_repeated_models_included": true,
   "caveats": [
@@ -349,6 +363,11 @@
       "file": "results/EXP-20261126-060.json",
       "sha256": "8a30350c5c4c590bbdac6160e6cb73366fd051be0a3f6dceece7c5e676d23a62",
       "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-062.json",
+      "sha256": "f6924158689531ba5d523b1d41e5f78e62d4a68de327d14444020a15d72a0e67",
+      "evaluations": 4
     }
   ],
   "excluded_source_files": [
@@ -358,7 +377,7 @@
     }
   ],
   "code": "scripts/build_exploratory_midnight_ranking.py",
-  "code_sha256": "721a821193711387a20edcd3117c0c3ad49b35439fc8121730399ba8c6199c55",
+  "code_sha256": "0274eda11652b8231fa95871d197d7e7df80dccecc66506f2a53da472f214220",
   "price_rows_read": 0,
   "prediction_journals_read": 0,
   "holdout_price_rows_read": 0,

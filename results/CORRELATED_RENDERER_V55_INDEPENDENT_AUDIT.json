@@ -1,0 +1,49 @@
+{
+  "schema": "CORRELATED_RENDERER_V55_INDEPENDENT_AUDIT",
+  "freeze_commit": "46eccb2f04931fbc9d2ad4d355dd4a465bfacd93",
+  "all_eligible_sessions": 1551,
+  "attempted": 1551,
+  "audit_passed": false,
+  "failures": [
+    {
+      "session": "2019-01-11",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2019-01-14",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2019-01-28",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2022-06-30",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2022-07-19",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2022-10-19",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2022-11-25",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2023-06-06",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    },
+    {
+      "session": "2024-09-19",
+      "error": "AuditFailure: Identity/failure forecast not intact baseline"
+    }
+  ],
+  "private_audit_sha256": "c9706f58c891f2c7966572351fbe86b20e96a02fab65c0aae007f5ebc094c5e5",
+  "formal_floating_point_certificate": false,
+  "source_prices_2025_plus_read": 0,
+  "predictive_metrics_computed": 0
+}
