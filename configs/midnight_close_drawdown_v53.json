@@ -1,0 +1,45 @@
+{
+  "experiment_id": "EXP-20261126-060",
+  "implementation_only": true,
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": ["W1", "W2"],
+  "target_joint_coverage": 0.3,
+  "expected_all_eligible_sessions": 1551,
+  "primary_comparison": "close_drawdown_values minus close_drawdown_quality",
+  "priority_width_model": "W1",
+  "protocol": "docs/MIDNIGHT_CLOSE_DRAWDOWN_V53_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/close_drawdown_examples_v53.json",
+  "feature_manifest": "data/manifests/close_drawdown_features_v53.json",
+  "feature_groups_file": "configs/close_drawdown_feature_groups_v53.json",
+  "feature_sets": {
+    "close_drawdown_context": ["base", "market", "external", "path", "liquidity", "deviations", "close_drawdown"]
+  },
+  "feature_columns": ["close_drawdown_available", "close_drawdown_atr", "close_drawup_atr"],
+  "methods_by_mode": {
+    "midnight": ["close_drawdown_baseline", "close_drawdown_blank", "close_drawdown_quality", "close_drawdown_values"]
+  },
+  "model_factories": {
+    "close_drawdown_baseline": {"module": "src.models.close_drawdown_v53", "class": "CloseDrawdownRectangle", "kwargs": {"kind": "baseline"}},
+    "close_drawdown_blank": {"module": "src.models.close_drawdown_v53", "class": "CloseDrawdownRectangle", "kwargs": {"kind": "blank"}},
+    "close_drawdown_quality": {"module": "src.models.close_drawdown_v53", "class": "CloseDrawdownRectangle", "kwargs": {"kind": "quality"}},
+    "close_drawdown_values": {"module": "src.models.close_drawdown_v53", "class": "CloseDrawdownRectangle", "kwargs": {"kind": "values"}}
+  },
+  "limitations": [
+    "Synthetic preparation only before Phase A source/code freeze; no real cache or scores authorized here",
+    "Current18:00-00:00 prefix only:72completed five-minute CLOSES, no session opening price prepended",
+    "Ordered close-only maximum DD/DU normalized by unchanged original closed-session ATR; no intrabar order or execution interpretation",
+    "Flat paths valid at zero/zero; missing context remains flag0/None/None",
+    "Original022 Scott/deviations and forest unchanged; window504/min60; immutable W1/W2 total widths on quarter ticks",
+    "ALL1551 validation sessions retained; missing forecasts and23unscorable targets count as failures",
+    "Primary values-minus-quality matches dimensions, availability and numeric missingness; no gain presumed",
+    "Independent full feature/source audit and baseline022 parity required before a second freeze and fits",
+    "Final NQ2025plus closed;30percent joint target never assumed achieved; no production activation",
+    "Nominal availability is not a certified historical receipt; inherited ATR proxy/calendar/IV-vintage limitations remain",
+    "If negative close this branch; no alternate window, threshold, timing, source resolution, target stage or grid tuning"
+  ]
+}

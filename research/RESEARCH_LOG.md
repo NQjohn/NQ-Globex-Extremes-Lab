@@ -951,3 +951,6 @@ Branch059 closed negative without timing/tie/lag/window/side/subgroup/stage/seed
 
 
 Shared full-suite verification after frozen058/059 implementations:997passed,onejoblib/loky physical-core-discovery warning(fallbacklogicalcores),62.22seconds. This checkpoint precedes newv53 implementation/tests; it does not claim v53coverage. No frozenforecast/sourcecode changed by the suite.
+
+
+v53source/model preparation reviewed before any realpricecachedecode:60synthetic tests pass, acceptedsource review2383351fd29c86d6d582c3a3ec6503148f0737bd11698053b7d061b78a1bebd2 unchanged. Bounded CLOSE-only DD/DU summary, threefields, full72barcurrentprefix, no predictivegrid. Actualsourceavailability/outputhashunknown untilfrozenbuilder; no fabricatedcounts.997priorfullsuiteapplies058/059 only.
