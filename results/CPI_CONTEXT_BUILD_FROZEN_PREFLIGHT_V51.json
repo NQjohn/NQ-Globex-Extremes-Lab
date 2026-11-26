@@ -1,0 +1,65 @@
+{
+  "schema": "CPI_CONTEXT_BUILD_FROZEN_PREFLIGHT_V51",
+  "freeze_commit": "a0aa6096bcfb4405eea9b69d275b44d29b2aa495",
+  "expected_counts": {
+    "parent_rows": 4130,
+    "midnight_rows": 2065,
+    "validation_rows": 1551,
+    "events": 99,
+    "selected_initial_releases": 97
+  },
+  "outputs": {
+    "examples": "data/processed/cpi_context_examples_v51.json",
+    "groups": "configs/cpi_context_feature_groups_v51.json",
+    "manifest": "data/manifests/cpi_context_features_v51.json"
+  },
+  "inputs": {
+    "parent_input": {
+      "path": "data/processed/market_math_examples_v8.json",
+      "sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4"
+    },
+    "parent_manifest": {
+      "path": "data/manifests/market_math_features_v8.json",
+      "sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f"
+    },
+    "parent_groups": {
+      "path": "configs/market_math_feature_groups_v8.json",
+      "sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9"
+    },
+    "private_ledger": {
+      "path": "data/processed/cpi_version_ledger_v51r1.json",
+      "sha256": "92500927439c0959a2cad00a9d5679992b2a089ccf6a075f3ef5f2a626d979d7"
+    },
+    "ledger_proof": {
+      "path": "data/manifests/cpi_version_ledger_v51r1.json",
+      "sha256": "ce3554f02d53051f0507966979f38cb9bd2fa590139378ff32dec6daeab546ea"
+    },
+    "global_verification": {
+      "path": "results/CPI_VERSION_LEDGER_V51_GLOBAL_VERIFICATION.json",
+      "sha256": "62e64b31c9f7556fc89d12f2c529da72d0ccc1a24d630bab4536eac06d7e2c12"
+    },
+    "required_midnights": {
+      "path": "data/manifests/cpi_required_midnights_v51.json",
+      "sha256": "c19b0288e286c4d044e1d5f6b6a7b01a8817264709967d4bc6295ef14bd7980d"
+    }
+  },
+  "frozen_code_hashes": {
+    "configs/midnight_cpi_context_v51.json": "70052815d6a8e5b5468828dce81d1d633ba422ead0a39b8c59ccb606ca1ca2e3",
+    "docs/CPI_CONTEXT_BUILD_V51_PROTOCOL.md": "37d01ff8d19e330859da996d23e22c1f98fa760b40343dc3c6a7a47a659753b2",
+    "docs/MIDNIGHT_CPI_CONTEXT_V51_PROTOCOL.md": "6e511384a3f16c9a3ee2018aa845061a0f65410e6a86ea986b4e81b1b75a08c6",
+    "scripts/build_cpi_context_v51.py": "eef4c348c1a917a5b8fc898337dd890755ed8cd2af1749da8c1b91f2d90eefa9",
+    "scripts/collect_cpi_release_metadata_v51.py": "734b24d5a7f811bab6e598656f8584c4e191ac187676a6210a7bccd730fdfe1f",
+    "src/data/cpi_headline_v51.py": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+    "src/features/cpi_context_v51.py": "48e5418d96c324d81e4d4ecdce450311d258750f9d1c8633d06df93021fef2a9",
+    "src/models/cpi_context_v51.py": "2d6d57dc84c456389bf27c966645e210320fd101ec17104d6cdfe6c8cacfaad0",
+    "src/models/extension_distributions.py": "996b5d76eba505df23d54ce5a3fff3e76ab1a36aa3c4244ce8e22534bd0640d1",
+    "src/models/indicator_research.py": "8e0ffb27068673f0fea12c6103b263775160a0dc01a4cc9a4e2215eee18f9690",
+    "src/models/smooth_rectangle_v12.py": "ca1a90e93a4a36b44f27a344326f9a0da02d01c1f5e2ec4ec7c1308d811834d6",
+    "tests/test_cpi_context_builder_v51.py": "f124b90c61e40f0af40e00ac116fc67f91a96ff31c30a6699e47061f9a8cc46b",
+    "tests/test_cpi_context_v51.py": "e25cc7e3a08e771ca24d91294ec8916fb54f6190d785770b545c78411a036603"
+  },
+  "features_built": 0,
+  "fits": 0,
+  "scores": 0,
+  "holdout_price_rows_read": 0
+}
