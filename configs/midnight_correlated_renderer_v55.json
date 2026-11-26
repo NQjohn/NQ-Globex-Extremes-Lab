@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP-20261126-062",
+  "implementation_only": true,
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": ["W1", "W2"],
+  "target_joint_coverage": 0.3,
+  "expected_all_eligible_sessions": 1551,
+  "protocol": "docs/CORRELATED_RENDERER_V55_STATISTICAL_PROTOCOL.md",
+  "primary_comparison": "correlated_pearson minus original022_identity",
+  "priority_width_model": "W1",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "feature_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "feature_groups_working_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+  "feature_sets": {"deviations": ["base", "market", "external", "path", "liquidity", "deviations"]},
+  "methods_by_mode": {"midnight": ["original022_identity", "correlated_pearson"]},
+  "model_factories": {
+    "original022_identity": {"module": "src.models.correlated_renderer_v55", "class": "CorrelatedRendererV55", "kwargs": {"correlated": false}},
+    "correlated_pearson": {"module": "src.models.correlated_renderer_v55", "class": "CorrelatedRendererV55", "kwargs": {"correlated": true}}
+  },
+  "resume_incident": null,
+  "limitations": [
+    "Implementation only until separate reviewed final source/config freeze and preflight",
+    "One weighted state3 Pearson contrast clipped to +/-0.95; no rho or bandwidth grid",
+    "Positive quadrant truncation changes marginal laws; original paired centers already encode dependence",
+    "Original022 support, state masses, Scott diagonal scales, grids, tick projection and caps preserved",
+    "Both caps use intact original022 if either numerical decision is unresolved; no session omission",
+    "Series and tail analytic bounds remain separate from fixed1e-8 engineering FP allowance",
+    "ALL1551 eligible sessions; missing forecasts and unknown targets count as failures",
+    "Reused exploratory validation; inherited ATR proxy, partly certified calendar and IV vintage limitations",
+    "Final NQ2025+ closed; no production; 30percent is a target never an assumed result",
+    "Negative experiment closes this branch without parameter tuning"
+  ]
+}
