@@ -251,3 +251,5 @@ H-v35-policy resultat043 : aucun gain robuste du meilleur gain decisionnel face 
 H-v36-temporal resultat044 : pas de gain robuste de chrono face a permutation, aucune nouvelle reference. Limite du budget :167/288 ajustements finis ne declarent pas de succes et atteignent200 iterations. La representation, le petit echantillon et optimisation limitee interdisent une conclusion universelle ; aucun retuning sous044.
 
 H-v37-budget : le budget200 laisse167fits044 au plafond. Budget2000 unique, fige avant scores, teste diminution du risque d entrainement et des arrets par limite ; ne suppose ni optimum global ni gain predictif. Les121fits deja declares reussis doivent conserver sorties et comptes. Comparaison couverture045moins044 sur toutes1551seances, sans nouvelle grille ni alteration de044.
+
+H-v37-budget resultat045 : hypothese numerique soutenue (288succes declares,162objectifs reduits) mais aucune amelioration predictive. Le manque de convergence au budget200 ne suffit pas a expliquer la faible couverture. Pas de budget supplementaire sous045 ni changement de044.

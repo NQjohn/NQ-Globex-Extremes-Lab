@@ -1,0 +1,22 @@
+{
+  "experiment_id": "EXP-20261125-045",
+  "freeze": "e8bd3cd0be98e0b43e07328b3f02f703cc015ccd",
+  "finalized_on": "2026-11-26",
+  "evaluations": 6,
+  "controls": 2,
+  "tests_before_scores": 259,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "temporal_forecasts_recomputed": 6180,
+  "optimizer_success_fits": 288,
+  "natural_old_success_fits_verified": 121,
+  "loss_delta_counts": {
+    "decreased": 162,
+    "within_tolerance": 126
+  },
+  "resume_existing_journals_unchanged": true,
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

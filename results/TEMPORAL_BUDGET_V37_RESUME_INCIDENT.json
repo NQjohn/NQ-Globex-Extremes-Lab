@@ -1,0 +1,37 @@
+{
+  "experiment_id": "EXP-20261125-045",
+  "observed_on": "2026-11-26",
+  "prior_process_handle": 81731,
+  "prior_handle_status": "Unknown process id",
+  "completed_result_exists": false,
+  "existing_journals": [
+    {
+      "file": "data/processed/EXP-20261125-045_midnight_budget_baseline__deviations_W1_journal.json",
+      "rows": 1551,
+      "sha256": "816e3600ef175aeacc994f480c40abddd8d0140356e44c50a774cc412e951bd2"
+    },
+    {
+      "file": "data/processed/EXP-20261125-045_midnight_budget_baseline__deviations_W2_journal.json",
+      "rows": 1551,
+      "sha256": "baa0be81768e1d8000c3eba97ed9c8752e608409f52767e8942b19dc73fdfb16"
+    },
+    {
+      "file": "data/processed/EXP-20261125-045_midnight_budget_chronological__deviations_W1_journal.json",
+      "rows": 1551,
+      "sha256": "4f4574c8a11bc8bcf59c8bf930d57134c13de36e324f7f561a1e7d04a569ad6c"
+    },
+    {
+      "file": "data/processed/EXP-20261125-045_midnight_budget_chronological__deviations_W2_journal.json",
+      "rows": 1551,
+      "sha256": "25e12a51820f360789150975b651b9230a09226d116e310ca72daf57adaeadbf"
+    },
+    {
+      "file": "data/processed/EXP-20261125-045_midnight_budget_permuted__deviations_W1_journal.json",
+      "rows": 1551,
+      "sha256": "ff060db8629e4fb394cb861be7734507a910107532f8f41d368f39af68da0c27"
+    }
+  ],
+  "action": "Resume same frozen config; skip complete pairs, reproduce lone W1 and verify immutable journal",
+  "model_or_config_changed": false,
+  "final_test_opened": false
+}

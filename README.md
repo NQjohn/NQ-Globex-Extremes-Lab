@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot045 : budget2000, optimisation amelioree sans gain de couverture.
+259 tests,9306 lignes auditees,6180 sorties reconstruites ;288 fits declares reussis.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport045](reports/MIDNIGHT_TEMPORAL_BUDGET_V37.md).
+
 Dernier lot044 : filtres temporels supervises, aucun nouveau maximum.
 251 tests,9306 lignes auditees,6180 sorties reconstruites ;167/288 fits limites a200 iterations.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

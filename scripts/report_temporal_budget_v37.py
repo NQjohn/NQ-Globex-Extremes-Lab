@@ -59,9 +59,15 @@ def main():
         'Audit: EXP-20261125-045_BUDGET_VERIFICATION.json. Natural controls are the original already-successful fits.',
         'All 1551 sessions retained; missing forecasts and unknown targets fail. No further budget extension under 045.',
         'Validation repeatedly reused; intervals do not correct selection. Final 2025+ closed, caps unchanged, no production.']
+    incident=read('results/TEMPORAL_BUDGET_V37_RESUME_INCIDENT.json')
+    resume=read('results/TEMPORAL_BUDGET_V37_RESUME_VERIFICATION.json')
+    assert resume['all_existing_journals_unchanged'] and len(resume['existing_journals_verified'])==5
+    lines+=['',f'Results finalized after the {incident["observed_on"]} interruption: the missing process handle and incomplete journal pair were recorded.',
+        'Same frozen config resumed; five pre-existing journals retained identical hashes. Only the incomplete method was reproduced.',
+        'The reporting script gained this interruption note after scores; models and configuration were unchanged.']
     with (ROOT/f'reports/{STEM}.md').open('a',encoding='utf-8') as f:f.write('\n'.join(lines)+'\n')
     summary.update(budget_coverage_comparisons=comparisons,budget_numerical_diagnostics=numerical,
-        budget_verification=audit,original200_models_refitted=False)
+        budget_verification=audit,original200_models_refitted=False,resume_incident=incident,resume_verification=resume)
     (ROOT/f'results/{STEM}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n')
 
 

@@ -1,0 +1,46 @@
+{
+  "config_sha256": "4368fb79f3d79131171c79e62d1901ff085f0fd740efeeb2d97170db11348742",
+  "feature_input": "data\\processed\\hourly_prefix_examples_v13.json",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261125-045_midnight_budget_baseline__deviations_W1_journal.json",
+      "resumed_unchanged": true,
+      "rows": 1551,
+      "sha256": "816e3600ef175aeacc994f480c40abddd8d0140356e44c50a774cc412e951bd2"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-045_midnight_budget_baseline__deviations_W2_journal.json",
+      "resumed_unchanged": true,
+      "rows": 1551,
+      "sha256": "baa0be81768e1d8000c3eba97ed9c8752e608409f52767e8942b19dc73fdfb16"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-045_midnight_budget_chronological__deviations_W1_journal.json",
+      "resumed_unchanged": true,
+      "rows": 1551,
+      "sha256": "4f4574c8a11bc8bcf59c8bf930d57134c13de36e324f7f561a1e7d04a569ad6c"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-045_midnight_budget_chronological__deviations_W2_journal.json",
+      "resumed_unchanged": true,
+      "rows": 1551,
+      "sha256": "25e12a51820f360789150975b651b9230a09226d116e310ca72daf57adaeadbf"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-045_midnight_budget_permuted__deviations_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "ff060db8629e4fb394cb861be7734507a910107532f8f41d368f39af68da0c27"
+    },
+    {
+      "file": "data\\processed\\EXP-20261125-045_midnight_budget_permuted__deviations_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "187c6ec21a7f634fd6e47f1b5b0e61c9a74342cd1eb871216df0816f4370aafa"
+    }
+  ],
+  "model_source_manifests": []
+}

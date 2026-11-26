@@ -1,0 +1,78 @@
+{
+  "experiment_id": "EXP-20261125-045",
+  "baseline022_controls_verified": 2,
+  "temporal_forecasts_recomputed": 6180,
+  "active_cnn_forecasts_verified": 6180,
+  "exact022_fallback_forecasts_verified": 0,
+  "monthly_cap_specific_fits_recomputed": 288,
+  "finite_parameter_fits": 288,
+  "optimizer_reported_success_fits": 288,
+  "optimizer_nonconverged_usable_fits": 0,
+  "optimizer_status_counts": {
+    "0": 288
+  },
+  "fallback_reason_counts": {},
+  "optimizer_iterations_min": 118,
+  "optimizer_iterations_max": 549,
+  "maximum_action_score_absolute_error": 2.220446049250313e-16,
+  "maximum_training_objective_absolute_error": 3.552713678800501e-15,
+  "manual_forward_argmax_roundoff_ties": 0,
+  "shared_frozen_fit_implementation": true,
+  "separate_support_scaling_rewards_forward_and_rendering": true,
+  "external_validation": false,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "reference_experiment": "EXP-20261125-044",
+  "reference200_models_refitted": 0,
+  "paired_custom_publications": 6180,
+  "paired_monthly_fits": 288,
+  "natural_old_reported_success_fits_verified": 121,
+  "natural_old_reported_success_publications_verified": 2606,
+  "new_finite_parameter_fits": 288,
+  "new_optimizer_status_counts": {
+    "0": 288
+  },
+  "loss_delta_counts": {
+    "decreased": 162,
+    "within_tolerance": 126
+  },
+  "loss_delta_quantiles": {
+    "min": -0.012839176489208626,
+    "q25": -4.299695994136599e-06,
+    "median": -1.2227263401776156e-07,
+    "q75": 0.0,
+    "max": 0.0
+  },
+  "loss_delta_roundoff_tolerance": "1e-9*(1+abs(recorded200objective))",
+  "iteration_delta_quantiles": {
+    "min": 0.0,
+    "q25": 0.0,
+    "median": 10.0,
+    "q75": 64.25,
+    "max": 349.0
+  },
+  "function_evaluation_delta_quantiles": {
+    "min": 0.0,
+    "q25": 0.0,
+    "median": 11.0,
+    "q75": 67.25,
+    "max": 363.0
+  },
+  "new_initial_objective_quantiles": {
+    "min": 2.11097042203796,
+    "q25": 3.232636556098296,
+    "median": 5.253785340499988,
+    "q75": 7.498423809562427,
+    "max": 13.63407111084735
+  },
+  "new_initial_objectives_reconstructed": 288,
+  "old_initial_objective_observed": false,
+  "initialization_functions_unchanged_by_source_sha256": true,
+  "coverage_improvement_guaranteed": false,
+  "global_optimum_certified": false,
+  "freeze": "e8bd3cd0be98e0b43e07328b3f02f703cc015ccd",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "frozen_source_v36_sha256": "1bbd28b80d967e2cadc65bc81cc5a83af2d431e09e872c7b2a41b92070ddd92b",
+  "completed_experiment_sha256": "444b17666afbbcc3aa930013bd0ca6160a0c046cd7ae093b0a9414672c3d5487",
+  "immutable_reference_experiment_sha256": "d42cf57ce23e5b53d8bc552b5ffa2761840611e61ddeac8a9bf7d39f9b15e8c2"
+}
