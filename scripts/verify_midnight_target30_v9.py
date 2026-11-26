@@ -63,8 +63,10 @@ CONFIGS = {
     'EXP-20261126-049': 'configs/midnight_kernel_mixture_v41.json',
     'EXP-20261126-050': 'configs/midnight_prior_phase_v42.json',
     'EXP-20261126-051': 'configs/midnight_local_transport_v43.json',
+    'EXP-20261126-052': 'configs/midnight_planned_bea_v44.json',
 }
 TIME_FIELDS = (
+    'planned_bea_source_known_at',
     'prior_phase_source_end','prior_phase_source_latest','prior_phase_available_at',
     'state_calibration_fit_cutoff','state_calibration_latest_end',
     'temporal_fit_cutoff','temporal_fit_latest_end',
@@ -76,6 +78,7 @@ TIME_FIELDS = (
     'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
+    'planned_bea_source_known_at',
     'prior_phase_source_session','prior_phase_source_contract','prior_phase_source_end',
     'prior_phase_source_latest','prior_phase_available_at','prior_phase_reason',
     'prior_phase_expected_bars','prior_phase_observed_bars','prior_phase_outside_bars',
@@ -152,6 +155,9 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest'])=='data/manifests/planned_bea_features_v44.json':
+        from scripts.audit_planned_bea_v44 import verify_feature_lineage
+        return verify_feature_lineage(manifest,fm)
     if normalized(manifest['feature_manifest'])=='data/manifests/prior_phase_features_v42.json':
         from scripts.audit_prior_phase_v42 import verify_feature_lineage
         return verify_feature_lineage(manifest,fm)
@@ -450,6 +456,10 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('052'):
+        assert sha('src/models/planned_bea_v44.py')==cfg['planned_bea_model_sha256']
+        assert manifest['feature_input_sha256']==cfg['planned_bea_feature_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['planned_bea_manifest_sha256']
     if exp.endswith('051'):
         assert sha('src/models/local_transport_v43.py')==cfg['local_transport_model_sha256']
         assert cfg['reference_experiment']=='EXP-20261125-022'
@@ -1091,12 +1101,20 @@ def main(exp):
             for old,new in zip(previous,rows):
                 for field in ['session','state_probabilities','state_climatology','effective_support']:
                     same_field(old,new,field,(exp,wm,model,'unchanged source state mass and neff'))
+        if exp.endswith('052') and model=='bea_baseline__planned_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'planned BEA baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
     if exp.endswith('049'):assert len(controls)==4
     if exp.endswith('050'):assert len(controls)==2
     if exp.endswith('051'):assert len(controls)==4
+    if exp.endswith('052'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}

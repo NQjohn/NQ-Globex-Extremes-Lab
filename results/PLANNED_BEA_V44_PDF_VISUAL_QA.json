@@ -1,0 +1,35 @@
+{
+  "source_pages": [
+    {
+      "year": 2019,
+      "page": 3,
+      "renderer": "pdftoppm130dpi",
+      "render_sha256": "96fb8d7340296db7b6122f5183c23be384c62664bc2965594ee5b7eba9287a3f",
+      "visually_inspected": true
+    },
+    {
+      "year": 2021,
+      "page": 3,
+      "renderer": "pdftoppm130dpi",
+      "render_sha256": "acd5e27cccf5ed53a0bf9aed414b57e5f44e4012402a2189ff1d8a5ea8b538b8",
+      "visually_inspected": true
+    },
+    {
+      "year": 2022,
+      "page": 3,
+      "renderer": "pdftoppm130dpi",
+      "render_sha256": "906b6c30319129ff51e4be5a3955fe9e62753dc03b187daa1de7e122cce1410a",
+      "visually_inspected": true
+    }
+  ],
+  "table_findings": [
+    "PIO2019FebruaryemptyandMarch1plus29",
+    "PIO2021SeptemberemptyandOctober1plus29",
+    "PIO2022NovemberemptyandDecember1plus23"
+  ],
+  "new_validation_coverage_calculated": false,
+  "holdout_price_rows_read": 0,
+  "independent_date_facts_verified": 72,
+  "full_tests_before_feature_generation": 376,
+  "new_tests": 16
+}

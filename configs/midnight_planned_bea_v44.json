@@ -1,0 +1,88 @@
+{
+  "experiment_id": "EXP-20261126-052",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_PLANNED_BEA_V44_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/planned_bea_examples_v44.json",
+  "feature_groups_file": "configs/planned_bea_feature_groups_v44.json",
+  "feature_manifest": "data/manifests/planned_bea_features_v44.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "planned_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "planned_bea"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "bea_baseline",
+      "bea_blank",
+      "bea_availability",
+      "bea_calendar"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "BEAinputs are INITIAL ANNUAL PLANNEDDATES, never actual event flags, intraday release times, macro values or surprises",
+    "Only sourceyears2019/2021/2022known after own Jan1gate; unknownyears sixinputsNone with knownflag0",
+    "Exact historical PDF byte vintage is NOT certified, explicitpartial-vintage interpretation",
+    "Within-sourceyear date distances capped31, no interpolation or crossing into unknown year",
+    "Multiple planned dates within one month retained from sourcefacts; no one-event-per-month assumption",
+    "Seven extra columns matched; availability zeroes known sixvalues but retains all missingness and sourceknownflag",
+    "Main calendar-minus-availability isolates initialplanned date content, not partial-vintage known-year effects",
+    "OriginalScott/leafparameters unchanged, no GDPvsPIO or year hypergrid",
+    "Twofreezes: source/modelbeforegeneration, then actualcachemanifesthashesbefore052scores"
+  ],
+  "model_factories": {
+    "bea_baseline": {
+      "module": "src.models.planned_bea_v44",
+      "class": "PlannedBEARectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "bea_blank": {
+      "module": "src.models.planned_bea_v44",
+      "class": "PlannedBEARectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "bea_availability": {
+      "module": "src.models.planned_bea_v44",
+      "class": "PlannedBEARectangle",
+      "kwargs": {
+        "kind": "availability"
+      }
+    },
+    "bea_calendar": {
+      "module": "src.models.planned_bea_v44",
+      "class": "PlannedBEARectangle",
+      "kwargs": {
+        "kind": "calendar"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "planned_bea_feature_sha256": null,
+  "planned_bea_manifest_sha256": null,
+  "planned_bea_model_sha256": null,
+  "feature_phase_a_freeze": null
+}

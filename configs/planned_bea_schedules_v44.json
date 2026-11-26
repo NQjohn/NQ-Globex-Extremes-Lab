@@ -1,0 +1,197 @@
+{
+  "version": "v44",
+  "policy": "Initial OMB announced plan only, no realized rescheduling or release values/times",
+  "exact_historical_pdf_bytes_certified": false,
+  "coordinate_system": "PDF unrotated media-box points; page1-based; table scope locator plus literal family row label",
+  "years": {
+    "2019": {
+      "conservative_known_at": "2019-01-01T00:00:00-05:00",
+      "source_file": "data/raw/public_omb_v16/omb_advance_2019.pdf",
+      "source_sha256": "53cf62915b240ab4daee731ee0bebf48587124709e0c514b2e1bcf49ddd5c42e",
+      "source_url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2018/09/pfei_schedule_releasedates_2019.pdf",
+      "source_page": 3,
+      "source_table_bbox_points": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_family_labels": {
+        "GDP": "Gross Domestic Product",
+        "PIO": "Personal Income and Outlays"
+      },
+      "GDP": [
+        "2019-01-30",
+        "2019-02-28",
+        "2019-03-28",
+        "2019-04-26",
+        "2019-05-30",
+        "2019-06-27",
+        "2019-07-26",
+        "2019-08-29",
+        "2019-09-26",
+        "2019-10-30",
+        "2019-11-27",
+        "2019-12-20"
+      ],
+      "PIO": [
+        "2019-01-31",
+        "2019-03-01",
+        "2019-03-29",
+        "2019-04-29",
+        "2019-05-31",
+        "2019-06-28",
+        "2019-07-30",
+        "2019-08-30",
+        "2019-09-27",
+        "2019-10-31",
+        "2019-11-27",
+        "2019-12-20"
+      ],
+      "source_family_anchor_bbox_points": {
+        "GDP": [
+          118.05,
+          734.578,
+          126.57,
+          754.08
+        ],
+        "PIO": [
+          95.491,
+          724.132,
+          104.011,
+          754.08
+        ]
+      },
+      "source_family_anchor_text": {
+        "GDP": "Gross",
+        "PIO": "Personal"
+      }
+    },
+    "2021": {
+      "conservative_known_at": "2021-01-01T00:00:00-05:00",
+      "source_file": "data/raw/public_omb_v16/omb_advance_2021.pdf",
+      "source_sha256": "f26ef237fc9ce0ab0e6d72f5ceabe6fc3dbd3a11707e177d2771104acb7a1d72",
+      "source_url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/09/pfei_schedule_release_dates_2021.pdf",
+      "source_page": 3,
+      "source_table_bbox_points": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "source_family_labels": {
+        "GDP": "Gross Domestic Product",
+        "PIO": "Personal Income and Outlays"
+      },
+      "GDP": [
+        "2021-01-28",
+        "2021-02-25",
+        "2021-03-25",
+        "2021-04-29",
+        "2021-05-27",
+        "2021-06-24",
+        "2021-07-29",
+        "2021-08-26",
+        "2021-09-30",
+        "2021-10-28",
+        "2021-11-24",
+        "2021-12-22"
+      ],
+      "PIO": [
+        "2021-01-29",
+        "2021-02-26",
+        "2021-03-26",
+        "2021-04-30",
+        "2021-05-28",
+        "2021-06-25",
+        "2021-07-30",
+        "2021-08-27",
+        "2021-10-01",
+        "2021-10-29",
+        "2021-11-24",
+        "2021-12-23"
+      ],
+      "source_family_anchor_bbox_points": {
+        "GDP": [
+          146.88,
+          713.221,
+          154.56,
+          730.8
+        ],
+        "PIO": [
+          125.043,
+          703.805,
+          132.723,
+          730.8
+        ]
+      },
+      "source_family_anchor_text": {
+        "GDP": "Gross",
+        "PIO": "Personal"
+      }
+    },
+    "2022": {
+      "conservative_known_at": "2022-01-01T00:00:00-05:00",
+      "source_file": "data/raw/public_omb_v16/omb_advance_2022.pdf",
+      "source_sha256": "9eee0f10aeb3c2727ace0d090755b9f5261f3c86d18e3ce4a1e01f5b6e68e0c2",
+      "source_url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2021/09/pfei_schedule_release_dates_2022.pdf",
+      "source_page": 3,
+      "source_table_bbox_points": [
+        0,
+        0,
+        931.7650146484375,
+        720
+      ],
+      "source_family_labels": {
+        "GDP": "Gross Domestic Product",
+        "PIO": "Personal Income and Outlays"
+      },
+      "GDP": [
+        "2022-01-27",
+        "2022-02-24",
+        "2022-03-30",
+        "2022-04-28",
+        "2022-05-26",
+        "2022-06-29",
+        "2022-07-28",
+        "2022-08-25",
+        "2022-09-29",
+        "2022-10-27",
+        "2022-11-30",
+        "2022-12-22"
+      ],
+      "PIO": [
+        "2022-01-28",
+        "2022-02-25",
+        "2022-03-31",
+        "2022-04-29",
+        "2022-05-27",
+        "2022-06-30",
+        "2022-07-29",
+        "2022-08-26",
+        "2022-09-30",
+        "2022-10-28",
+        "2022-12-01",
+        "2022-12-23"
+      ],
+      "source_family_anchor_bbox_points": {
+        "GDP": [
+          72.0,
+          172.565,
+          92.616,
+          184.654
+        ],
+        "PIO": [
+          72.0,
+          147.294,
+          103.854,
+          159.384
+        ]
+      },
+      "source_family_anchor_text": {
+        "GDP": "Gross",
+        "PIO": "Personal"
+      }
+    }
+  }
+}
