@@ -1,0 +1,371 @@
+{
+  "schema": "FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FIT_BENCHMARK",
+  "synthetic_only": true,
+  "historical_inputs_read": 0,
+  "preregistration": "9b9b28be93fed7bf8147bc453efb5f6bf6353f69",
+  "attempts": [
+    {
+      "name": "axis1_80",
+      "status": "UNRESOLVED",
+      "donors": 80,
+      "elapsed_seconds": 2.5920068000014,
+      "peak_bytes": 422143,
+      "input_sha256": [
+        "4c85a852b4dd57228e90fe452abbc6680d2fd744596ff5e7bce5aec0aa7244fb",
+        "cff6567c90f9f26ec9d444ad8a12406325b2e6b0a1eb530491c07594ab14185b",
+        "1b11810b413b046348c92216a94cfad3b6f770f07b6652df482d9483803859d5"
+      ],
+      "diagnostics": {
+        "weight_exact_drift": "1/18014398509481984",
+        "probability_exact_drift": "0",
+        "state_weight_sums": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "error": "StatisticalUnresolved: Solver success/stationarity required",
+        "attempts": [
+          {
+            "state": 1,
+            "calls": 49,
+            "rejected_requests": 0,
+            "donors": 80,
+            "neff": 79.99999999999999,
+            "alpha_drift": "1/18014398509481984",
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "iterations": 42,
+            "objective": 1.284381650388458,
+            "penalty": 0.0072514059745648245,
+            "projected_gradient": 2.344096482032043e-06,
+            "active_lower": [],
+            "active_upper": [],
+            "termination_reason": "StatisticalUnresolved: Solver success/stationarity required",
+            "cached_final": true,
+            "last_attempted": [
+              -1.8893854696861512,
+              0.6162469434758938,
+              2.4719557795744165,
+              0.8236078464114713,
+              0.5316891346282214,
+              0.9916420329230669,
+              0.9585315439330174,
+              0.6419922246673028
+            ]
+          }
+        ],
+        "elapsed_seconds": 2.591943999999785,
+        "solver_count": 1,
+        "zones_published": 0,
+        "fallback_activated": false
+      },
+      "blocks": []
+    },
+    {
+      "name": "axis2_80",
+      "status": "RESOLVED_SYNTHETIC_ONLY",
+      "donors": 80,
+      "elapsed_seconds": 2.0525398000027053,
+      "peak_bytes": 237084,
+      "input_sha256": [
+        "61b740e7f670ac6fb14a26ee9e3cf561de862465202a79c16c8110bf0f48d2ad",
+        "cff6567c90f9f26ec9d444ad8a12406325b2e6b0a1eb530491c07594ab14185b",
+        "ee282b9a2a908de59370144927dbde8229713e5d8873d82b72a649cb2e6c621a"
+      ],
+      "diagnostics": {
+        "weight_exact_drift": "1/18014398509481984",
+        "probability_exact_drift": "0",
+        "state_weight_sums": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "attempts": [
+          {
+            "state": 2,
+            "calls": 45,
+            "rejected_requests": 0,
+            "donors": 80,
+            "neff": 79.99999999999999,
+            "alpha_drift": "1/18014398509481984",
+            "success": true,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "iterations": 38,
+            "objective": 1.3459844362083917,
+            "penalty": 0.005717032322053421,
+            "projected_gradient": 7.169443851928747e-07,
+            "active_lower": [],
+            "active_upper": [],
+            "physical_nll": 0.7264128921952785,
+            "cached_final": true,
+            "last_attempted": [
+              -2.364301306200345,
+              1.1608116125103218,
+              2.3192419668635815,
+              0.9112936427093171,
+              0.5397929094617562,
+              1.1129844855165025,
+              0.7305205904851103,
+              0.5350828246409515
+            ]
+          }
+        ],
+        "elapsed_seconds": 2.0524664000004122,
+        "solver_count": 1,
+        "zones_published": 0,
+        "fallback_activated": false
+      },
+      "blocks": [
+        {
+          "state": 2,
+          "theta": [
+            -2.364301306200345,
+            1.1608116125103218,
+            2.3192419668635815,
+            0.9112936427093171,
+            0.5397929094617562,
+            1.1129844855165025,
+            0.7305205904851103,
+            0.5350828246409515
+          ],
+          "means": [
+            0.02038880097192672
+          ],
+          "scales": [
+            0.530336635543385
+          ]
+        }
+      ]
+    },
+    {
+      "name": "state3_80",
+      "status": "UNRESOLVED",
+      "donors": 80,
+      "elapsed_seconds": 21.58151700000235,
+      "peak_bytes": 472054,
+      "input_sha256": [
+        "851c22ca0ca0db2024c26a409e3a445c120fcd15164c45eae95d5e1047f61af9",
+        "cff6567c90f9f26ec9d444ad8a12406325b2e6b0a1eb530491c07594ab14185b",
+        "ae2cc60d29de85c7ed46adf5bb27e89a62bdafc75e3f8822473568055af8b86e"
+      ],
+      "diagnostics": {
+        "weight_exact_drift": "1/18014398509481984",
+        "probability_exact_drift": "0",
+        "state_weight_sums": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "error": "StatisticalUnresolved: Hard200 objective budget",
+        "attempts": [
+          {
+            "state": 3,
+            "calls": 200,
+            "rejected_requests": 1,
+            "donors": 80,
+            "neff": 79.99999999999999,
+            "alpha_drift": "1/18014398509481984",
+            "termination_reason": "StatisticalUnresolved: Hard200 objective budget",
+            "cached_final": false,
+            "last_attempted": [
+              -2.8601689143366325,
+              1.6768687405847,
+              2.4835731233532905,
+              1.374909725084621,
+              1.2573596337684747,
+              0.5464633663266953,
+              0.6168499375887503,
+              1.2499884694906862,
+              -2.8178670854709007,
+              1.7339181257455758,
+              2.0784800889769803,
+              1.6814337766954863,
+              1.2473558637913944,
+              0.2952210018945565,
+              0.05,
+              1.0702135383639486,
+              0.4794808495475844
+            ]
+          }
+        ],
+        "elapsed_seconds": 21.581455200001074,
+        "solver_count": 1,
+        "zones_published": 0,
+        "fallback_activated": false
+      },
+      "blocks": []
+    },
+    {
+      "name": "mixed_504",
+      "status": "UNRESOLVED",
+      "donors": 504,
+      "elapsed_seconds": 4.090048999998544,
+      "peak_bytes": 395440,
+      "input_sha256": [
+        "065bb52551b1fde9d403ba7b292073bb7f62fb535899780d7637f3e3f3c7ad4e",
+        "16b8be83a7a489d3bf3a0bdedc439a23830cec3ead936aba9d98a85737932b54",
+        "c20764f809690e3704a88323de840bac42f2b9b40defa456cb80cc5386fa7d91"
+      ],
+      "diagnostics": {
+        "weight_exact_drift": "-1/18014398509481984",
+        "probability_exact_drift": "-1/18014398509481984",
+        "state_weight_sums": [
+          0.0,
+          0.2857142857142857,
+          0.2857142857142857,
+          0.42857142857142855
+        ],
+        "error": "StatisticalUnresolved: Solver success/stationarity required",
+        "attempts": [
+          {
+            "state": 1,
+            "calls": 55,
+            "rejected_requests": 0,
+            "donors": 144,
+            "neff": 144.0,
+            "alpha_drift": "-1/18014398509481984",
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "iterations": 44,
+            "objective": 1.2839886213089227,
+            "penalty": 0.008508447471153731,
+            "projected_gradient": 1.6375174048954833e-06,
+            "active_lower": [],
+            "active_upper": [],
+            "termination_reason": "StatisticalUnresolved: Solver success/stationarity required",
+            "cached_final": true,
+            "last_attempted": [
+              -1.9085272653814973,
+              0.6685804000861992,
+              2.4372473891880877,
+              0.7498113776260459,
+              0.4828953494971673,
+              0.9734743719531669,
+              0.9751208540146415,
+              0.5017162297399502
+            ]
+          }
+        ],
+        "elapsed_seconds": 4.089866799997253,
+        "solver_count": 1,
+        "zones_published": 0,
+        "fallback_activated": false
+      },
+      "blocks": []
+    },
+    {
+      "name": "moving_knot_identity",
+      "status": "UNRESOLVED",
+      "donors": 80,
+      "elapsed_seconds": 0.017590100000234088,
+      "peak_bytes": 64464,
+      "input_sha256": [
+        "9439495151abae24a48995d6c3e76928fca16ad9e2a675e26f8c866e8ef4baf9",
+        "cff6567c90f9f26ec9d444ad8a12406325b2e6b0a1eb530491c07594ab14185b",
+        "1b11810b413b046348c92216a94cfad3b6f770f07b6652df482d9483803859d5"
+      ],
+      "diagnostics": {
+        "weight_exact_drift": "1/18014398509481984",
+        "probability_exact_drift": "0",
+        "state_weight_sums": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "error": "BatchDomainError: Moving knot/tail boundary unresolved; rows=(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79)",
+        "attempts": [
+          {
+            "state": 1,
+            "calls": 1,
+            "rejected_requests": 0,
+            "donors": 80,
+            "neff": 79.99999999999999,
+            "alpha_drift": "1/18014398509481984",
+            "termination_reason": "BatchDomainError: Moving knot/tail boundary unresolved; rows=(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79)",
+            "cached_final": false,
+            "last_attempted": [
+              -3.0,
+              2.0,
+              2.0,
+              2.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "elapsed_seconds": 0.017505799998616567,
+        "solver_count": 1,
+        "zones_published": 0,
+        "fallback_activated": false
+      },
+      "blocks": []
+    },
+    {
+      "name": "state3_80_repeat",
+      "status": "UNRESOLVED",
+      "donors": 80,
+      "elapsed_seconds": 21.29866189999666,
+      "peak_bytes": 382767,
+      "input_sha256": [
+        "851c22ca0ca0db2024c26a409e3a445c120fcd15164c45eae95d5e1047f61af9",
+        "cff6567c90f9f26ec9d444ad8a12406325b2e6b0a1eb530491c07594ab14185b",
+        "ae2cc60d29de85c7ed46adf5bb27e89a62bdafc75e3f8822473568055af8b86e"
+      ],
+      "diagnostics": {
+        "weight_exact_drift": "1/18014398509481984",
+        "probability_exact_drift": "0",
+        "state_weight_sums": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "error": "StatisticalUnresolved: Hard200 objective budget",
+        "attempts": [
+          {
+            "state": 3,
+            "calls": 200,
+            "rejected_requests": 1,
+            "donors": 80,
+            "neff": 79.99999999999999,
+            "alpha_drift": "1/18014398509481984",
+            "termination_reason": "StatisticalUnresolved: Hard200 objective budget",
+            "cached_final": false,
+            "last_attempted": [
+              -2.8601689143366325,
+              1.6768687405847,
+              2.4835731233532905,
+              1.374909725084621,
+              1.2573596337684747,
+              0.5464633663266953,
+              0.6168499375887503,
+              1.2499884694906862,
+              -2.8178670854709007,
+              1.7339181257455758,
+              2.0784800889769803,
+              1.6814337766954863,
+              1.2473558637913944,
+              0.2952210018945565,
+              0.05,
+              1.0702135383639486,
+              0.4794808495475844
+            ]
+          }
+        ],
+        "elapsed_seconds": 21.29857600000105,
+        "solver_count": 1,
+        "zones_published": 0,
+        "fallback_activated": false
+      },
+      "blocks": []
+    }
+  ],
+  "code_sha256": "ac9347540e3ab127f6491396ea9f12ae825783728bbbe2015b74985233458610",
+  "benchmark_sha256": "1caee234b1d004b65e9ac581b0c33290daab8e75f1e841105026a88e89759c47"
+}

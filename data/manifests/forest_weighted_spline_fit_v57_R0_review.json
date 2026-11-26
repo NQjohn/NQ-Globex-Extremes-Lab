@@ -1,0 +1,38 @@
+{
+  "schema": "FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FITTER_R0_REVIEW",
+  "scope": "invented optimizer feasibility, no forecasts",
+  "preregistration": "9b9b28be93fed7bf8147bc453efb5f6bf6353f69",
+  "historical_fit_authorized": false,
+  "complete_fitter_admitted": false,
+  "bounded_objective_and_gradient_checks_passed": true,
+  "global_error_classification_blocked": true,
+  "root_tests": {
+    "passed": 21,
+    "seconds": 3.95
+  },
+  "first_benchmark": {
+    "attempts": 6,
+    "resolved": 1,
+    "unresolved": 5,
+    "full_mixed_504_measure_resolved": false,
+    "includes_one_exact_repeat": true,
+    "not_independent_performance_experiments": true
+  },
+  "known_gaps": [
+    "global fsum overflow classified as statistical unresolved",
+    "precheck failure omits known Fraction drifts",
+    "hard budget stop lacks last evaluated parameter/objective/penalty/projected-gradient record",
+    "benchmark lacks required runtime versions"
+  ],
+  "settings_changed": false,
+  "market_rows_read": 0,
+  "final_nq_2025plus_opened": false,
+  "artifacts": {
+    "src/numerics/forest_weighted_spline_fit_v57.py": "ac9347540e3ab127f6491396ea9f12ae825783728bbbe2015b74985233458610",
+    "tests/test_forest_weighted_spline_fit_v57.py": "bd11c96032e38294111bbd930bf32c2645f776a3f71e3d778f7e9893393d4400",
+    "docs/FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FITTER_PROTOCOL.md": "82f3cbb4122c7f91722a6dd3a7adf7c9fd010a7079d2d44a6efeac53c20d9b9a",
+    "results/FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FIT_BENCHMARK.json": "6392510334db5f4a8136ba89f4076e2ec21f30d54334f855dc75badd3c48058f",
+    "docs/FOREST_WEIGHTED_SPLINE_V57_SYNTHETIC_FITTER_INDEPENDENT_REVIEW.md": "9df2056cff53a1a514f454c560c0a2527e311a679816d0b1526f4941f421c413",
+    "experiments/benchmark_spline_fitter_v57.py": "1caee234b1d004b65e9ac581b0c33290daab8e75f1e841105026a88e89759c47"
+  }
+}
