@@ -11,9 +11,9 @@
   ],
   "protocol": "docs/MIDNIGHT_INTERSESSION_GAP_V47_PROTOCOL.md",
   "promote_to_production": false,
-  "feature_input": "data/processed/intersession_gap_examples_v47.json",
-  "feature_groups_file": "configs/intersession_gap_feature_groups_v47.json",
-  "feature_manifest": "data/manifests/intersession_gap_features_v47.json",
+  "feature_input": "data/processed/intersession_gap_examples_v47r1.json",
+  "feature_groups_file": "configs/intersession_gap_feature_groups_v47r1.json",
+  "feature_manifest": "data/manifests/intersession_gap_features_v47r1.json",
   "resume_incident": null,
   "feature_sets": {
     "gap_context": [
@@ -83,5 +83,6 @@
   "intersession_gap_feature_sha256": null,
   "intersession_gap_manifest_sha256": null,
   "intersession_gap_model_sha256": "7bbe608289179860271e380595144834ee6be0512df9fb09d11c9d080e837117",
-  "feature_phase_a_freeze": null
+  "feature_phase_a_freeze": null,
+  "source_revision": 1
 }

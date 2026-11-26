@@ -12,9 +12,9 @@ INPUT='data/processed/market_math_examples_v8.json'
 PARENT='data/manifests/market_math_features_v8.json'
 BARS='data/processed/databento_5m_all_contracts_2017_2024.parquet'
 CALENDAR='configs/cme_nq_calendar_2017_2024_v2.csv'
-OUTPUT='data/processed/intersession_gap_examples_v47.json'
-GROUPS='configs/intersession_gap_feature_groups_v47.json'
-MANIFEST='data/manifests/intersession_gap_features_v47.json'
+OUTPUT='data/processed/intersession_gap_examples_v47r1.json'
+GROUPS='configs/intersession_gap_feature_groups_v47r1.json'
+MANIFEST='data/manifests/intersession_gap_features_v47r1.json'
 PROTOCOL='docs/MIDNIGHT_INTERSESSION_GAP_V47_PROTOCOL.md'
 CODE_FILES=['scripts/build_intersession_gap_v47.py','src/features/intersession_gap_v47.py',
     'scripts/build_prior_phase_v42.py','src/data/cme_calendar.py','src/cli.py']
@@ -56,6 +56,7 @@ def main():
         source_footer_fences_before_price_decoding=True,holdout_price_rows_read=0,
         feature_source_latest_preserved=True,own_source_metadata_fences=True,
         source_quality='prior_original_globex_training_valid_same_contract_exact_full_grid_boundary_bars',
+        source_revision=1,exact_grid_comparison='UTC_nanosecond_integer_instants_no_rounding',
         is_official_settlement=False,receive_time_certified=False,
         final_test_opened=False,predictive_metrics_calculated=False,production_allowed=False)
     immutable_json(MANIFEST,manifest)

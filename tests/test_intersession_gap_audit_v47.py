@@ -84,3 +84,32 @@ def test_masks_preserve_quality_and_missingness():
     row['features'][FIELDS[2]] = None
     assert masked(row, 'quality')['features'][FIELDS[2]] is None
     assert all(masked(row, 'blank')['features'][f] is None for f in FIELDS)
+
+
+def test_arrow_representation_roundtrip_preserves_exact_instants(tmp_path):
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    current, calendar, bars, daily = fixture()
+    original = reference_features(current, calendar, bars, daily)
+    frame = pd.DataFrame([vars(r) for r in bars])
+    for column in ['timestamp', 'available_at']:
+        frame[column] = frame[column].astype('datetime64[ns, UTC]')
+    path = tmp_path/'synthetic_bars.parquet'
+    pq.write_table(pa.Table.from_pandas(frame, preserve_index=False), path)
+    actual = pq.ParquetFile(path).read().to_pandas()
+    records = [SimpleNamespace(**r) for r in actual.to_dict('records')]
+    assert reference_features(current, calendar, records, daily) == original
+    # A different datetime resolution representing exactly the same instant is
+    # acceptable; this does not authorize moving a timestamp onto the grid.
+    for column in ['timestamp', 'available_at']:
+        actual[column] = actual[column].astype('datetime64[us, UTC]')
+    records = [SimpleNamespace(**r) for r in actual.to_dict('records')]
+    assert reference_features(current, calendar, records, daily) == original
+
+
+def test_one_nanosecond_off_grid_is_rejected():
+    current, calendar, bars, daily = fixture()
+    bars[0].timestamp += pd.Timedelta(nanoseconds=1)
+    f, meta = reference_features(current, calendar, bars, daily)
+    assert f[FIELDS[0]] == 0
+    assert meta['intersession_gap_reason'] == 'prior_duplicate_or_unexpected'

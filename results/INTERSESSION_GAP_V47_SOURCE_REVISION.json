@@ -1,0 +1,38 @@
+{
+  "experiment_id": "EXP-20261126-055",
+  "source_revision": 1,
+  "initial_code_freeze": "30f2ce7",
+  "initial_files": [
+    {
+      "file": "data/processed/intersession_gap_examples_v47.json",
+      "sha256": "d0edaca023c9f3f7b7a280b5d0b55c2af8d7c22eddb9b24b89b0fe4d2794a6ff"
+    },
+    {
+      "file": "data/manifests/intersession_gap_features_v47.json",
+      "sha256": "43d52269c12a161164fba833651e234f5d28e4ce62c8fbb7f233df8e78feeff3"
+    },
+    {
+      "file": "configs/intersession_gap_feature_groups_v47.json",
+      "sha256": "9adcd8d02489c99c57f1c46c12d20172c3224281dfb1cd2e9603c23a0680ca7a"
+    }
+  ],
+  "initial_midnight_available": 0,
+  "initial_midnight_rows": 2065,
+  "diagnostic": "All initially admissible full grids falsely rejected by pandas DatetimeIndex.equals under Arrow-reader timezone/unit metadata representation; same instants273/273 and empty set differences in real2019-01-03 example with prior2019-01-02",
+  "correction": "Exact UTC-normalized nanosecond integer array equality; no rounding, tolerance or admission relaxation",
+  "regression": "Actual ParquetFile.read().to_pandas path with UTC nanosecond source and microsecond calendar; exact match passes and1nanosecond deviation fails",
+  "new_paths": {
+    "output": "data/processed/intersession_gap_examples_v47r1.json",
+    "manifest": "data/manifests/intersession_gap_features_v47r1.json",
+    "groups": "configs/intersession_gap_feature_groups_v47r1.json"
+  },
+  "original_cache_preserved": true,
+  "original_manifest_preserved": true,
+  "model_changed": false,
+  "coverage_calculated": false,
+  "fit_calculated": false,
+  "source_regenerated": false,
+  "guards_relaxed": false,
+  "requires_new_source_freeze": true,
+  "requires_new_feature_freeze": true
+}

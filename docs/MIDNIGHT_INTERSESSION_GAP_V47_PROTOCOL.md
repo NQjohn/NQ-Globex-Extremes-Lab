@@ -85,3 +85,23 @@ and both boundaries, missing/duplicate/delayed bars, incomplete globex opening,
 future/current-label poison, immutable augmentation, footer reserve guard,
 baseline parity, value-invariant controls, missingness, source fences and caps.
 Parent runs full tests and independent source/model/output audits before reporting.
+
+## Source revision1 before any scores
+
+The phaseA30f2ce7 source build produced zero available midnight contexts because
+DatetimeIndex.equals rejected equal timestamps represented through Arrow with
+different timezone/unit metadata. The real2019-01-03 example had273 expected
+and273 observed timestamps, no set differences, and valid050 admission; this
+was a representation-comparison bug, not missing price data. No coverage or
+model fit was calculated from that cache. Original v47 output, manifest and
+groups remain preserved with SHA256 in results/INTERSESSION_GAP_V47_SOURCE_REVISION.json.
+
+Revision1 compares UTC-normalized integer nanoseconds for exact ordered grid
+equality. It performs no rounding, tolerance, price-dependent decision or guard
+relaxation; a1nanosecond timestamp deviation still fails. Arrow conversion and
+mixed source/calendar units are covered by a regression fixture. The model,
+quality policy, hypothesis and other source guards are unchanged. New immutable
+paths use intersession_gap_examples_v47r1.json, intersession_gap_features_v47r1.json
+and intersession_gap_feature_groups_v47r1.json. New source-code and feature freezes
+are required before generation and scores respectively. The original cache is
+never overwritten and its all-missing run is not a predictive experiment result.

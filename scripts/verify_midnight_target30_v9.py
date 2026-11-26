@@ -167,7 +167,7 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
-    if normalized(manifest['feature_manifest'])=='data/manifests/intersession_gap_features_v47.json':
+    if normalized(manifest['feature_manifest']) in ('data/manifests/intersession_gap_features_v47.json','data/manifests/intersession_gap_features_v47r1.json'):
         from scripts.audit_intersession_gap_v47 import verify_feature_lineage
         return verify_feature_lineage(manifest,fm)
     if normalized(manifest['feature_manifest'])=='data/manifests/next_curve_features_v45.json':

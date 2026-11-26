@@ -45,7 +45,10 @@ def gap_features(current,calendar_records,bars,daily):
     old=old[old.timestamp.isin(grid)].sort_values('timestamp',kind='stable')
     if old.timestamp.duplicated().any() or unexpected.any():
         meta['intersession_gap_reason']='prior_duplicate_or_unexpected';return f,meta
-    if len(old)!=len(grid) or not pd.DatetimeIndex(old.timestamp).equals(grid):
+    # Compare exact instants, not Arrow/pandas timezone and unit metadata.
+    actual_ns=pd.DatetimeIndex(old.timestamp).tz_convert('UTC').as_unit('ns').asi8
+    expected_ns=pd.DatetimeIndex(grid).tz_convert('UTC').as_unit('ns').asi8
+    if len(old)!=len(grid) or not np.array_equal(actual_ns,expected_ns):
         meta['intersession_gap_reason']='prior_grid_incomplete';return f,meta
     if not (old.available_at==old.timestamp+pd.Timedelta(minutes=5)).all():
         meta['intersession_gap_reason']='prior_availability_invalid';return f,meta

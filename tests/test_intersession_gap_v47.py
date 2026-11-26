@@ -2,6 +2,8 @@ import copy
 import numpy as np
 import pandas as pd
 import pytest
+import pyarrow as pa
+import pyarrow.parquet as pq
 from src.features.intersession_gap_v47 import COLUMNS,gap_features,augment_rows
 from scripts.build_intersession_gap_v47 import preflight_source
 
@@ -72,3 +74,21 @@ def test_source_footer_before_decoding_rejects_final(tmp_path):
     filename=tmp_path/'source.parquet'
     pd.DataFrame({'timestamp':[pd.Timestamp('2025-01-01T00:00Z')],'close':[999.]}).to_parquet(filename)
     with pytest.raises(AssertionError):preflight_source(filename)
+
+
+def test_arrow_roundtrip_exact_utc_nanoseconds_not_metadata_equality(tmp_path):
+    q,c,b,d=fixture()
+    # Exercise the actual builder's Arrow reader and microsecond calendar grid.
+    for record in c:
+        for key in ['start','end']:record[key]=record[key].tz_convert('UTC').as_unit('us')
+        record['segments']=[(record['start'],record['end'])]
+    for key in ['timestamp','available_at']:b[key]=b[key].dt.tz_convert('UTC').dt.as_unit('ns')
+    filename=tmp_path/'arrow_source.parquet'
+    pq.write_table(pa.Table.from_pandas(b,preserve_index=False),filename)
+    arrow=pq.ParquetFile(filename).read().to_pandas()
+    expected=gap_features(q,c,b,d)
+    assert gap_features(q,c,arrow,d)==expected
+    assert expected[0][COLUMNS[0]]==1.
+    shifted=arrow.copy();t=c[-2]['end']-pd.Timedelta(minutes=10)
+    shifted.loc[shifted.timestamp==t,'timestamp']=t+pd.Timedelta(nanoseconds=1)
+    assert gap_features(q,c,shifted,d)[0][COLUMNS[0]]==0.
