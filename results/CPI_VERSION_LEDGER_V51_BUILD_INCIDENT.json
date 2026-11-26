@@ -1,0 +1,49 @@
+{
+  "schema": "CPI_VERSION_LEDGER_V51_BUILD_INCIDENT",
+  "date": "2026-11-26",
+  "first_call_exact_timestamp": null,
+  "timestamp_limit": "Exact first-call timestamp was not recorded; do not infer from audit time",
+  "implementation_freeze_commit": "82dcc1e1cae2606540070e43878f9b74cac539a5",
+  "input_freeze_commit": "7f1406329f2ff35714e85d732f07f31c3521f07c",
+  "original_preflight": "results\\CPI_LEDGER_FROZEN_PREFLIGHT_V51.json",
+  "original_preflight_sha256": "a649e99aab1fd55079beaaca7ffe6d94d1d42acb8067fc212f60724eb1631488",
+  "failed_command": "rtk python -m scripts.build_cpi_version_ledger_v51 --build --preflight results/CPI_LEDGER_FROZEN_PREFLIGHT_V51.json --frozen-preflight-sha256 a649e99aab1fd55079beaaca7ffe6d94d1d42acb8067fc212f60724eb1631488",
+  "exception_type": "ValueError",
+  "exception_message": "JEC explicit headline CPI-U identity required",
+  "failure_report_source": "Root reported first frozen real build; not rerun by repair agent",
+  "cause": "The broad Headline/CPI-U filter matched both monthly/annual headline and a separate cumulative headline bullet",
+  "stage": "Positive JEC evidence selection; no all-source completion claim",
+  "original_frozen_code_hash_checks": {
+    "src/data/cpi_version_ledger_v51.py": true,
+    "scripts/build_cpi_version_ledger_v51.py": true,
+    "tests/test_cpi_version_ledger_v51.py": true,
+    "docs/CPI_GLOBAL_VERSION_LEDGER_V51_PROTOCOL.md": true,
+    "src/data/cpi_headline_v51.py": true,
+    "src/data/cpi_headline_v51r1.py": true,
+    "src/data/cpi_headline_v51r2.py": true,
+    "src/data/cpi_headline_v51r3.py": true,
+    "docs/CPI_HEADLINE_EXTRACTION_V51R3_PROTOCOL.md": true,
+    "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md": true,
+    "scripts/export_cpi_ledger_metadata_v51.py": true
+  },
+  "output_absence_freshly_verified": {
+    "private_ledger": {
+      "path": "data/processed/cpi_version_ledger_v51.json",
+      "exists": false
+    },
+    "public_manifest": {
+      "path": "data/manifests/cpi_version_ledger_v51.json",
+      "exists": false
+    }
+  },
+  "private_ledger_written": false,
+  "public_ledger_manifest_written": false,
+  "daily_features_written": 0,
+  "fits": 0,
+  "scores": 0,
+  "nq_2025_plus_price_rows_read_by_repair": 0,
+  "original_corroboration_capture_policy": "Seven official documents unchanged; no new real source parse/build during repair",
+  "global_audit_passed": false,
+  "readiness": false,
+  "repair": "New v51r1 helper/CLI/tests/protocol; original bytes preserved; new freeze required before real build"
+}
