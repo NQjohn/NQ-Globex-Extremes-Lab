@@ -1,0 +1,36 @@
+{
+  "schema": "POSITIVE_SPLINE_V57_NUMERICAL_HISTORY",
+  "scope": "invented scalar numerical feasibility only",
+  "R0_status": "BLOCKED_WRONG_INVERSE_AND_INTERVAL_COLLAPSE",
+  "R1_status": "BLOCKED_MISSED_COMPRESSED_PROBABILITY",
+  "R2_status": "BOUNDED_SCALAR_REVIEW_PASSED",
+  "architecture_authorized": false,
+  "historical_fit_authorized": false,
+  "market_rows_read": 0,
+  "fits": 0,
+  "universal_accuracy_certified": false,
+  "floating_point_enclosure_certified": false,
+  "root_test_run": {
+    "tests": 86,
+    "seconds": 3.35,
+    "warning": "Passing retained R0/R1 suites does not repair their independently reproduced blockers."
+  },
+  "artifacts": {
+    "docs/MIDNIGHT_AUTOREGRESSIVE_SPLINE_V57_METHOD_REVIEW.md": "1b4f0a96116faa6f83ae669224a76100ccd036d407d34f311046e3cef7b2972a",
+    "docs/MIDNIGHT_AUTOREGRESSIVE_SPLINE_V57_PRE2D_GATES_ADDENDUM.md": "46f6fc80e62a1edd67956a5279604a21d8518ba35e87eb6382967313d4d132ad",
+    "docs/POSITIVE_SPLINE_V57R1_CORRECTION_PROTOCOL.md": "c7fe7cac8b6527a76dfcad58f79d2d2c5880a3bcbc5cc234788d8f7c5ef695fc",
+    "docs/POSITIVE_SPLINE_V57R1_INDEPENDENT_NUMERICAL_REVIEW.md": "50a609e35f79e4e61cb051838c3736dd4090335748d81a5412e1e1555b5e4b39",
+    "docs/POSITIVE_SPLINE_V57R2_CORRECTION_PROTOCOL.md": "45b360524b0c8addaf27f65e8f9822db9d1c4091465c9e1618b78b060479fdc5",
+    "docs/POSITIVE_SPLINE_V57R2_INDEPENDENT_NUMERICAL_REVIEW.md": "b63387e70ad6682add53548d38b6d6d8fc5b888199aeb12ef1608f9f32cd5277",
+    "docs/POSITIVE_SPLINE_V57_INDEPENDENT_NUMERICAL_REVIEW.md": "093daa335e689e43ff03560c5cf014d65c1eaabc2add4a50636dfcf25196f1a5",
+    "docs/POSITIVE_SPLINE_V57_NUMERICAL_FEASIBILITY.md": "8f20388dcc375000ec5abe5f614d65113e614dc335d2661c43a3eeb7b7fe7257",
+    "src/numerics/positive_spline_v57.py": "7cce52143169bcef09b2eca6f3cf5654b75afd07c34b3a8bbd1799d7c80d3424",
+    "src/numerics/positive_spline_v57r1.py": "b6b3f9bee99f44f90709ec1806ec27268513a9491530d2ca9d6f4a0884ec9b63",
+    "src/numerics/positive_spline_v57r2.py": "e7f915099505f84e1c7d1a1b22b93de1106509ad6aaf1ec7717925fa77d254ca",
+    "tests/test_positive_spline_v57.py": "88285ebe7a362ae8f7575b840af6ab1de9582a6ef464bbf31dd003592c808c02",
+    "tests/test_positive_spline_v57r1.py": "35bd31492c6be87c90db8cc1e5a6d3db237a03f73ba87b5039b078ee7106d4d7",
+    "tests/test_positive_spline_v57r2.py": "266b31d7acad39ded28e98f1339e4ce0b3de4ea22fcc361caa37947060ade6ca"
+  },
+  "unchanged_active_predictive_freeze": "053ae4c1f79204b1af7e6477cd1e8f02ee36c183",
+  "final_nq_2025plus_opened": false
+}

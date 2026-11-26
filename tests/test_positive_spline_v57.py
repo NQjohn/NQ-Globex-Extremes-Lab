@@ -1,0 +1,83 @@
+"""Invented scalars only; independent derivative and quadrature checks."""
+import math
+import numpy as np
+import pytest
+from scipy.integrate import quad
+from scipy.special import ndtr
+from src.numerics.positive_spline_v57 import RationalQuadraticSpline,PositiveSeverity,SplineArithmeticError
+
+
+def spline():return RationalQuadraticSpline((-3.,-1.,.5,3.),(-4.,-.2,1.,2.),(.7,2.,.4,1.3))
+
+
+def test_monotone_inverse_log_jacobian_and_knots():
+    s=spline();xs=np.unique(np.r_[np.linspace(-8,8,501),s.x]);ys=[]
+    for x in xs:
+        y,j=s.forward(x);back,k=s.inverse(y)
+        assert back==pytest.approx(x,abs=3e-14)
+        assert j+k==pytest.approx(0,abs=5e-14)
+        ys.append(y)
+    assert np.all(np.diff(ys)>0)
+    for x,y in zip(s.x,s.y):assert s.forward(x)[0]==pytest.approx(y)
+
+
+@pytest.mark.parametrize('x',[-7.,-2.,-.7,.2,1.,4.])
+def test_derivative_independent_finite_difference(x):
+    s=spline();h=1e-6
+    diff=(s.forward(x+h)[0]-s.forward(x-h)[0])/(2*h)
+    assert math.exp(s.forward(x)[1])==pytest.approx(diff,rel=2e-8)
+
+
+def test_linear_tails_boundary_derivatives():
+    s=spline()
+    for x,k in [(-10.,0),(10.,-1)]:
+        y,j=s.forward(x)
+        assert y==pytest.approx(s.y[k]+(x-s.x[k])*s.derivatives[k])
+        assert math.exp(j)==pytest.approx(s.derivatives[k])
+    for k in [0,-1]:assert math.exp(s.forward(s.x[k])[1])==pytest.approx(s.derivatives[k])
+
+
+def test_positive_cdf_mass_and_independent_log_coordinate_quadrature():
+    law=PositiveSeverity(spline())
+    assert law.cdf(0)==0 and law.cdf(math.inf)==1
+    assert law.interval_mass(0,math.inf)==1
+    assert law.interval_mass(2,2)==0
+    for lo,hi in [(0,.2),(.2,1),(1,10),(10,math.inf)]:
+        # Integrate density * exp(t), in log-severity coordinates.
+        lower=-40 if lo==0 else math.log(lo);upper=40 if hi==math.inf else math.log(hi)
+        answer,error=quad(lambda t:math.exp(law.log_density(math.exp(t))+t),lower,upper,
+                          epsabs=1e-10,points=[p for p in law.spline.y if lower<p<upper],limit=300)
+        assert abs(answer-law.interval_mass(lo,hi))<=max(2e-9,5*error)
+
+
+def test_identity_log_normal_and_stable_far_tail():
+    law=PositiveSeverity(RationalQuadraticSpline((-1,1),(-1,1),(1,1)))
+    for z in [-10,-2,0,2,10]:
+        y=law.from_normal(z)
+        assert law.cdf(y)==pytest.approx(ndtr(z))
+    assert law.cdf(math.exp(10))==1
+    assert law.interval_mass(math.exp(10),math.exp(10.01))>0
+    assert law.interval_mass(0,math.exp(-10))>0
+
+
+@pytest.mark.parametrize('x,y,d',[([0,0],[0,1],[1,1]),([0,1],[0,0],[1,1]),
+ ([0,1],[0,1],[0,1]),([0,1],[0,1],[1]),([0,math.inf],[0,1],[1,1]),([[0,1]],[0,1],[1,1])])
+def test_schema_rejects_invalid_parameters(x,y,d):
+    with pytest.raises(ValueError):RationalQuadraticSpline(x,y,d)
+
+
+def test_arguments_overflow_and_no_silent_zero_clipping():
+    law=PositiveSeverity(spline())
+    for value in [math.nan,-1]:
+        with pytest.raises(ValueError):law.cdf(value)
+    with pytest.raises(ValueError):law.interval_mass(2,1)
+    for value in [0,math.inf,math.nan]:
+        with pytest.raises(ValueError):law.log_density(value)
+    for z in [-2000,2000]:
+        with pytest.raises(SplineArithmeticError):law.from_normal(z)
+    with pytest.raises(ValueError):law.spline.forward(math.inf)
+
+
+def test_input_arrays_are_copied_to_immutable_tuples():
+    x=np.array([-1.,1.]);s=RationalQuadraticSpline(x,x.copy(),[1,1]);x[0]=-9
+    assert s.x==(-1.,1.)
