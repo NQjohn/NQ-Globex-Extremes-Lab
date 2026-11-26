@@ -1,0 +1,52 @@
+{
+  "schema": "SPLINE_LOCAL_GRADIENT_V57_NUMERICAL_REVIEW",
+  "scope": "supplied invented parameters; local positive-density Jacobian only",
+  "review_passed_bounded": true,
+  "floating_point_enclosure_certified": false,
+  "root_tests": {
+    "passed": 39,
+    "seconds": 2.32
+  },
+  "independent_decimal_oracle": {
+    "precision": 90,
+    "fixtures": 180,
+    "admitted": 141,
+    "explicit_rejections": 39,
+    "max_normalized_error": 4.42433e-12
+  },
+  "fixture_benchmark": {
+    "observations": 504,
+    "knot_count": 4,
+    "local_columns": 12,
+    "independent_traced_seconds": 0.68838,
+    "traced_peak_bytes": 1161596,
+    "root_untraced_seconds": [
+      0.0875023999979021,
+      0.0889480999976513,
+      0.08918400000038673
+    ],
+    "fits": 0,
+    "parameter_updates": 0
+  },
+  "initial_row313_incident": {
+    "initial_source_bytes_preserved": false,
+    "historical_source_sha_available": false,
+    "algorithmic_reproduction_and_tool_failure_preserved": true,
+    "fixed_without_dropping_rows_or_relaxing_guard": true
+  },
+  "artifacts": {
+    "src/numerics/spline_local_gradient_v57.py": "ea3df045041965f8144f88c056aca1e25d8f74847c4cc7bfbf37b753c01a677a",
+    "tests/test_spline_local_gradient_v57.py": "29f546ecab614fabebfb61933b3de4d7ad69e7ea32b82a860f620ff8c5cca794",
+    "docs/SPLINE_LOCAL_GRADIENT_V57_SYNTHETIC_PROTOCOL.md": "bc7ed170f58dbc1e085343714a80f90864ed8bdf843ec6e70b4694d032065f3a",
+    "docs/SPLINE_LOCAL_GRADIENT_V57_INDEPENDENT_NUMERICAL_REVIEW.md": "8f9cad450448bae9f610fe0e8a9f0202c884efde75588f5e624fc0cc0f57eff6",
+    "docs/SPLINE_V57_LOCAL_GRADIENT_INDEPENDENT_REVIEW_PREPARATION.md": "c06a24ae1be7e3df12f7b82ef516e735e2aa2c62f6bed6e14ea32067d06c0ae1",
+    "docs/CONTINUOUS_AUTOREGRESSIVE_V57_INTEGRATION_ROUTES_REVIEW.md": "12828554aee43e0d877f9b2cd08d976b30cfbbcf70839f7dc6c08cf9e21782b8",
+    "docs/FOREST_WEIGHTED_SPLINE_V57_IDENTIFICATION_PROPOSAL.md": "9cdcf6f54ccadfa9e34155412235e09e6b2758aa09c1fcb974518244837c2c26"
+  },
+  "scalar_reference_freeze": "f3333a391a0b126e25cb303aff810ae84ace9099",
+  "mixed_reference_freeze": "f1884fd56ab6608097edb6813581792530ae3fc4",
+  "optimizer_authorized": false,
+  "learned_model_authorized": false,
+  "market_rows_read": 0,
+  "final_nq_2025plus_opened": false
+}
