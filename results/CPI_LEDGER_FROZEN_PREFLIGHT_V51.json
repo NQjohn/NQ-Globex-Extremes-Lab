@@ -1,0 +1,52 @@
+{
+  "schema": "CPI_LEDGER_FROZEN_PREFLIGHT_V51",
+  "freeze_commit": "82dcc1e1cae2606540070e43878f9b74cac539a5",
+  "inputs": {
+    "candidates": {
+      "path": "data/processed/cpi_release_candidates_2016_2024_v51r3.json",
+      "sha256": "35de626c556508e19a7ab0b312f22e04afce6ba7f839b33b8265c081f8c30ee4"
+    },
+    "capture_manifest": {
+      "path": "data/manifests/cpi_capture_extraction_2016_2024_v51r3.json",
+      "sha256": "77d4b3f2bfe4c0124dabb852960d6d1c8ab7246e70f8bb82d2e2c8ee1cf2fbde"
+    },
+    "classifications": {
+      "path": "data/manifests/cpi_release_proof_routes_v51.json",
+      "sha256": "3be752cace5c313fabebc6bc080e2c295c52c16b1ad63cdf22a4379f2a16b7ca"
+    },
+    "catalogue_review": {
+      "path": "data/manifests/cpi_errata_catalog_review_v51.json",
+      "sha256": "78d58417ab291c1591f06e019ea0422e62ad9abc15e93c023bdf870eb514b044"
+    },
+    "midnights": {
+      "path": "data/manifests/cpi_required_midnights_v51.json",
+      "sha256": "c19b0288e286c4d044e1d5f6b6a7b01a8817264709967d4bc6295ef14bd7980d"
+    },
+    "positive_corroboration_manifest": {
+      "path": "data/manifests/cpi_positive_corroboration_captures_v51.json",
+      "sha256": "3277fdf04ee2d4a06ab84d28cbfcab824cb903f630bdb7c9b9e01df278edf5d1"
+    }
+  },
+  "frozen_code_hashes": {
+    "src/data/cpi_version_ledger_v51.py": "6b62ce7e36c0456112238615e5656adc151cf3cbe1bcd051aaada5a9a5477eef",
+    "scripts/build_cpi_version_ledger_v51.py": "55be0c3fc5949440f5b82f8ff951d3963fe810c0888d158f04c3bce7868fa220",
+    "tests/test_cpi_version_ledger_v51.py": "97c814570a082669319c37a5560a5932fcdc361b07995ab5c9441a447ef1e6ed",
+    "docs/CPI_GLOBAL_VERSION_LEDGER_V51_PROTOCOL.md": "bf6c3ea1c471cb07c7ca63bb1b598367f948277404e36f265a729c2bea365701",
+    "src/data/cpi_headline_v51.py": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+    "src/data/cpi_headline_v51r1.py": "3a05d2473cd0364c7f1f82d82b419b63acb5c2587912d2cbf9614c3857970190",
+    "src/data/cpi_headline_v51r2.py": "ee167b92e72bc1119766eceb4bde733eec949cc6d9afce3b90445c04a37e5b07",
+    "src/data/cpi_headline_v51r3.py": "721af1af64392eb6da8c3c1100b6735a13f541e31653d7abb1a1925d62f5a7d8",
+    "docs/CPI_HEADLINE_EXTRACTION_V51R3_PROTOCOL.md": "8e8091c01bf2b5689feedeea18f56c0e16872dfa45a50a32081a8f447c7c242c",
+    "docs/CPI_HEADLINE_PIT_SOURCE_CONTRACT_V51.md": "c78bc8f88fa0d359c0b78a0d7474559776b1a4fb52a7941308cc4594c2bf599e",
+    "scripts/export_cpi_ledger_metadata_v51.py": "ee0038a4c71479627287dfab4a520e3b5c1740f9c34d5b415b3dad1a233bdee4"
+  },
+  "outputs": {
+    "private_ledger": "data/processed/cpi_version_ledger_v51.json",
+    "public_manifest": "data/manifests/cpi_version_ledger_v51.json"
+  },
+  "readiness": false,
+  "features_built": 0,
+  "fits": 0,
+  "scores": 0,
+  "holdout_price_rows_read": 0
+}
