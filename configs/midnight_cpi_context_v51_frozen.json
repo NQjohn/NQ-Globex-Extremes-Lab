@@ -1,0 +1,99 @@
+{
+  "experiment_id": "EXP-20261126-058",
+  "implementation_only": false,
+  "global_source_audit_passed": true,
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "target_joint_coverage": 0.3,
+  "expected_all_eligible_sessions": 1551,
+  "primary_comparison": "cpi_values minus cpi_quality",
+  "priority_width_model": "W1",
+  "protocol": "docs/MIDNIGHT_CPI_CONTEXT_V51_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/cpi_context_examples_v51.json",
+  "feature_manifest": "data/manifests/cpi_context_features_v51.json",
+  "feature_groups_file": "configs/cpi_context_feature_groups_v51.json",
+  "feature_sets": {
+    "cpi_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "cpi_context"
+    ]
+  },
+  "feature_columns": [
+    "cpi_available",
+    "cpi_initial_release_age_days",
+    "cpi_headline_yoy_pct"
+  ],
+  "methods_by_mode": {
+    "midnight": [
+      "cpi_baseline",
+      "cpi_blank",
+      "cpi_quality",
+      "cpi_values"
+    ]
+  },
+  "model_factories": {
+    "cpi_baseline": {
+      "module": "src.models.cpi_context_v51",
+      "class": "CPIContextRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "cpi_blank": {
+      "module": "src.models.cpi_context_v51",
+      "class": "CPIContextRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "cpi_quality": {
+      "module": "src.models.cpi_context_v51",
+      "class": "CPIContextRectangle",
+      "kwargs": {
+        "kind": "quality"
+      }
+    },
+    "cpi_values": {
+      "module": "src.models.cpi_context_v51",
+      "class": "CPIContextRectangle",
+      "kwargs": {
+        "kind": "values"
+      }
+    }
+  },
+  "limitations": [
+    "Real features built after independent global source proof; separate run config preserves immutable source preparation",
+    "All2065 source midnights reconstructed;99 append-only events and97 required initial releases",
+    "Conditional R1 dated documentary evidence, no historical receipt or 08:30 byte certificate",
+    "All1551 eligible sessions; missing forecasts and23unscorable targets count as failures",
+    "Original022 Scott forest and unchanged W1/W2 constraints; window504/min60",
+    "Quality retains flag and missingness but zeros BOTH present age and rate",
+    "Final NQ2025plus closed; no production;30percent target never presumed achieved",
+    "Inherited v8 ATR proxy, partially certified calendar and IV-vintage limitations",
+    "Repeated exploratory validation; record negative experiments; no further tuning authorized"
+  ],
+  "source_implementation_config": "configs/midnight_cpi_context_v51.json",
+  "source_implementation_config_sha256": "70052815d6a8e5b5468828dce81d1d633ba422ead0a39b8c59ccb606ca1ca2e3",
+  "feature_phase_a_freeze": "a0aa6096bcfb4405eea9b69d275b44d29b2aa495",
+  "feature_preflight": "results/CPI_CONTEXT_BUILD_FROZEN_PREFLIGHT_V51.json",
+  "global_verification": "results/CPI_VERSION_LEDGER_V51_GLOBAL_VERIFICATION.json",
+  "cpi_feature_sha256": "ec68147ac8a41f04e000c9ca4811b392b0553ea6834ba4b0c9071f3419626df0",
+  "cpi_manifest_sha256": "f07fffd0e5aa0888a8d4bf2ba5769935b6d904bbc1719967319e6014ab564c2d",
+  "cpi_model_sha256": "2d6d57dc84c456389bf27c966645e210320fd101ec17104d6cdfe6c8cacfaad0",
+  "cpi_global_verification_sha256": "62e64b31c9f7556fc89d12f2c529da72d0ccc1a24d630bab4536eac06d7e2c12",
+  "cpi_feature_preflight_sha256": "946360b0eec9269b3e32ded867c501e147d053c2818587c5eb4ad16f43f916df",
+  "resume_incident": null
+}
