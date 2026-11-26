@@ -1,0 +1,119 @@
+{
+  "version": "prior_extrema_clock_v52",
+  "source_phase_a_freeze": "deec5aef79529284407b8056346e80e184689f84",
+  "input": "data/processed/market_math_examples_v8.json",
+  "input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "parent_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "parent_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "output": "data/processed/prior_extrema_clock_examples_v52.json",
+  "output_sha256": "d1efbec86350611c4401f0eaedcc9497b69c1c7b8b4ac96d21ff88050a310e05",
+  "bar_cache": "data/processed/databento_5m_all_contracts_2017_2024.parquet",
+  "bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "source_rows": 873000,
+  "decoded_columns": [
+    "timestamp",
+    "available_at",
+    "contract",
+    "open",
+    "high",
+    "low",
+    "close"
+  ],
+  "volume_columns_decoded": 0,
+  "label_values_used_for_new_features": 0,
+  "feature_groups": "configs/prior_extrema_clock_feature_groups_v52.json",
+  "feature_groups_sha256": "d09fa402dcf23e9c48ca385548117b6f7183562c7b16d7769b6cb64266495cda",
+  "parent_feature_groups": "configs/market_math_feature_groups_v8.json",
+  "parent_feature_groups_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+  "new_columns": [
+    "prior_extrema_clock_available",
+    "prior_extrema_clock_high_phase",
+    "prior_extrema_clock_low_phase"
+  ],
+  "rows": 4130,
+  "availability_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available": 1989,
+      "missing": 76,
+      "reasons": {
+        "no_prior_session": 1,
+        "prior_contract_mismatch": 33,
+        "prior_training_invalid": 42
+      }
+    },
+    "midnight": {
+      "rows": 2065,
+      "available": 1989,
+      "missing": 76,
+      "reasons": {
+        "no_prior_session": 1,
+        "prior_contract_mismatch": 33,
+        "prior_training_invalid": 42
+      }
+    }
+  },
+  "source_profiles": 2065,
+  "source_profiles_available": 2019,
+  "source_profile_reasons": {
+    "prior_contract_missing": 1,
+    "prior_training_invalid": 45
+  },
+  "legacy_rows_and_values_preserved": true,
+  "latest_calendar_selection_before_quality": true,
+  "latest_closed_selection_without_backfill": true,
+  "holdout_price_rows_read": 0,
+  "code_files_sha256": {
+    "src/features/prior_extrema_clock_v52.py": "f003ff28d3af8e665d942a4eead6c1a4e3b737271f4df607a119519175653d4b",
+    "scripts/build_prior_extrema_clock_v52.py": "ff1504bdbc5564fe5e10f5cdaa99e00b3aaf094238816767152dae20e32e4626",
+    "tests/test_prior_extrema_clock_v52.py": "5b5a09934591033dd09418e1bbf77188f211723f2b99222b1f449687bcf0353c",
+    "src/data/cme_calendar.py": "ec458b797b6fe6aaddb4501eadccf75e03206870a6965df84cd55fa20ea47fbb",
+    "src/cli.py": "e009c9177d77218535a8fc2cc51c3134571c9ac43d72102eada68b0d19d65a1d"
+  },
+  "calendar": "configs/cme_nq_calendar_2017_2024_v2.csv",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "protocol": "docs/MIDNIGHT_PRIOR_EXTREMA_CLOCK_V52_PROTOCOL.md",
+  "calendar_freeze_comparison": "CRLF_to_LF_only_for_exact_calendar_CSV_plus_exact_parsed_rows_and_cells",
+  "parent_groups_freeze_comparison": "CRLF_to_LF_only_for_exact_parent_groups_JSON_plus_exact_parsed_contents",
+  "metadata_freeze_transport": {
+    "configs/cme_nq_calendar_2017_2024_v2.csv": {
+      "git_blob_sha256": "a151f102befb031e668080ece1ce177d2cdd5325f78d42a787b166baf650d92b",
+      "working_file_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+      "raw_bytes_exact": false,
+      "CRLF_to_LF_bytes_equal": true,
+      "parsed_contents_exact": true
+    },
+    "configs/market_math_feature_groups_v8.json": {
+      "git_blob_sha256": "e1a8b71faf310c24cf2708cf2269d457b72b310acf0bfdb858efcd1177bc14a6",
+      "working_file_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+      "raw_bytes_exact": false,
+      "CRLF_to_LF_bytes_equal": true,
+      "parsed_contents_exact": true
+    }
+  },
+  "protocol_sha256": "dca42e7d689d7922de2dcb54cdd2c6535f845b654db0b9cc47eda8cc99c30f0c",
+  "dependency_versions": {
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "pyarrow": "24.0.0",
+    "pandas-market-calendars": "5.4.0"
+  },
+  "prior_admission": "actual_prior_open_calendar_session_before_quality_original_globex_training_valid_same_contract_full_grid",
+  "phase_definition": "first_exact_extrema_tie_zero_based_5m_bar_index_plus_half_divided_by_active_bar_count",
+  "source_footer_fences_before_price_decoding": true,
+  "own_source_metadata_fences": true,
+  "feature_source_latest_preserved": true,
+  "calendar_certification_changed": false,
+  "receipt_times_certified": false,
+  "is_tick_extremum_time": false,
+  "final_test_opened": false,
+  "predictive_metrics_calculated": false,
+  "production_allowed": false,
+  "limitations": [
+    "Existing calendar/early-close certification and nominal bar-end receipt limitations remain.",
+    "First extremal five-minute bar midpoint rank is a convention, not intrabar or tick time.",
+    "Flat/tied extrema use earliest exact bar; no tie-grid or alternate convention after scores.",
+    "Original closed prior training_valid admission can exclude an otherwise computable clock.",
+    "Missing/different-contract actual prior session is never replaced by an older good session."
+  ]
+}

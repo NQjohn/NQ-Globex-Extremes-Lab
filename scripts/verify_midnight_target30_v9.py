@@ -69,8 +69,10 @@ CONFIGS = {
     'EXP-20261126-055': 'configs/midnight_intersession_gap_v47.json',
     'EXP-20261126-056': 'configs/midnight_record_activity_v48.json',
     'EXP-20261126-057': 'configs/midnight_path_transition_v49.json',
+    'EXP-20261126-059': 'configs/midnight_prior_extrema_clock_v52.json',
 }
 TIME_FIELDS = (
+    'prior_extrema_clock_source_end','prior_extrema_clock_source_latest','prior_extrema_clock_available_at',
     'path_fit_cutoff','path_training_latest_end','path_initial_source_latest',
     'record_activity_source_latest','record_activity_available_at',
     'intersession_gap_prior_end','intersession_gap_current_start',
@@ -88,6 +90,10 @@ TIME_FIELDS = (
     'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
+    'prior_extrema_clock_source_session','prior_extrema_clock_source_contract',
+    'prior_extrema_clock_source_end','prior_extrema_clock_source_latest','prior_extrema_clock_available_at',
+    'prior_extrema_clock_expected_bars','prior_extrema_clock_observed_bars','prior_extrema_clock_outside_bars',
+    'prior_extrema_clock_ignored_pause_bars','prior_extrema_clock_calendar_verified','prior_extrema_clock_reason',
     'record_activity_source_latest','record_activity_available_at',
     'record_activity_observed_slots','record_activity_expected_slots','record_activity_reason',
     'intersession_gap_prior_session','intersession_gap_prior_contract',
@@ -175,6 +181,19 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest'])=='data/manifests/prior_extrema_clock_features_v52.json':
+        from scripts.audit_prior_extrema_clock_v52 import source_audit
+        assert normalized(fm['output'])==normalized(manifest['feature_input'])
+        assert sha(fm['output'])==fm['output_sha256']==manifest['feature_input_sha256']
+        assert fm['holdout_price_rows_read']==manifest['holdout_price_rows_read']==0
+        audit=source_audit(fm['source_phase_a_freeze'])
+        assert audit['feature_input_sha256']==manifest['feature_input_sha256']
+        assert audit['feature_manifest_sha256']==sha(manifest['feature_manifest'])
+        assert audit['rows_reconstructed']==4130 and audit['production_clock_helper_calls']==0
+        assert audit['scores_read'] is False and audit['holdout_price_rows_read']==0
+        eligible=[r for r in read(fm['output']) if r['mode']=='midnight' and '2019-01-01'<=r['session']<='2024-12-31']
+        assert len(eligible)==len({r['session'] for r in eligible})==1551
+        return fm,eligible
     if normalized(manifest['feature_manifest'])=='data/manifests/record_activity_features_v48.json':
         from scripts.audit_record_activity_v48 import verify_feature_lineage
         return verify_feature_lineage(manifest,fm)
@@ -493,6 +512,14 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('059'):
+        assert sha('src/models/prior_extrema_clock_v52.py')==cfg['prior_extrema_clock_model_sha256']
+        assert manifest['feature_input_sha256']==cfg['prior_extrema_clock_feature_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['prior_extrema_clock_manifest_sha256']
+        assert cfg['feature_phase_a_freeze']==fm['source_phase_a_freeze']
+        assert cfg['implementation_only'] is False
+        assert cfg['methods_by_mode']['midnight']==['clock_baseline','clock_blank','clock_quality','clock_values']
+        assert cfg['train_window']==504 and cfg['min_train']==60
     if exp.endswith('057'):
         assert sha('src/models/path_transition_v49.py')==cfg['path_transition_model_sha256']
         assert sha(cfg['archive'])==cfg['path_archive_sha256']
@@ -1214,6 +1241,13 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'path baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('059') and model=='clock_baseline__clock_context':
+            from scripts.audit_prior_extrema_clock_v52 import baseline_row
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                assert baseline_row(old)==baseline_row(new),(exp,wm,new['session'],'full022 baseline row parity')
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_all_legacy_snapshot_and_forecast_fields_excluding_new_provenance_and_method_identity'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1226,6 +1260,7 @@ def main(exp):
     if exp.endswith('055'):assert len(controls)==2
     if exp.endswith('056'):assert len(controls)==2
     if exp.endswith('057'):assert len(controls)==2
+    if exp.endswith('059'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}

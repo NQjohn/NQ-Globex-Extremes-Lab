@@ -1,0 +1,52 @@
+{
+  "rows_reconstructed": 4130,
+  "available_by_mode": {
+    "globex_open": 1989,
+    "midnight": 1989
+  },
+  "missing_reasons_by_mode": {
+    "globex_open": {
+      "no_prior_session": 1,
+      "prior_contract_mismatch": 33,
+      "prior_training_invalid": 42
+    },
+    "midnight": {
+      "no_prior_session": 1,
+      "prior_contract_mismatch": 33,
+      "prior_training_invalid": 42
+    }
+  },
+  "source_profiles": 2065,
+  "source_profiles_available": 2019,
+  "profiles_with_high_ties": 107,
+  "profiles_with_low_ties": 91,
+  "legacy_fields_and_order_unchanged": true,
+  "actual_prior_calendar_before_quality": true,
+  "actual_prior_end_no_later_than_current_calendar_start": true,
+  "no_older_good_backfill": true,
+  "full_same_contract_OHLC_grid_independently_checked": true,
+  "first_exact_tie_halfbar_phase": true,
+  "exact_UTC_nanoseconds_without_rounding": true,
+  "current_target_values_used_for_new_features": 0,
+  "holdout_price_rows_read": 0,
+  "source_phase_a_freeze": "deec5aef79529284407b8056346e80e184689f84",
+  "feature_manifest_sha256": "fd76a70ad8453eaa4b2a0dd3690b2e79b9d6913339bd06c960876d22ed66a277",
+  "feature_input_sha256": "d1efbec86350611c4401f0eaedcc9497b69c1c7b8b4ac96d21ff88050a310e05",
+  "source_bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "footer_fence_before_price_decode": true,
+  "decoded_columns": [
+    "timestamp",
+    "available_at",
+    "contract",
+    "open",
+    "high",
+    "low",
+    "close"
+  ],
+  "source_rows": 873000,
+  "production_clock_helper_calls": 0,
+  "scores_read": false,
+  "forecasts_replayed": 0,
+  "audit_script_sha256": "50e6a6c25783ac453316538dbb4c393175f6990256853b93071c0d3742b4a280",
+  "shared_calendar_disclosure": "Frozen product calendar construction shared; slot generation, source quality, extrema ties, selection and metadata reconstructed independently."
+}
