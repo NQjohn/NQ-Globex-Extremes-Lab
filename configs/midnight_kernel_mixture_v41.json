@@ -609,8 +609,8 @@
   "target_joint_coverage": 0.3,
   "kernel_archive": "data/processed/kernel_likelihood_archive_v41.json",
   "kernel_archive_manifest": "data/manifests/kernel_likelihood_archive_v41.json",
-  "kernel_archive_sha256": null,
-  "kernel_archive_manifest_sha256": null,
-  "kernel_mixture_model_sha256": null,
-  "archive_phase_a_freeze": null
+  "kernel_archive_sha256": "9943ca4fa6a648af7562d6fb444c2238fc5039f49a7d782d83d700fdfb601e23",
+  "kernel_archive_manifest_sha256": "12355965dd79f7c9e0534e6b18225a295bd8a73b48b03e5f25cac33a4b06026e",
+  "kernel_mixture_model_sha256": "cf1b4caf829a378bd98829a2e54ea19c0903346b6c7e6ca8038fd8fd397e4c8b",
+  "archive_phase_a_freeze": "bdb99385d606b374347547fe8c29b0d20dbe88e6"
 }

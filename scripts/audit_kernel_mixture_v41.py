@@ -135,6 +135,8 @@ def main():
         for wm in ['W1','W2']:
             prediction=model.forecast(history,query,wm)
             observed=outputs['learned'][wm][p['session']]
+            assert prediction['metadata']['kernel_mixture_alpha']==observed['kernel_mixture_alpha']
+            assert observed['kernel_mixture_alpha']==outputs['learned']['W1'][p['session']]['kernel_mixture_alpha']
             for k in ['hod_zone','lod_zone']:
                 assert np.array_equal(prediction[k],observed[k]),(p['session'],wm,k)
             components=list(model.components.values())
@@ -174,6 +176,15 @@ def main():
                         assert err<1e-9 and zero==r['kernel_alpha_both_zero_rows']
                         assert abs(gradient-r['kernel_alpha_derivative'])<1e-8
                         assert abs(gradient)<1e-4,('interior KKT',fit_key,a,gradient)
+                    elif a in (0.,1.) and len(closed)>=60 and not r['kernel_alpha_fallback_reason']:
+                        informative=~np.isneginf(values).all(axis=1)
+                        kept=values[informative]
+                        winner=kept[:,1] if a==0 else kept[:,0]
+                        assert np.isfinite(winner).all(),('forbidden endpoint',fit_key,a)
+                        with np.errstate(over='ignore'):
+                            difference=np.exp(kept[:,0]-winner)-np.exp(kept[:,1]-winner)
+                        gradient=float((-difference.sum()+10*(a-.5))/len(values))
+                        assert (gradient>=-1e-6 if a==0 else gradient<=1e-6),('boundary KKT',fit_key,a,gradient)
                     fits[fit_key]=dict(alpha=a,samples=len(closed),fallback=r['kernel_alpha_fallback_reason'])
                 archived=by_session[p['session']]
                 if archived['target_certifiable']:

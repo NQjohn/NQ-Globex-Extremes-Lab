@@ -15,6 +15,8 @@ def main():
     base_report(EXP,STEM,'Separate-kernel archived likelihood mixture — v41',refs,
                 report_date='26 novembre 2026')
     summary=read(f'results/{STEM}_SUMMARY.json')
+    audit=read(f'results/{EXP}_KERNEL_VERIFICATION.json')
+    archive=read('data/manifests/kernel_likelihood_archive_v41.json')
     lines=['','## Matched comparisons','',
         'Each source keeps its original weights and Scott bandwidths. Mixtures use the union of both candidate grids.',
         'A mixture endpoint therefore need not select the original source zone. Learned versus fixed isolates the scalar weight.',
@@ -44,6 +46,9 @@ def main():
     for r in annual:
         lines.append(f'| {r["width_model"]} | {r["year"]} | {r["method"]} | {r["sessions"]} | {100*r["joint_accuracy"]:.4f} |')
     lines+=['','## Interpretation and limits','',
+        f'Independent arithmetic audit rebuilt {audit["mixture_outputs_recomputed"]} mixture outputs and checked {audit["closed_monthly_fits_verified"]} closed monthly fits.',
+        audit['disclosure'],
+        f'Source archive contains {archive["rows"]} rows; its public manifest preserves source parity and zero-density counts.',
         'All 1551 eligible sessions remain in the primary denominator. Missing forecasts and unknown targets fail.',
         'Source kernels combine atomic zero extensions with continuous positive extensions on a common mixed measure.',
         'Rows with structural zero likelihood under both sources cannot inform alpha. Their constant numerical penalty is a surrogate, not finite true log likelihood or invented support.',
@@ -52,7 +57,8 @@ def main():
         'Calendar, ATR and source-vintage limitations remain. Validation was repeatedly reused; intervals do not adjust for selection.',
         'Final NQ2025+ remains closed, W1/W2 unchanged, no production activation.']
     with (ROOT/f'reports/{STEM}.md').open('a',encoding='utf-8') as f:f.write('\n'.join(lines)+'\n')
-    summary.update(matched_comparisons=comparisons,annual_all_methods=annual,primary_coverage_denominator=1551)
+    summary.update(matched_comparisons=comparisons,annual_all_methods=annual,primary_coverage_denominator=1551,
+                   kernel_verification=audit,source_archive_manifest=archive)
     (ROOT/f'results/{STEM}_SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
 
 

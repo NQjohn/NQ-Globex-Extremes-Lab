@@ -1,0 +1,12 @@
+{
+  "phase_a_freeze": "bdb99385d606b374347547fe8c29b0d20dbe88e6",
+  "remote_sha_verified": true,
+  "tests_passed": 322,
+  "new_validation_coverage_calculated": false,
+  "source_files_sha256": {
+    "scripts/build_kernel_archive_v41.py": "4d76ec24b9e50703ea8070a853aa7fd10f41b56675d297f5407dd55dd6d156f8",
+    "src/models/kernel_mixture_v41.py": "cf1b4caf829a378bd98829a2e54ea19c0903346b6c7e6ca8038fd8fd397e4c8b",
+    "docs/KERNEL_ARCHIVE_V41_PROTOCOL.md": "301929ec85d409c3e568a6e22bd4ac8de0b362a16957b09bd1e660d358f07b16",
+    "docs/MIDNIGHT_KERNEL_MIXTURE_V41_PROTOCOL.md": "dd328c26c12afa9216919244bff004bec18def8c0d9e3f6b14711b8bed487a6e"
+  }
+}

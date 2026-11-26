@@ -1,0 +1,61 @@
+{
+  "archive_sha256": "9943ca4fa6a648af7562d6fb444c2238fc5039f49a7d782d83d700fdfb601e23",
+  "manifest_sha256": "12355965dd79f7c9e0534e6b18225a295bd8a73b48b03e5f25cac33a4b06026e",
+  "source_hashes_verified": 23,
+  "rows": 2065,
+  "source_parity_rows": 6204,
+  "phase_counts": {
+    "2017_2018": {
+      "rows": 514,
+      "physical_targets_known": 505,
+      "physical_targets_unknown": 9,
+      "paired_forecasts_available": 434,
+      "paired_truth_evaluated": 431,
+      "structural_zero_one_source": 0,
+      "structural_zero_both_sources": 1,
+      "sources": {
+        "022_deviations": {
+          "forecasts_available": 434,
+          "forecasts_missing": 80,
+          "finite_log_densities": 430,
+          "structural_zero_log_densities": 1,
+          "forecast_with_unknown_target": 3
+        },
+        "027_native_compact": {
+          "forecasts_available": 434,
+          "forecasts_missing": 80,
+          "finite_log_densities": 430,
+          "structural_zero_log_densities": 1,
+          "forecast_with_unknown_target": 3
+        }
+      }
+    },
+    "2019_2024": {
+      "rows": 1551,
+      "physical_targets_known": 1528,
+      "physical_targets_unknown": 23,
+      "paired_forecasts_available": 1545,
+      "paired_truth_evaluated": 1528,
+      "structural_zero_one_source": 1,
+      "structural_zero_both_sources": 0,
+      "sources": {
+        "022_deviations": {
+          "forecasts_available": 1545,
+          "forecasts_missing": 6,
+          "finite_log_densities": 1527,
+          "structural_zero_log_densities": 1,
+          "forecast_with_unknown_target": 17
+        },
+        "027_native_compact": {
+          "forecasts_available": 1545,
+          "forecasts_missing": 6,
+          "finite_log_densities": 1528,
+          "structural_zero_log_densities": 0,
+          "forecast_with_unknown_target": 17
+        }
+      }
+    }
+  },
+  "new_mixture_coverage_calculated": false,
+  "holdout_price_rows_read": 0
+}
