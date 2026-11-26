@@ -1,0 +1,17 @@
+{
+  "experiment_id": "EXP-20261126-048",
+  "freeze": "6c89298aa9e27495dd9dea85092bf691e44cd612",
+  "phase_a_freeze": "ed7a29bb7dfb47ae5cbfd2437adeb3a45125d820",
+  "evaluations": 6,
+  "controls": 2,
+  "tests_before_scores": 300,
+  "rows_verified": 9306,
+  "forecasts_verified": 9270,
+  "state_forecasts_recomputed": 6180,
+  "monthly_shared_cap_calibration_fits_recomputed": 144,
+  "archive_sha256": "baa06d386f0613d584e92c400029d9d66902b8ebe96fdf39faac42ac37f62ad6",
+  "target30_reached": false,
+  "final_test_opened": false,
+  "width_policy_unchanged": true,
+  "production_allowed": false
+}

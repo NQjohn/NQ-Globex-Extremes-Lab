@@ -1,5 +1,11 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot048 : calibration des etats sur previsions closes, aucun nouveau maximum.
+300 tests,9306 lignes auditees,6180 sorties et144 calibrations reconstruites.
+References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**
+Caps inchanges, test2025+ ferme, aucune activation.
+[Rapport048](reports/MIDNIGHT_STATE_CALIBRATION_V40.md).
+
 Dernier lot047 : biais conditionnel avant tanh, aucun nouveau maximum.
 279 tests,9306 lignes auditees,6180 sorties et144 paires matched reconstruites.
 References conservees : **18,76 % W1 /5,93 % W2**. **30 % non atteints.**

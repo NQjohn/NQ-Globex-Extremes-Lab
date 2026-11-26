@@ -1,0 +1,96 @@
+{
+  "experiment_id": "EXP-20261126-048",
+  "baseline022_controls_verified": 2,
+  "new_state_forecasts_recomputed": 6180,
+  "original_backbone_queries_shared": 1545,
+  "baseline_zones_replayed": 3090,
+  "monthly_shared_cap_calibration_fits_recomputed": 144,
+  "original_y_and_weights_immutable_snapshots_verified": 1545,
+  "base_weight_snapshot_sequence_sha256": "202d0461b11f197bcb6c3bffc6c26e950c992bcf7b3c3805fc38e42a90e7db14",
+  "optimizer_status_counts": {
+    "bias/0": 72,
+    "matrix/0": 72
+  },
+  "fallback_query_counts": {},
+  "maximum_training_objective_absolute_error": 2.220446049250313e-16,
+  "maximum_gradient_norm_absolute_error": 1.127841309928046e-16,
+  "maximum_selected_rectangle_CDF_mass_absolute_error": 3.3306690738754696e-16,
+  "state_metrics_on_known_sessions": {
+    "bias": {
+      "raw": {
+        "known_sessions": 1528,
+        "brier_multiclass": 0.5151622559596647,
+        "log_loss": 0.889954387968505
+      },
+      "unprojected": {
+        "known_sessions": 1528,
+        "brier_multiclass": 0.5148440478755363,
+        "log_loss": 0.8906324404354067
+      },
+      "projected": {
+        "known_sessions": 1528,
+        "brier_multiclass": 0.5148440478755401,
+        "log_loss": 0.8906324404352511
+      }
+    },
+    "matrix": {
+      "raw": {
+        "known_sessions": 1528,
+        "brier_multiclass": 0.5151622559596647,
+        "log_loss": 0.889954387968505
+      },
+      "unprojected": {
+        "known_sessions": 1528,
+        "brier_multiclass": 0.5180773102982041,
+        "log_loss": 0.9051074767738141
+      },
+      "projected": {
+        "known_sessions": 1528,
+        "brier_multiclass": 0.5180773098267794,
+        "log_loss": 0.9051074705391245
+      }
+    }
+  },
+  "removed_probability_mass": {
+    "bias": {
+      "mean": 1.5597333324445392e-13,
+      "max": 1.2369061669015228e-12
+    },
+    "matrix": {
+      "mean": 1.6545643004543902e-08,
+      "max": 1.603643492154825e-05
+    }
+  },
+  "realized_state_unsupported_known_sessions": {
+    "bias": 1,
+    "matrix": 1
+  },
+  "unsupported_realized_state_publications_by_cap": {
+    "bias/W1": 1,
+    "bias/W2": 1,
+    "matrix/W1": 1,
+    "matrix/W2": 1
+  },
+  "joint_covered_despite_unsupported_realized_state_by_cap": {
+    "bias/W1": 1,
+    "bias/W2": 0,
+    "matrix/W1": 1,
+    "matrix/W2": 0
+  },
+  "unsupported_state_does_not_imply_zone_failure": true,
+  "calibration_fit_implementation_shared": true,
+  "Scott_zone_selection_implementation_shared": true,
+  "exact_weight_transform_shared_for_zone_roundoff_replay": true,
+  "independent_closed_selection_softmax_objective_gradient_projection_weights_bandwidth_CDF": true,
+  "source_archive_2019_2024_probabilities_refitted": false,
+  "external_validation": false,
+  "joint_coverage_denominator": 1551,
+  "state_metric_known_denominator": 1528,
+  "holdout_price_rows_read": 0,
+  "final_test_opened": false,
+  "freeze": "6c89298aa9e27495dd9dea85092bf691e44cd612",
+  "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "archive_sha256": "baa06d386f0613d584e92c400029d9d66902b8ebe96fdf39faac42ac37f62ad6",
+  "archive_manifest_sha256": "3d64e7e0072a617b1b94088f381a68df22f5a340ec123d49a5c38236a9658c69",
+  "completed_experiment_sha256": "6eefb68f28199a8f15932c9d928fa3578d62b651a00ef8b414402dd5dcb2fefb"
+}
