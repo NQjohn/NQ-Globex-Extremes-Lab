@@ -1,0 +1,31 @@
+# Next quarterly NQ curve context v45
+
+Source/feature protocol for EXP-20261126-053. The information hypothesis is concurrent next-quarter context, using already licensed pre2025 caches. This is statistical HOD/LOD research, with unchanged immutable zones, caps, original rows and target admission. No production execution or coverage claim follows from source availability.
+
+## Frozen source choices
+
+The committed metadata-only feasibility manifests `next_quarter_feasibility_v45.json` and `next_quarter_event_timing_v45.json` fix source hashes, all1551 validation midnight sessions, and the60s delivery assumption before price/value/performance analysis. The all-contract5m cache has873000 rows; primary native5s cache has28284993. No new raw1s source is decoded. `scripts/build_next_curve_v45.py` verifies both exact file hashes and every Parquet timestamp row-group maximum below2025 BEFORE price columns are decoded. Native close output is filtered to metadata-planned anchor timestamps and joined to exact session/current-front keys. Raw licensed prices remain private.
+
+The front is the frozen v8 snapshot contract, selected by the existing prior-closed-session policy. `expiry_key(front,cutoff)+3` selects the next quarterly maturity among symbols actually observed in the eligible prefix. No volume-based choice, later observations, nearest available alternative or maturity skipping is allowed. Multiple aliases of that next maturity or duplicate front/next5m timestamps invalidate context. The parser resolves1/2-digit years relative to as_of within its existing window; no certified security master or exact official expiry certification is claimed. A2025 maturity observed during2024 is allowed, while all timestamps2025+ remain closed. Prices are raw unadjusted; no cross-roll returns or theoretical financing/ATR are invented.
+
+## Timing and alignment
+
+Only midnight has the current session18â€“00 prefix. Expected grid is derived from the existing calendar start, duration5min, with source `available_at<=cutoff` AND `timestamp+5min+60s<=cutoff`. The regular midnight grid therefore has71 slots, ending with the23:50 start bar. No00:00 start or23:55 start bar is used. Source60s lag is a research assumption inherited from native research, not measured receipt latency.
+
+Front and next are first paired at exactly the same5m timestamp. For each next record, `last_event` is the timestamp of its last OHLCV1s source bucket, and next close is that5m record's close. Front PRICE is taken from primary5s at `floor(next.last_event,5s)`, same session and current front contract. Require bucket+5s+60s<=cutoff. Missing anchors remain missing; no filling. Duplicate native anchors invalidate context. This is a within5s bucket proxy: close observations can differ by up to5s. It is not an exact synchronous quote, last-trade timestamp or receipt. Missing records establish neither zero trades nor capture failure.
+
+## Seven features and quality
+
+`next_curve_available`; `next_curve_pair_fraction=aligned_count/expected_count`; `next_curve_bucket_age_minutes=(cutoff-(latest_anchor_bucket+5s))/60`; `next_curve_last_gap_atr`; `next_curve_mean_gap_atr`; `next_curve_gap_change_atr`; `next_curve_log_paired_volume_ratio`.
+
+For each aligned record, gap=(next5mclose-frontnative5sclose)/current known ATR. Last/first follow ascending paired5m timestamp; mean weights all aligned records equally. Change=(last-first)/ATR in raw-gap terms, equivalently normalized last minus first, and is null with one record. Volume ratio is log(sum next5mvolume/sum front5mvolume) on exactly those SAME aligned records; it is null if either sum is zero. Zero volume alone leaves price context available. No minimum coverage beyond one aligned record, no fitted quality threshold, no zero-fill and no dropping bad observed aligned pairs.
+
+Invalid/nonpositive/nonfinite ATR or prices, negative/nonfinite volumes, or nonfinite arithmetic invalidates all four value features and sets available=0. Computable pair fraction/age remain available as quality information. No aligned context returns flag0, pair fraction0 if the grid is known, age null and values null. Alias/duplicate structural invalidity can leave quality unknown. Missing or invalid current front symbol returns unavailable without removing a row. Both front and next last_event must lie inside their own5m bucket; malformed metadata invalidates context. Globex-open has no current closed prefix: flag0 and all six other feature fields null. No target fields or training_valid flags are consulted for new feature availability.
+
+Exports `COLUMNS`, `VALUE_COLUMNS`, `plan_pairs(row,five,start)`, `curve_features(row,five,native,start)` and pure `augment_rows(rows,five,native,starts)`. Metadata only adds next contract, expected/aligned counts, reason, and `next_curve_source_latest`/`next_curve_source_available_at`: maximum assumed availability of aligned source observations (provided5m available_at+60s, barstart+5min+60s, nativebucket+5s+60s), always <=cutoff. Original feature_source_latest and all legacy fields/rows are preserved.
+
+## Artifacts and checks
+
+Private cache `data/processed/next_curve_examples_v45.json`, groups `configs/next_curve_feature_groups_v45.json` (group next_curve), public manifest `data/manifests/next_curve_features_v45.json`. Builder records source/parent/calendar/evidence/code/protocol/group/output hashes, aggregate availability/reasons, immutable byte-identical rebuilds,4130 original rows and no final-price reads. First freeze commits source/builder/model/protocol before feature generation; second freeze records generated hashes before scoring. No builder main or licensed price decoding before root authorizes that first freeze.
+
+Synthetic tests cover future poison, exact next mapping/aliases, duplicates, sparse paired coverage, native-key mismatch, no zero-fill, lag60/bucket fences, one-record change null, volume0, invalid values/ATR with retained quality, ATR scaling and legacy preservation. Independent root source reconstruction and model control audits are separate. All1551 eligible validation sessions remain in the denominator, with missing forecasts counted as failures; final NQ2025+ remains untouched.

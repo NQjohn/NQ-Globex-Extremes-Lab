@@ -1,0 +1,14 @@
+{
+  "experiment_id": "EXP-20261126-053",
+  "tests_passed_before_source_value_generation": 406,
+  "new_tests": 30,
+  "metadata_footer_fences_verified": {
+    "five_minute_rows": 873000,
+    "native_rows": 28284993
+  },
+  "new_source_value_columns_decoded_before_freeze": 0,
+  "synthetic_two_event_feature_and_metadata_comparison": "passed",
+  "assumed_delivery_lag_seconds": 60,
+  "holdout_price_rows_read": 0,
+  "new_validation_coverage_calculated": false
+}

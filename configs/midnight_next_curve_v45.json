@@ -1,0 +1,90 @@
+{
+  "experiment_id": "EXP-20261126-053",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_NEXT_CURVE_V45_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/next_curve_examples_v45.json",
+  "feature_groups_file": "configs/next_curve_feature_groups_v45.json",
+  "feature_manifest": "data/manifests/next_curve_features_v45.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "curve_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "next_curve"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "curve_baseline",
+      "curve_blank",
+      "curve_quality",
+      "curve_values"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "Cross-maturity values are within-five-second-bucket bar proxies, not quotes, sentiment, fair value or order flow",
+    "Frozen60second lag and sourceavailability checked before priceanalysis, actual receipt times uncertified",
+    "Approximate contract parser is not a certified security master or active listed-universe history",
+    "Rawunadjusted contract gaps are observable feature differences, not cross-roll TrueRange or stitched returns",
+    "Only observed samebucket aligned pairs enter gap/volume statistics, never filled prefix prices or totalprefix volume claims",
+    "No pair minimum beyondone; driftNoneforonepair and logvolumeratioNoneforzeropairedvolume",
+    "InvalidATR/price/volume context flag0andfourvaluesNone while observed quality can remainknown",
+    "Quality preserves trueflag/fraction/age and all missingness while replacing knownfourvalues withzero",
+    "Main values-minus-quality isolates numeric cross-maturity context, not extra dimensions or missingness",
+    "No dates dropped, no sourcecoverage/lag/value threshold selection after scores",
+    "Twofreezes source/modelbeforegeneration then actualcache/manifest/codehashesbeforescores"
+  ],
+  "model_factories": {
+    "curve_baseline": {
+      "module": "src.models.next_curve_v45",
+      "class": "NextCurveRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "curve_blank": {
+      "module": "src.models.next_curve_v45",
+      "class": "NextCurveRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "curve_quality": {
+      "module": "src.models.next_curve_v45",
+      "class": "NextCurveRectangle",
+      "kwargs": {
+        "kind": "quality"
+      }
+    },
+    "curve_values": {
+      "module": "src.models.next_curve_v45",
+      "class": "NextCurveRectangle",
+      "kwargs": {
+        "kind": "values"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "next_curve_feature_sha256": null,
+  "next_curve_manifest_sha256": null,
+  "next_curve_model_sha256": null,
+  "feature_phase_a_freeze": null
+}
