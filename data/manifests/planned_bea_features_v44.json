@@ -1,0 +1,55 @@
+{
+  "input": "data/processed/market_math_examples_v8.json",
+  "input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
+  "output": "data/processed/planned_bea_examples_v44.json",
+  "output_sha256": "b11526c4f40b4730acbcb5f2c5e09f8b9e4285318b465c9eadda09c09465c5f2",
+  "parent_feature_manifest": "data/manifests/market_math_features_v8.json",
+  "parent_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
+  "calendar_config": "configs/planned_bea_schedules_v44.json",
+  "calendar_sha256": "06d24ceb28ede198f0f4f10fb069e22531ab31ae2a49a4c18dd3bad8ca6fa7f0",
+  "evidence_manifest": "data/manifests/omb_publication_evidence_v16.json",
+  "evidence_sha256": "dad91944991e5d4b35524a8c6ff05be815ecdd4f03db06cd5ce47e903d16da72",
+  "source_manifest": "data/manifests/public_omb_v16.json",
+  "source_manifest_sha256": "0344fbe09d0421187247c2b7c4296d2ed2df30cc8baeb2899a65fe6f02e72d6d",
+  "source_files_sha256": {
+    "data/raw/public_omb_v16/omb_advance_2019.pdf": "53cf62915b240ab4daee731ee0bebf48587124709e0c514b2e1bcf49ddd5c42e",
+    "data/raw/public_omb_v16/omb_advance_2021.pdf": "f26ef237fc9ce0ab0e6d72f5ceabe6fc3dbd3a11707e177d2771104acb7a1d72",
+    "data/raw/public_omb_v16/omb_advance_2022.pdf": "9eee0f10aeb3c2727ace0d090755b9f5261f3c86d18e3ce4a1e01f5b6e68e0c2"
+  },
+  "feature_groups": "configs/planned_bea_feature_groups_v44.json",
+  "feature_groups_sha256": "c7b51d53bab7544b1c5534a7b45058b9e57addd84a7b303977557ffe7700dca1",
+  "parent_feature_groups": "configs/market_math_feature_groups_v8.json",
+  "parent_feature_groups_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
+  "code_files_sha256": {
+    "scripts/build_planned_bea_v44.py": "b11e1eb873db6fa34cec50f7674362c0bf90ecf8906dd93d4ecb2ade7364b1a2",
+    "src/features/planned_bea_v44.py": "7e03b6f3992d977b1a4656fe02bb764897be5527b7376c2c1df1c6b9d551ee89"
+  },
+  "protocol": "docs/PLANNED_BEA_V44_PROTOCOL.md",
+  "protocol_sha256": "3fef088564caa40596f5dfdde3e720c3411010ee501cd8cec240f83c1189dcc7",
+  "new_columns": [
+    "planned_bea_known",
+    "planned_bea_GDP_today",
+    "planned_bea_GDP_days_until",
+    "planned_bea_GDP_days_since",
+    "planned_bea_PIO_today",
+    "planned_bea_PIO_days_until",
+    "planned_bea_PIO_days_since"
+  ],
+  "rows": 4130,
+  "known_rows": 1550,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "known_rows": 775
+    },
+    "midnight": {
+      "rows": 2065,
+      "known_rows": 775
+    }
+  },
+  "date_facts": 72,
+  "holdout_price_rows_read": 0,
+  "legacy_rows_and_values_preserved": true,
+  "exact_historical_pdf_bytes_certified": false,
+  "policy": "Initial announced OMB plans only; no realized rescheduling, values, surprise or release times; within-year gaps capped31; known-at before dates"
+}

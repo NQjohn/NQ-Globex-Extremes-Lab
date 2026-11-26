@@ -81,8 +81,8 @@
     }
   },
   "target_joint_coverage": 0.3,
-  "planned_bea_feature_sha256": null,
-  "planned_bea_manifest_sha256": null,
-  "planned_bea_model_sha256": null,
-  "feature_phase_a_freeze": null
+  "planned_bea_feature_sha256": "b11526c4f40b4730acbcb5f2c5e09f8b9e4285318b465c9eadda09c09465c5f2",
+  "planned_bea_manifest_sha256": "7182e314009ee56db235d5848df3ac3913fe9a232818ca5e76b5227cb9690791",
+  "planned_bea_model_sha256": "c18db3aad3126e97ce70cc4883c80ba2aab382616f3d3cff3b23df7a5b75d541",
+  "feature_phase_a_freeze": "97ff2e9a9a1e0242504d86e62a5550d4cf22cfba"
 }
