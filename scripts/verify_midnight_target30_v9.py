@@ -71,8 +71,11 @@ CONFIGS = {
     'EXP-20261126-057': 'configs/midnight_path_transition_v49.json',
     'EXP-20261126-058': 'configs/midnight_cpi_context_v51_frozen.json',
     'EXP-20261126-059': 'configs/midnight_prior_extrema_clock_v52.json',
+    'EXP-20261126-060': 'configs/midnight_close_drawdown_v53.json',
 }
 TIME_FIELDS = (
+    'close_drawdown_source_latest','close_drawdown_available_at',
+    'close_drawdown_grid_start','close_drawdown_grid_end',
     'cpi_available_at',
     'prior_extrema_clock_source_end','prior_extrema_clock_source_latest','prior_extrema_clock_available_at',
     'path_fit_cutoff','path_training_latest_end','path_initial_source_latest',
@@ -92,6 +95,9 @@ TIME_FIELDS = (
     'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
+    'close_drawdown_source_latest','close_drawdown_available_at','close_drawdown_contract',
+    'close_drawdown_bar_count','close_drawdown_grid_start','close_drawdown_grid_end',
+    'close_drawdown_grid_complete','close_drawdown_reason',
     'cpi_global_audit_passed','cpi_available_at','cpi_initial_release_date',
     'cpi_version_event_date','cpi_reference_month',
     'prior_extrema_clock_source_session','prior_extrema_clock_source_contract',
@@ -185,6 +191,15 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest'])=='data/manifests/close_drawdown_features_v53.json':
+        from scripts.audit_close_drawdown_v53 import verify_feature_lineage
+        adapted,adapted_fm=manifest,fm
+        if 'feature_input' in manifest and normalized(manifest['feature_input'])!=manifest['feature_input']:
+            adapted={**manifest,'feature_input':normalized(manifest['feature_input'])}
+        if 'output' in fm and normalized(fm['output'])!=fm['output']:
+            adapted_fm={**fm,'output':normalized(fm['output'])}
+        assert normalized(adapted['feature_input'])==normalized(adapted_fm['output'])
+        return verify_feature_lineage(adapted,adapted_fm)
     if normalized(manifest['feature_manifest'])=='data/manifests/cpi_context_features_v51.json':
         from scripts.audit_cpi_feature_lineage_v51 import verify_feature_lineage
         adapted = manifest
@@ -522,6 +537,14 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('060'):
+        assert sha('src/models/close_drawdown_v53.py')==cfg['close_drawdown_model_sha256']
+        assert manifest['feature_input_sha256']==cfg['close_drawdown_feature_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['close_drawdown_manifest_sha256']
+        assert cfg['source_phase_a_freeze']==cfg['feature_phase_a_freeze']==fm['source_phase_a_freeze']
+        assert cfg['implementation_only'] is False
+        assert cfg['methods_by_mode']['midnight']==['close_drawdown_baseline','close_drawdown_blank','close_drawdown_quality','close_drawdown_values']
+        assert cfg['train_window']==504 and cfg['min_train']==60
     if exp.endswith('058'):
         assert sha('src/models/cpi_context_v51.py')==cfg['cpi_model_sha256']
         assert manifest['feature_input_sha256']==cfg['cpi_feature_sha256']
@@ -1276,6 +1299,13 @@ def main(exp):
             for old,new in zip(previous,rows):
                 assert baseline_row(old)==baseline_row(new),(exp,wm,new['session'],'full022 CPI baseline row parity')
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_all_legacy_snapshot_and_forecast_fields_excluding_new_CPI_provenance_and_method_identity'))
+        if exp.endswith('060') and model=='close_drawdown_baseline__close_drawdown_context':
+            from scripts.audit_close_drawdown_v53 import baseline_row
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                assert baseline_row(old)==baseline_row(new),(exp,wm,new['session'],'full022 close DD/DU baseline row parity')
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_all_legacy_snapshot_and_forecast_fields_excluding_new_close_provenance_and_method_identity'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1290,6 +1320,7 @@ def main(exp):
     if exp.endswith('057'):assert len(controls)==2
     if exp.endswith('059'):assert len(controls)==2
     if exp.endswith('058'):assert len(controls)==2
+    if exp.endswith('060'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}

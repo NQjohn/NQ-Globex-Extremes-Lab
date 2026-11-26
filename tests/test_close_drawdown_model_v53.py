@@ -119,10 +119,29 @@ def test_future_source_fence_precedes_numerical_inspection():
 
 
 def test_implementation_config_keeps_matched_fixed_plan_without_stale_freezes():
+    import re
     cfg=json.loads((Path(__file__).resolve().parents[1]/'configs/midnight_close_drawdown_v53.json').read_text())
-    assert cfg['experiment_id']=='EXP-20261126-060' and cfg['implementation_only'] is True
+    assert cfg['experiment_id']=='EXP-20261126-060'
+    assert type(cfg['implementation_only']) is bool
     assert cfg['feature_columns']==list(COLUMNS)
     assert cfg['train_window']==504 and cfg['min_train']==60
     assert cfg['width_models']==['W1','W2'] and cfg['expected_all_eligible_sessions']==1551
     assert len(cfg['model_factories'])==4 and cfg['promote_to_production'] is False
-    assert not any('sha256' in k or 'freeze' in k for k in cfg)
+    assert cfg['evaluation_start']=='2019-01-01' and cfg['evaluation_end']=='2024-12-31'
+    assert cfg['holdout_start']=='2025-01-01' and cfg['target_joint_coverage']==0.3
+    assert cfg['feature_input']=='data/processed/close_drawdown_examples_v53.json'
+    assert cfg['feature_manifest']=='data/manifests/close_drawdown_features_v53.json'
+    assert cfg['feature_groups_file']=='configs/close_drawdown_feature_groups_v53.json'
+    assert cfg['feature_sets']=={'close_drawdown_context':['base','market','external','path','liquidity','deviations','close_drawdown']}
+    kinds=('baseline','blank','quality','values')
+    assert cfg['methods_by_mode']=={'midnight':['close_drawdown_'+k for k in kinds]}
+    assert cfg['model_factories']=={'close_drawdown_'+k:{'module':'src.models.close_drawdown_v53',
+               'class':'CloseDrawdownRectangle','kwargs':{'kind':k}} for k in kinds}
+    if cfg['implementation_only']:
+        assert not any('sha256' in k or 'freeze' in k for k in cfg)
+    else:
+        freeze='008cbd872b182f3f0aa50d294724fbab4c70dfa9'
+        for key in ('source_phase_a_freeze','feature_phase_a_freeze'):
+            assert re.fullmatch(r'[0-9a-f]{40}',cfg[key]) and cfg[key]==freeze
+        for key in ('close_drawdown_feature_sha256','close_drawdown_manifest_sha256','close_drawdown_model_sha256'):
+            assert re.fullmatch(r'[0-9a-f]{64}',cfg[key])

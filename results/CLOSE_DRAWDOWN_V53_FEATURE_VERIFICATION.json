@@ -1,0 +1,54 @@
+{
+  "rows_reconstructed": 4130,
+  "counts_by_mode": {
+    "globex_open": {
+      "rows": 2065,
+      "available": 0,
+      "missing": 2065,
+      "reasons": {
+        "not_midnight": 2065
+      }
+    },
+    "midnight": {
+      "rows": 2065,
+      "available": 2041,
+      "missing": 24,
+      "reasons": {
+        "current_contract_missing": 1,
+        "invalid_original_ATR": 14,
+        "incomplete_or_non_grid_prefix": 9
+      }
+    }
+  },
+  "flat_zero_zero_contexts": 0,
+  "ordered_close_pairs_checked": 5363748,
+  "all_legacy_fields_features_order_unchanged": true,
+  "no_production_excursion_helper_calls": true,
+  "independent_quadratic_all_ordered_close_pairs": true,
+  "first_close_18_05_not_session_open": true,
+  "exact72_closed_bars_before_cutoff": true,
+  "source_filter_before_close_inspection": true,
+  "no_current_truth_valid_or_training_gate": true,
+  "original_closed_ATR_not_recomputed": true,
+  "full_missing_prefix_not_backfilled": true,
+  "holdout_price_rows_read": 0,
+  "source_phase_a_freeze": "008cbd872b182f3f0aa50d294724fbab4c70dfa9",
+  "feature_input_sha256": "d9e01f9d634670200f81f3a46c91f4c039ccc9e96d728b76938ad3b75b8cd4f0",
+  "feature_manifest_sha256": "845cb2813a4f159d95877a49659be0e250d1213efb3da2677c63a43728615a07",
+  "source_bar_cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "source_rows": 873000,
+  "decoded_columns": [
+    "timestamp",
+    "available_at",
+    "contract",
+    "close"
+  ],
+  "footer_fence_before_close_decode": true,
+  "scores_read": false,
+  "forecasts_replayed": 0,
+  "audit_script_sha256": "17722e4b37a1573758f3788449298d67b8a5a4c4ef079381a8c63dbe9fd8bec2",
+  "limitations": [
+    "Quadratic audit compares all pairs of completed five-minute closes, not intrabar moves or execution drawdown.",
+    "Original closed ATR proxy, contract/calendar/source and nominal receipt limitations remain."
+  ]
+}
