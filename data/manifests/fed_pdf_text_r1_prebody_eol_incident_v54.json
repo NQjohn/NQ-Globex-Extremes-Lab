@@ -1,0 +1,45 @@
+{
+  "schema": "FED_PDF_TEXT_R1_PREBODY_EOL_INCIDENT",
+  "stopped_attempt_freeze": "ac69db92f430008493b760c0844a1dc232bc126f",
+  "original_pdf_freeze": "67b897106f0b1b88d0c4cc2cf20ee251119e5645",
+  "reported_exception": "ValueError: Original PDF/source freeze changed: src/data/fed_policy_pdf_v54.py",
+  "timestamp": "not recorded; no timestamp inferred",
+  "prebody_stop": true,
+  "numerical_parser_calls": 0,
+  "outputs_exist": {
+    "data/processed/fed_pdf_text_r1_candidates_v54.json": false,
+    "data/manifests/fed_pdf_text_r1_extraction_v54.json": false
+  },
+  "identity_checks": [
+    {
+      "path": "src/data/fed_policy_pdf_v54.py",
+      "working_sha256_before": "391bd588b7f923f87f6e3306229714f37bd6a8ab2baa072bb21c8b274718ea86",
+      "frozen_git_sha256": "dc6d07dd867e5014c4e1596c89786047868c4d4539c1195b947daff0099164d0",
+      "working_CRLF": 117,
+      "git_CRLF": 0,
+      "normalized_equal": true
+    },
+    {
+      "path": "src/data/fed_policy_v54.py",
+      "working_sha256_before": "b44252bf90756875decd6503dbfe24ba2df2e0b8aa1a6ed99994def7b52d502c",
+      "frozen_git_sha256": "b44252bf90756875decd6503dbfe24ba2df2e0b8aa1a6ed99994def7b52d502c",
+      "working_CRLF": 0,
+      "git_CRLF": 0,
+      "normalized_equal": true
+    },
+    {
+      "path": "docs/FED_POLICY_PDF_EXTRACTION_V54_PROTOCOL.md",
+      "working_sha256_before": "8f0e0a3794689e4ce1549ab94457ea1cebd6a45377cfbaf9f8da13dc0bb8cede",
+      "frozen_git_sha256": "058e28496f3e58377ae10ace88592ed7f53def101024ea8f0c44400dfbb8e2f4",
+      "working_CRLF": 19,
+      "git_CRLF": 0,
+      "normalized_equal": true
+    }
+  ],
+  "module_restored_to_exact_original_git_blob": true,
+  "r1_script_protocol_unchanged": true,
+  "source_grammar_changed": false,
+  "raw_sources_modified": false,
+  "readiness": false,
+  "r0_protocol_restored_to_exact_original_git_blob": true
+}
