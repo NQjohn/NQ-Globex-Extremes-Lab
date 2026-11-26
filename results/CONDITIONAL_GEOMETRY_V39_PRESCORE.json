@@ -1,0 +1,23 @@
+{
+  "experiment_id": "EXP-20261126-047",
+  "tests_before_scores": 279,
+  "new_tests": 10,
+  "evaluations_planned": 6,
+  "baseline_controls": 2,
+  "eligible_sessions": 1551,
+  "parameters": 728,
+  "original722_parameter_indices_preserved": true,
+  "conditional_bias_weights": 6,
+  "conditional_bias_initial_weights_zero": true,
+  "conditional_bias_matrix_shape": [3, 2],
+  "multiplicative_gate": false,
+  "matched_real_skip_scalers_then_blank_mask": true,
+  "physical_input_audit_sha256": "75ef146647ff3eb63737df2e5ae29a5b82e2427858123c6666cfc01eca73e6db",
+  "max_iterations": 2000,
+  "ridge_weight_coefficient": 10,
+  "seed": 271828,
+  "original045_or046_models_refitted": false,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}
