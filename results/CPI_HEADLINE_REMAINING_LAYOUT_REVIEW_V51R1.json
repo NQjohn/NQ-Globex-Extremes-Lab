@@ -1,0 +1,691 @@
+{
+  "version": "CPI_HEADLINE_REMAINING_LAYOUT_REVIEW_V51R1",
+  "status": "METADATA_LAYOUT_REVIEW_ONLY",
+  "source_freeze_commit": "6bee846fae8cc38d5f99cf89d7106806f4948375",
+  "source_manifest": "data/manifests/cpi_capture_extraction_2016_2024_v51r1.json",
+  "source_manifest_sha256": "ecbe6f6e2df5cc2d9930a0cd47e161fafe9742fe581bebd0dd8da7b4d380e130",
+  "prior_counts": {
+    "parsed": 98,
+    "failed": 10
+  },
+  "reviewed_failures": 10,
+  "class_counts": {
+    "short_annual_without_NSA_suffix": 7,
+    "semicolon_explicit_NSA_clause": 2,
+    "USDL_after_first_blank": 1
+  },
+  "mask_policy": "All numeric tokens in quoted evidence replaced lexically by <N> before display/storage; no new numerical grammar or rate conversion executed.",
+  "records": [
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06142017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "8eb05ed2742e597d3734e2650548246a6c0595d7c351ed30dc7d71bb19d4fd7b",
+      "snapshot_string_sha256": "a95bd5dcbbadf1bc767b9feba1ab16d29d23eca52cc962469e2219c64d2c5c13",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 500,
+      "reported_total_lines": 2037,
+      "opening_start_line": 183,
+      "table_A_identity_line": 205,
+      "NSA_identity_heading_line": 304,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "     The Consumer Price Index for All Urban Consumers (CPI-U) decreased <N> percent"
+        },
+        {
+          "line": 184,
+          "text": "     in May on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics"
+        },
+        {
+          "line": 185,
+          "text": "     reported today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "     A decrease in the energy index was the main contributor to the monthly decrease"
+        },
+        {
+          "line": 188,
+          "text": "     in the all items index. The energy index fell <N> percent, led by a decline of"
+        },
+        {
+          "line": 189,
+          "text": "     <N> percent in the gasoline index. The food index rose <N> percent, due to"
+        },
+        {
+          "line": 304,
+          "text": "     Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 305,
+          "text": "     The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent over"
+        },
+        {
+          "line": 306,
+          "text": "     the last <N> months to an index level of <N> (<N><N>=<N>). For the month, the"
+        },
+        {
+          "line": 307,
+          "text": "     index rose <N> percent prior to seasonal adjustment."
+        },
+        {
+          "line": 308,
+          "text": ""
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07142017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "139a68779beb2ad7e0031a6fd3bba2f88b60cd00dc150fdcb2dd2aafa878cfd9",
+      "snapshot_string_sha256": "5eab9bc601e9d113b91bd299c4a681209271fb39d2f0d8f18427e320a8118d2b",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 498,
+      "reported_total_lines": 2042,
+      "opening_start_line": 183,
+      "table_A_identity_line": 206,
+      "NSA_identity_heading_line": 312,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "     The Consumer Price Index for All Urban Consumers (CPI-U) was unchanged in June"
+        },
+        {
+          "line": 184,
+          "text": "     on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics reported"
+        },
+        {
+          "line": 185,
+          "text": "     today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "     The energy index declined again in June, falling <N> percent; this offset an"
+        },
+        {
+          "line": 188,
+          "text": "     increase in the index for all items less food and energy. All the major energy"
+        },
+        {
+          "line": 189,
+          "text": "     component indexes declined, with the gasoline index falling <N> percent. The"
+        },
+        {
+          "line": 312,
+          "text": "     Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 313,
+          "text": ""
+        },
+        {
+          "line": 314,
+          "text": "     The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 315,
+          "text": "     over the last <N> months to an index level of <N> (<N><N>=<N>). For the"
+        },
+        {
+          "line": 316,
+          "text": "     month, the index rose <N> percent prior to seasonal adjustment."
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "d4984b863580a3bb553ecb266f119bf761f2a1dded679ff9ea7e2bd6870f662b",
+      "snapshot_string_sha256": "a461ea3289b6d57985cd6feebda431b5e90e89f2355f5fa12d2016110aa9ee66",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 494,
+      "reported_total_lines": 2045,
+      "opening_start_line": 183,
+      "table_A_identity_line": 209,
+      "NSA_identity_heading_line": 312,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "     The Consumer Price Index for All Urban Consumers (CPI-U) rose <N> percent in"
+        },
+        {
+          "line": 184,
+          "text": "     July on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics"
+        },
+        {
+          "line": 185,
+          "text": "     reported today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "     The indexes for shelter, medical care, and food all rose in July, leading to"
+        },
+        {
+          "line": 188,
+          "text": "     the seasonally adjusted increase in the all items index. The energy index"
+        },
+        {
+          "line": 189,
+          "text": "     declined slightly in July, with its major component indexes mixed. The index"
+        },
+        {
+          "line": 312,
+          "text": "     Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 313,
+          "text": "     The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 314,
+          "text": "     over the last <N> months to an index level of <N> (<N><N>=<N>). For the"
+        },
+        {
+          "line": 315,
+          "text": "     month, the index decreased <N> percent prior to seasonal adjustment."
+        },
+        {
+          "line": 316,
+          "text": ""
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_09142017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "8109987e65942f0c6e8142714d8e936fc278d0d6f69049fccaae2a84818e8cfa",
+      "snapshot_string_sha256": "c4e6a792d28da5ba0c0a092c132cefacce87e32106f29423ac9eeb2c67ac648d",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 489,
+      "reported_total_lines": 2042,
+      "opening_start_line": 183,
+      "table_A_identity_line": 213,
+      "NSA_identity_heading_line": 314,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) rose <N> percent in"
+        },
+        {
+          "line": 184,
+          "text": "    August on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics"
+        },
+        {
+          "line": 185,
+          "text": "    reported today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "    Increases in the indexes for gasoline and shelter accounted for nearly all of"
+        },
+        {
+          "line": 188,
+          "text": "    the seasonally adjusted increase in the all items index. The energy index rose"
+        },
+        {
+          "line": 189,
+          "text": "    <N> percent in August as the gasoline index increased <N> percent. The shelter"
+        },
+        {
+          "line": 314,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 315,
+          "text": ""
+        },
+        {
+          "line": 316,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent over"
+        },
+        {
+          "line": 317,
+          "text": "    the last <N> months to an index level of <N> (<N><N>=<N>). For the month, the"
+        },
+        {
+          "line": 318,
+          "text": "    index increased <N> percent prior to seasonal adjustment."
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_10132017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "c54e7af289c6aab2bf582c928cec54a08434c1fae8279393a59a1d2c9cfd62b3",
+      "snapshot_string_sha256": "500c332ec99507c9046235aea8bb8b16aea55b803ab6e58ce7f23c0697b098d3",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 490,
+      "reported_total_lines": 2044,
+      "opening_start_line": 183,
+      "table_A_identity_line": 211,
+      "NSA_identity_heading_line": 310,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) rose <N> percent in"
+        },
+        {
+          "line": 184,
+          "text": "    September on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics"
+        },
+        {
+          "line": 185,
+          "text": "    reported today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "    The gasoline index increased <N> percent in September and accounted for about"
+        },
+        {
+          "line": 188,
+          "text": "    three-fourths of the seasonally adjusted all items increase. Other major"
+        },
+        {
+          "line": 189,
+          "text": "    energy component indexes were mixed, and the food index rose slightly."
+        },
+        {
+          "line": 310,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 311,
+          "text": ""
+        },
+        {
+          "line": 312,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 313,
+          "text": "    over the last <N> months to an index level of <N> (<N><N>=<N>). For the month,"
+        },
+        {
+          "line": 314,
+          "text": "    the index increased <N> percent prior to seasonal adjustment."
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_11152017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "db3b198cc118b2ba0f73824548ea80674754219d23db1e72a1f08ef90a8f4784",
+      "snapshot_string_sha256": "0bc94ae9843f4dc30514398191b0d824d05a84ba55cf3be7507c969e77cda42a",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 498,
+      "reported_total_lines": 2054,
+      "opening_start_line": 183,
+      "table_A_identity_line": 205,
+      "NSA_identity_heading_line": 307,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) rose <N> percent in"
+        },
+        {
+          "line": 184,
+          "text": "    October on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics"
+        },
+        {
+          "line": 185,
+          "text": "    reported today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "    The shelter index increased <N> percent and was the main factor in the seasonally"
+        },
+        {
+          "line": 188,
+          "text": "    adjusted all items increase. The energy index fell, as a decline in the gasoline"
+        },
+        {
+          "line": 189,
+          "text": "    index outweighed increases in other energy component indexes. The food index was"
+        },
+        {
+          "line": 307,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 308,
+          "text": ""
+        },
+        {
+          "line": 309,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 310,
+          "text": "    over the last <N> months to an index level of <N> (<N><N>=<N>). For the"
+        },
+        {
+          "line": 311,
+          "text": "    month, the index decreased <N> percent prior to seasonal adjustment."
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_12132017.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "14ae46593be1f7b31e06a0204e1181574b29a2e8a0c0c521f38817c35a3f99ed",
+      "snapshot_string_sha256": "c0ffa01de2600007db93a5340e969e3980095dc338238ed2d7c2d8bd4271c545",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 504,
+      "reported_total_lines": 2061,
+      "opening_start_line": 183,
+      "table_A_identity_line": 202,
+      "NSA_identity_heading_line": 306,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) rose <N> percent in"
+        },
+        {
+          "line": 184,
+          "text": "    November on a seasonally adjusted basis, the U.S. Bureau of Labor Statistics"
+        },
+        {
+          "line": 185,
+          "text": "    reported today. Over the last <N> months, the all items index rose <N> percent."
+        },
+        {
+          "line": 186,
+          "text": ""
+        },
+        {
+          "line": 187,
+          "text": "    The energy index rose <N> percent and accounted for about three-fourths of the"
+        },
+        {
+          "line": 188,
+          "text": "    all items increase. The gasoline index increased <N> percent, and the other"
+        },
+        {
+          "line": 189,
+          "text": "    energy component indexes also rose. The food index was unchanged in November,"
+        },
+        {
+          "line": 306,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 307,
+          "text": ""
+        },
+        {
+          "line": 308,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 309,
+          "text": "    over the last <N> months to an index level of <N> (<N><N>=<N>). For the month,"
+        },
+        {
+          "line": 310,
+          "text": "    the index was unchanged prior to seasonal adjustment."
+        }
+      ],
+      "classification": "short_annual_sentence_without_explicit_NSA_suffix"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "b506e77d34d3fa72f40b4fb8ff5e6d291eed8f0c158cbe3a45794df0dbf1ccc6",
+      "snapshot_string_sha256": "ce9b0c7f0b0ce053bf067de26fe5d5be1afb67c57f988dea68907f2e7853a466",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 491,
+      "reported_total_lines": 2049,
+      "opening_start_line": 185,
+      "table_A_identity_line": 213,
+      "NSA_identity_heading_line": 343,
+      "masked_evidence": [
+        {
+          "line": 185,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 186,
+          "text": "    in May on a seasonally adjusted basis after rising <N> percent in April, the"
+        },
+        {
+          "line": 187,
+          "text": "    U.S. Bureau of Labor Statistics reported today. Over the last <N> months, the"
+        },
+        {
+          "line": 188,
+          "text": "    all items index increased <N> percent before seasonal adjustment; this was the"
+        },
+        {
+          "line": 189,
+          "text": "    largest <N>-month increase since a <N>-percent increase for the period ending"
+        },
+        {
+          "line": 190,
+          "text": "    August <N>."
+        },
+        {
+          "line": 191,
+          "text": ""
+        },
+        {
+          "line": 343,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 344,
+          "text": ""
+        },
+        {
+          "line": 345,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent over"
+        },
+        {
+          "line": 346,
+          "text": "    the last <N> months to an index level of <N> (<N><N>=<N>). For the month, the"
+        },
+        {
+          "line": 347,
+          "text": "    index increased <N> percent prior to seasonal adjustment."
+        }
+      ],
+      "classification": "explicit_NSA_clause_terminated_by_semicolon"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+      "error": "Missing or ambiguous opening all-items 12-month NSA target",
+      "wrapper_sha256": "d8d3c1ee48c53ce6c8736b479c05a476262e906236e17e03d841ccd8933c9ad1",
+      "snapshot_string_sha256": "a8ee11697dccce873a15ef23fbf6ab8185091363a2e1b19b267d11cdbc2f995b",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 484,
+      "reported_total_lines": 2035,
+      "opening_start_line": 183,
+      "table_A_identity_line": 210,
+      "NSA_identity_heading_line": 332,
+      "masked_evidence": [
+        {
+          "line": 183,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 184,
+          "text": "    in June on a seasonally adjusted basis after rising <N> percent in May, the U.S."
+        },
+        {
+          "line": 185,
+          "text": "    Bureau of Labor Statistics reported today. This was the largest <N>-month change"
+        },
+        {
+          "line": 186,
+          "text": "    since June <N> when the index rose <N> percent. Over the last <N> months, the"
+        },
+        {
+          "line": 187,
+          "text": "    all items index increased <N> percent before seasonal adjustment; this was the"
+        },
+        {
+          "line": 188,
+          "text": "    largest <N>-month increase since a <N>-percent increase for the period ending"
+        },
+        {
+          "line": 189,
+          "text": "    August <N>."
+        },
+        {
+          "line": 332,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 333,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 334,
+          "text": "    over the last <N> months to an index level of <N> (<N><N>=<N>). For the"
+        },
+        {
+          "line": 335,
+          "text": "    month, the index increased <N> percent prior to seasonal adjustment."
+        },
+        {
+          "line": 336,
+          "text": ""
+        }
+      ],
+      "classification": "explicit_NSA_clause_terminated_by_semicolon"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+      "error": "Incomplete or ambiguous printed header",
+      "wrapper_sha256": "1f34927afe16021cc9ae9dcf1ef6c2c4e2c26e0eb2ce377c9e974cd2bfa014c5",
+      "snapshot_string_sha256": "cdb09cb174f77eda63e69f56b1fa11cd1c6f0400c0ce73ccf4530ad9fb2b1abc",
+      "prefix_from_L0_contiguous": true,
+      "last_captured_line": 486,
+      "reported_total_lines": 2036,
+      "opening_start_line": 183,
+      "table_A_identity_line": 208,
+      "NSA_identity_heading_line": 329,
+      "masked_evidence": [
+        {
+          "line": 175,
+          "text": "    Transmission of material in this release is embargoed until"
+        },
+        {
+          "line": 176,
+          "text": "    <N>:<N> a.m. (ET) August <N>, <N>"
+        },
+        {
+          "line": 177,
+          "text": ""
+        },
+        {
+          "line": 178,
+          "text": "    Technical information: (<N>) <N><N>  �  cpi_info@bls.gov  �  www.bls.gov/cpi"
+        },
+        {
+          "line": 179,
+          "text": "    Media Contact:         (<N>) <N><N>  �  PressOffice@bls.gov     USDL<N><N>"
+        },
+        {
+          "line": 180,
+          "text": ""
+        },
+        {
+          "line": 183,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent in"
+        },
+        {
+          "line": 184,
+          "text": "    July on a seasonally adjusted basis after rising <N> percent in June, the U.S."
+        },
+        {
+          "line": 185,
+          "text": "    Bureau of Labor Statistics reported today. Over the last <N> months, the all items"
+        },
+        {
+          "line": 186,
+          "text": "    index increased <N> percent before seasonal adjustment."
+        },
+        {
+          "line": 187,
+          "text": ""
+        },
+        {
+          "line": 188,
+          "text": "    The indexes for shelter, food, energy, and new vehicles all increased in July and"
+        },
+        {
+          "line": 189,
+          "text": "    contributed to the monthly all items seasonally adjusted increase. The food index"
+        },
+        {
+          "line": 329,
+          "text": "    Not seasonally adjusted CPI measures"
+        },
+        {
+          "line": 330,
+          "text": ""
+        },
+        {
+          "line": 331,
+          "text": "    The Consumer Price Index for All Urban Consumers (CPI-U) increased <N> percent"
+        },
+        {
+          "line": 332,
+          "text": "    over the last <N> months to an index level of <N> (<N><N>=<N>). For the month,"
+        },
+        {
+          "line": 333,
+          "text": "    the index increased <N> percent prior to seasonal adjustment."
+        }
+      ],
+      "classification": "USDL_in_separate_media_contact_block"
+    }
+  ],
+  "proposed_minimal_routes": [
+    "Exact explicit NSA annual clause permits period or semicolon delimiter only.",
+    "Short opening annual clause requires same-capture explicit NSA national CPI-U annual narrative and future signed-token equality, without substituting for missing opening target.",
+    "Date/clock remain inside first-blank embargo block; unique USDL may come from bounded explicitly labeled contact metadata block before title and before notes."
+  ],
+  "readiness": false,
+  "new_numeric_extractions": 0,
+  "real_reparses": 0,
+  "parser_changes": 0,
+  "new_fetches": 0,
+  "features_built": 0,
+  "masks_created": 0,
+  "fits": 0,
+  "scores": 0,
+  "global_PIT_gate": "PENDING",
+  "coverage_limit": "All ten prefixes begin L0 and are contiguous; full release tails absent, so correction-note absence/version completeness is unproved.",
+  "next_step": "Any implementation and real reparse requires separate authorization and a new freeze."
+}

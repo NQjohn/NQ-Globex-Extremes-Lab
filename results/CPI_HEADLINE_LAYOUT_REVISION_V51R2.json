@@ -1,0 +1,77 @@
+{
+  "version": "CPI_HEADLINE_LAYOUT_REVISION_V51R2",
+  "status": "PREPARED_SYNTHETIC_ONLY_AWAITING_NEW_FREEZE",
+  "readiness": false,
+  "prior_freeze_commit": "6bee846fae8cc38d5f99cf89d7106806f4948375",
+  "prior_outcome": {
+    "captures": 108,
+    "parsed": 98,
+    "failed": 10,
+    "manifest": "data/manifests/cpi_capture_extraction_2016_2024_v51r1.json",
+    "sha256": "ecbe6f6e2df5cc2d9930a0cd47e161fafe9742fe581bebd0dd8da7b4d380e130"
+  },
+  "files": {
+    "code": {
+      "path": "src/data/cpi_headline_v51r2.py",
+      "sha256": "ee167b92e72bc1119766eceb4bde733eec949cc6d9afce3b90445c04a37e5b07"
+    },
+    "tests": {
+      "path": "tests/test_cpi_headline_v51r2.py",
+      "sha256": "adf6debe19bffcdef2c210b4a3b62d53f8f5d1150d0be90e23c0ef6fe681b33e"
+    },
+    "protocol": {
+      "path": "docs/CPI_HEADLINE_EXTRACTION_V51R2_PROTOCOL.md",
+      "sha256": "681237ee4dbdd53faf9c909bb5691eed63299f2df55bd6cc077515399fe8db97"
+    }
+  },
+  "prior_parsers_unchanged": {
+    "src/data/cpi_headline_v51.py": "3af62d3c94f902e1bf3bbf8dc0fce307ce024595c02fde05a5c3c5ff3e4e856f",
+    "src/data/cpi_headline_v51r1.py": "3a05d2473cd0364c7f1f82d82b419b63acb5c2587912d2cbf9614c3857970190"
+  },
+  "layout_review_evidence": {
+    "doc": {
+      "path": "docs/CPI_HEADLINE_REMAINING_LAYOUT_REVIEW_V51R1.md",
+      "sha256": "2fc746f719a0e80081e805d1032085322cca0dae150f500a274fd2e12f88d0cf"
+    },
+    "result": {
+      "path": "results/CPI_HEADLINE_REMAINING_LAYOUT_REVIEW_V51R1.json",
+      "sha256": "590005b83a367543b74cd3263c9e7668fd8f94877afdac2a1e156a328358c0e2"
+    },
+    "classes": {
+      "short_annual_2017": 7,
+      "explicit_NSA_semicolon_2021": 2,
+      "separate_USDL_contact_block": 1
+    },
+    "numeric_evidence_masked": true
+  },
+  "changes": [
+    "Exact explicit annual NSA clause accepts a period or semicolon delimiter with safe whitespace/end boundary.",
+    "Short opening annual clause needs unique later same-capture explicit national CPI-U NSA annual corroboration, equal signed Decimal including zero sign; no substitute for missing opening.",
+    "USDL may appear uniquely on labeled bounded contact metadata before title; date/clock remain first-blank embargo-only; reject identifiers mixed with notes."
+  ],
+  "invariants": {
+    "original_causal_object_identity": true,
+    "raw_string_preserved": true,
+    "source_hash_semantics_unchanged": true,
+    "no_semantic_character_repair": true,
+    "readiness_always_false": true,
+    "no_retroactive_flags": true
+  },
+  "validation": {
+    "command": "rtk python -m pytest tests/test_cpi_headline_v51r2.py tests/test_cpi_headline_v51r1.py tests/test_cpi_headline_v51.py tests/test_cpi_release_metadata_v51.py -q",
+    "passed": 194,
+    "synthetic_parity_cases": 98,
+    "real_success_parity_cases": 0,
+    "synthetic_parity_exclusion": "parser_revision field deliberately changes; all other pre-existing fields compared exactly on invented fixtures.",
+    "real_snapshots_reparsed": 0,
+    "new_numeric_extractions": 0,
+    "new_fetches": 0
+  },
+  "real_reparse_authorized_after": "New root freeze only; record any unexpected failures without source repair.",
+  "features_built": 0,
+  "masks_created": 0,
+  "fits": 0,
+  "scores": 0,
+  "NQ_price_rows_read": 0,
+  "global_source_gate": "PENDING_FULL_ERRATA_AND_POSITIVE_ALL_REQUIRED_MIDNIGHT_VERSION_EVIDENCE"
+}

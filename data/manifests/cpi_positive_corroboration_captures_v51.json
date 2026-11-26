@@ -1,0 +1,78 @@
+{
+  "schema": "CPI_R1_POSITIVE_CORROBORATION_CAPTURE_V51",
+  "captures": [
+    {
+      "path": "data/raw/public_bls_v51/cpi_r1_official_cards.tool.json",
+      "wrapper_sha256": "501b92ece13c02a62a6f754cf5ca4a11a89a4af98823597048707758fc8c8521",
+      "decoded_string_sha256": "abebd18b191f42093c3e6dd50e5790d01d2b06cd87d90b7c11f5d88ceecd1d0c",
+      "captured_at": "2026-11-26 16:38:51 UTC",
+      "identity": "Current public web rendering, not publisher or historical bytes"
+    },
+    {
+      "path": "data/raw/public_bls_v51/cpi_r1_jec_and_2022.tool.json",
+      "wrapper_sha256": "5a839dd8092ccf8fad806c27272fde637bc9a4a26c88d05a09c833a733f7a0cf",
+      "decoded_string_sha256": "2259e10e432963033f0f42b7f85b8646e667e169e248866096bebb2a80bb95b7",
+      "captured_at": "2026-11-26 16:39:55 UTC",
+      "identity": "Current public web rendering, not publisher or historical bytes"
+    }
+  ],
+  "documents": [
+    "https://www.bls.gov/regions/southeast/cpi-summary/2019/consumerpriceindex_summary_southeast_201901.pdf",
+    "https://www.bls.gov/regions/southeast/cpi-summary/2020/consumerpriceindex_summary_southeast_202006.pdf",
+    "https://www.bls.gov/regions/southeast/cpi-summary/2021/consumerpriceindex_summary_southeast_202012.pdf",
+    "https://www.bls.gov/regions/southeast/cpi-summary/2021/consumerpriceindex_summary_southeast_202101.pdf",
+    "https://www.jec.senate.gov/public/index.cfm/republicans/2024/6/vice-chairman-schweikert-on-may-inflation-report",
+    "https://www.jec.senate.gov/public/index.cfm/republicans/newsroom?id=551348B3-3A30-4E1E-9210-37441D44627E",
+    "https://www.bls.gov/news.release/archives/cpi_02102022.pdf"
+  ],
+  "official_cards": {
+    "dates": [
+      "2019-02-13",
+      "2020-07-14",
+      "2021-01-13",
+      "2021-02-10"
+    ],
+    "page": 0,
+    "date_line": 3,
+    "population_line": 5,
+    "annual_interval_lines": [
+      10,
+      11
+    ],
+    "national_label_line": 18,
+    "all_items_row": 19,
+    "selected_cell": "Second numeric cell after All items base: CPI-U annual, not index/monthly or CPI-W",
+    "NSA_identity": "Requires national release prose/Table A join; card alone does not label NSA"
+  },
+  "JEC": {
+    "June_date_line": 9,
+    "June_headline_CPIU_yoy_line": 20,
+    "July_date_line": 22,
+    "July_headline_CPIU_yoy_line": 33
+  },
+  "Feb2022": {
+    "page": 0,
+    "original_text_attestation_lines": [
+      5,
+      6,
+      7
+    ],
+    "headline_target_lines": [
+      8,
+      9,
+      10
+    ]
+  },
+  "root_text_reviewed": true,
+  "visual_pdf_certified": false,
+  "direct_pdf_download_status": 403,
+  "screenshot_limits": "December2020 and June2020 cache misses; other image outputs not usable",
+  "evidence_level": "Conditional R1 historical-dated-content assumption only",
+  "historical_receipts_certified": false,
+  "publisher_bytes_sha256": null,
+  "readiness": false,
+  "all_midnight_versions_proven": false,
+  "numeric_daily_features_built": 0,
+  "fits": 0,
+  "scores": 0
+}
