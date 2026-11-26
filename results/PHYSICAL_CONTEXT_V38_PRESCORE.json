@@ -1,0 +1,23 @@
+{
+  "experiment_id": "EXP-20261126-046",
+  "tests_before_scores": 269,
+  "new_tests": 10,
+  "evaluations_planned": 6,
+  "baseline_controls": 2,
+  "eligible_sessions": 1551,
+  "parameters": 914,
+  "additional_parameters_initialized_zero": 192,
+  "physical_input_fields": ["span_atr", "high_barrier_atr", "low_barrier_atr"],
+  "same_real_skip_scalers_before_blank_mask": true,
+  "geometry_vectors_verified": 4082,
+  "geometry_scalar_values_verified": 12246,
+  "eligible_valid_geometry_rows": 1545,
+  "input_audit_sha256": "75ef146647ff3eb63737df2e5ae29a5b82e2427858123c6666cfc01eca73e6db",
+  "max_iterations": 2000,
+  "ridge_weight_coefficient": 10,
+  "seed": 271828,
+  "original045_models_refitted": false,
+  "results_not_calculated": true,
+  "final_test_opened": false,
+  "width_policy_unchanged": true
+}

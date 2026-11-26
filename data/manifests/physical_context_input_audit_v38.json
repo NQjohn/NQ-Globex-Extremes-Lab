@@ -1,0 +1,12 @@
+{
+  "feature_input": "data/processed/hourly_prefix_examples_v13.json",
+  "feature_input_sha256": "77dd967c8b5e68043ba8d3916a1c37d46514f7751d1e419e334829a12eeb2607",
+  "midnight_snapshots": 2065,
+  "valid_midnight_geometry_rows": 2041,
+  "eligible_valid_geometry_rows": 1545,
+  "invalid_geometry_rows": 0,
+  "source_rows_at_or_after2025": 0,
+  "new_predictive_scores_calculated": false,
+  "geometry_vectors_checked": 4082,
+  "geometry_scalar_values_checked": 12246
+}

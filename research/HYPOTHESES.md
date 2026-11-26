@@ -253,3 +253,5 @@ H-v36-temporal resultat044 : pas de gain robuste de chrono face a permutation, a
 H-v37-budget : le budget200 laisse167fits044 au plafond. Budget2000 unique, fige avant scores, teste diminution du risque d entrainement et des arrets par limite ; ne suppose ni optimum global ni gain predictif. Les121fits deja declares reussis doivent conserver sorties et comptes. Comparaison couverture045moins044 sur toutes1551seances, sans nouvelle grille ni alteration de044.
 
 H-v37-budget resultat045 : hypothese numerique soutenue (288succes declares,162objectifs reduits) mais aucune amelioration predictive. Le manque de convergence au budget200 ne suffit pas a expliquer la faible couverture. Pas de budget supplementaire sous045 ni changement de044.
+
+H-v38-physical : les24canaux du CNN ne codent ni largeur/ATR ni barrieres exactes. Tester leur contenu en comparant physical914 a blank914, pas une nouvelle information universelle :018/022 utilisent deja largeur/geometrie. L addition est lineaire au head, sans interactions ni monotonie imposees. Aucun gain suppose, aucune recherche de grille ou retuning apres scores.

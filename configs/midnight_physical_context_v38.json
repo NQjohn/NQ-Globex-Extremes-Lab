@@ -1,0 +1,83 @@
+{
+  "experiment_id": "EXP-20261126-046",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_PHYSICAL_CONTEXT_V38_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/hourly_prefix_examples_v13.json",
+  "feature_groups_file": "configs/hourly_prefix_feature_groups_v13.json",
+  "feature_manifest": "data/manifests/hourly_prefix_features_v13.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "geometry_baseline",
+      "geometry_blank",
+      "geometry_physical"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "914parameter matched blank/physical CNNs differ only by three known physical skip values",
+    "Extra192 head weights initializedzero, original722initialization preserved",
+    "Physical inputs already used in other model families; this tests an omission specific to the24input CNN",
+    "Linear skip head imposes neither geometric interactions nor width monotonicity",
+    "2000iteration budget retained without assuming convergence, no grid or automatic extension",
+    "Finite policy unchanged for all returned statuses, baseline prepared at every valid publication",
+    "Old045chronological722reference remains immutable and is not refitted",
+    "No sourcecache, architecture search or regularization retuning under046"
+  ],
+  "model_factories": {
+    "geometry_baseline": {
+      "module": "src.models.physical_context_v38",
+      "class": "PhysicalContextRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "geometry_blank": {
+      "module": "src.models.physical_context_v38",
+      "class": "PhysicalContextRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "geometry_physical": {
+      "module": "src.models.physical_context_v38",
+      "class": "PhysicalContextRectangle",
+      "kwargs": {
+        "kind": "physical"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "reference_experiment": "EXP-20261125-045",
+  "reference_experiment_sha256": "444b17666afbbcc3aa930013bd0ca6160a0c046cd7ae093b0a9414672c3d5487",
+  "reference_method": "budget_chronological__deviations",
+  "physical_context_input_audit": "data/manifests/physical_context_input_audit_v38.json",
+  "physical_context_input_audit_sha256": "75ef146647ff3eb63737df2e5ae29a5b82e2427858123c6666cfc01eca73e6db",
+  "frozen_source_sha256": {
+    "src/models/temporal_coverage_v36.py": "1bbd28b80d967e2cadc65bc81cc5a83af2d431e09e872c7b2a41b92070ddd92b",
+    "src/models/temporal_budget_v37.py": "45894549b7edc9454c6298c586066c2a689c1ba4d2c457b3944de0a9e3abe5c6"
+  }
+}

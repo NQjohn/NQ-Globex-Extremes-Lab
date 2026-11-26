@@ -20,13 +20,13 @@ def hits(rows):
         and r['lod_zone'][0]<=r['lod']<=r['lod_zone'][1]) for r in rows])
 
 
-def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual transport — v11',additional_references=None):
+def main(exp=EXP,stem='MIDNIGHT_HONEST_V11',title='Honest density and residual transport — v11',additional_references=None,report_date='25 novembre 2026'):
     run=read(f'results/{exp}.json'); audit=read(f'results/{exp}_VERIFICATION.json')
     refs={'W1':('EXP-20261125-013','leaf_forest__deviations'),
           'W2':('EXP-20261124-009','007_base')}
     refrows={wm:read(f'data/processed/{e}_midnight_{m}_{wm}_journal.json') for wm,(e,m) in refs.items()}
     lines=['# '+title,'',
-        f'25 novembre 2026. {len(run["config"]["methods_by_mode"]["midnight"])} méthodes figées avant scores, {len(run["results"])} évaluations, gel '+run['code_commit']+'.',
+        f'{report_date}. {len(run["config"]["methods_by_mode"]["midnight"])} méthodes figées avant scores, {len(run["results"])} évaluations, gel '+run['code_commit']+'.',
         'Toutes les 1551 séances 2019–2024 ; absences et 23 cibles inconnues comptent comme échecs.',
         'W1=50 points ; W2=50×ancre/27000 ; ticks 0,25. Test final 2025+ fermé.',
         'Même validation déjà consultée : résultats exploratoires, aucune activation en production.','',

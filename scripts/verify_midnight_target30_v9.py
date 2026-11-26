@@ -57,6 +57,7 @@ CONFIGS = {
     'EXP-20261125-043': 'configs/midnight_coverage_policy_v35.json',
     'EXP-20261125-044': 'configs/midnight_temporal_coverage_v36.json',
     'EXP-20261125-045': 'configs/midnight_temporal_budget_v37.json',
+    'EXP-20261126-046': 'configs/midnight_physical_context_v38.json',
 }
 TIME_FIELDS = (
     'temporal_fit_cutoff','temporal_fit_latest_end',
@@ -435,13 +436,34 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('046'):
+        for filename,digest in cfg['frozen_source_sha256'].items():assert sha(filename)==digest
+        assert sha('results/EXP-20261125-045.json')==cfg['reference_experiment_sha256']
+        assert cfg['reference_experiment']=='EXP-20261125-045'
+        assert sha(cfg['physical_context_input_audit'])==cfg['physical_context_input_audit_sha256']
+        geometry_audit=read(cfg['physical_context_input_audit'])
+        assert geometry_audit['feature_input_sha256']==manifest['feature_input_sha256']
+        physical_rows=[r for r in read(manifest['feature_input']) if r['mode']=='midnight']
+        assert len(physical_rows)==geometry_audit['midnight_snapshots']==2065
+        valid_geometry=[r for r in physical_rows if r['valid']]
+        assert len(valid_geometry)==geometry_audit['valid_midnight_geometry_rows']==2041
+        assert sum('2019-01-01'<=r['session']<='2024-12-31' for r in valid_geometry)==geometry_audit['eligible_valid_geometry_rows']==1545
+        for p in valid_geometry:
+            assert p['session']<'2025-01-01' and p['atr']>0
+            assert p['observed'][1]<=p['anchor']<=p['observed'][0]
+            for wm in ['W1','W2']:
+                val=np.array([np.floor(width(wm,p['anchor'])*4)/4/p['atr'],
+                    (p['observed'][0]-p['anchor'])/p['atr'],(p['anchor']-p['observed'][1])/p['atr']])
+                assert np.isfinite(val).all() and (val>=0).all()
+        assert geometry_audit['geometry_vectors_checked']==4082 and geometry_audit['geometry_scalar_values_checked']==12246
+        assert geometry_audit['invalid_geometry_rows']==geometry_audit['source_rows_at_or_after2025']==0
     if exp.endswith('041'):
         from scripts.audit_reference_inputs_v33 import reconstruct_audit
         assert sha(cfg['reference_input_audit'])==cfg['reference_input_audit_sha256']
         assert read(cfg['reference_input_audit'])==reconstruct_audit()
     expected_sessions = [r['session'] for r in eligible]
     snapshots = {r['session']: r for r in eligible}
-    temporal_references={wm:{r['session']:r for r in read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')} for wm in ['W1','W2']} if exp.endswith(('044','045')) else {}
+    temporal_references={wm:{r['session']:r for r in read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')} for wm in ['W1','W2']} if exp.endswith(('044','045','046')) else {}
     budget_references={(kind,wm):{r['session']:r for r in read(f'data/processed/EXP-20261125-044_midnight_temporal_{kind}__deviations_{wm}_journal.json')} for kind in ['chronological','permuted'] for wm in ['W1','W2']} if exp.endswith('045') else {}
     if exp.endswith('045'):
         assert cfg['reference_experiment']=='EXP-20261125-044'
@@ -536,11 +558,19 @@ def main(exp):
                 continue
             assert source['valid'], (context, 'forecast supplied to an ineligible input snapshot')
             published += 1
-            if exp.endswith(('044','045')):
-                kind=row['model_family'].removeprefix('budget_' if exp.endswith('045') else 'temporal_')
+            if exp.endswith(('044','045','046')):
+                if exp.endswith('046'):
+                    geometry_kind=row['model_family'].removeprefix('geometry_')
+                    assert row['physical_context_mode']==geometry_kind
+                    kind='baseline' if geometry_kind=='baseline' else 'chronological'
+                else:kind=row['model_family'].removeprefix('budget_' if exp.endswith('045') else 'temporal_')
                 assert row['temporal_method']==kind
                 if kind!='baseline':
-                    assert row['temporal_parameter_count']==722
+                    assert row['temporal_parameter_count']==(914 if exp.endswith('046') else 722)
+                    if exp.endswith('046'):
+                        assert row['temporal_optimizer_budget']==2000
+                        assert row['physical_context_fields']==['span_atr','high_barrier_atr','low_barrier_atr']
+                        assert row['physical_context_extra_weights_initialized_zero'] is True
                     if exp.endswith('045'):
                         assert row['temporal_optimizer_budget']==2000
                         assert row['temporal_budget_reference_experiment']=='EXP-20261125-044'
@@ -568,6 +598,14 @@ def main(exp):
                         assert scores.shape==(64,) and np.isfinite(scores).all() and (scores>=0).all() and (scores<=1).all()
                         action=int(np.argmax(scores))
                         assert action==row['temporal_selected_action'] and row['temporal_selected_score']==scores[action]
+                        if exp.endswith('046'):
+                            val=np.array([np.floor(width(wm,source['anchor'])*4)/4/source['atr'],
+                                (source['observed'][0]-source['anchor'])/source['atr'],
+                                (source['anchor']-source['observed'][1])/source['atr']])
+                            median=np.asarray(row['physical_context_skip_median']);scale=np.asarray(row['physical_context_skip_scale'])
+                            assert median.shape==scale.shape==(3,) and np.isfinite(median).all() and np.isfinite(scale).all() and (scale>0).all()
+                            skip=np.zeros(3) if geometry_kind=='blank' else (val-median)/scale
+                            assert np.allclose(row['physical_context_query_skip'],skip,rtol=0,atol=1e-12)
                         from src.models.coverage_policy_v35 import action_zones
                         hz,lz,cap=action_zones(source,wm,action)
                         assert row['hod_zone']==list(hz) and row['lod_zone']==list(lz) and row['width_cap']==cap
@@ -886,7 +924,7 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'coverage policy baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
-        if (exp.endswith('044') and model=='temporal_baseline__deviations') or (exp.endswith('045') and model=='budget_baseline__deviations'):
+        if (exp.endswith('044') and model=='temporal_baseline__deviations') or (exp.endswith('045') and model=='budget_baseline__deviations') or (exp.endswith('046') and model=='geometry_baseline__deviations'):
             previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
             assert len(previous)==len(rows)
             for old,new in zip(previous,rows):
@@ -894,7 +932,7 @@ def main(exp):
                     same_field(old,new,field,(exp,wm,'temporal coverage baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
-    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045')):
+    if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046')):
         assert len(controls) == 2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
