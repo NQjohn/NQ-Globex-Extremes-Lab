@@ -67,8 +67,10 @@ CONFIGS = {
     'EXP-20261126-053': 'configs/midnight_next_curve_v45.json',
     'EXP-20261126-054': 'configs/midnight_residual_curve_v46.json',
     'EXP-20261126-055': 'configs/midnight_intersession_gap_v47.json',
+    'EXP-20261126-056': 'configs/midnight_record_activity_v48.json',
 }
 TIME_FIELDS = (
+    'record_activity_source_latest','record_activity_available_at',
     'intersession_gap_prior_end','intersession_gap_current_start',
     'intersession_gap_source_latest','intersession_gap_available_at',
     'next_curve_source_latest','next_curve_source_available_at',
@@ -84,6 +86,8 @@ TIME_FIELDS = (
     'cross_asset_assumed_available_at',
 )
 SNAPSHOT_FIELDS = (
+    'record_activity_source_latest','record_activity_available_at',
+    'record_activity_observed_slots','record_activity_expected_slots','record_activity_reason',
     'intersession_gap_prior_session','intersession_gap_prior_contract',
     'intersession_gap_prior_end','intersession_gap_current_start',
     'intersession_gap_source_latest','intersession_gap_available_at',
@@ -167,6 +171,9 @@ def check_fences(row, cut, context):
 
 def verify_features(manifest):
     fm = read(manifest['feature_manifest'])
+    if normalized(manifest['feature_manifest'])=='data/manifests/record_activity_features_v48.json':
+        from scripts.audit_record_activity_v48 import verify_feature_lineage
+        return verify_feature_lineage(manifest,fm)
     if normalized(manifest['feature_manifest']) in ('data/manifests/intersession_gap_features_v47.json','data/manifests/intersession_gap_features_v47r1.json'):
         from scripts.audit_intersession_gap_v47 import verify_feature_lineage
         return verify_feature_lineage(manifest,fm)
@@ -482,6 +489,10 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('056'):
+        assert sha('src/models/record_activity_v48.py')==cfg['record_activity_model_sha256']
+        assert manifest['feature_input_sha256']==cfg['record_activity_feature_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['record_activity_manifest_sha256']
     if exp.endswith('055'):
         assert sha('src/models/intersession_gap_v47.py')==cfg['intersession_gap_model_sha256']
         assert manifest['feature_input_sha256']==cfg['intersession_gap_feature_sha256']
@@ -1168,6 +1179,13 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'intersession gap baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('056') and model=='activity_baseline__activity_context':
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,'record activity baseline parity'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
@@ -1178,6 +1196,7 @@ def main(exp):
     if exp.endswith('053'):assert len(controls)==2
     if exp.endswith('054'):assert len(controls)==2
     if exp.endswith('055'):assert len(controls)==2
+    if exp.endswith('056'):assert len(controls)==2
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}

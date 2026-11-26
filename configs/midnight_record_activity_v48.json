@@ -1,0 +1,87 @@
+{
+  "experiment_id": "EXP-20261126-056",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_RECORD_ACTIVITY_V48_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/record_activity_examples_v48.json",
+  "feature_groups_file": "configs/record_activity_feature_groups_v48.json",
+  "feature_manifest": "data/manifests/record_activity_features_v48.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "activity_context": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations",
+      "record_activity"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "activity_baseline",
+      "activity_blank",
+      "activity_quality",
+      "activity_values"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 percent joint coverage, never assumed result",
+    "All1551 eligible validation sessions retained; missing forecasts and23 unscorable targets count as failures",
+    "Final NQ test>=2025 closed and W1/W2 width caps unchanged",
+    "Historical ATR proxy, partly certified CME calendar and uncertified IV vintages inherited from v8",
+    "No independent validation guarantee, no production activation, no claim30 percent achieved",
+    "Kernel mass is not a calibrated probability; candidate search approximate",
+    "Retained OHLCV1s source record counts, never transaction counts, certified unique seconds, order flow or liquidity measurements",
+    "Fixed72complete current-prefix5m bars; absent bars never zero-filled; quality retains coverage and all missingness",
+    "Source footer and immutable parent hash verified before decoding only timestamp/availability/contract/printed_seconds, no price or volume columns",
+    "Original nominal bar-end availability, no certified receipt times and no added60second delay",
+    "Primary matched values minus quality, priorityW1 declared but bothcaps and all1551sessions reported",
+    "Activity branch closes after a negative result; no frequency/window/threshold/ratio or model-stage ablation",
+    "Two freezes before scores; source and feature lineage separately audited"
+  ],
+  "model_factories": {
+    "activity_baseline": {
+      "module": "src.models.record_activity_v48",
+      "class": "RecordActivityRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "activity_blank": {
+      "module": "src.models.record_activity_v48",
+      "class": "RecordActivityRectangle",
+      "kwargs": {
+        "kind": "blank"
+      }
+    },
+    "activity_quality": {
+      "module": "src.models.record_activity_v48",
+      "class": "RecordActivityRectangle",
+      "kwargs": {
+        "kind": "quality"
+      }
+    },
+    "activity_values": {
+      "module": "src.models.record_activity_v48",
+      "class": "RecordActivityRectangle",
+      "kwargs": {
+        "kind": "values"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "record_activity_feature_sha256": null,
+  "record_activity_manifest_sha256": null,
+  "record_activity_model_sha256": "9186d9639bea8b962306d710154cea9a27c562c595751929216a391f9fcfa9bc",
+  "feature_phase_a_freeze": null
+}

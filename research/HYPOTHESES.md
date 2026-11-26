@@ -299,3 +299,6 @@ H-v47 / EXP-20261126-055 before scores: signed same-contract intersession bounda
 
 
 H-v46 outcome: values269/96 versus quality270/91, ALL1551. W2 exploratory best96, four net over031 but interval includes zero; W1 under022. No robust main contrast and no independent confirmation. Bounded curve/stage branch closed, no field/lag/frequency/stage grid. Goal30 not achieved.
+
+
+H-v48 / EXP-20261126-056 before scores: OHLCV1s retained-record activity level and between5m concentration may add context beyond prices/volume. Fixed72complete current-contract bars at nominal availability; level=sum(n)/(72*300), concentration=72*sum(n*n)/sum(n)^2-1. Zero total level0/concentrationNone; missing bars never0. Fourfields availability/coverage/twovalues; baseline/blank/quality/values exact022Scott. Primary values-quality and W1 priority, bothcapsALL1551reported. Counts nottrades/uniquesecondcertification; possible overlapnativecoverage. Source+feature freezes, no windows/ratios/stage grids after negative.
