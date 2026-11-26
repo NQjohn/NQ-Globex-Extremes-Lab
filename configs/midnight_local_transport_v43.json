@@ -1,0 +1,79 @@
+{
+  "experiment_id": "EXP-20261126-051",
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "holdout_start": "2025-01-01",
+  "train_window": 504,
+  "min_train": 60,
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "protocol": "docs/MIDNIGHT_LOCAL_TRANSPORT_V43_PROTOCOL.md",
+  "promote_to_production": false,
+  "feature_input": "data/processed/market_math_examples_v8.json",
+  "feature_groups_file": "configs/market_math_feature_groups_v8.json",
+  "feature_manifest": "data/manifests/market_math_features_v8.json",
+  "resume_incident": null,
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "local_baseline",
+      "local_zero",
+      "local_loo"
+    ]
+  },
+  "limitations": [
+    "Midnight-only target30 joint coverage, never assumed result",
+    "All1551 eligible2019-2024 sessions retained; missing forecasts and23 unknown targets failures",
+    "Final NQ2025+closed, widths W1/W2 unchanged, no production",
+    "Historical ATR proxy, partly certified CME calendar and uncertified vintages inherited",
+    "Repeatedly consulted validation, exploratory scores and unadjusted selection intervals",
+    "Narrow new variant of previously tested residual transport, not first transport method",
+    "Original monthly support identity/order retained while positive scenario positions may change",
+    "Weights,stateprobabilities,neff unchanged; Scott variance/bandwidth/weightedgrid recomputed",
+    "Three fixed physical predictors standardized from originalmonthlyfit, never slidinghistorymisalignment",
+    "PerpointLOO otherweights normalized and neff>=20 frozenrankdeleteguard, ridge10 onslopes,interceptunpenalized",
+    "Sparsepoint slopezero bypasses logexp; numerical failure reverts entire state toidentity withoutclipping",
+    "LOO adjustment omits ownresponse but originalforest still trainedonclosed supportlabels, not fullyhonestdensity",
+    "Zero-slope is plumbing control identical tobaseline, not independent empirical evidence",
+    "Only one fixed predictor/ridge/threshold definition, no postscoretransport or covariate grid"
+  ],
+  "model_factories": {
+    "local_baseline": {
+      "module": "src.models.local_transport_v43",
+      "class": "LocalTransportRectangle",
+      "kwargs": {
+        "kind": "baseline"
+      }
+    },
+    "local_zero": {
+      "module": "src.models.local_transport_v43",
+      "class": "LocalTransportRectangle",
+      "kwargs": {
+        "kind": "zero"
+      }
+    },
+    "local_loo": {
+      "module": "src.models.local_transport_v43",
+      "class": "LocalTransportRectangle",
+      "kwargs": {
+        "kind": "loo"
+      }
+    }
+  },
+  "target_joint_coverage": 0.3,
+  "reference_experiment": "EXP-20261125-022",
+  "reference_experiment_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36",
+  "local_transport_model_sha256": "d3a062da855cc295d60ed8ea98e6d48579b486382290535028dc020dda82a5f4",
+  "reference_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28"
+}

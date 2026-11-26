@@ -1,0 +1,9 @@
+{
+  "experiment_id": "EXP-20261126-051",
+  "full_tests_before_scores": 360,
+  "new_model_and_audit_tests": 17,
+  "valid_midnight_geometries_checked": 2041,
+  "geometry_columns": 3,
+  "holdout_price_rows_read": 0,
+  "new_validation_coverage_calculated": false
+}

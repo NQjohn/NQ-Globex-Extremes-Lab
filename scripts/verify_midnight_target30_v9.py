@@ -62,6 +62,7 @@ CONFIGS = {
     'EXP-20261126-048': 'configs/midnight_state_calibration_v40.json',
     'EXP-20261126-049': 'configs/midnight_kernel_mixture_v41.json',
     'EXP-20261126-050': 'configs/midnight_prior_phase_v42.json',
+    'EXP-20261126-051': 'configs/midnight_local_transport_v43.json',
 }
 TIME_FIELDS = (
     'prior_phase_source_end','prior_phase_source_latest','prior_phase_available_at',
@@ -449,6 +450,14 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('051'):
+        assert sha('src/models/local_transport_v43.py')==cfg['local_transport_model_sha256']
+        assert cfg['reference_experiment']=='EXP-20261125-022'
+        assert sha('results/EXP-20261125-022.json')==cfg['reference_experiment_sha256']
+        assert sha('data/manifests/EXP-20261125-022.json')==cfg['reference_manifest_sha256']
+        source_manifest=read('data/manifests/EXP-20261125-022.json')
+        for source_journal in source_manifest['journals']:
+            assert sha(source_journal['file'])==source_journal['sha256']
     if exp.endswith('050'):
         assert sha('src/models/prior_phase_v42.py')==cfg['prior_phase_model_sha256']
         assert manifest['feature_input_sha256']==cfg['prior_phase_feature_sha256']
@@ -1070,11 +1079,24 @@ def main(exp):
                 for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
                     same_field(old,new,field,(exp,wm,'prior phase baseline parity'))
             controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('051') and model in ('local_baseline__deviations','local_zero__deviations'):
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            assert len(previous)==len(rows)==1551
+            for old,new in zip(previous,rows):
+                for field in ['session','hod_zone','lod_zone','width_cap','state_probabilities','state_climatology','predictive_rectangle_mass']:
+                    same_field(old,new,field,(exp,wm,model,'local transport identity control'))
+            controls.append(dict(model=model,width_model=wm,reference='EXP-20261125-022',parity='exact_zones_probabilities_climatology_and_mass'))
+        if exp.endswith('051'):
+            previous=read(f'data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_{wm}_journal.json')
+            for old,new in zip(previous,rows):
+                for field in ['session','state_probabilities','state_climatology','effective_support']:
+                    same_field(old,new,field,(exp,wm,model,'unchanged source state mass and neff'))
     assert seen == set(lookup)
     if exp.endswith(('015','032','033','034','035','036','037','038','039','040','041','042','043','044','045','046','047','048')):
         assert len(controls) == 2
     if exp.endswith('049'):assert len(controls)==4
     if exp.endswith('050'):assert len(controls)==2
+    if exp.endswith('051'):assert len(controls)==4
     if exp.endswith('033'):
         for wm in cfg['width_models']:
             variants={k:read(f'data/processed/{exp}_midnight_cross_{k}__fixed_context_{wm}_journal.json') for k in ['blank','availability','prices']}
@@ -1101,6 +1123,7 @@ def main(exp):
     if exp.endswith('048'):
         verification.update(state_archive_rows_verified=len(state_archive),state_archive_sha256=state_archive_sha,
             distinct_closed_calibration_selections_verified=len(state_selection_cache))
+    if exp.endswith('051'):verification['source_state_mass_and_effective_support_unchanged']=True
     path(f'results/{exp}_VERIFICATION.json').write_text(json.dumps(verification, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(verification, indent=2))
 
