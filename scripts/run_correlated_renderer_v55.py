@@ -2,6 +2,7 @@
 import hashlib
 import json
 import dataclasses
+import importlib.metadata
 from datetime import date, datetime
 import os
 from pathlib import Path
@@ -74,6 +75,11 @@ def preflight(config_path, freeze):
     cfg = json.loads(working)
     if cfg['implementation_only'] is not False:
         raise ValueError('Implementation phase cannot run')
+    if sys.version.split()[0] != cfg['python_version']:
+        raise ValueError('Frozen Python version differs')
+    for package, version in cfg['package_versions'].items():
+        if importlib.metadata.version(package) != version:
+            raise ValueError('Frozen package version differs: '+package)
     if (cfg['experiment_id'] != 'EXP-20261126-062' or cfg['holdout_start'] != '2025-01-01'
             or cfg['evaluation_start'] != '2019-01-01' or cfg['evaluation_end'] != '2024-12-31'
             or cfg['width_models'] != ['W1', 'W2'] or cfg['train_window'] != 504 or cfg['min_train'] != 60
@@ -91,6 +97,8 @@ def preflight(config_path, freeze):
         expected['feature_input']: cfg['feature_input_sha256'],
         expected['feature_manifest']: cfg['feature_manifest_sha256'],
         expected['feature_groups_file']: cfg['feature_groups_working_sha256'],
+        cfg['reference_manifest']: cfg['reference_manifest_sha256'],
+        **cfg['reference_journal_sha256'],
         **cfg['frozen_source_sha256'],
     }
     for path, digest in hashes.items():

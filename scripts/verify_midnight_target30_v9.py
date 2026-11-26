@@ -72,6 +72,7 @@ CONFIGS = {
     'EXP-20261126-058': 'configs/midnight_cpi_context_v51_frozen.json',
     'EXP-20261126-059': 'configs/midnight_prior_extrema_clock_v52.json',
     'EXP-20261126-060': 'configs/midnight_close_drawdown_v53.json',
+    'EXP-20261126-062': 'configs/midnight_correlated_renderer_v55.json',
 }
 TIME_FIELDS = (
     'close_drawdown_source_latest','close_drawdown_available_at',
@@ -537,6 +538,18 @@ def main(exp):
     assert sha(config_file) == manifest['config_sha256']
     assert normalized(cfg['feature_input']) == normalized(manifest['feature_input'])
     fm, eligible = verify_features(manifest)
+    if exp.endswith('062'):
+        assert cfg['implementation_only'] is False
+        assert cfg['methods_by_mode']['midnight']==['original022_identity','correlated_pearson']
+        assert cfg['train_window']==504 and cfg['min_train']==60
+        assert manifest['feature_input_sha256']==cfg['feature_input_sha256']
+        assert sha(cfg['feature_manifest'])==cfg['feature_manifest_sha256']
+        assert sha(cfg['feature_groups_file'])==cfg['feature_groups_working_sha256']
+        assert sha(cfg['reference_manifest'])==cfg['reference_manifest_sha256']
+        for journal_file,digest in cfg['reference_journal_sha256'].items():
+            assert sha(journal_file)==digest
+        for source_file,digest in cfg['frozen_source_sha256'].items():
+            assert sha(source_file)==digest
     if exp.endswith('060'):
         assert sha('src/models/close_drawdown_v53.py')==cfg['close_drawdown_model_sha256']
         assert manifest['feature_input_sha256']==cfg['close_drawdown_feature_sha256']

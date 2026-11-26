@@ -1,0 +1,330 @@
+{
+  "schema": "CORRELATED_RENDERER_V55_CONSTANT_AXIS_PREMARKET_INCIDENT",
+  "preserved_R0_commit": "a4459cf8724dc91542b4fa308c6dbfc3144a451b",
+  "R0_source_sha256": "cb2d3e0bbeb530b472df1b1db313fc1b571731a2875603d7e341aeef95f9b317",
+  "fixed_source_sha256": "17e287c16a0e285bc652803943672afc50c0342c8b224f3094608800cfa9e775",
+  "cause": "Exact constant means shifted by summation rounding yielded spurious centered variance/correlation.",
+  "fix": "Exact elementwise constant axis guard before moments; mathematical zero variance, no tolerance.",
+  "market_prices_read": 0,
+  "market_fits": 0,
+  "forecasts": 0,
+  "scores": 0,
+  "statistical_thresholds_changed": false,
+  "source_status": "pre-market engineering correction; prior source checkpoint preserved",
+  "additional_random_stream_reproduction": {
+    "rng": "numpy.default_rng",
+    "seed": 552,
+    "donor_counts_in_order": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "invented_constant_centers": [
+      0.1,
+      0.2
+    ],
+    "weights": "rng.random(n), normalize by sum; stream advances across n",
+    "records": [
+      {
+        "donors": 2,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 3,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 4,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 5,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 6,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 7,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 8,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 9,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 10,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 11,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 12,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 13,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 14,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 15,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 16,
+        "R0_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 17,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 18,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 19,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      },
+      {
+        "donors": 20,
+        "R0_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "independent_rho": 0.0
+      }
+    ]
+  },
+  "original_review_reproduction": {
+    "rng": "numpy.default_rng",
+    "seed": 552,
+    "donor_counts_in_order": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "invented_constant_centers": [
+      0.1,
+      0.2
+    ],
+    "weights": "rng.uniform(.1,1,n), normalize by sum; stream advances across n",
+    "records": [
+      {
+        "donors": 2,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 3,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 4,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 5,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 6,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 7,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 8,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 9,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 10,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 11,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 12,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 13,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 14,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 15,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 16,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 17,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 18,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 19,
+        "R0_producer_rho": 0.95,
+        "R0_independent_rho": 0.0,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      },
+      {
+        "donors": 20,
+        "R0_producer_rho": 0.0,
+        "R0_independent_rho": 0.95,
+        "fixed_producer_rho": 0.0,
+        "fixed_independent_rho": 0.0
+      }
+    ]
+  },
+  "provenance_correction": {
+    "preserved_initial_incident": "results/CORRELATED_RENDERER_V55_CONSTANT_AXIS_INCIDENT_R0.json",
+    "initial_incident_sha256": "2481d7bdc55696361ca1559448427bc760e9ba39c67acb285cd2c23ae206800b",
+    "note": "Initial incident used a valid additional rng.random stream; original reviewer case used uniform(.1,1,n). Both retained and explicitly distinguished."
+  }
+}

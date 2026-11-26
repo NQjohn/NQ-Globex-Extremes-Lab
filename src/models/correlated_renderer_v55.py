@@ -38,6 +38,10 @@ def weighted_rho(y, w):
     try:
         with np.errstate(over='raise', divide='raise', invalid='raise'):
             values, weights = y[mask], w[mask]
+            # Exact constant centers have mathematical variance zero even if
+            # summation roundoff shifts their weighted mean by one ULP.
+            if np.all(values[:, 0] == values[0, 0]) or np.all(values[:, 1] == values[0, 1]):
+                return 0., mask
             q = weights / weights.sum()
             center = np.sum(values*q[:, None], axis=0)
             centered = values-center

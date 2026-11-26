@@ -62,3 +62,20 @@ def test_implementation_gate_rejects_before_feature_access(tmp_path, monkeypatch
     monkeypatch.setattr(transport.subprocess, 'check_output', lambda *a, **k: path.read_bytes())
     with pytest.raises(ValueError, match='Implementation phase'):
         transport.preflight(relative, 'invented')
+
+
+@pytest.mark.parametrize('which', ['python', 'package'])
+def test_environment_mismatch_stops_before_any_source_or_feature_access(tmp_path, monkeypatch, which):
+    relative = 'configs/midnight_correlated_renderer_v55.json'
+    path = tmp_path/relative
+    path.parent.mkdir()
+    config = {'implementation_only': False, 'python_version': transport.sys.version.split()[0],
+              'package_versions': {'invented-package': 'frozen-version'}}
+    if which == 'python':
+        config['python_version'] = '0.0.0'
+    path.write_text(json.dumps(config), encoding='utf-8')
+    monkeypatch.setattr(transport, 'ROOT', tmp_path)
+    monkeypatch.setattr(transport.subprocess, 'check_output', lambda *a, **k: path.read_bytes())
+    monkeypatch.setattr(transport.importlib.metadata, 'version', lambda name: 'different-version')
+    with pytest.raises(ValueError, match='Frozen Python|Frozen package'):
+        transport.preflight(relative, 'invented')

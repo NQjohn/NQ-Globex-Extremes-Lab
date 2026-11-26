@@ -1,12 +1,23 @@
 {
   "experiment_id": "EXP-20261126-062",
-  "implementation_only": true,
+  "implementation_only": false,
+  "python_version": "3.12.10",
+  "package_versions": {
+    "numpy": "2.5.0",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.3",
+    "threadpoolctl": "3.6.0"
+  },
   "evaluation_start": "2019-01-01",
   "evaluation_end": "2024-12-31",
   "holdout_start": "2025-01-01",
   "train_window": 504,
   "min_train": 60,
-  "width_models": ["W1", "W2"],
+  "width_models": [
+    "W1",
+    "W2"
+  ],
   "target_joint_coverage": 0.3,
   "expected_all_eligible_sessions": 1551,
   "protocol": "docs/CORRELATED_RENDERER_V55_STATISTICAL_PROTOCOL.md",
@@ -19,15 +30,47 @@
   "feature_input_sha256": "0b303451b411f185df27ad3439529ae2e7949ad9befde25b568af6f3a51dc0c4",
   "feature_manifest_sha256": "9d0692c09610c80954a25bcb8496ef555916cfaf8f8f0e6553091e5eb2b8a06f",
   "feature_groups_working_sha256": "f92def588ba2793af755534887999daea38334fe11972bd7c751f2e243309df9",
-  "feature_sets": {"deviations": ["base", "market", "external", "path", "liquidity", "deviations"]},
-  "methods_by_mode": {"midnight": ["original022_identity", "correlated_pearson"]},
+  "reference_manifest": "data/manifests/EXP-20261125-022.json",
+  "reference_manifest_sha256": "39c3f6f69410462320f769fed30228cec362a551d967439dd03529771c37ce28",
+  "reference_journal_sha256": {
+    "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W1_journal.json": "6c20d7382355bf7d6d1412f54e470e4a372a555210f9f247d4c882ae505fcbb3",
+    "data/processed/EXP-20261125-022_midnight_smooth_scott__deviations_W2_journal.json": "4f5d4998538ae4550dac790692fdcd4ef2692158d7ccb5d2befbdfa841e64904"
+  },
+  "feature_sets": {
+    "deviations": [
+      "base",
+      "market",
+      "external",
+      "path",
+      "liquidity",
+      "deviations"
+    ]
+  },
+  "methods_by_mode": {
+    "midnight": [
+      "original022_identity",
+      "correlated_pearson"
+    ]
+  },
   "model_factories": {
-    "original022_identity": {"module": "src.models.correlated_renderer_v55", "class": "CorrelatedRendererV55", "kwargs": {"correlated": false}},
-    "correlated_pearson": {"module": "src.models.correlated_renderer_v55", "class": "CorrelatedRendererV55", "kwargs": {"correlated": true}}
+    "original022_identity": {
+      "module": "src.models.correlated_renderer_v55",
+      "class": "CorrelatedRendererV55",
+      "kwargs": {
+        "correlated": false
+      }
+    },
+    "correlated_pearson": {
+      "module": "src.models.correlated_renderer_v55",
+      "class": "CorrelatedRendererV55",
+      "kwargs": {
+        "correlated": true
+      }
+    }
   },
   "resume_incident": null,
   "limitations": [
-    "Implementation only until separate reviewed final source/config freeze and preflight",
+    "Execution allowed only after final source/config freeze, remote verification and strict hash preflight",
     "One weighted state3 Pearson contrast clipped to +/-0.95; no rho or bandwidth grid",
     "Positive quadrant truncation changes marginal laws; original paired centers already encode dependence",
     "Original022 support, state masses, Scott diagonal scales, grids, tick projection and caps preserved",
@@ -37,5 +80,45 @@
     "Reused exploratory validation; inherited ATR proxy, partly certified calendar and IV vintage limitations",
     "Final NQ2025+ closed; no production; 30percent is a target never an assumed result",
     "Negative experiment closes this branch without parameter tuning"
-  ]
+  ],
+  "implementation_checkpoint": "a4459cf8724dc91542b4fa308c6dbfc3144a451b",
+  "numerical_statistical_freeze": "ff0a4c2f1f3f0d1dab0d9d0328c7a879c6acf2c4",
+  "frozen_source_sha256": {
+    "src/models/correlated_renderer_v55.py": "17e287c16a0e285bc652803943672afc50c0342c8b224f3094608800cfa9e775",
+    "src/models/smooth_rectangle_v12.py": "ca1a90e93a4a36b44f27a344326f9a0da02d01c1f5e2ec4ec7c1308d811834d6",
+    "src/models/extension_distributions.py": "996b5d76eba505df23d54ce5a3fff3e76ab1a36aa3c4244ce8e22534bd0640d1",
+    "src/models/indicator_research.py": "8e0ffb27068673f0fea12c6103b263775160a0dc01a4cc9a4e2215eee18f9690",
+    "src/models/market_math.py": "02de7c7b420885c029d26583c7f2bf1a22fa6f839a4334373f074842936f1d08",
+    "src/numerics/correlated_selection_v55.py": "924d2062101eb54a865b22a2bce5864803355a02e5de934ea728b3ef517e0a83",
+    "src/numerics/correlated_kernel_v55.py": "121aba0d62f5fcfd1fb9c608b1b12fd55e99bc33e92d6eb102382b847f225940",
+    "src/numerics/correlated_kernel_v55r1.py": "6e7d00aed4f57017fbff0037170271611dd697c25ad6fa6cc6f904d6ddcb8ac0",
+    "src/prediction/zones.py": "dec98d3519a91ed6defdbcfbdc0ea7f6a89043ccb16019bf8a895f96523221b3",
+    "src/prediction/store.py": "3ca981643de8c19b552e41f57fad0c16ef40d34174a2ea2d1cfa6f2908c0ae9a",
+    "src/prediction/weighted_rectangle.py": "657bd446d59747337ffabba348438616b2eb2040451c815d45c253fb6bd688ba",
+    "src/evaluation/metrics.py": "1264fadf6427b10bb1927cb8fa2c2433a7f11382cbf7060c3b0f48a0afb0e5b4",
+    "src/cli.py": "e009c9177d77218535a8fc2cc51c3134571c9ac43d72102eada68b0d19d65a1d",
+    "experiments/run_extensions_v7.py": "59838b213ba55327142ccae5d22bf57dba506d96e42dd18f0a56045c53558b49",
+    "scripts/run_correlated_renderer_v55.py": "eea6c263d9bd9ae0486f021b016c75091f014990b1f06de94394518fd70ba57e",
+    "scripts/audit_correlated_renderer_v55.py": "df8a3ac2cee75818b91dfb45a69c210e8a7eee8b67db116b86bbdc1b9c75c8e0",
+    "scripts/verify_midnight_target30_v9.py": "314b5adc9e7df582afe668507315636cf51e1748114a10c5f0237a1e97a12f2e",
+    "tests/test_correlated_renderer_v55.py": "52dbf9f7c29010e886ba5f93ad910a9a24a71cfb21949566284688c982e32059",
+    "tests/test_correlated_renderer_transport_v55.py": "fe3a911788e60c59195550e65ef1bc71da0d616d7f81d5a3df8ac188d78e15bc",
+    "tests/test_audit_correlated_renderer_v55.py": "c55aaf9f1261dc1d0347f3299710fad0a6dcc49c939839597fe8d66d3a16ceb5",
+    "tests/test_correlated_selection_v55.py": "6376d6c9a72f1862841582f5f2adb0225168337c1cfa618a5ba0b0d8c12cd15d",
+    "tests/test_correlated_kernel_v55.py": "cb58deab01f547fbf8060707f51d71278b0050223db8f353beb770410637549b",
+    "tests/test_correlated_kernel_v55r1.py": "97e9637b31dd02d822250f2bd02412b342b014cac9bc032da6b2a68a0d15d291",
+    "docs/CORRELATED_KERNEL_SELECTION_V55_PROTOCOL.md": "94d41f03f44834bf7e048421e442e33583987c2ad189292fa8f3f026fed97cd3",
+    "docs/CORRELATED_KERNEL_SELECTION_V55_INDEPENDENT_REVIEW.md": "5a2214eb3a9be4497efc27eab2f07ea40322ef34448cd9750e1f7abc64874b64",
+    "docs/CORRELATED_KERNEL_NUMERICS_V55R1.md": "4642a94ffe52dbcbd0a5a167a72db605f7aba3253f5a09671bc4fc76f4547ec9",
+    "docs/CORRELATED_KERNEL_V55R1_INDEPENDENT_REVIEW.md": "49514a7aa97d9b387d94314d6729b3afaf40e36f58fbff96c518427b147f8f8c",
+    "docs/CORRELATED_RENDERER_V55_STATISTICAL_PROTOCOL.md": "86d7125906f2c10bec2b374f6d5b92be7374e4b8d1fc42177b31b7e470fb48d3",
+    "docs/CORRELATED_RENDERER_V55_AUDIT_PROTOCOL.md": "41e676e5e88939ab90ebf6aa24d3c467a31a4f45b08359225c37bef0400d4e23",
+    "docs/CORRELATED_RENDERER_V55_INDEPENDENT_REVIEW.md": "bb5e81d01ca53df87f8befdec5f10f115688d26937d25a85d59327a8daadaa56",
+    "docs/CORRELATED_RENDERER_V55_AUDITOR_REVIEW.md": "ac860e8af591bc0df4f6f7666dcf5d305af2eebfa815ace3dd89a818e4959ced",
+    "docs/CORRELATED_RENDERER_V55_IMPLEMENTATION.md": "eb3f5ab81dbed665f8fc3ea2cb9e4c86824448f35c03ffcf1d1681af43b97bce",
+    "docs/CORRELATED_RENDERER_V55_FINAL_FREEZE.md": "4536a0ddf9bd2d1e7224f3ce56585bb9d6de13bd2c8d933be94ff0ff70b8e72b",
+    "results/CORRELATED_RENDERER_V55_CONSTANT_AXIS_INCIDENT.json": "2790ba1914a95d6cc9202f0eb2dd09d37ee1a96968b509e1d1ade1fff1f9dd3a",
+    "results/CORRELATED_RENDERER_V55_CONSTANT_AXIS_INCIDENT_R0.json": "b14475cf4373aba00572ce7f8921afa95af394a16b996baf6cfdbbda441c6bf6"
+  },
+  "final_freeze_protocol": "docs/CORRELATED_RENDERER_V55_FINAL_FREEZE.md"
 }

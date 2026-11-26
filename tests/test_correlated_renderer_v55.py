@@ -224,3 +224,27 @@ def test_tiny_negative_original_atom_preserved_without_clipping(correlated):
     assert np.array_equal(audit['state_probabilities'], p[2])
     spec = legacy_spec(y, p[1], c, 'W1')[0]
     assert np.all(spec.means > 1e-9)
+
+
+@pytest.mark.parametrize('axis',['x','y','both'])
+@pytest.mark.parametrize('stream',['original_uniform','additional_random'])
+def test_exact_constant_axis_nonuniform_seed552_never_spurious_correlation(axis,stream):
+    rng=np.random.default_rng(552)
+    for n in range(2,21):
+        weights=rng.uniform(.1,1,n) if stream=='original_uniform' else rng.random(n)
+        weights/=weights.sum()
+        values=np.tile([.1,.2],(n,1))
+        if axis=='x':values[:,1]=np.linspace(.1,.9,n)
+        elif axis=='y':values[:,0]=np.linspace(.1,.9,n)
+        assert weighted_rho(values,weights)[0]==0.
+
+
+def test_nonconstant_pearson_operations_unchanged_by_exact_axis_guard():
+    rng=np.random.default_rng(552)
+    for n in range(2,21):
+        values=rng.uniform(.1,2.,(n,2));weights=rng.random(n);weights/=weights.sum()
+        q=weights/weights.sum();center=np.sum(values*q[:,None],axis=0)
+        delta=values-center;variance=np.sum(q[:,None]*delta**2,axis=0)
+        covariance=np.sum(q*delta[:,0]*delta[:,1])
+        original=float(np.clip(covariance/np.sqrt(variance[0])/np.sqrt(variance[1]),-.95,.95))
+        assert weighted_rho(values,weights)[0]==original
