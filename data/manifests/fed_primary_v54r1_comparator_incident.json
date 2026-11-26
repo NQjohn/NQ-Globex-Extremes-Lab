@@ -1,0 +1,16 @@
+{
+  "schema": "FED_V54R1_COMPARATOR_INCIDENT",
+  "initial_attempts": 75,
+  "initial_accepted": 45,
+  "initial_failed": 30,
+  "failure": "Earlier accepted semantic parity mismatch",
+  "observed_difference_keys": [
+    "initial_admissible_at_if_proven"
+  ],
+  "normalization": "Only declared datetime field ISO T separator to space; exact instant/date retained. No other fields changed.",
+  "source_or_parser_modified": false,
+  "raw_captures_modified": false,
+  "first_outputs_preserved_suffix": "_R0.json",
+  "new_outputs_suffix": "_comparator_R2.json",
+  "readiness": false
+}

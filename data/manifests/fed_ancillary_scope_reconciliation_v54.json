@@ -1,0 +1,3421 @@
+{
+  "schema": "FED_ANCILLARY_SCOPE_RECONCILIATION_V54",
+  "review_date": "2026-11-26",
+  "phase": "metadata_scope_only",
+  "source_contract": {
+    "path": "docs/FED_POLICY_PIT_SOURCE_CONTRACT_V54.md",
+    "sha256": "13c43b1b9721eb2e6e3e4f7145b48bafe682cbd355506d667e3f464c0fbd7c19"
+  },
+  "input_inventory_hashes": [
+    {
+      "path": "data/manifests/fed_statement_url_inventory_2016_2019_v54.json",
+      "sha256": "79f89ca62b5c8794bd5f0087e6f51c7ac7994df55a79e229c7dd17dd519b54e4"
+    },
+    {
+      "path": "data/manifests/fed_statement_url_inventory_2020_2024_v54.json",
+      "sha256": "eccd68c2102000591961a374d3d1060ccfafb78a2e116a003781258ee6175cd0"
+    }
+  ],
+  "statement_notice_input_hashes": [
+    {
+      "path": "data/manifests/fed_primary_extraction_2016_2019_v54.json",
+      "sha256": "b375bbb403a313202d49560964ab89c89c7c9c78093baa3637acf18df190e4b5"
+    },
+    {
+      "path": "data/manifests/fed_primary_extraction_2020_2024_v54.json",
+      "sha256": "b5f6caeb601d6ac8c0b25a876d9a8b334131c5ce07c39cbe19276f325bf15c90"
+    }
+  ],
+  "readiness": false,
+  "global_source_gate": false,
+  "required_midnights": 2065,
+  "global_policy": "Unknown required version/change-age/source proof holds whole candidate; no retrospective day mask, deletion or partial-year substitution",
+  "dated_content_assumption": "Conditional historical-dated-content documentary assumption only; not immutable publisher bytes, historical receipts or exhaustive absence",
+  "counts": {
+    "early_url_observations": 5,
+    "late_index_observations": 28,
+    "late_search_observations": 5,
+    "reconciled_requested_observations": 38,
+    "requested_observation_categories": {
+      "implementation_framework_and_balance_sheet_normalization": 1,
+      "balance_sheet_normalization": 4,
+      "longer_run_goals_strategy": 6,
+      "sep_projection_release": 19,
+      "repo_facility_implementation": 2,
+      "ethics_investment_trading_rules": 2,
+      "liquidity_swap_facility": 2,
+      "fima_repo_facility": 1,
+      "liquidity_facility_extension": 1
+    },
+    "late_sep_index_entries": 19,
+    "sep_entries_without_direct_body_or_actual_href": 18,
+    "positive_scope_body_captures": 23,
+    "complete_rendered_body_captures": 23,
+    "exact_search_capture_wrappers": 4,
+    "minutes_scope_excerpt_wrappers": 1,
+    "supplemental_early_index_observations": 10,
+    "main_statement_captures_notice_reviewed": 75,
+    "main_statement_notice_lines": 148
+  },
+  "requested_observations": [
+    {
+      "id": "early_url_1",
+      "origin": "early5",
+      "source_date": "2019-01-30",
+      "title": "Federal Reserve Board - Statement Regarding Monetary Policy Implementation and Balance Sheet Normalization",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130c.htm?mod=article_inline",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130c.htm",
+      "canonicalization": "tracking_query_removed_from_observed_path",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "body_evidence_id": "monetary20190130c",
+      "source_category": "implementation_framework_and_balance_sheet_normalization",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_url_2",
+      "origin": "early5",
+      "source_date": "2019-03-20",
+      "title": "Balance Sheet Normalization Principles and Plans",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20190320c1.pdf",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20190320c1.pdf",
+      "canonicalization": "none",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "body_evidence_id": "monetary20190320c1",
+      "source_category": "balance_sheet_normalization",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_url_3",
+      "origin": "early5",
+      "source_date": "2016-01-27",
+      "title": "Federal Reserve Board - Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127b.htm",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127b.htm",
+      "canonicalization": "none",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata.tool.json",
+      "body_evidence_id": "monetary20160127b",
+      "source_category": "longer_run_goals_strategy",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_url_4",
+      "origin": "early5",
+      "source_date": "2017-06-14",
+      "title": "Federal Reserve Board - FOMC issues addendum to the Policy Normalization Principles and Plans",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614c.htm",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614c.htm",
+      "canonicalization": "none",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata_final.tool.json",
+      "body_evidence_id": "monetary20170614c",
+      "source_category": "balance_sheet_normalization",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_url_5",
+      "origin": "early5",
+      "source_date": "2018-01-31",
+      "title": "Federal Reserve Board - Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131b.htm",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131b.htm",
+      "canonicalization": "none",
+      "discovery_capture": "data/raw/public_fed_v54/inventory_2016_2019/ancillary_metadata_final.tool.json",
+      "body_evidence_id": "monetary20180131b",
+      "source_category": "longer_run_goals_strategy",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_1",
+      "origin": "late28index",
+      "source_date": "2020-12-16",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 15-16 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2020-press-fomc.htm",
+      "index_locator": 13,
+      "index_link_id": 3,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2020-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "62e24e622228c53970ecf809e2804b3319ef1af0d6efd19bff0c16c62c6f8a97",
+      "index_string_sha256": "49275d56ecd01a09cc7b3d5da9a56927b09f6c5454e4e9ef366ce9ef1679fff1",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_2",
+      "origin": "late28index",
+      "source_date": "2020-09-16",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2020-press-fomc.htm",
+      "index_locator": 30,
+      "index_link_id": 6,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2020-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "62e24e622228c53970ecf809e2804b3319ef1af0d6efd19bff0c16c62c6f8a97",
+      "index_string_sha256": "49275d56ecd01a09cc7b3d5da9a56927b09f6c5454e4e9ef366ce9ef1679fff1",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_3",
+      "origin": "late28index",
+      "source_date": "2020-06-10",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the June 9-10 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2020-press-fomc.htm",
+      "index_locator": 48,
+      "index_link_id": 9,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2020-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "62e24e622228c53970ecf809e2804b3319ef1af0d6efd19bff0c16c62c6f8a97",
+      "index_string_sha256": "49275d56ecd01a09cc7b3d5da9a56927b09f6c5454e4e9ef366ce9ef1679fff1",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_4",
+      "origin": "late28index",
+      "source_date": "2021-12-15",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 14-15 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "index_locator": 13,
+      "index_link_id": 3,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2021-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "30db8b7ebfd8d9674b8d83cdb5580e153bfcefde155ac9828296f6f95b8f9006",
+      "index_string_sha256": "29185a00528f8a19c52f78deb711685aee0609b635481c60d4d9357412d0beda",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_5",
+      "origin": "late28index",
+      "source_date": "2021-09-22",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 21-22 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "index_locator": 30,
+      "index_link_id": 6,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2021-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "30db8b7ebfd8d9674b8d83cdb5580e153bfcefde155ac9828296f6f95b8f9006",
+      "index_string_sha256": "29185a00528f8a19c52f78deb711685aee0609b635481c60d4d9357412d0beda",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_6",
+      "origin": "late28index",
+      "source_date": "2021-07-28",
+      "title": "Statement Regarding Repurchase Agreement Arrangements",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "index_locator": 42,
+      "index_link_id": 8,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2021-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "30db8b7ebfd8d9674b8d83cdb5580e153bfcefde155ac9828296f6f95b8f9006",
+      "index_string_sha256": "29185a00528f8a19c52f78deb711685aee0609b635481c60d4d9357412d0beda",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20210728b",
+      "source_category": "repo_facility_implementation",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_7",
+      "origin": "late28index",
+      "source_date": "2021-06-16",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the June 15-16 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "index_locator": 53,
+      "index_link_id": 10,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2021-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "30db8b7ebfd8d9674b8d83cdb5580e153bfcefde155ac9828296f6f95b8f9006",
+      "index_string_sha256": "29185a00528f8a19c52f78deb711685aee0609b635481c60d4d9357412d0beda",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_8",
+      "origin": "late28index",
+      "source_date": "2021-03-17",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the March 16-17 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "index_locator": 71,
+      "index_link_id": 13,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2021-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "30db8b7ebfd8d9674b8d83cdb5580e153bfcefde155ac9828296f6f95b8f9006",
+      "index_string_sha256": "29185a00528f8a19c52f78deb711685aee0609b635481c60d4d9357412d0beda",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_9",
+      "origin": "late28index",
+      "source_date": "2021-01-27",
+      "title": "Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "index_locator": 76,
+      "index_link_id": 14,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2021-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "30db8b7ebfd8d9674b8d83cdb5580e153bfcefde155ac9828296f6f95b8f9006",
+      "index_string_sha256": "29185a00528f8a19c52f78deb711685aee0609b635481c60d4d9357412d0beda",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20210127b",
+      "source_category": "longer_run_goals_strategy",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_10",
+      "origin": "late28index",
+      "source_date": "2022-12-14",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 13-14 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 13,
+      "index_link_id": 3,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_11",
+      "origin": "late28index",
+      "source_date": "2022-09-21",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 20-21 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 30,
+      "index_link_id": 6,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_12",
+      "origin": "late28index",
+      "source_date": "2022-06-15",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the June 14-15 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 48,
+      "index_link_id": 9,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_13",
+      "origin": "late28index",
+      "source_date": "2022-05-04",
+      "title": "Plans for Reducing the Size of the Federal Reserve's Balance Sheet",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 59,
+      "index_link_id": 11,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20220504b",
+      "source_category": "balance_sheet_normalization",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_14",
+      "origin": "late28index",
+      "source_date": "2022-03-16",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the March 15-16 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 71,
+      "index_link_id": 13,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_15",
+      "origin": "late28index",
+      "source_date": "2022-02-18",
+      "title": "FOMC formally adopts comprehensive new rules for investment and trading activity",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 77,
+      "index_link_id": 14,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220218a.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20220218a",
+      "source_category": "ethics_investment_trading_rules",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_16",
+      "origin": "late28index",
+      "source_date": "2022-01-26",
+      "title": "Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 88,
+      "index_link_id": 16,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20220126b",
+      "source_category": "longer_run_goals_strategy",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_17",
+      "origin": "late28index",
+      "source_date": "2022-01-26",
+      "title": "Principles for Reducing the Size of the Federal Reserve's Balance Sheet",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "index_locator": 94,
+      "index_link_id": 17,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2022-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "f010bd5ee87dbb64e922cd71a6401abf375d3ae43b90965691d6a08020e59633",
+      "index_string_sha256": "bf0dc943fbc311a28ef1a24ba9572eaba31844866563e9b276d7163a4a405ba0",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126c.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20220126c",
+      "source_category": "balance_sheet_normalization",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_18",
+      "origin": "late28index",
+      "source_date": "2023-12-13",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 12-13 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2023-press-fomc.htm",
+      "index_locator": 13,
+      "index_link_id": 3,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2023-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "b01e1aee9e3976317e861e93700b9f91d5848e5a0e4fb1d32c112bcbbead0b4e",
+      "index_string_sha256": "7ba89ab915ec97c970d6be358f9d2fe9083bc3c50f058d59577657e1c3ac90fa",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_19",
+      "origin": "late28index",
+      "source_date": "2023-09-20",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 19-20 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2023-press-fomc.htm",
+      "index_locator": 30,
+      "index_link_id": 6,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2023-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "b01e1aee9e3976317e861e93700b9f91d5848e5a0e4fb1d32c112bcbbead0b4e",
+      "index_string_sha256": "7ba89ab915ec97c970d6be358f9d2fe9083bc3c50f058d59577657e1c3ac90fa",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_20",
+      "origin": "late28index",
+      "source_date": "2023-06-14",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the June 13-14 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2023-press-fomc.htm",
+      "index_locator": 48,
+      "index_link_id": 9,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2023-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "b01e1aee9e3976317e861e93700b9f91d5848e5a0e4fb1d32c112bcbbead0b4e",
+      "index_string_sha256": "7ba89ab915ec97c970d6be358f9d2fe9083bc3c50f058d59577657e1c3ac90fa",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_21",
+      "origin": "late28index",
+      "source_date": "2023-03-22",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the March 21-22 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2023-press-fomc.htm",
+      "index_locator": 65,
+      "index_link_id": 12,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2023-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "b01e1aee9e3976317e861e93700b9f91d5848e5a0e4fb1d32c112bcbbead0b4e",
+      "index_string_sha256": "7ba89ab915ec97c970d6be358f9d2fe9083bc3c50f058d59577657e1c3ac90fa",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_22",
+      "origin": "late28index",
+      "source_date": "2023-02-01",
+      "title": "Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2023-press-fomc.htm",
+      "index_locator": 77,
+      "index_link_id": 14,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2023-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "b01e1aee9e3976317e861e93700b9f91d5848e5a0e4fb1d32c112bcbbead0b4e",
+      "index_string_sha256": "7ba89ab915ec97c970d6be358f9d2fe9083bc3c50f058d59577657e1c3ac90fa",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20230201b",
+      "source_category": "longer_run_goals_strategy",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_23",
+      "origin": "late28index",
+      "source_date": "2024-12-18",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 17-18 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "index_locator": 13,
+      "index_link_id": 3,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2024-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "1550be90ed2dbf50e3930d77015b3699fd7d8fa56fe387276c3ecf5dbda1ffde",
+      "index_string_sha256": "704c80eec8b672bc8653f7908e5ca2e2d246a7c62ed491af245ef3808a396df1",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20241218b",
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_24",
+      "origin": "late28index",
+      "source_date": "2024-09-18",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 17-18 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "index_locator": 30,
+      "index_link_id": 6,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2024-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "1550be90ed2dbf50e3930d77015b3699fd7d8fa56fe387276c3ecf5dbda1ffde",
+      "index_string_sha256": "704c80eec8b672bc8653f7908e5ca2e2d246a7c62ed491af245ef3808a396df1",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_25",
+      "origin": "late28index",
+      "source_date": "2024-06-12",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the June 11-12 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "index_locator": 48,
+      "index_link_id": 9,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2024-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "1550be90ed2dbf50e3930d77015b3699fd7d8fa56fe387276c3ecf5dbda1ffde",
+      "index_string_sha256": "704c80eec8b672bc8653f7908e5ca2e2d246a7c62ed491af245ef3808a396df1",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_26",
+      "origin": "late28index",
+      "source_date": "2024-03-20",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the March 19-20 FOMC meeting",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "index_locator": 65,
+      "index_link_id": 12,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2024-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "1550be90ed2dbf50e3930d77015b3699fd7d8fa56fe387276c3ecf5dbda1ffde",
+      "index_string_sha256": "704c80eec8b672bc8653f7908e5ca2e2d246a7c62ed491af245ef3808a396df1",
+      "canonical_url": null,
+      "url_not_invented": true,
+      "body_evidence_id": null,
+      "source_category": "sep_projection_release",
+      "scope_evidence": "Positive dated official index title identifying economic projections; official SEP methodology and captured representative notice distinguish projections from decisions",
+      "body_not_fetched": true,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_27",
+      "origin": "late28index",
+      "source_date": "2024-01-31",
+      "title": "Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "index_locator": 77,
+      "index_link_id": 14,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2024-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "1550be90ed2dbf50e3930d77015b3699fd7d8fa56fe387276c3ecf5dbda1ffde",
+      "index_string_sha256": "704c80eec8b672bc8653f7908e5ca2e2d246a7c62ed491af245ef3808a396df1",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131b.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20240131b",
+      "source_category": "longer_run_goals_strategy",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_index_28",
+      "origin": "late28index",
+      "source_date": "2024-01-31",
+      "title": "Federal Open Market Committee announces updates that further enhance its policy on investment and trading",
+      "source_index": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "index_locator": 82,
+      "index_link_id": 15,
+      "index_capture": "data/raw/public_fed_v54/inventory_2020_2024/2024-press-fomc.web_L0.tool.json",
+      "index_wrapper_sha256": "1550be90ed2dbf50e3930d77015b3699fd7d8fa56fe387276c3ecf5dbda1ffde",
+      "index_string_sha256": "704c80eec8b672bc8653f7908e5ca2e2d246a7c62ed491af245ef3808a396df1",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131c.htm",
+      "url_not_invented": true,
+      "body_evidence_id": "monetary20240131c",
+      "source_category": "ethics_investment_trading_rules",
+      "scope_evidence": "positive_primary_body",
+      "body_not_fetched": false,
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_search_1",
+      "origin": "late5search",
+      "title": "Federal Reserve Board - Federal Reserve announces the establishment of temporary U.S. dollar liquidity arrangements with other central banks",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200319b.htm?item=817FBEFC-A8DD-42A1-8B5F-BA1D13AA2105",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200319b.htm",
+      "canonicalization": "tracking_query_removed_from_observed_path",
+      "source_date": "2020-03-19",
+      "body_evidence_id": "monetary20200319b",
+      "source_category": "liquidity_swap_facility",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_search_2",
+      "origin": "late5search",
+      "title": "Federal Reserve Board - Statement Regarding Repurchase Agreement Arrangements",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728b.htm?TB_iframe=true&height=512.1&width=921.6",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728b.htm",
+      "canonicalization": "tracking_query_removed_from_observed_path",
+      "source_date": "2021-07-28",
+      "body_evidence_id": "monetary20210728b",
+      "source_category": "repo_facility_implementation",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_search_3",
+      "origin": "late5search",
+      "title": "Federal Reserve Board - Federal Reserve announces establishment of a temporary FIMA Repo Facility to help support the smooth functioning of financial markets",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200331a.htm?source=pmbug.com",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200331a.htm",
+      "canonicalization": "tracking_query_removed_from_observed_path",
+      "source_date": "2020-03-31",
+      "body_evidence_id": "monetary20200331a",
+      "source_category": "fima_repo_facility",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_search_4",
+      "origin": "late5search",
+      "title": "Federal Reserve Board - Federal Reserve announces the extension of its temporary U.S. dollar liquidity swap lines with nine central banks through December 31, 2021",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616c.htm",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616c.htm",
+      "canonicalization": "none",
+      "source_date": "2021-06-16",
+      "body_evidence_id": "monetary20210616c",
+      "source_category": "liquidity_swap_facility",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "late_search_5",
+      "origin": "late5search",
+      "title": "Federal Reserve Board - Federal Reserve Board announces the extensions of its temporary U.S. dollar liquidity swap lines and the temporary repurchase agreement facility for foreign and international monetary authorities (FIMA repo facility) through March 31, 2021",
+      "observed_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729b.htm?item=CE4E8DC0-1685-4C20-8448-A7102EB2F899",
+      "canonical_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729b.htm",
+      "canonicalization": "tracking_query_removed_from_observed_path",
+      "source_date": "2020-07-29",
+      "body_evidence_id": "monetary20200729b",
+      "source_category": "liquidity_facility_extension",
+      "eligible_as_primary_target_statement": false
+    }
+  ],
+  "body_scope_evidence": [
+    {
+      "id": "monetary20160127b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127b.htm",
+      "actual_url_date": "2016-01-27",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual consensus-strategy reaffirmation and clarification of inflation-objective symmetry.",
+      "evidence_locators": [
+        7,
+        10,
+        14
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20160127b.tool.json",
+      "wrapper_sha256": "a72da316e357639d37a2e14854e844338245f6268c71a76ce0a12515d8600dfb",
+      "decoded_string_sha256": "5870d4592201297c4f4a69eefdb55f2e1d6a4aa5fe72951ab6145c40da760622",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        48
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20170614c",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614c.htm",
+      "actual_url_date": "2017-06-14",
+      "source_category": "balance_sheet_normalization",
+      "scope_summary": "Securities-reinvestment runoff and reserve-balance normalization plans; target-range changes discussed as a separate policy tool.",
+      "evidence_locators": [
+        13,
+        15,
+        23
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20170614c.tool.json",
+      "wrapper_sha256": "4212e0a09dec58082032d77acc0428f209ee7370829e58fb33d29d9dcf02a0da",
+      "decoded_string_sha256": "81475c19eff37f3281c7fdf958552c9ebaf1c45a8d8a2a2d71b70b7054cb9d61",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        55
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20180131b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131b.htm",
+      "actual_url_date": "2018-01-31",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual consensus-strategy reaffirmation and longer-run unemployment-estimate reference.",
+      "evidence_locators": [
+        7,
+        11,
+        12
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20180131b.tool.json",
+      "wrapper_sha256": "b11a8b3ffcf0da90a7290d046286f57b27889c50794b1c08511e5c6af54f5a17",
+      "decoded_string_sha256": "9d0082607d570ba01de519924a48f4dcf9d6aa0e11be3a0353e5d28907f31bac",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        50
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20190130c",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130c.htm",
+      "actual_url_date": "2019-01-30",
+      "source_category": "implementation_framework_and_balance_sheet_normalization",
+      "scope_summary": "Longer-run ample-reserves operating regime and guidance for balance-sheet normalization.",
+      "evidence_locators": [
+        7,
+        10,
+        13
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20190130c.tool.json",
+      "wrapper_sha256": "2bf1ba89d309f2af6a880822d94ba9e4d590075de9f78056d395eb1fcc944ad5",
+      "decoded_string_sha256": "2ce9113d3eb680114311ac35467d845cb06390310f39adf71efef039f27c0bbb",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        41
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20190320c1",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20190320c1.pdf",
+      "actual_url_date": "2019-03-20",
+      "source_category": "balance_sheet_normalization",
+      "scope_summary": "Securities holdings, reserve levels and transition to a longer-run operating regime; PDF scope reviewed without extracting quantities.",
+      "evidence_locators": [
+        0,
+        1,
+        13,
+        14,
+        64
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20190320c1.tool.json",
+      "wrapper_sha256": "e066253f7b00e0de4a29e2f7374eac0f2fa99df7695d1488cafb71d4a2c65011",
+      "decoded_string_sha256": "86b5c10a2c3d162d77d9e8d9f989fefe621da38ec21e2bef522117f6a2a04a09",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        58
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20200319b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200319b.htm",
+      "actual_url_date": "2020-03-19",
+      "source_category": "liquidity_swap_facility",
+      "scope_summary": "Temporary dollar liquidity swap arrangements with foreign central banks.",
+      "evidence_locators": [
+        7,
+        10,
+        13
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20200319b.tool.json",
+      "wrapper_sha256": "866f59b7a5f13c0513618c389e54e8ac4b1d43006e442635c9196653458ba66c",
+      "decoded_string_sha256": "0a339103acd8b456bb3f5899ee42ed30baa9e5e9c32a4be7bf40db6c217b0f27",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        46
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20210728b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728b.htm",
+      "actual_url_date": "2021-07-28",
+      "source_category": "repo_facility_implementation",
+      "scope_summary": "Standing domestic and FIMA repo facilities; facility pricing is not the federal-funds target-range pair.",
+      "evidence_locators": [
+        7,
+        11,
+        15
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20210728b.tool.json",
+      "wrapper_sha256": "08d2c63525f2d052a9e6e168de97bab86edc069675ff2a5a130a2da9d08eea1e",
+      "decoded_string_sha256": "8b7efb1dc587ed9d70115ac6be89922bcc166bf8d372bf7ea773eda5a4894f91",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        51
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20200331a",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200331a.htm",
+      "actual_url_date": "2020-03-31",
+      "source_category": "fima_repo_facility",
+      "scope_summary": "Temporary FIMA repo facility supplying dollar liquidity against Treasury securities.",
+      "evidence_locators": [
+        7,
+        10,
+        13
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20200331a.tool.json",
+      "wrapper_sha256": "191977aa3915ae3b2bfb4316dbe09bc962b3a64a72e84e7ab6b0335d865aace1",
+      "decoded_string_sha256": "f7753006c7047d621d47af1d9793eeca25d0573c2d6b071c277c7142296f38aa",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        46
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20210616c",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616c.htm",
+      "actual_url_date": "2021-06-16",
+      "source_category": "liquidity_swap_facility",
+      "scope_summary": "Extension of temporary dollar liquidity swap facilities.",
+      "evidence_locators": [
+        7,
+        10,
+        12
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20210616c.tool.json",
+      "wrapper_sha256": "289fa94ce26c1044206d30456f56fcff684d65910f0689d6aa5612d69f7c25fb",
+      "decoded_string_sha256": "80c2a4eb6aaf4eaf91cb22926c33bbb1da148be51e4884ab5a82f9ac924fd709",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        43
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20200729b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729b.htm",
+      "actual_url_date": "2020-07-29",
+      "source_category": "liquidity_facility_extension",
+      "scope_summary": "Extension of dollar swap and temporary FIMA repo facilities.",
+      "evidence_locators": [
+        7,
+        10,
+        14
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20200729b.tool.json",
+      "wrapper_sha256": "71a18553b0fb8ed166c0e508e5d716b8a7a5f1810fee866fbd854bf05285caab",
+      "decoded_string_sha256": "a012650a8a99fe2c5e17f0c2d2e8f89c371086a108dc98a445b01389a0c34060",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        45
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20210127b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127b.htm",
+      "actual_url_date": "2021-01-27",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual reaffirmation of the longer-run consensus strategy.",
+      "evidence_locators": [
+        7,
+        11,
+        15
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20210127b.tool.json",
+      "wrapper_sha256": "d6993c49152a0e14ec0cd8ac158327728c82518223242b9ebec496476b2bb270",
+      "decoded_string_sha256": "8d818a64540e0493d9adaa36964efb2d932b82fa07185d291ee7ced3814703bf",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        44
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20220126b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126b.htm",
+      "actual_url_date": "2022-01-26",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual reaffirmation of the consensus strategy, described as identical to an earlier strategy version.",
+      "evidence_locators": [
+        7,
+        11,
+        15
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20220126b.tool.json",
+      "wrapper_sha256": "929705c5366c7bb71258a36283eca78693ca2262a3a6d3ff5627bbb686edda94",
+      "decoded_string_sha256": "b5d88faad35d29169814ee400785f3f876ea73eb9b5dd511735fe53138ea896c",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        46
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20230201b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201b.htm",
+      "actual_url_date": "2023-02-01",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual reaffirmation of the consensus statement articulating the monetary-policy approach.",
+      "evidence_locators": [
+        7,
+        11,
+        15
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20230201b.tool.json",
+      "wrapper_sha256": "7c26feeae89f16ecb5941585bb81a4e5a2448a1533ab1baf5c361b6aaf644059",
+      "decoded_string_sha256": "a9ce7beabd544ee78713e87e9c5357cb3b8d86f7a81131b6e2324ca914304522",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        46
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20240131b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131b.htm",
+      "actual_url_date": "2024-01-31",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual reaffirmation of the consensus statement articulating the monetary-policy approach.",
+      "evidence_locators": [
+        7,
+        11,
+        15
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20240131b.tool.json",
+      "wrapper_sha256": "df1ab7db825d68f8496f5d687bb81948444ea0fe5786594c4c82bfb6a59749d6",
+      "decoded_string_sha256": "d4fda0a573336b6b00f4b10b8540c4275ff08127516d7e3712b224b4043085fa",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        46
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20220126c",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126c.htm",
+      "actual_url_date": "2022-01-26",
+      "source_category": "balance_sheet_normalization",
+      "scope_summary": "Principles for securities runoff and the longer-run balance-sheet operating regime.",
+      "evidence_locators": [
+        7,
+        11,
+        17
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20220126c.tool.json",
+      "wrapper_sha256": "81479a262ff189d80b8e2446bf4617d8af77535a5097155f61920ed94a873ea1",
+      "decoded_string_sha256": "f770f47f35c389d0e6078660f832c74f20f925af3288395e4e3c5605a4d94e44",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        45
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20220504b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504b.htm",
+      "actual_url_date": "2022-05-04",
+      "source_category": "balance_sheet_normalization",
+      "scope_summary": "Securities-reinvestment and reserve-balance runoff plans.",
+      "evidence_locators": [
+        7,
+        11,
+        19
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20220504b.tool.json",
+      "wrapper_sha256": "8a95804261794bed9f7e4defb1bbca82e0410eb06d341b26c6b309a551131c43",
+      "decoded_string_sha256": "1057016c100dafe20041f17a7e2884aa772f4b24f6dc5968baf0f086cded93ba",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        49
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20220218a",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220218a.htm",
+      "actual_url_date": "2022-02-18",
+      "source_category": "ethics_investment_trading_rules",
+      "scope_summary": "Investment/trading restrictions and conflicts-of-interest rules for officials and staff.",
+      "evidence_locators": [
+        7,
+        11,
+        23
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20220218a.tool.json",
+      "wrapper_sha256": "f003acb84990a536c16d319e627201d5e8a16638d620c9dafe3790bdb0dfe26d",
+      "decoded_string_sha256": "9d05d2b261614ad95c9edbd78c18f3042dd8a1eefbcc11a7b2de911a4b119872",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        55
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20240131c",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131c.htm",
+      "actual_url_date": "2024-01-31",
+      "source_category": "ethics_investment_trading_rules",
+      "scope_summary": "Expansion of investment/trading compliance restrictions for officials and staff.",
+      "evidence_locators": [
+        7,
+        11,
+        16
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20240131c.tool.json",
+      "wrapper_sha256": "7b879d7330350cf073373fa956c8c5e51d9c3e00ef54f7be4701f5a7b05a0c39",
+      "decoded_string_sha256": "5f8087172fe12223195dda46baf77e18c19f4e5a6b08d7539b1aa7a5701eb389",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        49
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20241218b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218b.htm",
+      "actual_url_date": "2024-12-18",
+      "source_category": "sep_projection_release",
+      "scope_summary": "Notice releasing participants' economic projections in attached tables and charts; not an actual target decision.",
+      "evidence_locators": [
+        7,
+        11,
+        14
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20241218b.tool.json",
+      "wrapper_sha256": "6de1ceface669b12188956d7b7a26d475b3f4df16b677a60477bb10043b3a09d",
+      "decoded_string_sha256": "02da2df5bfdbcfd408d71f45ed972792c3ebdf1fc944f07ce566a681ff3b0ca1",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        44
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "monetary20190130b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130b.htm",
+      "actual_url_date": "2019-01-30",
+      "source_category": "longer_run_goals_strategy",
+      "scope_summary": "Annual consensus-strategy reaffirmation and reference to longer-run unemployment estimates.",
+      "evidence_locators": [
+        7,
+        11,
+        12
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/monetary20190130b.tool.json",
+      "wrapper_sha256": "02bf49c68e9a7f24c97a2e9b3b1d3611139f3206ed2604b902582a04f830516e",
+      "decoded_string_sha256": "f6d54e3cdf33cb452089f34d0d8c3cb386ac04f963b015b0d27db96e2ac9922b",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        48
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "other20160706a",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20160706a.htm",
+      "actual_url_date": "2016-07-06",
+      "source_category": "minutes_release_technical_incident",
+      "scope_summary": "Media-lockup transmission/equipment error during minutes release, not an announced target correction.",
+      "evidence_locators": [
+        7,
+        10,
+        11
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/other20160706a.tool.json",
+      "wrapper_sha256": "634b3511af1a4fe1d0fc16a9b156c4fa83da7a2759e4863908f0b1252d3a8b44",
+      "decoded_string_sha256": "3f3f90f90839cb8351771b18bd6e4124c804771145d00d738e37d240a2f4c0f7",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        39
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "bcreg20170210a",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20170210a.htm",
+      "actual_url_date": "2017-02-10",
+      "source_category": "stress_test_dataset_correction",
+      "scope_summary": "Correction of a historical corporate-yield data series in hypothetical supervisory stress-test scenarios.",
+      "evidence_locators": [
+        7,
+        11,
+        13
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/bcreg20170210a.tool.json",
+      "wrapper_sha256": "e7684761b2f1069bfc140a0cd50c3d75ce953308b9273cce67cfcec812a7fb43",
+      "decoded_string_sha256": "46f65202fb6008b0f2388a774bb0bb4bc60f4692ad54f3d1b57c9fa970450268",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        44
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "id": "bcreg20190213a",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20190213a.htm",
+      "actual_url_date": "2019-02-13",
+      "source_category": "stress_test_dataset_correction",
+      "scope_summary": "Correction of a historical mortgage-rate datum in supervisory stress-test scenarios, not the policy target.",
+      "evidence_locators": [
+        7,
+        11,
+        12
+      ],
+      "scope_review": "positive_primary_document_role",
+      "eligible_as_primary_target_statement": false,
+      "target_pair_extracted": false,
+      "capture": "data/raw/public_fed_v54/ancillary_scope/bcreg20190213a.tool.json",
+      "wrapper_sha256": "41c3b34f514ab9ccd28456aed133af10ff27821dd380f174a3c07f050a4593b0",
+      "decoded_string_sha256": "7fc8a25f717dd179e93bbcface69c3aa77c558f45b4935dcfc5441994f5ba2d1",
+      "rendered_prefix_complete": true,
+      "rendered_line_range": [
+        0,
+        44
+      ],
+      "publisher_bytes_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    }
+  ],
+  "supplemental_early_observations": [
+    {
+      "id": "early_supplemental_1",
+      "source_date": "2016-07-06",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_0.tool.json",
+      "index_locator": 638,
+      "index_label": "【113†Technical error occurred during release of June FOMC minutes】",
+      "body_evidence_id": "other20160706a",
+      "source_category": "minutes_release_technical_incident",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_2",
+      "source_date": "2016-07-06",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+      "index_locator": 638,
+      "index_label": "【113†Technical error occurred during release of June FOMC minutes】",
+      "body_evidence_id": "other20160706a",
+      "source_category": "minutes_release_technical_incident",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_3",
+      "source_date": "2016-01-27",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2016_780.tool.json",
+      "index_locator": 1155,
+      "index_label": "【204†Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"】",
+      "body_evidence_id": "monetary20160127b",
+      "source_category": "longer_run_goals_strategy",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_4",
+      "source_date": "2017-06-14",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_0.tool.json",
+      "index_locator": 786,
+      "index_label": "【139†FOMC issues addendum to the Policy Normalization Principles and Plans】",
+      "body_evidence_id": "monetary20170614c",
+      "source_category": "balance_sheet_normalization",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_5",
+      "source_date": "2017-06-14",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+      "index_locator": 786,
+      "index_label": "【139†FOMC issues addendum to the Policy Normalization Principles and Plans】",
+      "body_evidence_id": "monetary20170614c",
+      "source_category": "balance_sheet_normalization",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_6",
+      "source_date": "2017-02-10",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2017_780.tool.json",
+      "index_locator": 1167,
+      "index_label": "【206†Federal Reserve Board issues revised macroeconomic scenarios for its 2017 stress testing program to correct a data series error】",
+      "body_evidence_id": "bcreg20170210a",
+      "source_category": "stress_test_dataset_correction",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_7",
+      "source_date": "2018-01-31",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2018_780.tool.json",
+      "index_locator": 1155,
+      "index_label": "【204†Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"】",
+      "body_evidence_id": "monetary20180131b",
+      "source_category": "longer_run_goals_strategy",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_8",
+      "source_date": "2019-03-20",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "index_locator": 875,
+      "index_label": "【155†Balance Sheet Normalization Principles and Plans】",
+      "body_evidence_id": "monetary20190320c1",
+      "source_category": "balance_sheet_normalization",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_9",
+      "source_date": "2019-02-13",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "index_locator": 994,
+      "index_label": "【176†Federal Reserve Board identifies error in historical dataset used in its 2019 stress tests and issues correction】",
+      "body_evidence_id": "bcreg20190213a",
+      "source_category": "stress_test_dataset_correction",
+      "eligible_as_primary_target_statement": false
+    },
+    {
+      "id": "early_supplemental_10",
+      "source_date": "2019-01-30",
+      "index_capture": "data/raw/public_fed_v54/inventory_2016_2019/annual_2019_780.tool.json",
+      "index_locator": 1057,
+      "index_label": "【187†Federal Open Market Committee reaffirms its \"Statement on Longer-Run Goals and Monetary Policy Strategy\"】",
+      "body_evidence_id": "monetary20190130b",
+      "source_category": "longer_run_goals_strategy",
+      "eligible_as_primary_target_statement": false
+    }
+  ],
+  "sep_scope_methodology": {
+    "representative_body": "monetary20241218b",
+    "methodology_search_capture": "data/raw/public_fed_v54/ancillary_scope/search_scope_01.tool.json",
+    "official_methodology_url_observed": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20241218.pdf",
+    "methodology_scope": "Participants' projections reflect each participant's assessment of appropriate future policy, not an actual announced target pair",
+    "methodology_pdf_body_opened": false
+  },
+  "minutes_correction_scope": {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20210922.htm",
+    "correction_date_metadata": "2021-11-26",
+    "source_category": "minutes_attendance_footnote_correction",
+    "positive_scope_locator": 260,
+    "scope_summary": "Official footnote identifies correction of attendance-through-discussion wording, replacing an erroneous reference to a discussion topic; not target-statement content.",
+    "capture": "data/raw/public_fed_v54/ancillary_scope/fomcminutes20210922_correction_metadata.tool.json",
+    "wrapper_sha256": "d5e178bf78134fea975ff6ba6c9c1e59c27b05ef680f21f6d036faaa699aaa56",
+    "decoded_string_sha256": "f9f0f9aac3b3f80eb2f7d40692e21b7305b554cfb7082ac4f8217a8351d550a0",
+    "complete_page": false,
+    "eligible_as_primary_target_statement_correction": false
+  },
+  "main_statement_notice_reconciliation": {
+    "pattern": "NOTE|correct|revis|Last Update: (case insensitive, matches frozen parser metadata pattern)",
+    "numerical_target_fields_accessed": false,
+    "records": [
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+        "announcement_date": "2016-01-27",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-01-27.tool.json",
+        "wrapper_sha256": "47f600f248fb609226952ce117b426ff501912e3f961bb7075f96a637d3feb5d",
+        "decoded_string_sha256": "9acd667a273d9c5e9e200f73d5086d2eedfe95e7f834dd1362117363338fa03c",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: January ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+        "announcement_date": "2016-03-16",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-03-16.tool.json",
+        "wrapper_sha256": "ea48fb552033192241a28e89da7a5c9583d5aa4b3d57469bab1c9e473a94c94b",
+        "decoded_string_sha256": "984940970e8fcffd33c5502424d5364191c84aa7824e77b4c98da4b76f4826a1",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+        "announcement_date": "2016-04-27",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-04-27.tool.json",
+        "wrapper_sha256": "3551552dc58ce1032637ace54b9a98cbe97ce2bd0e88ea8e6a84615a26e5da37",
+        "decoded_string_sha256": "d5a99fb8fca48fa7ebe4d39cbcf0d4fbfecfbeace5d19083caa2928d0d383737",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued April ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: April ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+        "announcement_date": "2016-06-15",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-06-15.tool.json",
+        "wrapper_sha256": "55d20a3c1ecef9c2b46fc7a47d7d337a4f578e086cf87b1379466789ccb45b39",
+        "decoded_string_sha256": "b76593b214072c6b2d0f7a6c6ab520ba9c476a753c5fbb0ddde3945bd93e3a92",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+        "announcement_date": "2016-07-27",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-07-27.tool.json",
+        "wrapper_sha256": "b78fc2792833924c0c367a6b01639faaaf76e09be028fa26badc9fed74f22030",
+        "decoded_string_sha256": "c4273a1b5f86b57788e8c039e0258b7675a1e23f6ca10310c1e1976a809f0a51",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+        "announcement_date": "2016-09-21",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-09-21.tool.json",
+        "wrapper_sha256": "a163c5896f7880180dc1d6bf12886cf61a6225cb6352b98c990ddcf6753d7fe0",
+        "decoded_string_sha256": "c2c8fb0603225453bef429ee5d95ab770be170947a0852c20bb621d89728d24f",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+        "announcement_date": "2016-11-02",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-11-02.tool.json",
+        "wrapper_sha256": "da33df0d30b3a26bb0da515e9eacc7cf2699c08c4dff4d183fcc7c08fa262f46",
+        "decoded_string_sha256": "bbc493e39b68ad24eb95e8d67d4f7ce551e546af0793ce44dc316525c16d2fa7",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+        "announcement_date": "2016-12-14",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2016-12-14.tool.json",
+        "wrapper_sha256": "a89950a695652082057817596b6078f94c346ccc74d5e2b012c60426e4018c95",
+        "decoded_string_sha256": "947698cd2bf7e71ff4469aadab0e1dbd9f2adacd39881ecde46cfe3d8117ef37",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+        "announcement_date": "2017-02-01",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2017-02-01.tool.json",
+        "wrapper_sha256": "7f96b6d33001ae7f5e4fb2ac6c6755def3694fd44ed22824960a8c88dbe69c09",
+        "decoded_string_sha256": "9ac10840ac8b136a1854b28e5254b8144e3ceb790d54494e268df2b16efb1df2",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued February #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 27,
+            "masked_text": "Last Update: February ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+        "announcement_date": "2017-03-15",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-03-15.tool.json",
+        "wrapper_sha256": "1dc249e030e1b4eefbff4a8750c4df22ade3160f253fb0605e2b66fe26ac11da",
+        "decoded_string_sha256": "da37e2bd509ea40d9d756404fc25f5df3abd2291017e2726bf2ba8e30c7f023f",
+        "notices": [
+          {
+            "line": 22,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 24,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+        "announcement_date": "2017-05-03",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-05-03.tool.json",
+        "wrapper_sha256": "da2d57d4eae440957be4cc413f4b7882b00688f923db151debb61e5128762cab",
+        "decoded_string_sha256": "32bcef6d9a7888db40eb6efa7d739abd67f716234dee76a3644e9ae758d90135",
+        "notices": [
+          {
+            "line": 22,
+            "masked_text": "【#†Implementation Note issued May #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 24,
+            "masked_text": "Last Update: May ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+        "announcement_date": "2017-06-14",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-06-14.tool.json",
+        "wrapper_sha256": "826016bc95d4ab37cb7404a45eacd2006d8311a0fbf788b6cd5ec0277fd1b9ba",
+        "decoded_string_sha256": "881878190f55b6abb8cba5afa91d36c36f861484082b85bb891fc24ac379b54a",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+        "announcement_date": "2017-07-26",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-07-26.tool.json",
+        "wrapper_sha256": "3a396c421fd149592ac38077d6aaa5facfa4504d34e5fada5a66549318dd184b",
+        "decoded_string_sha256": "1d5e2354792e0641e958e2659b7c0e493535d3d38e1f86f1a9ed8c1b7c927cb5",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+        "announcement_date": "2017-09-20",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-09-20.tool.json",
+        "wrapper_sha256": "3d6f98105a881b479c9b78b9f6cce08b4b8b5a84b09dd21439044a99350097b2",
+        "decoded_string_sha256": "1aa81df25886179bf4190bdd55e9bfbce4f5496cfad3c9f49801101be39e2d2a",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+        "announcement_date": "2017-11-01",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-11-01.tool.json",
+        "wrapper_sha256": "c76345857a80624c54c1c21092918904378769ed61967de5d2f15b7de7d5a7e6",
+        "decoded_string_sha256": "ddf86874066f29ba9c77fcb0949be091489a26a63746797a1dc88a8c7cc18fc6",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+        "announcement_date": "2017-12-13",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-12-13.tool.json",
+        "wrapper_sha256": "e512f005ac1bf0977386894df0c7f3eba20138d5929807a90fac280d63358d87",
+        "decoded_string_sha256": "a94a87865485f3ebffb7acc230db9d8b8b5303e9b0fc2d90a8c8d83f940335f0",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+        "announcement_date": "2018-01-31",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-01-31.tool.json",
+        "wrapper_sha256": "ab85fbc9dba2c6396e737b6b99ae8714e3f10f0878ba16912dc29187f4f31de5",
+        "decoded_string_sha256": "4c67bc11078c4c7f20912b03ab33ad1ba3db58a05dc693193ead481308970dd3",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: February ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm",
+        "announcement_date": "2018-03-21",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-03-21.tool.json",
+        "wrapper_sha256": "843890cd603a82b9132547eb02e058121f3113b641b86508d00ce63b68f7f282",
+        "decoded_string_sha256": "fe0dd77c024a67e5397ca306bc6161de6acd07b73384cf56f6bf2825d714e673",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+        "announcement_date": "2018-05-02",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-05-02.tool.json",
+        "wrapper_sha256": "5845316b06aa408b7d2407e6e45b2d1e40de72f45b2d03b3b69d87e9858f8020",
+        "decoded_string_sha256": "4c5f258f992543340618f321f95928c9771a06d560758c8194bda927f102143b",
+        "notices": [
+          {
+            "line": 20,
+            "masked_text": "【#†Implementation Note issued May #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 22,
+            "masked_text": "Last Update: May ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm",
+        "announcement_date": "2018-06-13",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-06-13.tool.json",
+        "wrapper_sha256": "f0e32401615ec933ca8be776e76e8f7d404f96b283ed13694f15eb697a71ebb5",
+        "decoded_string_sha256": "ed24869779e8004e98befc5e8c264c1cc0cf8813c98b7d920da6ce3667c0a280",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+        "announcement_date": "2018-08-01",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-08-01.tool.json",
+        "wrapper_sha256": "519d06d78c01dd533b870c81857409170dfd0ce09de3b2affe80e4f2041ee140",
+        "decoded_string_sha256": "ba791a49f7892a941907cac12febc04af491e992d89a8b06d6a84bb6ad968726",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued August #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: August ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm",
+        "announcement_date": "2018-09-26",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-09-26.tool.json",
+        "wrapper_sha256": "9eac4c6795e72469b2235d5572c6e8d8798af2932401bdfe4984a56e65f7d890",
+        "decoded_string_sha256": "c0bcae9dec4d7052f1f45e94a4ecf8f427ac3dd85c6343a61b7d5b0f8219fe44",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+        "announcement_date": "2018-11-08",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-11-08.tool.json",
+        "wrapper_sha256": "04f4e6b430dcaa188ef9683325fa78349bb180cb27ac6aa9943babe0c1d877cc",
+        "decoded_string_sha256": "3991e20656750645cb472a381125f0f6f23a773ad612da37ece2bb81b20b2bff",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+        "announcement_date": "2018-12-19",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-12-19.tool.json",
+        "wrapper_sha256": "4f2a4b8794173161492dde9a7fd119ba644e17ffa7fbbff3bcb7639c34793547",
+        "decoded_string_sha256": "af7331de336a9ab4874e443aa89dc0595eff53529d9b64b3ae584c0d73982780",
+        "notices": [
+          {
+            "line": 20,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 22,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+        "announcement_date": "2019-01-30",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-01-30.tool.json",
+        "wrapper_sha256": "ea77d7a15fa00c4cf753c25cbd9dcc5a38af68b041fa09ace2d11441db4509f7",
+        "decoded_string_sha256": "8352070dc2397839399b40c7d75cb95939143bd95f9e4e44dd68da48fe50c14a",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: January ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+        "announcement_date": "2019-03-20",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-03-20.tool.json",
+        "wrapper_sha256": "ccee581ba706627b261f938394439caff736c66c4fb7c9a95d8c15d8c0ae03b3",
+        "decoded_string_sha256": "fcb3f8f102a2da28bff524551d0c00ffa6d9acfc934ef0b8c8ff60f54334fdf1",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+        "announcement_date": "2019-05-01",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-05-01.tool.json",
+        "wrapper_sha256": "ec611fae6031a37b11665dfa70104679832acbdd3f3db368c08fb520f2aa493a",
+        "decoded_string_sha256": "9135fbc5fb11a6934a60098e99f7341979a198b99ab38dddc7455409b7d55a1e",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued May #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: May ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+        "announcement_date": "2019-06-19",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-06-19.tool.json",
+        "wrapper_sha256": "dea5193654221894774efe3b1cffba7dfc61f297d3da8a2ad9a8555bec73273e",
+        "decoded_string_sha256": "8795fb12d506f8b7f5115f6c7198c4ddf63b7dcf49b9134b55efe7d9fb4b84b1",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+        "announcement_date": "2019-07-31",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-07-31.tool.json",
+        "wrapper_sha256": "6568a34f7667be138aa5bb24c7a1037d9012acedf2c413d009048e90b4fb67cf",
+        "decoded_string_sha256": "bf24288c696d20a45d0897abdeadea074beaae4aca07172fddd3ce298930d762",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm",
+        "announcement_date": "2019-09-18",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-09-18.tool.json",
+        "wrapper_sha256": "2e3b224e4f970a0dcb5f3aa87e912786b54206206291bbcf76595ae9c25433f1",
+        "decoded_string_sha256": "34659238be8d2026cd1239a5aa5832f43a8608634fa367a35f732791fc524b95",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+        "announcement_date": "2019-10-11",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2019-10-11.tool.json",
+        "wrapper_sha256": "bf014563ef53b2270968d3bd139b171cccdf4ffd6cd4f187ccd369ae1b0c2cfd",
+        "decoded_string_sha256": "9090127913d2a153b2a4f47696f2ef7a7715cd59997d6c2b59974521dfd8651d",
+        "notices": [
+          {
+            "line": 35,
+            "masked_text": "Last Update: October ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm",
+        "announcement_date": "2019-10-30",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-10-30.tool.json",
+        "wrapper_sha256": "f6edc646f1dcd4c966af32b24b9fd7fb3968296a9d5fd06c65b3164251e8c39a",
+        "decoded_string_sha256": "9f2498ad0a5f015a02cd3d5c6082d95af606d855733d8d06784f5fe845cefa5c",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued October ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: October ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+        "announcement_date": "2019-12-11",
+        "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-12-11.tool.json",
+        "wrapper_sha256": "5958226b41faaa251651dd1979dd5330dc6eb575fb2b16c87b9f15d05f0f8432",
+        "decoded_string_sha256": "76d0054ccc67a8714bd052bea0aec1387964875b9e4a34e94afc6f54975ffdbf",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm",
+        "announcement_date": "2020-01-29",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-01-29.tool.json",
+        "wrapper_sha256": "f10bc3386e68e822699a3243b8487249c825e2830614d345aa6df280b0c945c1",
+        "decoded_string_sha256": "f398a2453403db60138251f5e63161613aa880e62054c78454bf9a454f93883a",
+        "notices": [
+          {
+            "line": 19,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 21,
+            "masked_text": "Last Update: January ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+        "announcement_date": "2020-03-03",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-03.tool.json",
+        "wrapper_sha256": "850c6ebfa5ed7a9026dcfc61b5c2425f4f4b3865dcd40af540d8539fd782b785",
+        "decoded_string_sha256": "46ea8b27cd8b6ea92eccd61b1ec7a591e91d5709798b8d9b879d4aa3c9bb6b56",
+        "notices": [
+          {
+            "line": 18,
+            "masked_text": "【#†Implementation Note issued March #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 20,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+        "announcement_date": "2020-03-15",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-15.tool.json",
+        "wrapper_sha256": "84a592c30a3fa85a7ed48797bde03aabc6121c80fed09b88de35f5a458fd7eae",
+        "decoded_string_sha256": "63c9628de5f9732a987be2ed050a48acc772d38c4dc039dd1ddbd3e7254b4c70",
+        "notices": [
+          {
+            "line": 28,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 33,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm",
+        "announcement_date": "2020-03-23",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2020-03-23.tool.json",
+        "wrapper_sha256": "2911aceac684e98b0bc0eb1db67afc7ca0904829e100b0d4dbf6315b7faf8add",
+        "decoded_string_sha256": "252ef1ada6c895f01d457a465df72495ad44be184e3f8d2126ad0a83fa04c604",
+        "notices": [
+          {
+            "line": 35,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+        "announcement_date": "2020-04-29",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-04-29.tool.json",
+        "wrapper_sha256": "83942e2ed096a638d1428a7b8c10a70aae477c5d3e16031c28d4396b79da24b4",
+        "decoded_string_sha256": "c0a398a8b0da22f863a5698b831d35bceba855fa29886199703ff555e089f962",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued April ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: April ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+        "announcement_date": "2020-06-10",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-06-10.tool.json",
+        "wrapper_sha256": "2dc01ad3b4511232be61d72d8f7b0b5a6f38e525eda492b76bb209c997eed415",
+        "decoded_string_sha256": "59941636d43d8b4c35034d6ab495370cd4e42ce24565ea6b32db374f2e7814a3",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+        "announcement_date": "2020-07-29",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-07-29.tool.json",
+        "wrapper_sha256": "352f029fa54c9d2f4457f84bebac0cd0aca58d2b1c67510f447a3cab1e6ec87c",
+        "decoded_string_sha256": "e37d99c6287b0d3815a0880394b1eacc24152744dc945aad9e89ac5331481aca",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+        "announcement_date": "2020-09-16",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-09-16.tool.json",
+        "wrapper_sha256": "0727d354d50a7fa7f185b77842e95e81fbfa5aa802908d469d48984ba25dffe7",
+        "decoded_string_sha256": "d15e9cf977a9a8c7627752938e211391c6aface0efe5e04b2ba932886931b531",
+        "notices": [
+          {
+            "line": 25,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 27,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+        "announcement_date": "2020-11-05",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-11-05.tool.json",
+        "wrapper_sha256": "842d3cc45cd80ca855a473ef8583249db02d4d6ee3d5d53ba345e72d951df95e",
+        "decoded_string_sha256": "f61291a00cfbb844512e3b0eddff73a792d2ff165bb73697d2e7e15f085ea5f8",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm",
+        "announcement_date": "2020-12-16",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2020-12-16.tool.json",
+        "wrapper_sha256": "f6f714019ada6a6a3868cbf8cfc2558a121a7834cf72f6c232ea82f291efec27",
+        "decoded_string_sha256": "b1ef9ffb3e4087a7d21d01ed82b209db405879ad8321231bb1b8e6f81d857bfc",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+        "announcement_date": "2021-01-27",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-01-27.tool.json",
+        "wrapper_sha256": "67ef93821beb050a07fdf6f729b074c7f66c74c673207ff0a1fb085165abcc98",
+        "decoded_string_sha256": "f32b1f1df1da20ebec4d93b1c5607dabd5992d43baf962b8126b81cd450dc543",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: January ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+        "announcement_date": "2021-03-17",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-03-17.tool.json",
+        "wrapper_sha256": "c969f4bd52ca3decfd7cd35f48a1d78f3e6dd57b097899943a5fb5fbb9471b71",
+        "decoded_string_sha256": "26e4e7728e393c233395b157e964fd0cd45b4e3ffd0d51b02f25d69f030f5c00",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+        "announcement_date": "2021-04-28",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-04-28.tool.json",
+        "wrapper_sha256": "130d39ab03a0e260b360d855813b28d25c19d08a3eb6d701a9223514cd2eaa06",
+        "decoded_string_sha256": "bf8cf718f5142bedc44cf5d1c7009aaa1398c91f0a8f5df169bff7110765a9f6",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued April ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: April ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+        "announcement_date": "2021-06-16",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-06-16.tool.json",
+        "wrapper_sha256": "7eabbbb8e38c0fdbfbf95c45e7e9c765c635607b3122fc0e677ccb1ae7ad0daf",
+        "decoded_string_sha256": "c9812a7f888655db29c4efbbd9efb06e3676c1be7caeee6c8bc85f3143a36083",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+        "announcement_date": "2021-07-28",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-07-28.tool.json",
+        "wrapper_sha256": "ce761cecaec879e7c1f9b58bc6ec399732627a3d76662fc71964677e54cf3e32",
+        "decoded_string_sha256": "446c66d1efaa63d5415b82b15b0ed9ad8e69938a600a93ad72bbf0c858397ed0",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+        "announcement_date": "2021-09-22",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-09-22.tool.json",
+        "wrapper_sha256": "82e4dac5f2a7fd41fd54fcf8c7cab263e4e5e69fb0aaa6d364c0827b51e42508",
+        "decoded_string_sha256": "21c0a8728ddab47828a52df7a289c79944213f2da5787e579e3d9d797373be21",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+        "announcement_date": "2021-11-03",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-11-03.tool.json",
+        "wrapper_sha256": "2769d11d84701cba461affb1eedba036a0a708c25ed4b60ade924de87c16f17a",
+        "decoded_string_sha256": "222ca9e81109975060b641167a2450884a65633e5ee3f4ca28ba0202e476c887",
+        "notices": [
+          {
+            "line": 26,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 28,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+        "announcement_date": "2021-12-15",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2021-12-15.tool.json",
+        "wrapper_sha256": "c38f2fad0d3375978732766814c12d9d98a40325b51fafcaeb8d3d8b46ad0fc4",
+        "decoded_string_sha256": "c31c5ce7209fc7a08a777beaace40b03768eec7adc48f09640cb9933d033a244",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+        "announcement_date": "2022-01-26",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-01-26.tool.json",
+        "wrapper_sha256": "56ff09a8266c4716742b69cd23101e35f01695360ef6a4bc7126e19aeadc5fa6",
+        "decoded_string_sha256": "3d4267bd6378947803716146194738e66214bd9a8b78805923bbc4a42aaa9fb1",
+        "notices": [
+          {
+            "line": 22,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 24,
+            "masked_text": "Last Update: January ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+        "announcement_date": "2022-03-16",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-03-16.tool.json",
+        "wrapper_sha256": "9a00699dd718d78c3ca94a20d5c56dec20a13f2b890f05f8ab952588ce064a36",
+        "decoded_string_sha256": "1768132beb1405de94e80d85a7f2d6053e3d7755ca55e72b8c40b02bb063b66b",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 22,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+        "announcement_date": "2022-05-04",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-05-04.tool.json",
+        "wrapper_sha256": "6fb3b430ae9f6413c3179bf20c590029b9e47c4b78bf7d2032e1744a48d161b6",
+        "decoded_string_sha256": "2cece59060975e782a409a6819d7b42a22c8b7286baea4d71932da195f140c13",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued May #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: May ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+        "announcement_date": "2022-06-15",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-06-15.tool.json",
+        "wrapper_sha256": "9ca6d05357bb7f1455ca38a8501417443431104e853050a8395e7bf242a247ce",
+        "decoded_string_sha256": "7a704ced8291a621e2af527d5240221619740c1dc50694099aac0af9d57b4865",
+        "notices": [
+          {
+            "line": 20,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 22,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+        "announcement_date": "2022-07-27",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-07-27.tool.json",
+        "wrapper_sha256": "c78c531b6ad06f37752333b09be3ac8fdc08c7ef49edccca9d9d779d98e652cc",
+        "decoded_string_sha256": "54af61604db7e236ebf53f6d233ea714d2841377d8c8dca59c55b09df33f2445",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+        "announcement_date": "2022-09-21",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-09-21.tool.json",
+        "wrapper_sha256": "83b066fc75402c53f3ef38a7c11a1787c6dd4d49c525e2234a31abb656a0ba45",
+        "decoded_string_sha256": "7a15ce07055f2d80e294c346d0e9cdea4b6006f4518fdb5e33f7b47b6f283607",
+        "notices": [
+          {
+            "line": 21,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 23,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+        "announcement_date": "2022-11-02",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-11-02.tool.json",
+        "wrapper_sha256": "4b00e55e649b66c0ec3220cf2f968c687c9fe9feceff2854f4901b3eb66a411c",
+        "decoded_string_sha256": "aa74a93162d3b9bf69b55cdabb60b5d06bca6ea9d163962b5ffe0815c0b400cf",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+        "announcement_date": "2022-12-14",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2022-12-14.tool.json",
+        "wrapper_sha256": "0cdc014ec3873b86329fe2484d1e9f7d81e6ed327d4751b26fb01402623d1f7c",
+        "decoded_string_sha256": "730f170759d516c9c9af036422c43ada0fa65781249978448ed02faa79945d83",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+        "announcement_date": "2023-02-01",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-02-01.tool.json",
+        "wrapper_sha256": "7a6709576f24259aefa0f8e0103f13fc7205affa8880caebe14f95a2097403b4",
+        "decoded_string_sha256": "ec6d1abd2b185d6db136dbc2b09d8a1f9eb7597f8f91e5a46b12573bf598e229",
+        "notices": [
+          {
+            "line": 25,
+            "masked_text": "【#†Implementation Note issued February #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 27,
+            "masked_text": "Last Update: February ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+        "announcement_date": "2023-03-22",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-03-22.tool.json",
+        "wrapper_sha256": "182180406f82d900381e70643f3af40ae60851dda3fd40053ccec4623cd36446",
+        "decoded_string_sha256": "20b3e1aa9e38acde6e68d2967acd31564f41eb6e3b26e746b422c72d21c88c0d",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+        "announcement_date": "2023-05-03",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-05-03.tool.json",
+        "wrapper_sha256": "326d27a1a7b9bfcdd0ecbbc3764f5cd537960d3fc31f5646c4d685250d6abf7b",
+        "decoded_string_sha256": "9fca3fdc21b06f826de956152eee0ef31be82f5cb937dae473429573e13e2d0c",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued May #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: May ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+        "announcement_date": "2023-06-14",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-06-14.tool.json",
+        "wrapper_sha256": "613d8141a19ca8168f7e8c6acdfa322a7c77219c26fb53018e1138664c52b729",
+        "decoded_string_sha256": "e7a0813deb0cb5b511437756cf4851a56fac8aa89f695e0a9f88bad84c7426be",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+        "announcement_date": "2023-07-26",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-07-26.tool.json",
+        "wrapper_sha256": "3b2cc27545c2608660f6114846218bfbcb6a313f6a4c7b6ab8eb572936870b98",
+        "decoded_string_sha256": "3ea8ce754ba79541b3c3fa6725b334ffc759e3291bf1377ef9924c6d1d1260f6",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+        "announcement_date": "2023-09-20",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-09-20.tool.json",
+        "wrapper_sha256": "7a10119b45d6ebb4835ca91b72f546826a611b16e7584a3f67fc827ffc0436b0",
+        "decoded_string_sha256": "8721c8dcd6d3acb473a439a61538be132d1fb9888b5f98fc2d83f9134ce82817",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+        "announcement_date": "2023-11-01",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-11-01.tool.json",
+        "wrapper_sha256": "e777d794e9074db12ce00dded74cd4f22ae6674413bd04b156dca24fd7052a7b",
+        "decoded_string_sha256": "b96b23f6d103bce99da8c04cb12fd4f1fa7d7ac1a1dee9e545cd7f8a14206d81",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+        "announcement_date": "2023-12-13",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2023-12-13.tool.json",
+        "wrapper_sha256": "16e12f8c6b359bff0b74a10488a7fabbd82c5b4f2ee79af9b5cc207b386ebea1",
+        "decoded_string_sha256": "4cee4a13b5bac49fee8a3d78c61bab1c717277e387c94e715b1420c95d87c95f",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+        "announcement_date": "2024-01-31",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-01-31.tool.json",
+        "wrapper_sha256": "c903f0a77f2c5bc236d3fbd101ff4ef9bb5abbf4a15465cca5c86e611960cea8",
+        "decoded_string_sha256": "0acbe549f9da2817f76d85e6bee22d13e98f57737bb43da9e1f8606bd3551667",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued January ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: January ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+        "announcement_date": "2024-03-20",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-03-20.tool.json",
+        "wrapper_sha256": "3c29076ff6c36177b6df4affb273d2067e77973f9ae58f752847a3353096aac5",
+        "decoded_string_sha256": "36f1035d45293b93ad93f1c211f33e34e6da7e9f4db3980a6c7e4bca15f5ea3c",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued March ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: March ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+        "announcement_date": "2024-05-01",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-05-01.tool.json",
+        "wrapper_sha256": "395701a506df045de2a861761150e49bb52c088fc63b35f4f0ff439d9aec6332",
+        "decoded_string_sha256": "0b79349b780091d7162876d7c2405dc613838c4b9e8b3f2ebb75acd23f79211b",
+        "notices": [
+          {
+            "line": 24,
+            "masked_text": "【#†Implementation Note issued May #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 26,
+            "masked_text": "Last Update: May ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+        "announcement_date": "2024-06-12",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-06-12.tool.json",
+        "wrapper_sha256": "2f1cb4e361aba7c35c561c5cf4bae751c0bc9c1d0c9d241d4604ae9388cbd321",
+        "decoded_string_sha256": "92409ea2f1b03b7f8b2ef9e2df76c18daf4aa5815cbc65a87e4b411e203f9ed5",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued June ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: June ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+        "announcement_date": "2024-07-31",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-07-31.tool.json",
+        "wrapper_sha256": "a6197cfc81b6cc8e74bd920e2a0acd28db58cd817d5c75b11e3a5d27f3b14d1d",
+        "decoded_string_sha256": "8480ad46aa28efcefb6692db3dc7eabdd0de42f8c662e921524ae253af078e66",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued July ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: July ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+        "announcement_date": "2024-09-18",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-09-18.tool.json",
+        "wrapper_sha256": "4eea9ae28f0912db786f8f17cb23cc351ef05270b59cce0b9a5cd1f2b5fc6f68",
+        "decoded_string_sha256": "52e51c7bd539dd08917045967771ff094b010062e7f64b4a432a2175d385892d",
+        "notices": [
+          {
+            "line": 22,
+            "masked_text": "【#†Implementation Note issued September ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 24,
+            "masked_text": "Last Update: September ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+        "announcement_date": "2024-11-07",
+        "capture_file": "data/raw/public_fed_v54/statements_2020_2024/2024-11-07.tool.json",
+        "wrapper_sha256": "7be4edbc1da4e8234e66365cb451ffdb32688087ef35d83fe826197f0573d3be",
+        "decoded_string_sha256": "5fa74aeed9964bad196822efc359161c028d2dc7c1a916ab077f694c8f193e3a",
+        "notices": [
+          {
+            "line": 23,
+            "masked_text": "【#†Implementation Note issued November #, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 25,
+            "masked_text": "Last Update: November ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      },
+      {
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+        "announcement_date": "2024-12-18",
+        "capture_file": "data/raw/public_fed_v54/format_probe_2024-12-18.tool.json",
+        "wrapper_sha256": "e23196500c299320328e84594a83ad4553b258c5e5e077e76aceb36c1e1bb66a",
+        "decoded_string_sha256": "fd7a85a0c7cceac645d0bb821dcdfc9680704dcb861897694d87c3d3a9fa816e",
+        "notices": [
+          {
+            "line": 22,
+            "masked_text": "【#†Implementation Note issued December ##, ####】",
+            "source_category": "implementation_note_link_metadata",
+            "interpretation": "Companion implementation-note link; not original-vintage numerical fallback"
+          },
+          {
+            "line": 24,
+            "masked_text": "Last Update: December ##, ####",
+            "source_category": "publisher_last_update_metadata",
+            "interpretation": "Current page-update label; not a proven historical target correction or receipt"
+          }
+        ]
+      }
+    ],
+    "non_implementation_or_last_update_notice_matches": 0,
+    "absence_of_any_correction_proven": false
+  },
+  "capture_registry": [
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/bcreg20170210a.tool.json",
+      "wrapper_sha256": "e7684761b2f1069bfc140a0cd50c3d75ce953308b9273cce67cfcec812a7fb43",
+      "decoded_string_sha256": "46f65202fb6008b0f2388a774bb0bb4bc60f4692ad54f3d1b57c9fa970450268",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20170210a.htm",
+      "reported_total_lines": "45",
+      "actual_locator_count": 45,
+      "first_locator": 0,
+      "last_locator": 44,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/bcreg20190213a.tool.json",
+      "wrapper_sha256": "41c3b34f514ab9ccd28456aed133af10ff27821dd380f174a3c07f050a4593b0",
+      "decoded_string_sha256": "7fc8a25f717dd179e93bbcface69c3aa77c558f45b4935dcfc5441994f5ba2d1",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20190213a.htm",
+      "reported_total_lines": "45",
+      "actual_locator_count": 45,
+      "first_locator": 0,
+      "last_locator": 44,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20160127b.tool.json",
+      "wrapper_sha256": "a72da316e357639d37a2e14854e844338245f6268c71a76ce0a12515d8600dfb",
+      "decoded_string_sha256": "5870d4592201297c4f4a69eefdb55f2e1d6a4aa5fe72951ab6145c40da760622",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127b.htm",
+      "reported_total_lines": "49",
+      "actual_locator_count": 49,
+      "first_locator": 0,
+      "last_locator": 48,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20170614c.tool.json",
+      "wrapper_sha256": "4212e0a09dec58082032d77acc0428f209ee7370829e58fb33d29d9dcf02a0da",
+      "decoded_string_sha256": "81475c19eff37f3281c7fdf958552c9ebaf1c45a8d8a2a2d71b70b7054cb9d61",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614c.htm",
+      "reported_total_lines": "56",
+      "actual_locator_count": 56,
+      "first_locator": 0,
+      "last_locator": 55,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20180131b.tool.json",
+      "wrapper_sha256": "b11a8b3ffcf0da90a7290d046286f57b27889c50794b1c08511e5c6af54f5a17",
+      "decoded_string_sha256": "9d0082607d570ba01de519924a48f4dcf9d6aa0e11be3a0353e5d28907f31bac",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131b.htm",
+      "reported_total_lines": "51",
+      "actual_locator_count": 51,
+      "first_locator": 0,
+      "last_locator": 50,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20190130b.tool.json",
+      "wrapper_sha256": "02bf49c68e9a7f24c97a2e9b3b1d3611139f3206ed2604b902582a04f830516e",
+      "decoded_string_sha256": "f6d54e3cdf33cb452089f34d0d8c3cb386ac04f963b015b0d27db96e2ac9922b",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130b.htm",
+      "reported_total_lines": "49",
+      "actual_locator_count": 49,
+      "first_locator": 0,
+      "last_locator": 48,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20190130c.tool.json",
+      "wrapper_sha256": "2bf1ba89d309f2af6a880822d94ba9e4d590075de9f78056d395eb1fcc944ad5",
+      "decoded_string_sha256": "2ce9113d3eb680114311ac35467d845cb06390310f39adf71efef039f27c0bbb",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130c.htm",
+      "reported_total_lines": "42",
+      "actual_locator_count": 42,
+      "first_locator": 0,
+      "last_locator": 41,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20190320c1.tool.json",
+      "wrapper_sha256": "e066253f7b00e0de4a29e2f7374eac0f2fa99df7695d1488cafb71d4a2c65011",
+      "decoded_string_sha256": "86b5c10a2c3d162d77d9e8d9f989fefe621da38ec21e2bef522117f6a2a04a09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/monetary20190320c1.pdf",
+      "reported_total_lines": "59",
+      "actual_locator_count": 59,
+      "first_locator": 0,
+      "last_locator": 58,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20200319b.tool.json",
+      "wrapper_sha256": "866f59b7a5f13c0513618c389e54e8ac4b1d43006e442635c9196653458ba66c",
+      "decoded_string_sha256": "0a339103acd8b456bb3f5899ee42ed30baa9e5e9c32a4be7bf40db6c217b0f27",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200319b.htm",
+      "reported_total_lines": "47",
+      "actual_locator_count": 47,
+      "first_locator": 0,
+      "last_locator": 46,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20200331a.tool.json",
+      "wrapper_sha256": "191977aa3915ae3b2bfb4316dbe09bc962b3a64a72e84e7ab6b0335d865aace1",
+      "decoded_string_sha256": "f7753006c7047d621d47af1d9793eeca25d0573c2d6b071c277c7142296f38aa",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200331a.htm",
+      "reported_total_lines": "47",
+      "actual_locator_count": 47,
+      "first_locator": 0,
+      "last_locator": 46,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20200729b.tool.json",
+      "wrapper_sha256": "71a18553b0fb8ed166c0e508e5d716b8a7a5f1810fee866fbd854bf05285caab",
+      "decoded_string_sha256": "a012650a8a99fe2c5e17f0c2d2e8f89c371086a108dc98a445b01389a0c34060",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729b.htm",
+      "reported_total_lines": "46",
+      "actual_locator_count": 46,
+      "first_locator": 0,
+      "last_locator": 45,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20210127b.tool.json",
+      "wrapper_sha256": "d6993c49152a0e14ec0cd8ac158327728c82518223242b9ebec496476b2bb270",
+      "decoded_string_sha256": "8d818a64540e0493d9adaa36964efb2d932b82fa07185d291ee7ced3814703bf",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127b.htm",
+      "reported_total_lines": "45",
+      "actual_locator_count": 45,
+      "first_locator": 0,
+      "last_locator": 44,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20210616c.tool.json",
+      "wrapper_sha256": "289fa94ce26c1044206d30456f56fcff684d65910f0689d6aa5612d69f7c25fb",
+      "decoded_string_sha256": "80c2a4eb6aaf4eaf91cb22926c33bbb1da148be51e4884ab5a82f9ac924fd709",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616c.htm",
+      "reported_total_lines": "44",
+      "actual_locator_count": 44,
+      "first_locator": 0,
+      "last_locator": 43,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20210728b.tool.json",
+      "wrapper_sha256": "08d2c63525f2d052a9e6e168de97bab86edc069675ff2a5a130a2da9d08eea1e",
+      "decoded_string_sha256": "8b7efb1dc587ed9d70115ac6be89922bcc166bf8d372bf7ea773eda5a4894f91",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728b.htm",
+      "reported_total_lines": "52",
+      "actual_locator_count": 52,
+      "first_locator": 0,
+      "last_locator": 51,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20220126b.tool.json",
+      "wrapper_sha256": "929705c5366c7bb71258a36283eca78693ca2262a3a6d3ff5627bbb686edda94",
+      "decoded_string_sha256": "b5d88faad35d29169814ee400785f3f876ea73eb9b5dd511735fe53138ea896c",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126b.htm",
+      "reported_total_lines": "47",
+      "actual_locator_count": 47,
+      "first_locator": 0,
+      "last_locator": 46,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20220126c.tool.json",
+      "wrapper_sha256": "81479a262ff189d80b8e2446bf4617d8af77535a5097155f61920ed94a873ea1",
+      "decoded_string_sha256": "f770f47f35c389d0e6078660f832c74f20f925af3288395e4e3c5605a4d94e44",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126c.htm",
+      "reported_total_lines": "46",
+      "actual_locator_count": 46,
+      "first_locator": 0,
+      "last_locator": 45,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20220218a.tool.json",
+      "wrapper_sha256": "f003acb84990a536c16d319e627201d5e8a16638d620c9dafe3790bdb0dfe26d",
+      "decoded_string_sha256": "9d05d2b261614ad95c9edbd78c18f3042dd8a1eefbcc11a7b2de911a4b119872",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220218a.htm",
+      "reported_total_lines": "56",
+      "actual_locator_count": 56,
+      "first_locator": 0,
+      "last_locator": 55,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20220504b.tool.json",
+      "wrapper_sha256": "8a95804261794bed9f7e4defb1bbca82e0410eb06d341b26c6b309a551131c43",
+      "decoded_string_sha256": "1057016c100dafe20041f17a7e2884aa772f4b24f6dc5968baf0f086cded93ba",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504b.htm",
+      "reported_total_lines": "50",
+      "actual_locator_count": 50,
+      "first_locator": 0,
+      "last_locator": 49,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20230201b.tool.json",
+      "wrapper_sha256": "7c26feeae89f16ecb5941585bb81a4e5a2448a1533ab1baf5c361b6aaf644059",
+      "decoded_string_sha256": "a9ce7beabd544ee78713e87e9c5357cb3b8d86f7a81131b6e2324ca914304522",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201b.htm",
+      "reported_total_lines": "47",
+      "actual_locator_count": 47,
+      "first_locator": 0,
+      "last_locator": 46,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20240131b.tool.json",
+      "wrapper_sha256": "df1ab7db825d68f8496f5d687bb81948444ea0fe5786594c4c82bfb6a59749d6",
+      "decoded_string_sha256": "d4fda0a573336b6b00f4b10b8540c4275ff08127516d7e3712b224b4043085fa",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131b.htm",
+      "reported_total_lines": "47",
+      "actual_locator_count": 47,
+      "first_locator": 0,
+      "last_locator": 46,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20240131c.tool.json",
+      "wrapper_sha256": "7b879d7330350cf073373fa956c8c5e51d9c3e00ef54f7be4701f5a7b05a0c39",
+      "decoded_string_sha256": "5f8087172fe12223195dda46baf77e18c19f4e5a6b08d7539b1aa7a5701eb389",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131c.htm",
+      "reported_total_lines": "50",
+      "actual_locator_count": 50,
+      "first_locator": 0,
+      "last_locator": 49,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/monetary20241218b.tool.json",
+      "wrapper_sha256": "6de1ceface669b12188956d7b7a26d475b3f4df16b677a60477bb10043b3a09d",
+      "decoded_string_sha256": "02da2df5bfdbcfd408d71f45ed972792c3ebdf1fc944f07ce566a681ff3b0ca1",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218b.htm",
+      "reported_total_lines": "45",
+      "actual_locator_count": 45,
+      "first_locator": 0,
+      "last_locator": 44,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/other20160706a.tool.json",
+      "wrapper_sha256": "634b3511af1a4fe1d0fc16a9b156c4fa83da7a2759e4863908f0b1252d3a8b44",
+      "decoded_string_sha256": "3f3f90f90839cb8351771b18bd6e4124c804771145d00d738e37d240a2f4c0f7",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20160706a.htm",
+      "reported_total_lines": "40",
+      "actual_locator_count": 40,
+      "first_locator": 0,
+      "last_locator": 39,
+      "complete_rendered_page": true,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/search_scope_01.tool.json",
+      "wrapper_sha256": "a2021de371bd6ed146742be27c6f2bd2f89c55e1c9a7b56a9a22adf956cb400b",
+      "decoded_string_sha256": "faefe7d16093e2622462c1be446b74e380d3b7646cae0d2b1b265ec32179da14",
+      "url": null,
+      "reported_total_lines": null,
+      "actual_locator_count": 0,
+      "first_locator": null,
+      "last_locator": null,
+      "complete_rendered_page": false,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/search_scope_02.tool.json",
+      "wrapper_sha256": "2a68ffe908e21cc9929d8dbf3cd134262bf23b21179661c1ce4d83aeebbbc7fe",
+      "decoded_string_sha256": "346a80253f74e55bcd90b04d6047351cf259bd9fc8e73fafc3cf25e5fc9f51d8",
+      "url": null,
+      "reported_total_lines": null,
+      "actual_locator_count": 0,
+      "first_locator": null,
+      "last_locator": null,
+      "complete_rendered_page": false,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/search_scope_03.tool.json",
+      "wrapper_sha256": "6b76f604f302973e954ff49e800d141f90230a3805bece77a4e1c2eaeadf98d8",
+      "decoded_string_sha256": "5d80b876d32cfe5ae4b79109891db9b0b4030c3e02128716bf60daccafaff101",
+      "url": null,
+      "reported_total_lines": null,
+      "actual_locator_count": 0,
+      "first_locator": null,
+      "last_locator": null,
+      "complete_rendered_page": false,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/search_scope_04.tool.json",
+      "wrapper_sha256": "0e39dd5bb74575cf53283d4838b56de0164667cbd873442c367278c6d1f313a0",
+      "decoded_string_sha256": "698e2ac00c3c678e66c5d647752fe87321c5205754f2eb7a3d3486a078b42190",
+      "url": null,
+      "reported_total_lines": null,
+      "actual_locator_count": 0,
+      "first_locator": null,
+      "last_locator": null,
+      "complete_rendered_page": false,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    },
+    {
+      "path": "data/raw/public_fed_v54/ancillary_scope/fomcminutes20210922_correction_metadata.tool.json",
+      "wrapper_sha256": "d5e178bf78134fea975ff6ba6c9c1e59c27b05ef680f21f6d036faaa699aaa56",
+      "decoded_string_sha256": "f9f0f9aac3b3f80eb2f7d40692e21b7305b554cfb7082ac4f8217a8351d550a0",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20210922.htm",
+      "reported_total_lines": "295",
+      "actual_locator_count": 164,
+      "first_locator": 128,
+      "last_locator": 291,
+      "complete_rendered_page": false,
+      "publisher_html_sha256": null,
+      "http_headers_known": false,
+      "historical_receipt_known": false
+    }
+  ],
+  "limitations": [
+    "Scope classification is positive document-role evidence, not exhaustive discovery or correction absence.",
+    "Eighteen SEP entries use dated official index titles and official methodology; their actual href/body was not inferred or fetched.",
+    "All75 captured main statements were metadata-notice-scanned; matches only implementation links and Last Update labels do not prove original pages unedited.",
+    "Main numerical parser failures and any future revision are preserved and handled separately; this task did not parse rates.",
+    "Primary target/version reconciliation, actual pair-change seed and age, terminal same-day ordering and independent all2065 joins remain pending.",
+    "No events, features, availability masks, fits, scores or reserve prices were created/read."
+  ],
+  "unresolved": [
+    "Exhaustiveness of applicable announcement/correction discovery is not proven.",
+    "Any unlisted edit or unproven required intermediate version remains a global hold under the conditional documentary assumption.",
+    "The 18 uncaptured SEP href/bodies remain transport-level unknown, though their observed official projection roles are positively classified.",
+    "All2065 chronological target/version/change-age joins and independent global source audit remain unperformed in this scope task."
+  ]
+}

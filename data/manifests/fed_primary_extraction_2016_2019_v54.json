@@ -1,0 +1,1106 @@
+{
+  "schema": "FED_PRIMARY_EXTRACTION_2016_2019_V54",
+  "freeze_commit": "d84b174dc0194997a0ea31d06c108914fe8b7a45",
+  "parser_sha256": "b44252bf90756875decd6503dbfe24ba2df2e0b8aa1a6ed99994def7b52d502c",
+  "inventory_sha256": "7068f0850c4e57bba411c390e45a18da9898331a739bf566346acfd4b99b87cd",
+  "readiness": false,
+  "global_audit_passed": false,
+  "private_candidates_sha256": "dd46c449ac873b65dbd1260ec4062b8ee224429ad242118a83470ec4289b51c9",
+  "source_code_sha256": "1b43ee53de450c3bde1115561e594eca88ea290bf682c62372f04f3193decb77",
+  "probe_manifest_sha256": "4358885d2fc2d2bc227427f761f365b9430516af56985fb46a836e99b144cae8",
+  "probe_values_sha256": "f8e8107ef7253543ca927a599bfebf06db22a133e73dd5b26e8f2a5c4bac576e",
+  "inventory_freeze_transport": {
+    "git_blob_raw_sha256": "5301620a56ebb11a89d12f1979581fd395de00f32632ac55564fc5db0127062b",
+    "working_raw_sha256": "7068f0850c4e57bba411c390e45a18da9898331a739bf566346acfd4b99b87cd",
+    "crlf_to_lf_byte_equivalent": true,
+    "parsed_json_equal": true
+  },
+  "technical_incidents": {
+    "pre_request": "Initial strict combined-inventory comparison rejected LF/CRLF only before any new body requests. Root authorized CRLF-to-LF byte equivalence plus exact JSON and existing raw probe hash binding, inventory only.",
+    "initial_extraction": "30 new records parsed; three old probes rejected only by orchestration datetime serialization parity (isoformat T versus frozen default=str space), not parser/source failure. Preserved exact R0 outputs; corrected orchestration serialization to original default=str. Frozen parser and raw source unchanged."
+  },
+  "preserved_initial_attempts": [
+    {
+      "path": "data/processed/fed_primary_candidates_2016_2019_v54_R0.json",
+      "sha256": "ef28253f11fdea1b9a368153b91ab1e9613b8e09dc334474b2ba8f3b7d2f9493"
+    },
+    {
+      "path": "data/manifests/fed_primary_extraction_2016_2019_v54_R0.json",
+      "sha256": "b7b68d5e45bbbe36857743da21c005b62aaf7c01ab30426dd1fd7457e9cce751"
+    }
+  ],
+  "records": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160127a.htm",
+      "announcement_date": "2016-01-27",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-01-27.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "47f600f248fb609226952ce117b426ff501912e3f961bb7075f96a637d3feb5d",
+      "decoded_string_sha256": "9acd667a273d9c5e9e200f73d5086d2eedfe95e7f834dd1362117363338fa03c",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-01-27",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160316a.htm",
+      "announcement_date": "2016-03-16",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-03-16.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "ea48fb552033192241a28e89da7a5c9583d5aa4b3d57469bab1c9e473a94c94b",
+      "decoded_string_sha256": "984940970e8fcffd33c5502424d5364191c84aa7824e77b4c98da4b76f4826a1",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-03-16",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160427a.htm",
+      "announcement_date": "2016-04-27",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-04-27.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "3551552dc58ce1032637ace54b9a98cbe97ce2bd0e88ea8e6a84615a26e5da37",
+      "decoded_string_sha256": "d5a99fb8fca48fa7ebe4d39cbcf0d4fbfecfbeace5d19083caa2928d0d383737",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-04-27",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160615a.htm",
+      "announcement_date": "2016-06-15",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-06-15.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "55d20a3c1ecef9c2b46fc7a47d7d337a4f578e086cf87b1379466789ccb45b39",
+      "decoded_string_sha256": "b76593b214072c6b2d0f7a6c6ab520ba9c476a753c5fbb0ddde3945bd93e3a92",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-06-15",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160727a.htm",
+      "announcement_date": "2016-07-27",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-07-27.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "b78fc2792833924c0c367a6b01639faaaf76e09be028fa26badc9fed74f22030",
+      "decoded_string_sha256": "c4273a1b5f86b57788e8c039e0258b7675a1e23f6ca10310c1e1976a809f0a51",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-07-27",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20160921a.htm",
+      "announcement_date": "2016-09-21",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-09-21.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "a163c5896f7880180dc1d6bf12886cf61a6225cb6352b98c990ddcf6753d7fe0",
+      "decoded_string_sha256": "c2c8fb0603225453bef429ee5d95ab770be170947a0852c20bb621d89728d24f",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-09-21",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161102a.htm",
+      "announcement_date": "2016-11-02",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2016-11-02.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "da33df0d30b3a26bb0da515e9eacc7cf2699c08c4dff4d183fcc7c08fa262f46",
+      "decoded_string_sha256": "bbc493e39b68ad24eb95e8d67d4f7ce551e546af0793ce44dc316525c16d2fa7",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-11-02",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20161214a.htm",
+      "announcement_date": "2016-12-14",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2016-12-14.tool.json",
+      "reused_probe": true,
+      "readiness": false,
+      "wrapper_sha256": "a89950a695652082057817596b6078f94c346ccc74d5e2b012c60426e4018c95",
+      "decoded_string_sha256": "947698cd2bf7e71ff4469aadab0e1dbd9f2adacd39881ecde46cfe3d8117ef37",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2016-12-14",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        6
+      ],
+      "printed_clock_locators": [
+        9
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": true
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170201a.htm",
+      "announcement_date": "2017-02-01",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2017-02-01.tool.json",
+      "reused_probe": true,
+      "readiness": false,
+      "wrapper_sha256": "7f96b6d33001ae7f5e4fb2ac6c6755def3694fd44ed22824960a8c88dbe69c09",
+      "decoded_string_sha256": "9ac10840ac8b136a1854b28e5254b8144e3ceb790d54494e268df2b16efb1df2",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-02-01",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": true
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170315a.htm",
+      "announcement_date": "2017-03-15",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-03-15.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "1dc249e030e1b4eefbff4a8750c4df22ade3160f253fb0605e2b66fe26ac11da",
+      "decoded_string_sha256": "da37e2bd509ea40d9d756404fc25f5df3abd2291017e2726bf2ba8e30c7f023f",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-03-15",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170503a.htm",
+      "announcement_date": "2017-05-03",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-05-03.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "da2d57d4eae440957be4cc413f4b7882b00688f923db151debb61e5128762cab",
+      "decoded_string_sha256": "32bcef6d9a7888db40eb6efa7d739abd67f716234dee76a3644e9ae758d90135",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-05-03",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170614a.htm",
+      "announcement_date": "2017-06-14",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-06-14.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "826016bc95d4ab37cb7404a45eacd2006d8311a0fbf788b6cd5ec0277fd1b9ba",
+      "decoded_string_sha256": "881878190f55b6abb8cba5afa91d36c36f861484082b85bb891fc24ac379b54a",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-06-14",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170726a.htm",
+      "announcement_date": "2017-07-26",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-07-26.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "3a396c421fd149592ac38077d6aaa5facfa4504d34e5fada5a66549318dd184b",
+      "decoded_string_sha256": "1d5e2354792e0641e958e2659b7c0e493535d3d38e1f86f1a9ed8c1b7c927cb5",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-07-26",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20170920a.htm",
+      "announcement_date": "2017-09-20",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-09-20.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "3d6f98105a881b479c9b78b9f6cce08b4b8b5a84b09dd21439044a99350097b2",
+      "decoded_string_sha256": "1aa81df25886179bf4190bdd55e9bfbce4f5496cfad3c9f49801101be39e2d2a",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-09-20",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            17
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171101a.htm",
+      "announcement_date": "2017-11-01",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-11-01.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "c76345857a80624c54c1c21092918904378769ed61967de5d2f15b7de7d5a7e6",
+      "decoded_string_sha256": "ddf86874066f29ba9c77fcb0949be091489a26a63746797a1dc88a8c7cc18fc6",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-11-01",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            17
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20171213a.htm",
+      "announcement_date": "2017-12-13",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2017-12-13.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "e512f005ac1bf0977386894df0c7f3eba20138d5929807a90fac280d63358d87",
+      "decoded_string_sha256": "a94a87865485f3ebffb7acc230db9d8b8b5303e9b0fc2d90a8c8d83f940335f0",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2017-12-13",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180131a.htm",
+      "announcement_date": "2018-01-31",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-01-31.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "ab85fbc9dba2c6396e737b6b99ae8714e3f10f0878ba16912dc29187f4f31de5",
+      "decoded_string_sha256": "4c67bc11078c4c7f20912b03ab33ad1ba3db58a05dc693193ead481308970dd3",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-01-31",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180321a.htm",
+      "announcement_date": "2018-03-21",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-03-21.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "843890cd603a82b9132547eb02e058121f3113b641b86508d00ce63b68f7f282",
+      "decoded_string_sha256": "fe0dd77c024a67e5397ca306bc6161de6acd07b73384cf56f6bf2825d714e673",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-03-21",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180502a.htm",
+      "announcement_date": "2018-05-02",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-05-02.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "5845316b06aa408b7d2407e6e45b2d1e40de72f45b2d03b3b69d87e9858f8020",
+      "decoded_string_sha256": "4c5f258f992543340618f321f95928c9771a06d560758c8194bda927f102143b",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-05-02",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            15
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180613a.htm",
+      "announcement_date": "2018-06-13",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-06-13.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "f0e32401615ec933ca8be776e76e8f7d404f96b283ed13694f15eb697a71ebb5",
+      "decoded_string_sha256": "ed24869779e8004e98befc5e8c264c1cc0cf8813c98b7d920da6ce3667c0a280",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-06-13",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            15
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180801a.htm",
+      "announcement_date": "2018-08-01",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-08-01.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "519d06d78c01dd533b870c81857409170dfd0ce09de3b2affe80e4f2041ee140",
+      "decoded_string_sha256": "ba791a49f7892a941907cac12febc04af491e992d89a8b06d6a84bb6ad968726",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-08-01",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            15
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20180926a.htm",
+      "announcement_date": "2018-09-26",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-09-26.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "9eac4c6795e72469b2235d5572c6e8d8798af2932401bdfe4984a56e65f7d890",
+      "decoded_string_sha256": "c0bcae9dec4d7052f1f45e94a4ecf8f427ac3dd85c6343a61b7d5b0f8219fe44",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-09-26",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            15
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+      "announcement_date": "2018-11-08",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-11-08.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "04f4e6b430dcaa188ef9683325fa78349bb180cb27ac6aa9943babe0c1d877cc",
+      "decoded_string_sha256": "3991e20656750645cb472a381125f0f6f23a773ad612da37ece2bb81b20b2bff",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-11-08",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            15
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181219a.htm",
+      "announcement_date": "2018-12-19",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2018-12-19.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "4f2a4b8794173161492dde9a7fd119ba644e17ffa7fbbff3bcb7639c34793547",
+      "decoded_string_sha256": "af7331de336a9ab4874e443aa89dc0595eff53529d9b64b3ae584c0d73982780",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2018-12-19",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            16
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+      "announcement_date": "2019-01-30",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-01-30.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "ea77d7a15fa00c4cf753c25cbd9dcc5a38af68b041fa09ace2d11441db4509f7",
+      "decoded_string_sha256": "8352070dc2397839399b40c7d75cb95939143bd95f9e4e44dd68da48fe50c14a",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-01-30",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190320a.htm",
+      "announcement_date": "2019-03-20",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-03-20.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "ccee581ba706627b261f938394439caff736c66c4fb7c9a95d8c15d8c0ae03b3",
+      "decoded_string_sha256": "fcb3f8f102a2da28bff524551d0c00ffa6d9acfc934ef0b8c8ff60f54334fdf1",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-03-20",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190501a.htm",
+      "announcement_date": "2019-05-01",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-05-01.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "ec611fae6031a37b11665dfa70104679832acbdd3f3db368c08fb520f2aa493a",
+      "decoded_string_sha256": "9135fbc5fb11a6934a60098e99f7341979a198b99ab38dddc7455409b7d55a1e",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-05-01",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190619a.htm",
+      "announcement_date": "2019-06-19",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-06-19.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "dea5193654221894774efe3b1cffba7dfc61f297d3da8a2ad9a8555bec73273e",
+      "decoded_string_sha256": "8795fb12d506f8b7f5115f6c7198c4ddf63b7dcf49b9134b55efe7d9fb4b84b1",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-06-19",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190731a.htm",
+      "announcement_date": "2019-07-31",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-07-31.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "6568a34f7667be138aa5bb24c7a1037d9012acedf2c413d009048e90b4fb67cf",
+      "decoded_string_sha256": "bf24288c696d20a45d0897abdeadea074beaae4aca07172fddd3ce298930d762",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-07-31",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190918a.htm",
+      "announcement_date": "2019-09-18",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-09-18.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "2e3b224e4f970a0dcb5f3aa87e912786b54206206291bbcf76595ae9c25433f1",
+      "decoded_string_sha256": "34659238be8d2026cd1239a5aa5832f43a8608634fa367a35f732791fc524b95",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-09-18",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191011a.htm",
+      "announcement_date": "2019-10-11",
+      "capture_file": "data/raw/public_fed_v54/format_probe_2019-10-11.tool.json",
+      "reused_probe": true,
+      "readiness": false,
+      "wrapper_sha256": "bf014563ef53b2270968d3bd139b171cccdf4ffd6cd4f187ccd369ae1b0c2cfd",
+      "decoded_string_sha256": "9090127913d2a153b2a4f47696f2ef7a7715cd59997d6c2b59974521dfd8651d",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-10-11",
+      "printed_release_time": "11:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "committee_authorized_domestic_directive"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "authorization_locators": [
+            17,
+            18
+          ],
+          "target_locators": [
+            18
+          ]
+        }
+      ],
+      "probe_semantic_parity": true
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191030a.htm",
+      "announcement_date": "2019-10-30",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-10-30.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "f6edc646f1dcd4c966af32b24b9fd7fb3968296a9d5fd06c65b3164251e8c39a",
+      "decoded_string_sha256": "9f2498ad0a5f015a02cd3d5c6082d95af606d855733d8d06784f5fe845cefa5c",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-10-30",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EDT",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+      "announcement_date": "2019-12-11",
+      "capture_file": "data/raw/public_fed_v54/statements_2016_2019/2019-12-11.tool.json",
+      "reused_probe": false,
+      "readiness": false,
+      "wrapper_sha256": "5958226b41faaa251651dd1979dd5330dc6eb575fb2b16c87b9f15d05f0f8432",
+      "decoded_string_sha256": "76d0054ccc67a8714bd052bea0aec1387964875b9e4a34e94afc6f54975ffdbf",
+      "publisher_bytes_sha256": null,
+      "status": "parsed",
+      "source_kind": "official_main_statement_HTML",
+      "printed_release_date": "2019-12-11",
+      "printed_release_time": "14:00",
+      "printed_timezone": "EST",
+      "accepted_routes": [
+        "operative_committee_decision"
+      ],
+      "printed_date_locators": [
+        8
+      ],
+      "printed_clock_locators": [
+        11
+      ],
+      "route_locators": [
+        {
+          "target_locators": [
+            14
+          ]
+        }
+      ],
+      "probe_semantic_parity": null
+    }
+  ],
+  "attempted": 33,
+  "parsed": 33,
+  "failed": 0,
+  "policy_events_built": 0,
+  "feature_cache_built": false,
+  "fits": 0,
+  "scores": 0,
+  "nq_2025_plus_price_rows_read": 0,
+  "limits": [
+    "Tool renderings, not publisher bytes or original receipts.",
+    "Extraction success is not chronology/version/correction/ALL-midnight proof."
+  ]
+}
