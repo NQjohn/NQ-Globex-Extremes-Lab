@@ -305,3 +305,6 @@ H-v48 / EXP-20261126-056 before scores: OHLCV1s retained-record activity level a
 
 
 H-v47 outcome: signed gap values289/79, quality285/71, ALL1551. Neither matched interval excludes zero; no new maximum. Branch closed without gap thresholds, windows, sign or weekend subgroups. Original zero-context and audit path incidents preserved without model tuning. Goal30 not reached.
+
+
+H-v48 outcome: record-activity values281/71 versus quality282/69, ALL1551; intervals include zero, no new maximum. Blank and quality zones identical after constant-feature partitioning. Branch closed without windows, count/volume ratios, thresholds or stage variants. Goal30 not reached.

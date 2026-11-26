@@ -1,0 +1,58 @@
+{
+  "config_sha256": "e0834ed1f9e60e72c38e69741db16aea122ccfe9ab128330765d5eff373cdc4a",
+  "feature_input": "data\\processed\\record_activity_examples_v48.json",
+  "feature_input_sha256": "69395cdf6662290064fc1c15f5bc804ba9a26a7dc111f7b4f9811f3db1dff850",
+  "feature_manifest": "data/manifests/record_activity_features_v48.json",
+  "holdout_price_rows_read": 0,
+  "journals": [
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_baseline__activity_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "155709ff1ff7dfe89e4203e2553a513f084cc02db6a8fa38941251dcf95fcf1a"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_baseline__activity_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "2f4abb42773be2df5454275f3aba1540ca7ac13adeadaba489e79aaa51588541"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_blank__activity_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "32b4710327b0a70b271e34fc28c630aaf737c2bdf3500372667522db282ac95e"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_blank__activity_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "74face5e4c40cf919719bebde73f3fdf8cbe9dcb3f07ce37b751ed134eb4a1be"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_quality__activity_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "4f240fd30b7a86141823fafd6b9acf123c5c46c2a439f489fa5fb6b3bb170ca1"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_quality__activity_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "35d45b52b942486b0a54bd4666a5af4cb3393d4130fa8ef6dc2a54ac26bb7e46"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_values__activity_context_W1_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "9b01628a9d7252e1e217870ec03af74e3ecd4b7e5122b06cb6df6828755dda54"
+    },
+    {
+      "file": "data\\processed\\EXP-20261126-056_midnight_activity_values__activity_context_W2_journal.json",
+      "resumed_unchanged": false,
+      "rows": 1551,
+      "sha256": "94d99b15a0e5a3b46a83d0e26373aa7b53e0fe7fcddd57e98a067c7780188626"
+    }
+  ],
+  "model_source_manifests": []
+}

@@ -1,5 +1,9 @@
 # NQ-Globex-Extremes-Lab
 
+Dernier lot056 audite : activite des records OHLCV1s, aucun gain etabli. Valeurs18,12 % W1 /4,58 % W2 ;12 408 lignes auditees,9 270 nouvelles sorties reconstruites sans erreur de masse.
+Meilleurs exploratoires : **18,76 % W1 /6,19 % W2**. **30 % non atteints**, caps inchanges, test2025+ferme, aucune production.
+[Rapport056](reports/MIDNIGHT_RECORD_ACTIVITY_V48.md).
+
 Dernier lot 055 audite : gap inter-seances, aucun nouveau maximum. Valeurs18,63 % W1 /5,09 % W2 ;12 408 lignes auditees,9 270 sorties nouvelles reconstruites sans erreur de masse.
 Meilleurs exploratoires : **18,76 % W1 /6,19 % W2**. **30 % non atteints**, caps inchanges, test2025+ferme, aucune production.
 [Rapport055](reports/MIDNIGHT_INTERSESSION_GAP_V47.md).

@@ -1,0 +1,8 @@
+{
+  "experiment_id": "EXP-20261126-056",
+  "matched_outputs_recomputed": 9270,
+  "baseline022_exact_rows": 3102,
+  "max_rectangle_mass_error": 0.0,
+  "holdout_price_rows_read": 0,
+  "disclosure": "Forest fitting and labels shared; quality/missingness masks, count-grid feature arithmetic and Scott candidates/CDF independently checked"
+}
