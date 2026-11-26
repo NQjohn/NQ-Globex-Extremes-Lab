@@ -1,0 +1,346 @@
+{
+  "through_experiment": "EXP-20261126-056",
+  "eligible_sessions": 1551,
+  "evaluation_start": "2019-01-01",
+  "evaluation_end": "2024-12-31",
+  "mode": "midnight",
+  "width_models": [
+    "W1",
+    "W2"
+  ],
+  "evaluations": 400,
+  "source_experiments": 54,
+  "best": {
+    "W1": {
+      "experiment_id": "EXP-20261125-022",
+      "model": "smooth_scott__deviations",
+      "width_model": "W1",
+      "sessions": 1551,
+      "joint_successes": 291,
+      "joint_accuracy": 0.18762088974854932,
+      "hod_accuracy": 0.38168923275306255,
+      "lod_accuracy": 0.4590586718246293,
+      "valid_predictions": 1545,
+      "missing_predictions": 6,
+      "unscorable_targets": 23,
+      "mean_width": 50.0,
+      "frozen_code_commit": "0806399ff065a3000aca66bdce4927931abfd9c0",
+      "source_result": "results/EXP-20261125-022.json",
+      "source_sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36",
+      "verification_file": "results/EXP-20261125-022_VERIFICATION.json",
+      "status": "exploratory_repeatedly_consulted_validation"
+    },
+    "W2": {
+      "experiment_id": "EXP-20261126-054",
+      "model": "residual_curve_values__fixed_curve_context",
+      "width_model": "W2",
+      "sessions": 1551,
+      "joint_successes": 96,
+      "joint_accuracy": 0.061895551257253385,
+      "hod_accuracy": 0.2263056092843327,
+      "lod_accuracy": 0.3152804642166344,
+      "valid_predictions": 1545,
+      "missing_predictions": 6,
+      "unscorable_targets": 23,
+      "mean_width": 24.17411003236246,
+      "frozen_code_commit": "bbec4be1b8753865e761a0a5bafcb58436900bc1",
+      "source_result": "results/EXP-20261126-054.json",
+      "source_sha256": "4b6c5c94e0604c8b204f5e5cd82cfed6eecd45c24003f0e429b62cbece6a03ca",
+      "verification_file": "results/EXP-20261126-054_VERIFICATION.json",
+      "status": "exploratory_repeatedly_consulted_validation"
+    }
+  },
+  "target30_observed": false,
+  "controls_and_repeated_models_included": true,
+  "caveats": [
+    "Rows are saved evaluations, not independent experiments or confirmations.",
+    "Identical controls remain listed; ranking does not establish distinct sources of predictive information.",
+    "This aggregates saved all-session metrics; source cohorts and widths are not independently reaudited here.",
+    "Earlier source files without this verification filename can have separate historical audits.",
+    "Repeated validation and unadjusted selection remain exploratory; no production activation."
+  ],
+  "source_results": [
+    {
+      "file": "results/EXP-20261124-002.json",
+      "sha256": "5c50cb359228bbe590b24121cb3f37bef562681bf219bfc1ef9225a6477101b0",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261124-003.json",
+      "sha256": "15586fbe440b74a5f50a3826573e7740cfa146a72aee0e0a33132c5dcf746adb",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261124-004.json",
+      "sha256": "262a3af317b67183629eb29e8734594121514d2ef60d27fbb4163cb27c93e571",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261124-006.json",
+      "sha256": "efb406b7f9166c548a4b0e2ee115d362e76217b20b96453140b4eb1e4d83d016",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261124-007.json",
+      "sha256": "2f8f6b8ccacca7fc68743461e3e54700845b6f05baa05d6fbacfde70b42418ec",
+      "evaluations": 24
+    },
+    {
+      "file": "results/EXP-20261124-008.json",
+      "sha256": "6018069097d618db89feea4e522fea89db05c3f8784dc4cc2b754c9c44999385",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261124-009.json",
+      "sha256": "8cf10cc028dde6bc276137b0fda261b073fc676130bf8be609c814a4807e9475",
+      "evaluations": 34
+    },
+    {
+      "file": "results/EXP-20261124-010.json",
+      "sha256": "89d20ffff820370430a3c1c5708c43d46a0c3ae40dfdb7842bffb538b042aaf1",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261124-011.json",
+      "sha256": "19b24865296a80d0a47f32f5abd6110a56993cc524d6b701a7f8237b9aafd525",
+      "evaluations": 12
+    },
+    {
+      "file": "results/EXP-20261124-012.json",
+      "sha256": "792ba3917f7e9f8ea72f241ec1a4aebd694bd14c8812e8487754265ad84d8871",
+      "evaluations": 18
+    },
+    {
+      "file": "results/EXP-20261125-013.json",
+      "sha256": "415c4d5a8952b7b9d80a0d181abd47a0dccaca480b671639ebf5d90a335eee0d",
+      "evaluations": 18
+    },
+    {
+      "file": "results/EXP-20261125-014.json",
+      "sha256": "78946a5686f658a718c0813bbba459832c08d590ae4de10df0a4a2cf7ab164c0",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261125-015.json",
+      "sha256": "ddd3593f2fd198f3f618beab297b4f00817423d59c1e6148a57386a1b2a2fb9d",
+      "evaluations": 10
+    },
+    {
+      "file": "results/EXP-20261125-016.json",
+      "sha256": "29fe025b90b00c4f0d0f8ebf87c3b0153d5ffa9a0b3823634e12cdced2af0d8b",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-017.json",
+      "sha256": "0caeb5a49b417f964e1b4cf5732b9fadadd82fc3236ec24b8505283e00502efb",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261125-018.json",
+      "sha256": "8317c19bb18dc1034f9130084bccf54b3c51d1b72133d96fcc91ed72748886a0",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-019.json",
+      "sha256": "9349184834ab51f0c956e34be7f0cf1e4c312821daa5c57084bed9517fd43342",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-020.json",
+      "sha256": "7c6c5cdd4ac85a6f16c56051641bdf217279d7519fb88d48f18cdc1513c3db2e",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-021.json",
+      "sha256": "417c59aa512dfa30e70714647afc3d1824fc058c7d8580759edc0bf6be6ff2c1",
+      "evaluations": 12
+    },
+    {
+      "file": "results/EXP-20261125-022.json",
+      "sha256": "fe41afbc0d858e32bbc2a9b6a28b379a928560028e3ef3aae49d6b2de2c14a36",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-023.json",
+      "sha256": "a6cd5c4fec2d174e53c22ec764dfa09f90cb2e63e299d1c84ac21cc98c881cb7",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261125-024.json",
+      "sha256": "9c9c21fe7b3a2df0316c30792559d9c144375b544710ce95a6c67ad38081e914",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-025.json",
+      "sha256": "a00f37d58e39f4bcf6ef17d95703555390224e7df474c8392eff5ccfc8d2b1b4",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-026.json",
+      "sha256": "a92c1dd6071212e93446302599bf885bac8394ddf6500bdf57d26fd8f366d493",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-027.json",
+      "sha256": "f8045d2e6d1eb90205a875f8c408f321563a76bb5fb10a3a8a696efeecbc9208",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261125-028.json",
+      "sha256": "9b164ff75ffe31be8addbaa6c74a66d5ab4afc146230b43c90a004027ab62055",
+      "evaluations": 2
+    },
+    {
+      "file": "results/EXP-20261125-029.json",
+      "sha256": "4907f0cb3d413bb5e19afdb64ceedf9847832ce5ae10ddbdaad916257eea167e",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-030.json",
+      "sha256": "e516b285d4b00677715e29d5d7425469af9a5f7bac32a365e3518128551def57",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-031.json",
+      "sha256": "9e52db4d6bb66f18bb49fedc95bcd03a650e776102799c896b90b230beea8b73",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-032.json",
+      "sha256": "5ae0be0c9de479d5382cff11dac538d324e5a68b7057d2b79708f4b7e2c33039",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-033.json",
+      "sha256": "c3fb3a3a04481383499b99cd8c00d7566bbd6e3c2509521b28004759418a7668",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261125-034.json",
+      "sha256": "245a7e3cec21e1784f794121208fbfe9aa27b62e228da47055880ef685293896",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-035.json",
+      "sha256": "475c6c5a5f4415e1816ff264d3e3f13a662d87d1f6f14f1ec5c8abfd11e468bc",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-036.json",
+      "sha256": "c0a6328b6f17f91c6d14d55591ecc9e99674a75bccb090adf7d8911a80497b52",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-037.json",
+      "sha256": "8b95bde3d7c274dbda6728cc275bccd938229f0b4578515ba0d5c5b9b47e936c",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-038.json",
+      "sha256": "ef993f216b8f8ba62a9bec13654caad594494cd204fae7003ec3bbfb6ea87a6a",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-039.json",
+      "sha256": "07cf5a7ba6781f9b44df18113b92f7199206f972a69dea1d7ccbd754b5d61b40",
+      "evaluations": 4
+    },
+    {
+      "file": "results/EXP-20261125-040.json",
+      "sha256": "ecddb1d3eda5564f1c06c62b6739fb176b0df068c980f53ff2a14322f8480d70",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-041.json",
+      "sha256": "52f31748840f48419a0277a06bd83568268895ca0c8606a7a1c7cf565c67cda3",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-042.json",
+      "sha256": "419b93e0bf6e85bc78e3d5b18c388a5e7df5d1f32c3ba5db29dd706630564d72",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-043.json",
+      "sha256": "16e300956cd2ee589ac40962e655163ddf1b5cbb9fbe92b52c7a030112965e32",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-044.json",
+      "sha256": "d42cf57ce23e5b53d8bc552b5ffa2761840611e61ddeac8a9bf7d39f9b15e8c2",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261125-045.json",
+      "sha256": "444b17666afbbcc3aa930013bd0ca6160a0c046cd7ae093b0a9414672c3d5487",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261126-046.json",
+      "sha256": "dd671d63fcc96c60bd61202ac2b75ea8bcb074a71330b077afdbfe49a2cfc591",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261126-047.json",
+      "sha256": "c274acaf3785ac9c42dd24e36504fc818b4c5fc345303bd425d2e18ed07484f3",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261126-048.json",
+      "sha256": "6eefb68f28199a8f15932c9d928fa3578d62b651a00ef8b414402dd5dcb2fefb",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261126-049.json",
+      "sha256": "9b70cfe0abbc8af1d54dc90a9e57dbb021da91cb776e9d6aca048d26947b7611",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-050.json",
+      "sha256": "a457002a707db87bfa533061a8710f37025123b5890db0e63daa73f3420d9ed9",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-051.json",
+      "sha256": "83b2c71d37f892c00025ffa807e7137940583db958a4e237ba2c54e6402c3ebe",
+      "evaluations": 6
+    },
+    {
+      "file": "results/EXP-20261126-052.json",
+      "sha256": "4993e975483ea2bdafd829b0ed925f29a31791e14f78c1e52e3c4c4ff83c5e9f",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-053.json",
+      "sha256": "017637f0c7e97be3423ef5cc5039ba257f83a156c3171871d6f9c7a7f265aa1b",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-054.json",
+      "sha256": "4b6c5c94e0604c8b204f5e5cd82cfed6eecd45c24003f0e429b62cbece6a03ca",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-055.json",
+      "sha256": "dbe06fc07e18f975ab4449813d74defa6c1040544edf2f06c6ddbedd82df1251",
+      "evaluations": 8
+    },
+    {
+      "file": "results/EXP-20261126-056.json",
+      "sha256": "6aa5a6bc991d392e7cd81837c261c2d0bb60db1fa67f13ca7fd011104c6ae4e0",
+      "evaluations": 8
+    }
+  ],
+  "excluded_source_files": [
+    {
+      "file": "EXP-20261124-001.json",
+      "reason": "Different or unspecified evaluation bounds"
+    }
+  ],
+  "code": "scripts/build_exploratory_midnight_ranking.py",
+  "code_sha256": "721a821193711387a20edcd3117c0c3ad49b35439fc8121730399ba8c6199c55",
+  "price_rows_read": 0,
+  "prediction_journals_read": 0,
+  "holdout_price_rows_read": 0,
+  "production_allowed": false
+}
