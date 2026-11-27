@@ -1,0 +1,11 @@
+{
+  "status": "NO_FIRST_TICK_AVAILABILITY_PROOF_NO_MODEL_CHANGE",
+  "source_path": "D:\\Projets\\nq_globex_extreme_lab\\scripts\\rebuild_databento_preholdout.py",
+  "source_sha256": "0e6f1e65a4b2e10e0d100f593ceac0f786d996e72d060dda6dc82f1acbf32788",
+  "input_kind": "OHLCV1s records, not individual trades",
+  "aggregation": "first one-second-record open becomes five-minute open; first_event=min(ts_event)",
+  "availability": "All five-minute fields assigned bar_end; no component-specific receipt timestamp",
+  "conclusion": "first_event is not proof of first-trade publication/receipt; exact 18h first-tick protocol not executable from this evidence alone",
+  "current_anchor": "retain last available same-contract close; do not force levels to bracket stale18h anchor",
+  "designated_holdout_rows_read": 0
+}

@@ -1,0 +1,26 @@
+{
+  "status": "closed_negative_zero_model_emissions",
+  "period": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "sessions": 155,
+  "unknowns": 5,
+  "report": "docs/NQ_I05_CLOSEOUT.md",
+  "protocol": "docs/NQ_I05_MINUTE_SELECTION_PROPOSAL.md",
+  "threshold": 0.5,
+  "model_emissions": 0,
+  "active_workers": [],
+  "source_build_session": 72304,
+  "prepare_session": 22062,
+  "select_session": 61298,
+  "evaluate_session": 3752,
+  "source_audit_session": 41721,
+  "model_audit_session": 71743,
+  "source_audit": "PASS",
+  "model_audit": "PASS",
+  "R2_changed": false,
+  "production": false,
+  "push_not_attempted": true,
+  "next": "pre2026 score discrimination and calibration diagnostic; stopping-value proposal only"
+}

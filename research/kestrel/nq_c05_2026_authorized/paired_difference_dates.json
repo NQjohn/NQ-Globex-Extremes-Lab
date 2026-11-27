@@ -1,0 +1,34 @@
+{
+  "future_union": {
+    "gained_dates": [
+      "2026-01-07",
+      "2026-04-03"
+    ],
+    "lost_dates": [],
+    "gained_count": 2,
+    "lost_count": 0
+  },
+  "joint": {
+    "gained_dates": [
+      "2026-04-03"
+    ],
+    "lost_dates": [],
+    "gained_count": 1,
+    "lost_count": 0
+  },
+  "H": {
+    "gained_dates": [],
+    "lost_dates": [],
+    "gained_count": 0,
+    "lost_count": 0
+  },
+  "L": {
+    "gained_dates": [
+      "2026-01-07",
+      "2026-04-03"
+    ],
+    "lost_dates": [],
+    "gained_count": 2,
+    "lost_count": 0
+  }
+}

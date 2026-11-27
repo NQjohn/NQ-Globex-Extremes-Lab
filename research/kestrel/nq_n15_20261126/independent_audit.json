@@ -1,0 +1,14 @@
+{
+  "source_cases": 2065,
+  "known_targets": 1964,
+  "independently_maximized_decisions": 1914,
+  "max_payoff_error": 0.0,
+  "all_donors_original_mass": true,
+  "prefix_makes_order_constraint_automatic": true,
+  "all_forecast_statuses_identical": true,
+  "all_capture_and_first_flags_recomputed": true,
+  "no2025plus_input": true,
+  "source_sha256": "13062a51c833138d5cf67ebc7468c6f527d09e3689beed514e97e194cdc13e32",
+  "selection_sha256": "e4b325340f68ad5d51912e0337f6dd015ae165fcb4ac6f2de055b6ae03134b67",
+  "evaluation_sha256": "dbfda6350af66f2c75d147b573b9f08a908d26c88eaa2cbec87e58a1281c3dd7"
+}

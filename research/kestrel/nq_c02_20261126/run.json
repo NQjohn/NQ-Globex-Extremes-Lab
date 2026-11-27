@@ -1,0 +1,7 @@
+{
+  "rows": 2065,
+  "independently_audited_paired_scores": 1914,
+  "all_calibration_labels_closed_before_query": true,
+  "no2025plus_read": true,
+  "freeze_sha256": "5c95f882ec53ba07b5952a183a9e1ebf4ea29441a9f6628eb276af8978c3ce73"
+}

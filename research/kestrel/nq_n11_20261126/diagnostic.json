@@ -1,0 +1,340 @@
+{
+  "status": "FUTURE_SUPPORT_ORACLE_NOT_A_PREDICTION_OR_UNIVERSAL_BOUND",
+  "results": {
+    "18:00/initial": {
+      "n": 1031,
+      "oracle_joint": 159,
+      "oracle_rate": 0.1542192046556741,
+      "unknown_targets": 63,
+      "oracle_H": 392,
+      "oracle_L": 277,
+      "no_pairs": 20,
+      "support_mean_H": 1.7778855480116391,
+      "support_mean_L": 2.283220174587779,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/validation": {
+      "n": 775,
+      "oracle_joint": 31,
+      "oracle_rate": 0.04,
+      "unknown_targets": 26,
+      "oracle_H": 146,
+      "oracle_L": 100,
+      "no_pairs": 12,
+      "support_mean_H": 1.961290322580645,
+      "support_mean_L": 2.158709677419355,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2017": {
+      "n": 257,
+      "oracle_joint": 88,
+      "oracle_rate": 0.3424124513618677,
+      "unknown_targets": 15,
+      "oracle_H": 158,
+      "oracle_L": 124,
+      "no_pairs": 6,
+      "support_mean_H": 1.5875486381322956,
+      "support_mean_L": 2.315175097276265,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        2.0,
+        3.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2018": {
+      "n": 257,
+      "oracle_joint": 25,
+      "oracle_rate": 0.09727626459143969,
+      "unknown_targets": 10,
+      "oracle_H": 83,
+      "oracle_L": 50,
+      "no_pairs": 4,
+      "support_mean_H": 2.019455252918288,
+      "support_mean_L": 2.2762645914396886,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2019": {
+      "n": 258,
+      "oracle_joint": 35,
+      "oracle_rate": 0.13565891472868216,
+      "unknown_targets": 17,
+      "oracle_H": 102,
+      "oracle_L": 66,
+      "no_pairs": 4,
+      "support_mean_H": 1.8294573643410852,
+      "support_mean_L": 2.2674418604651163,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2020": {
+      "n": 259,
+      "oracle_joint": 11,
+      "oracle_rate": 0.04247104247104247,
+      "unknown_targets": 21,
+      "oracle_H": 49,
+      "oracle_L": 37,
+      "no_pairs": 6,
+      "support_mean_H": 1.6756756756756757,
+      "support_mean_L": 2.2741312741312742,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        2.0,
+        3.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2021": {
+      "n": 259,
+      "oracle_joint": 14,
+      "oracle_rate": 0.05405405405405406,
+      "unknown_targets": 8,
+      "oracle_H": 71,
+      "oracle_L": 31,
+      "no_pairs": 4,
+      "support_mean_H": 1.8185328185328185,
+      "support_mean_L": 2.2432432432432434,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2022": {
+      "n": 258,
+      "oracle_joint": 6,
+      "oracle_rate": 0.023255813953488372,
+      "unknown_targets": 8,
+      "oracle_H": 30,
+      "oracle_L": 30,
+      "no_pairs": 4,
+      "support_mean_H": 2.1666666666666665,
+      "support_mean_L": 2.0155038759689923,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "18:00/2023": {
+      "n": 258,
+      "oracle_joint": 11,
+      "oracle_rate": 0.04263565891472868,
+      "unknown_targets": 10,
+      "oracle_H": 45,
+      "oracle_L": 39,
+      "no_pairs": 4,
+      "support_mean_H": 1.8992248062015504,
+      "support_mean_L": 2.2170542635658914,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        3.0,
+        4.0,
+        6.0,
+        9.0
+      ]
+    },
+    "00:00/initial": {
+      "n": 1031,
+      "oracle_joint": 338,
+      "oracle_rate": 0.32783705140640157,
+      "unknown_targets": 63,
+      "oracle_H": 569,
+      "oracle_L": 621,
+      "no_pairs": 1,
+      "support_mean_H": 2.770126091173618,
+      "support_mean_L": 3.280310378273521,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        6.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/validation": {
+      "n": 775,
+      "oracle_joint": 64,
+      "oracle_rate": 0.08258064516129032,
+      "unknown_targets": 26,
+      "oracle_H": 282,
+      "oracle_L": 274,
+      "no_pairs": 0,
+      "support_mean_H": 2.9612903225806453,
+      "support_mean_L": 3.158709677419355,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        8.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2017": {
+      "n": 257,
+      "oracle_joint": 156,
+      "oracle_rate": 0.6070038910505836,
+      "unknown_targets": 15,
+      "oracle_H": 190,
+      "oracle_L": 206,
+      "no_pairs": 1,
+      "support_mean_H": 2.568093385214008,
+      "support_mean_L": 3.311284046692607,
+      "pair_count_quantiles_0_25_50_75_100": [
+        0.0,
+        6.0,
+        8.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2018": {
+      "n": 257,
+      "oracle_joint": 58,
+      "oracle_rate": 0.22568093385214008,
+      "unknown_targets": 10,
+      "oracle_H": 133,
+      "oracle_L": 131,
+      "no_pairs": 0,
+      "support_mean_H": 3.0116731517509727,
+      "support_mean_L": 3.2684824902723735,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        8.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2019": {
+      "n": 258,
+      "oracle_joint": 86,
+      "oracle_rate": 0.3333333333333333,
+      "unknown_targets": 17,
+      "oracle_H": 148,
+      "oracle_L": 160,
+      "no_pairs": 0,
+      "support_mean_H": 2.8294573643410854,
+      "support_mean_L": 3.2674418604651163,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        7.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2020": {
+      "n": 259,
+      "oracle_joint": 38,
+      "oracle_rate": 0.14671814671814673,
+      "unknown_targets": 21,
+      "oracle_H": 98,
+      "oracle_L": 124,
+      "no_pairs": 0,
+      "support_mean_H": 2.671814671814672,
+      "support_mean_L": 3.2741312741312742,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        6.0,
+        8.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2021": {
+      "n": 259,
+      "oracle_joint": 29,
+      "oracle_rate": 0.11196911196911197,
+      "unknown_targets": 8,
+      "oracle_H": 112,
+      "oracle_L": 103,
+      "no_pairs": 0,
+      "support_mean_H": 2.8185328185328187,
+      "support_mean_L": 3.2432432432432434,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        8.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2022": {
+      "n": 258,
+      "oracle_joint": 15,
+      "oracle_rate": 0.05813953488372093,
+      "unknown_targets": 8,
+      "oracle_H": 82,
+      "oracle_L": 75,
+      "no_pairs": 0,
+      "support_mean_H": 3.1666666666666665,
+      "support_mean_L": 3.0155038759689923,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        8.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    },
+    "00:00/2023": {
+      "n": 258,
+      "oracle_joint": 20,
+      "oracle_rate": 0.07751937984496124,
+      "unknown_targets": 10,
+      "oracle_H": 88,
+      "oracle_L": 96,
+      "no_pairs": 0,
+      "support_mean_H": 2.89922480620155,
+      "support_mean_L": 3.2170542635658914,
+      "pair_count_quantiles_0_25_50_75_100": [
+        1.0,
+        8.0,
+        9.0,
+        12.0,
+        16.0
+      ]
+    }
+  },
+  "decision": {
+    "18:00": "close_fixed_library_without_selector_fit",
+    "00:00": "close_fixed_library_without_selector_fit"
+  },
+  "criterion": "2021_2023_validation_oracle_joint_all775_at_least50pct_required_for_selector_research",
+  "source_sha256": "8c90945b2e7030515d70705b71d996c831d8f48df55ed84ffbcb43a03e6147c0",
+  "protocol_sha256": "d32de24473523b08cbe30e405db54cb8bb2a744aeaaf1f685612766bda73cd75",
+  "attempts_cumulative": 34,
+  "new_level_methods": 0,
+  "holdout_price_rows_read": 0,
+  "no2024_scores_calculated": true
+}

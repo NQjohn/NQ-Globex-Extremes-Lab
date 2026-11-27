@@ -1,0 +1,9 @@
+{
+  "status": "post_results_descriptive_oracle_pilot_counts_already_known",
+  "script_sha256": "9569ca843f951c7726a7b1fd51c9b9d20fab49e01a5899551767093413b68b6d",
+  "protocol_sha256": "552d685b6a5e1c015087b3391427ddf8de734a75d108d7ee2cab65b60a8e81d4",
+  "I02_source_sha256": "022067e69f1b2b84d2211f8005077ad80e7b84cbe19e510e793f549dcfbfd98c",
+  "I01_source_sha256": "4867a2ef79f9072b2ea79d76ee5b8414735762c23973a21ddac044a5734b2fd5",
+  "new_fits": 0,
+  "new_predictive_methods": 0
+}

@@ -1,0 +1,9 @@
+{
+  "status": "invalid_source_grid_guard_no_scores_aggregated",
+  "reason": "Initial implementation checked terminal slot but did not filter every active-calendar slot for Q; preserved before selection",
+  "replacement": "nq_n12_r1_20261126",
+  "model_or_parameter_retuning": false,
+  "extra_selected_comparisons": 0,
+  "source_freeze": "6dad55f",
+  "revision_freeze": "31005fa"
+}

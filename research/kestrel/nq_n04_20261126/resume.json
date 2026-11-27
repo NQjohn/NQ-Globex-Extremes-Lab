@@ -1,0 +1,39 @@
+{
+  "status": "N04 and C01 completed, no production, research target not demonstrated",
+  "report": "docs/NQ_N04_RESULTS.md",
+  "calibration_report": "docs/NQ_C01_CALIBRATION_RESULTS.md",
+  "protocol": "docs/NQ_N04_PROTOCOL.md",
+  "choices": {
+    "18:00": "hgb_residual",
+    "00:00": "hgb_residual"
+  },
+  "local_level_model_comparisons": 22,
+  "calibration_diagnostic_series": 4,
+  "fixed_calibration_thresholds_per_series": 6,
+  "pending_worker": false,
+  "designated_holdout_opened": false,
+  "R2_changed": false,
+  "next": "Deduplicate lab047/051 then preregister conditional joint dispersion/asymmetry versus mean+global residual bank; no N04 retune or confidence threshold selection on reused2024",
+  "reproduction": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02 research.kestrel.test_nq_n03 research.kestrel.test_nq_n04 research.kestrel.test_nq_calibration_c01",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n04",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_calibration_c01",
+    "rtk proxy python -X utf8 -B -m research.kestrel.complete_nq_n04"
+  ],
+  "full_replay": "Immutable outputs refuse overwrite. Clean checkout with identical licensed fenced inputs: nq_n04 prepare; select; freeze choice; evaluate; nq_calibration_c01; reports; completion.",
+  "limitations": [
+    "2017-2024 reused development, no independent new hypothesis test",
+    "70 uncertified calendar exceptions",
+    "3 atypical pre18h bars",
+    "bar_end availability not measured receipt latency",
+    "first_event is interval start, no first-trade proof",
+    "designated holdout access inventory still to scope"
+  ],
+  "must_preserve": [
+    "R2 and alerts",
+    "NQ2025+ designated holdout",
+    "production caps",
+    "all negative trials",
+    "lab files and chats"
+  ]
+}

@@ -1,0 +1,685 @@
+{
+  "status": "reused_development_not_live_validated",
+  "results": {
+    "nq_n03/18:00": {
+      "sessions": 259,
+      "scored": 259,
+      "unscored": 0,
+      "verified_successes_all": 11,
+      "proper_scores": {
+        "n": 259,
+        "successes": 11,
+        "brier": 0.04076549431783235,
+        "constant_brier": 0.04073557175561478,
+        "log_loss": 0.17697313765924558,
+        "constant_log_loss": 0.17657859457568226
+      },
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.02,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.02,
+          "high": 0.05,
+          "n": 259,
+          "successes": 11,
+          "mean_predicted": 0.04004409792552191,
+          "observed": 0.04247104247104247,
+          "ci95": [
+            0.01976090068780928,
+            0.06538461538461539
+          ]
+        },
+        {
+          "low": 0.05,
+          "high": 0.1,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.2,
+          "high": 0.5,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.5,
+          "high": 1.0,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "selected": 259,
+          "abstentions": 0,
+          "frequency": 1.0,
+          "successes": 11,
+          "conditional": 0.04247104247104247,
+          "conditional_ci95": [
+            0.01976090068780928,
+            0.06538461538461539
+          ],
+          "global_rate": 0.04247104247104247,
+          "global_ci95": [
+            0.01976090068780928,
+            0.06538461538461539
+          ]
+        },
+        {
+          "threshold": 0.02,
+          "selected": 259,
+          "abstentions": 0,
+          "frequency": 1.0,
+          "successes": 11,
+          "conditional": 0.04247104247104247,
+          "conditional_ci95": [
+            0.01976090068780928,
+            0.06538461538461539
+          ],
+          "global_rate": 0.04247104247104247,
+          "global_ci95": [
+            0.01976090068780928,
+            0.06538461538461539
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "nq_n03/00:00": {
+      "sessions": 259,
+      "scored": 258,
+      "unscored": 1,
+      "verified_successes_all": 4,
+      "proper_scores": {
+        "n": 258,
+        "successes": 4,
+        "brier": 0.015407034491260931,
+        "constant_brier": 0.01547180581390222,
+        "log_loss": 0.08310128068368579,
+        "constant_log_loss": 0.08433215999154522
+      },
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.02,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.02,
+          "high": 0.05,
+          "n": 258,
+          "successes": 4,
+          "mean_predicted": 0.02645551800275492,
+          "observed": 0.015503875968992248,
+          "ci95": [
+            0.0,
+            0.03409090909090909
+          ]
+        },
+        {
+          "low": 0.05,
+          "high": 0.1,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.2,
+          "high": 0.5,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.5,
+          "high": 1.0,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "selected": 258,
+          "abstentions": 1,
+          "frequency": 0.9961389961389961,
+          "successes": 4,
+          "conditional": 0.015503875968992248,
+          "conditional_ci95": [
+            0.0,
+            0.03409090909090909
+          ],
+          "global_rate": 0.015444015444015444,
+          "global_ci95": [
+            0.0,
+            0.03409090909090909
+          ]
+        },
+        {
+          "threshold": 0.02,
+          "selected": 258,
+          "abstentions": 1,
+          "frequency": 0.9961389961389961,
+          "successes": 4,
+          "conditional": 0.015503875968992248,
+          "conditional_ci95": [
+            0.0,
+            0.03409090909090909
+          ],
+          "global_rate": 0.015444015444015444,
+          "global_ci95": [
+            0.0,
+            0.03409090909090909
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "nq_n04/18:00": {
+      "sessions": 259,
+      "scored": 259,
+      "unscored": 0,
+      "verified_successes_all": 9,
+      "proper_scores": {
+        "n": 259,
+        "successes": 9,
+        "brier": 0.03360539150009362,
+        "constant_brier": 0.03363964897579952,
+        "log_loss": 0.15188198489502006,
+        "constant_log_loss": 0.15238173010469575
+      },
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.02,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.02,
+          "high": 0.05,
+          "n": 259,
+          "successes": 9,
+          "mean_predicted": 0.03246099674441749,
+          "observed": 0.03474903474903475,
+          "ci95": [
+            0.016,
+            0.0528351915380217
+          ]
+        },
+        {
+          "low": 0.05,
+          "high": 0.1,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.2,
+          "high": 0.5,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.5,
+          "high": 1.0,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "selected": 259,
+          "abstentions": 0,
+          "frequency": 1.0,
+          "successes": 9,
+          "conditional": 0.03474903474903475,
+          "conditional_ci95": [
+            0.016,
+            0.0528351915380217
+          ],
+          "global_rate": 0.03474903474903475,
+          "global_ci95": [
+            0.016,
+            0.0528351915380217
+          ]
+        },
+        {
+          "threshold": 0.02,
+          "selected": 259,
+          "abstentions": 0,
+          "frequency": 1.0,
+          "successes": 9,
+          "conditional": 0.03474903474903475,
+          "conditional_ci95": [
+            0.016,
+            0.0528351915380217
+          ],
+          "global_rate": 0.03474903474903475,
+          "global_ci95": [
+            0.016,
+            0.0528351915380217
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "nq_n04/00:00": {
+      "sessions": 259,
+      "scored": 258,
+      "unscored": 1,
+      "verified_successes_all": 5,
+      "proper_scores": {
+        "n": 258,
+        "successes": 5,
+        "brier": 0.019083938837923444,
+        "constant_brier": 0.01912389760022416,
+        "log_loss": 0.09715346707868015,
+        "constant_log_loss": 0.09789294018346938
+      },
+      "reliability": [
+        {
+          "low": 0.0,
+          "high": 0.02,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.02,
+          "high": 0.05,
+          "n": 258,
+          "successes": 5,
+          "mean_predicted": 0.028101688167281518,
+          "observed": 0.01937984496124031,
+          "ci95": [
+            0.007575757575757576,
+            0.03292864095077093
+          ]
+        },
+        {
+          "low": 0.05,
+          "high": 0.1,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.2,
+          "high": 0.5,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        },
+        {
+          "low": 0.5,
+          "high": 1.0,
+          "n": 0,
+          "successes": 0,
+          "mean_predicted": null,
+          "observed": null,
+          "ci95": null
+        }
+      ],
+      "thresholds": [
+        {
+          "threshold": 0,
+          "selected": 258,
+          "abstentions": 1,
+          "frequency": 0.9961389961389961,
+          "successes": 5,
+          "conditional": 0.01937984496124031,
+          "conditional_ci95": [
+            0.007575757575757576,
+            0.03292864095077093
+          ],
+          "global_rate": 0.019305019305019305,
+          "global_ci95": [
+            0.007575757575757576,
+            0.03239527389903326
+          ]
+        },
+        {
+          "threshold": 0.02,
+          "selected": 258,
+          "abstentions": 1,
+          "frequency": 0.9961389961389961,
+          "successes": 5,
+          "conditional": 0.01937984496124031,
+          "conditional_ci95": [
+            0.007575757575757576,
+            0.03292864095077093
+          ],
+          "global_rate": 0.019305019305019305,
+          "global_ci95": [
+            0.007575757575757576,
+            0.03239527389903326
+          ]
+        },
+        {
+          "threshold": 0.05,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.1,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.2,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "threshold": 0.5,
+          "selected": 0,
+          "abstentions": 259,
+          "frequency": 0.0,
+          "successes": 0,
+          "conditional": null,
+          "conditional_ci95": null,
+          "global_rate": 0.0,
+          "global_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "source_sha256": "eee2b24bcaf5411423413f02c22f89e873a0d566a790974300508a39e572ec25",
+  "protocol_sha256": "e5480c6325956f3668efc164f64e5cdb2dc32f923ea62d89bbb911691b148625",
+  "source_archive_sha256": {
+    "nq_n03/development.json": "5b14b519642bf186094e8b14fa8cd633cde271fa6c469483e111d0c689560d25",
+    "nq_n03/evaluation_private.json": "d0036b3f761aed6bb8723e5c7e9de004d446abfeec49a98eb05cbae9bb6a4931",
+    "nq_n04/development.json": "2a348ea98e5e2f0ec5676c8094d4717ea7827c42226e25d68ece3cedf5091328",
+    "nq_n04/evaluation_private.json": "0f149bc51dd4826340037fda94e52c524d82e12ae16016a0257d44021babfc7f"
+  },
+  "designated_holdout_rows_read": 0,
+  "fits_failed": 0,
+  "local_level_model_comparisons": 22,
+  "confidence_series": 4,
+  "fixed_thresholds": [
+    0,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ]
+}

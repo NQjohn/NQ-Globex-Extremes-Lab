@@ -1,0 +1,43 @@
+{
+  "local_cumulative_comparisons": 22,
+  "parallel_lots_reviewed": 56,
+  "closed_no_retuning": true,
+  "trials": [
+    {
+      "clock": "18:00",
+      "method": "hgb_point",
+      "selected": false,
+      "validation_strict": 27,
+      "reused2024_strict": 4,
+      "reused2024_price": 4,
+      "n2024": 259
+    },
+    {
+      "clock": "18:00",
+      "method": "hgb_residual",
+      "selected": true,
+      "validation_strict": 28,
+      "reused2024_strict": 9,
+      "reused2024_price": 9,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "hgb_point",
+      "selected": false,
+      "validation_strict": 24,
+      "reused2024_strict": 3,
+      "reused2024_price": 4,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "hgb_residual",
+      "selected": true,
+      "validation_strict": 25,
+      "reused2024_strict": 5,
+      "reused2024_price": 11,
+      "n2024": 259
+    }
+  ]
+}

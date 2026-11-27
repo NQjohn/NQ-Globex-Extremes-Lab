@@ -1,0 +1,14 @@
+{
+  "status": "PASS_source_features_pools_constant_control_models_payloads_and_both_clocks",
+  "cases": 1034,
+  "monthly_pools": 48,
+  "forecasts_replayed": 3102,
+  "validation_days": 775,
+  "max_feature_difference": 0.0,
+  "minute_certifiable_cases": 905,
+  "gate_failed": true,
+  "no2026_model_evaluation": true,
+  "model_prediction_implementation_shared": true,
+  "supplier_receipt_not_certified": true,
+  "audit_sha256": "d5ae19b9f2bb9ba796036c7df260beb7666e783e5365cfe33789e100ac23adfe"
+}

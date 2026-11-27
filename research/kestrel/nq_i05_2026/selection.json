@@ -1,0 +1,70 @@
+{
+  "status": "fixed_before_2026_aggregation",
+  "threshold": 0.5,
+  "validation": {
+    "0.5": {
+      "H": 32,
+      "L": 0,
+      "joint": 0,
+      "union": 32,
+      "strict_H": 16,
+      "strict_L": 0,
+      "strict_joint": 0,
+      "strict_union": 16,
+      "n": 775,
+      "signals": 49
+    },
+    "0.65": {
+      "H": 0,
+      "L": 0,
+      "joint": 0,
+      "union": 0,
+      "strict_H": 0,
+      "strict_L": 0,
+      "strict_joint": 0,
+      "strict_union": 0,
+      "n": 775,
+      "signals": 0
+    },
+    "0.8": {
+      "H": 0,
+      "L": 0,
+      "joint": 0,
+      "union": 0,
+      "strict_H": 0,
+      "strict_L": 0,
+      "strict_joint": 0,
+      "strict_union": 0,
+      "n": 775,
+      "signals": 0
+    }
+  },
+  "controls": {
+    "first_candidate": {
+      "H": 86,
+      "L": 97,
+      "joint": 0,
+      "union": 183,
+      "strict_H": 56,
+      "strict_L": 66,
+      "strict_joint": 0,
+      "strict_union": 122,
+      "n": 775,
+      "signals": 1540
+    },
+    "clock12": {
+      "H": 34,
+      "L": 18,
+      "joint": 0,
+      "union": 52,
+      "strict_H": 18,
+      "strict_L": 10,
+      "strict_joint": 0,
+      "strict_union": 28,
+      "n": 775,
+      "signals": 198
+    }
+  },
+  "prepare_manifest_sha256": "f6eacf66932abd185882e8d31cd8e7ba969c4e4faaafff9458740ebd33316001",
+  "final_models_sha256": "4f21ec9a9196cf824fe80ab7c28ec25df57ecf2b77fa38c45163620f93b301cb"
+}

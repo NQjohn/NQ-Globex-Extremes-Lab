@@ -1,0 +1,12 @@
+{
+  "status": "PASS_independent_modal_overlap_ties_pools_ticks_control_replay_and_capture_counts",
+  "cases": 1034,
+  "months": 48,
+  "ready_actions_exhaustively_checked": 41,
+  "forecasts_replayed": 3102,
+  "U_R_exact": true,
+  "both_clocks_checked": true,
+  "gate_failed": true,
+  "no2026_model_evaluation": true,
+  "audit_sha256": "65faee1aa2fb462faecb5d8985346b5dc9820f6cf1eec7fb6e5b15c110a109e5"
+}

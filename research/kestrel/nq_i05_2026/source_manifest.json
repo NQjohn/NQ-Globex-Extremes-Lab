@@ -1,0 +1,11 @@
+{
+  "status": "minute_features_only_no_fit",
+  "development_days": 1552,
+  "days2026": 155,
+  "candidates_development": 1034074,
+  "candidates2026": 51777,
+  "development_sha256": "15c3997acc823d6c3fe12e9d074df6f56a1493c8229da3e8ed6f059d8730b06d",
+  "events2026_sha256": "36c3164c7da93fdfd72e2ac33825106dcf564908905cfb68535afa949021bc93",
+  "normalizers_sha256": "16bb4786c594fb18bb7cd08e8d995be2a8350c9400de262c36680e61fcde1af8",
+  "source_freeze_sha256": "1c400c98b1519e0e8c882cd29471b2fabe62ef60a477d721b7a54bc4156ed093"
+}

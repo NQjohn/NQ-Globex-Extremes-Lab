@@ -1,0 +1,59 @@
+{
+  "status": "N08 completed;32preannounced level evaluations;50pct not demonstrated",
+  "report": "docs/NQ_N08_RESULTS.md",
+  "protocol": "docs/NQ_N08_PROTOCOL.md",
+  "primary": "full_Globex_price_joint_all_scheduled_sessions",
+  "choices": {
+    "18:00": "weekday13",
+    "00:00": "control11"
+  },
+  "cumulative_preannounced_level_evaluations": 32,
+  "new_evaluations": 4,
+  "control_replays": 2,
+  "duplicate_diagnostics": {
+    "18:00": {
+      "raw_predictions_compared": 1979,
+      "raw_numeric_exact": true,
+      "max_raw_abs_difference": 0.0,
+      "publication_pairs_changed": 0,
+      "all_diagnostic_pairs_changed": 0,
+      "observed_publication_duplicate": true,
+      "not_independent_confirmation": true
+    },
+    "00:00": {
+      "raw_predictions_compared": 1978,
+      "raw_numeric_exact": true,
+      "max_raw_abs_difference": 0.0,
+      "publication_pairs_changed": 0,
+      "all_diagnostic_pairs_changed": 0,
+      "observed_publication_duplicate": true,
+      "not_independent_confirmation": true
+    }
+  },
+  "pending_worker": false,
+  "designated_holdout_opened": false,
+  "R2_changed": false,
+  "production": false,
+  "next": "Bounded prequential-error diagnostic initial/validation only: semivariances versus observed-prefix extreme ages; reconstruct from available bars, poison future labels/bars, choose one before N09 fit; reuse frozen blank13 if identical",
+  "reproduction": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02 research.kestrel.test_nq_n03 research.kestrel.test_nq_n04 research.kestrel.test_nq_calibration_c01 research.kestrel.test_nq_n05 research.kestrel.test_nq_n06 research.kestrel.test_nq_n07 research.kestrel.test_nq_n08",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n08",
+    "rtk proxy python -X utf8 -B -m research.kestrel.complete_nq_n08"
+  ],
+  "full_replay": "Clean licensed checkout with original N04/C01 archives: nq_n08 prepare; select; freeze choice; evaluate; report_nq_n08; report_nq_n08_timing once; complete_nq_n08. Existing JSON refuses overwrite.",
+  "preserve": [
+    "R2 and alerts",
+    "N01-N07 source modules and archives",
+    "NQ2025+ designated holdout",
+    "production caps",
+    "parallel lab files",
+    "all negative/duplicate attempts"
+  ],
+  "limitations": [
+    "2017-2024 repeatedly reused development",
+    "70 uncertified calendar exceptions",
+    "receipt latency not measured",
+    "first_event not first-trade proof",
+    "designated holdout prior-access scope to audit"
+  ]
+}

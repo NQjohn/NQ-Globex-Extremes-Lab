@@ -1,0 +1,14 @@
+{
+  "registered_at": "2026-11-26T18:20:44.710030+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c02.py": "b04ec8b6433e4dc2bac71f2298d3d25107dc0bfaa7b89c157e51832ab6faaf6a",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_C02_FUTURE_UNION_CALIBRATION_PROTOCOL.md": "4123beb109c8511d8269f7bc2a9aa70ff06c340c241b116783d9f8952a95c1c5",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\manifest.json": "f3a0062f16bdac856120f50eda93f8b5b0630e7395c2019a3cc3d9408ab3845f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\selection.json": "749e98f72e7b41c8453744923d5a8af54d7b8d5a3ef81d4461a4f71e904b3da1",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2017_2024.parquet": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+    "D:\\Projets\\nq_globex_extreme_lab\\configs\\cme_nq_calendar_2017_2024_v2.csv": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1"
+  },
+  "threshold": 0.5,
+  "new_confidence_methods": 1,
+  "new_level_methods": 0
+}

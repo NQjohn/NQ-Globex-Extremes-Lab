@@ -1,0 +1,23 @@
+{
+  "status": "closed_negative_identical_first_candidate",
+  "sessions": 155,
+  "unknowns": 5,
+  "signals": 297,
+  "joint": 0,
+  "union": 24,
+  "strict_union5m": 10,
+  "strict_union1m": 14,
+  "minute_certified_days": 146,
+  "actual_fallbacks": 0,
+  "report": "docs/NQ_I06_CLOSEOUT.md",
+  "audit": "PASS",
+  "active_workers": [],
+  "stage1_session": 38468,
+  "stage2_session": 94404,
+  "evaluation_session": 33123,
+  "audit_session": 7091,
+  "next": "open comparison of3mechanisms then one pre2026 hypothesis only",
+  "R2_changed": false,
+  "production": false,
+  "push_not_attempted": true
+}

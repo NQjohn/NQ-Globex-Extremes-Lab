@@ -1,0 +1,464 @@
+{
+  "status": "actual_UI_access_and_export_verified_no_predictive_score",
+  "received_now": "2026-11-27T10:10:19.077872+00:00",
+  "exports": [
+    {
+      "name": "CME_MINI_NQZ2026, 30S.csv",
+      "rows": 301,
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars"
+      ],
+      "first": "2026-11-27T02:29:00-05:00",
+      "last": "2026-11-27T04:59:00-05:00",
+      "sha256": "ecd6d410b5b2945bfd0f12ceb64812a7875307d6a8f68698c7c4c4ff097cc109",
+      "raw_private": true
+    },
+    {
+      "name": "CME_MINI_NQZ2026, 1.csv",
+      "rows": 301,
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "Volume",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars"
+      ],
+      "first": "2026-11-27T00:00:00-05:00",
+      "last": "2026-11-27T05:00:00-05:00",
+      "sha256": "1d9e35e14068fa866aa2ea9e2df8cdabbdc548fa915a6adf8ae97a5aa50327bc",
+      "raw_private": true
+    },
+    {
+      "name": "CME_MINI_NQZ2026, 1 (1).csv",
+      "rows": 26641,
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "Volume",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars",
+        "Chars"
+      ],
+      "first": "2026-11-01T18:00:00-05:00",
+      "last": "2026-11-27T05:00:00-05:00",
+      "sha256": "307d864d384cbb31e1d9cdf4bcd6a9e65e2b7188c2b69073465a44f9588feb3b",
+      "raw_private": true
+    }
+  ],
+  "NQ_November_regular_grid": [
+    {
+      "day": "2026-11-02",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-03",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-04",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-05",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-06",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-09",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-10",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-11",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-12",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-13",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-16",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-17",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-18",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-19",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-20",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-23",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-24",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    },
+    {
+      "day": "2026-11-25",
+      "expected_minutes": 1380,
+      "observed_minutes": 1380,
+      "missing_minutes": 0,
+      "outside_rows_not_substituted": true
+    }
+  ],
+  "regular_grid_complete_days": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25"
+  ],
+  "regular_grid_convention": "18NY_to17NY_weekdays_Nov2_to25; product holiday table still required before scoring Thanksgiving",
+  "Thanksgiving_and_current_session_not_certified": true,
+  "current_last_minute_may_be_partial": true,
+  "OHLCV_physical_valid": true,
+  "ticks_valid": true,
+  "duplicate_timestamps": 0,
+  "price_summary": {
+    "min_observed": 24976.5,
+    "max_observed": 28969.0,
+    "median_close": 27410.0,
+    "not_a_yearwide_or_cross_source_volatility_comparison": true
+  },
+  "other_local_sources": [
+    {
+      "path": "D:/Projets/PKiller/data/bars/ES_1m.csv",
+      "symbol": "ES",
+      "rows": 100001,
+      "minimum": "2026-07-01 12:28:00+00:00",
+      "maximum": "2026-10-12 08:14:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/PKiller/data/bars/ES_5m.csv",
+      "symbol": "ES",
+      "rows": 100000,
+      "minimum": "2025-05-14 19:10:00+00:00",
+      "maximum": "2026-10-12 08:10:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/PKiller/data/bars/YM_1m.csv",
+      "symbol": "YM",
+      "rows": 99941,
+      "minimum": "2026-06-29 18:59:00+00:00",
+      "maximum": "2026-10-12 08:17:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/PKiller/data/bars/YM_5m.csv",
+      "symbol": "YM",
+      "rows": 100001,
+      "minimum": "2025-05-14 18:10:00+00:00",
+      "maximum": "2026-10-12 08:15:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/PKiller/data/bars/RTY_1m.csv",
+      "symbol": "RTY",
+      "rows": 100001,
+      "minimum": "2026-06-29 22:06:00+00:00",
+      "maximum": "2026-10-12 08:20:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/PKiller/data/bars/RTY_5m.csv",
+      "symbol": "RTY",
+      "rows": 100000,
+      "minimum": "2025-05-14 13:50:00+00:00",
+      "maximum": "2026-10-12 08:15:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/lod_hod_final/data/es_5m.parquet",
+      "symbol": "ES",
+      "rows": 20142,
+      "minimum": "2026-06-14 18:00:00+00:00",
+      "maximum": "2026-09-24 05:25:00+00:00",
+      "columns": [
+        "ts",
+        "td",
+        "o",
+        "h",
+        "l",
+        "c",
+        "v"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/lod_hod_final/data/es_1m.parquet",
+      "symbol": "ES",
+      "rows": 25281,
+      "minimum": "2026-08-30 18:00:00+00:00",
+      "maximum": "2026-09-24 05:24:00+00:00",
+      "columns": [
+        "ts",
+        "td",
+        "o",
+        "h",
+        "l",
+        "c",
+        "v"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    },
+    {
+      "path": "D:/Projets/lod_hod_final/data/raw/ES1_5m_20260924.csv",
+      "symbol": "ES",
+      "rows": 20142,
+      "minimum": "2026-06-14 22:00:00+00:00",
+      "maximum": "2026-09-24 09:25:00+00:00",
+      "columns": [
+        "time",
+        "open",
+        "high",
+        "low",
+        "close"
+      ],
+      "contract_adjustment_policy_verified": false,
+      "snapshot_hash_unchanged": true,
+      "historical_receipt_certified": false
+    }
+  ],
+  "native_local_sources": [
+    {
+      "path": "C:\\Users\\John\\Documents\\NQ.parquet",
+      "rows": 142610981,
+      "rowgroups": 1541,
+      "columns": [
+        "ts_event",
+        "rtype",
+        "publisher_id",
+        "instrument_id",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume",
+        "symbol"
+      ],
+      "price_rows_not_decoded": true,
+      "not_aggressor_or_orderbook": true
+    },
+    {
+      "path": "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_primary_5s_2017_2024.parquet",
+      "rows": 28284993,
+      "rowgroups": 1901,
+      "columns": [
+        "session",
+        "contract",
+        "timestamp",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "price_rows_not_decoded": true,
+      "not_aggressor_or_orderbook": true
+    }
+  ],
+  "footprint_UI": {
+    "default_calculation": "Up/down price volume",
+    "tick_checkbox": false,
+    "tick_access": "upgrade_required",
+    "current_plan": "Premium",
+    "requested_plan": "Ultimate",
+    "no_purchase": true,
+    "actual_NQ_symbol": "CME_MINI:NQZ2026",
+    "contract_adjustment_not_applicable_to_outright": true,
+    "ATR_row_size": 14,
+    "display": "Cluster",
+    "type": "Buy and sell",
+    "imbalance_percent": 300,
+    "summary": "Info box",
+    "exported_footprint_cells": false,
+    "market_open_not_latency_certificate": true
+  },
+  "restoration": {
+    "symbol": "MNQ1!",
+    "interval": "30S",
+    "Candles": true,
+    "B_ADJ": true,
+    "temporary_Volume_removed": true,
+    "undo_stack_back_to_initial_disabled": true,
+    "no_saved_layout_or_alert_or_script_edits": true
+  },
+  "no_predictive_fit_or_score": true
+}

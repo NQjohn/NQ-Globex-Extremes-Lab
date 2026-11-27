@@ -1,0 +1,18 @@
+{
+  "status": "PASS_separate_vectorized_count_shared_raw_and5m_targets",
+  "days": 155,
+  "certified_minute_first_sessions": 146,
+  "broken_prefix_days": 9,
+  "candidate_counts": {
+    "records": 11240,
+    "all_closes": 396368
+  },
+  "near_candidate_counts": {
+    "records": 10528,
+    "all_closes": 51777
+  },
+  "all_capture_counts_both_clocks_reconstructed": true,
+  "results_sha256": "d63fddbbf285191f0b37674939a9e076a9e0620223bad3d848311cd1d2935249",
+  "script_sha256": "a252c90273f6ee0219e5341b548ba55994a83a40da5b6ba6407198f96be4342a",
+  "limitation": "not supplier receipt certification; no learned policy and no proof a cap2 selector achieves oracle support"
+}

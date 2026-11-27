@@ -1,0 +1,14 @@
+{
+  "status": "reviewed_one_unexecuted_path_adapter_only",
+  "adaptations": [
+    {
+      "path": "research/kestrel/nq_s02.py",
+      "source_sha256": "5420a3a12c93de2197c500020d67010ede9ab70624def6c52dcb17cb07a4c5c0",
+      "migrated_sha256": "7b421044cfa21d564b19da10cefbf145eb26b8ddc048881da7070d32629b2457",
+      "reason": "unexecuted S02 explicit read-only input routing"
+    }
+  ],
+  "unchanged_file_count": 600,
+  "credential_pattern_flags": [],
+  "max_imported_file_bytes": 669766
+}

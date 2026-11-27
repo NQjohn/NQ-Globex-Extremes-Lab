@@ -1,0 +1,33 @@
+{
+  "status": "PASS_comparable_historical_minute_OHLCV_parity_with_explicit_uncertified_tail",
+  "five_minute_bars_compared": 423463,
+  "five_minute_bars_not_in_old_cache": 425,
+  "unmatched_session_dates": [
+    "2024-12-30",
+    "2024-12-31"
+  ],
+  "unmatched_targets_remain_unknown": true,
+  "old_cache_last_timestamp": "2024-12-30 09:30:00+00:00",
+  "truncated_boundary_bars": 1,
+  "truncated_boundary_absolute_differences": {
+    "open": 0.0,
+    "high": 3.25,
+    "low": 9.75,
+    "close": 1.0,
+    "volume": 460.0
+  },
+  "truncated_boundary_session_dates": [
+    "2024-12-30"
+  ],
+  "max_absolute_differences": {
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "close": 0.0,
+    "volume": 0.0
+  },
+  "duplicate_raw_second_keys": 0,
+  "source_manifest_sha256": "7e0e65878cd6e1aafc80e96632d6a0e68ae654b5bc851d90f903a012bb9f613b",
+  "audit_sha256": "652821549d4876ee78f7e35c3555d763550942da8438fc1699334e55f4091316",
+  "availability": "bar_end_assumption_not_historical_receipt_certification"
+}

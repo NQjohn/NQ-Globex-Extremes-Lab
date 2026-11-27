@@ -1,0 +1,24 @@
+{
+  "status": "before_any_I09_fit_or_score",
+  "registered_at": "2026-11-27T00:00:05.540111+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i09.py": "1db31076aebd4df2e1a76f2c52efa8470bbcf9d285e9ea8a5094f515953429fe",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i09_policy.py": "0b84c57be31796c3b304431b7497aa644a020f9cfe4a1e0a775aa99c44d49d8f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i09.py": "8d167c297afa500c4141b649a9d4491a6190f84d58a3ab0f155d3a2a87d4385b",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I09_ASYNCHRONOUS_FUTURE_OBJECTIVE_PROTOCOL.md": "00fbcd62ad1d9ee5cb2581df98222127c67dd5f47bcb90ca47d9c23694d81ad9",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i07_remaining_pre2026\\freeze.json": "48b42f485f1957f949b19785229c4c5df3afe71e10da1e26de44fce1756e4f13",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i08_joint_modal_pre2026\\freeze.json": "78f57efae10aa7cf66311ff76ed41aa70d60f3ddc48cc7a0b4aac255540b7f6d",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i07_remaining_pre2026\\cases2020_2023.json": "d310acea17a9e26a6a5dcd862d61d597f8994b45c59a83a35e684f3083f184b8",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\development_events.json": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\selected_contract_1min_2020_2025.parquet": "e8e99b82a9d1de6d654e64d5be6b6e22f39ff26f4e6b82e45d46c4ca600ad758",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e"
+  },
+  "policies": [
+    "C",
+    "F"
+  ],
+  "clock_quantile": 0.25,
+  "pool": 252,
+  "min_pool": 120,
+  "no2026": true
+}

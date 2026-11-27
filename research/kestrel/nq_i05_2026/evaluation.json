@@ -1,0 +1,481 @@
+{
+  "status": "reused2026_pre2026_fixed_models_no_retuning",
+  "selection_sha256": "882e7b8ca435b247e3932d1eb88b2a2420977ab9d477ec18c96283fa86af5060",
+  "threshold": 0.5,
+  "results": {
+    "temporal": {
+      "sessions": 155,
+      "signals": 0,
+      "emitted": {
+        "H": 0,
+        "L": 0
+      },
+      "both_emitted": 0,
+      "unknown_days": 5,
+      "captures": {
+        "H": 0,
+        "L": 0,
+        "joint": 0,
+        "union": 0,
+        "strict_H": 0,
+        "strict_L": 0,
+        "strict_joint": 0,
+        "strict_union": 0
+      },
+      "rates": {
+        "H": 0.0,
+        "L": 0.0,
+        "joint": 0.0,
+        "union": 0.0,
+        "strict_H": 0.0,
+        "strict_L": 0.0,
+        "strict_joint": 0.0,
+        "strict_union": 0.0
+      },
+      "conditional": {
+        "H": null,
+        "L": null,
+        "joint": null
+      },
+      "recognized_past": 0,
+      "boundary_captures": 0,
+      "distance_current": {
+        "n": 0
+      },
+      "minutes_until_close": {
+        "n": 0
+      },
+      "recognition_delay_lower": {
+        "n": 0
+      },
+      "recognition_delay_upper": {
+        "n": 0
+      },
+      "strict_lead": {
+        "n": 0
+      },
+      "errors": {
+        "H": {
+          "n": 0
+        },
+        "L": {
+          "n": 0
+        }
+      },
+      "any_emitted": 0,
+      "minute_clock_all_days": {
+        "H": 0,
+        "L": 0,
+        "joint": 0,
+        "union": 0
+      },
+      "minute_clock_certifiable_days": 146,
+      "recognition_delay1m_lower": {
+        "n": 0
+      },
+      "recognition_delay1m_upper": {
+        "n": 0
+      }
+    },
+    "first_candidate": {
+      "sessions": 155,
+      "signals": 297,
+      "emitted": {
+        "H": 154,
+        "L": 143
+      },
+      "both_emitted": 142,
+      "unknown_days": 5,
+      "captures": {
+        "H": 12,
+        "L": 12,
+        "joint": 0,
+        "union": 24,
+        "strict_H": 4,
+        "strict_L": 6,
+        "strict_joint": 0,
+        "strict_union": 10
+      },
+      "rates": {
+        "H": 0.07741935483870968,
+        "L": 0.07741935483870968,
+        "joint": 0.0,
+        "union": 0.15483870967741936,
+        "strict_H": 0.025806451612903226,
+        "strict_L": 0.03870967741935484,
+        "strict_joint": 0.0,
+        "strict_union": 0.06451612903225806
+      },
+      "conditional": {
+        "H": 0.07792207792207792,
+        "L": 0.08391608391608392,
+        "joint": 0.0
+      },
+      "recognized_past": 14,
+      "boundary_captures": 0,
+      "distance_current": {
+        "n": 297,
+        "quantiles0_25_50_75_90_100": [
+          0.0,
+          5.5,
+          11.0,
+          15.75,
+          18.60000000000001,
+          20.0
+        ],
+        "mean": 10.626262626262626
+      },
+      "minutes_until_close": {
+        "n": 297,
+        "quantiles0_25_50_75_90_100": [
+          345.0,
+          1378.0,
+          1379.0,
+          1379.0,
+          1379.0,
+          1379.0
+        ],
+        "mean": 1342.959595959596
+      },
+      "recognition_delay_lower": {
+        "n": 14,
+        "quantiles0_25_50_75_90_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "recognition_delay_upper": {
+        "n": 14,
+        "quantiles0_25_50_75_90_100": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          5.0
+        ],
+        "mean": 1.2857142857142858
+      },
+      "strict_lead": {
+        "n": 10,
+        "quantiles0_25_50_75_90_100": [
+          1.0,
+          22.75,
+          90.5,
+          199.0,
+          292.99999999999994,
+          419.0
+        ],
+        "mean": 128.5
+      },
+      "errors": {
+        "H": {
+          "n": 149,
+          "quantiles0_25_50_75_90_100": [
+            0.0,
+            90.5,
+            202.0,
+            362.75,
+            559.45,
+            1112.75
+          ],
+          "mean": 256.7315436241611
+        },
+        "L": {
+          "n": 139,
+          "quantiles0_25_50_75_90_100": [
+            0.0,
+            91.375,
+            202.0,
+            426.75,
+            632.75,
+            1611.25
+          ],
+          "mean": 287.9280575539568
+        }
+      },
+      "any_emitted": 155,
+      "minute_clock_all_days": {
+        "H": 6,
+        "L": 8,
+        "joint": 0,
+        "union": 14
+      },
+      "minute_clock_certifiable_days": 146,
+      "recognition_delay1m_lower": {
+        "n": 9,
+        "quantiles0_25_50_75_90_100": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8000000000000007,
+          4.0
+        ],
+        "mean": 0.4444444444444444
+      },
+      "recognition_delay1m_upper": {
+        "n": 9,
+        "quantiles0_25_50_75_90_100": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.8000000000000007,
+          5.0
+        ],
+        "mean": 1.4444444444444444
+      }
+    },
+    "clock12": {
+      "sessions": 155,
+      "signals": 23,
+      "emitted": {
+        "H": 19,
+        "L": 4
+      },
+      "both_emitted": 0,
+      "unknown_days": 5,
+      "captures": {
+        "H": 4,
+        "L": 0,
+        "joint": 0,
+        "union": 4,
+        "strict_H": 3,
+        "strict_L": 0,
+        "strict_joint": 0,
+        "strict_union": 3
+      },
+      "rates": {
+        "H": 0.025806451612903226,
+        "L": 0.0,
+        "joint": 0.0,
+        "union": 0.025806451612903226,
+        "strict_H": 0.01935483870967742,
+        "strict_L": 0.0,
+        "strict_joint": 0.0,
+        "strict_union": 0.01935483870967742
+      },
+      "conditional": {
+        "H": 0.21052631578947367,
+        "L": 0.0,
+        "joint": null
+      },
+      "recognized_past": 1,
+      "boundary_captures": 0,
+      "distance_current": {
+        "n": 23,
+        "quantiles0_25_50_75_90_100": [
+          0.75,
+          9.625,
+          11.25,
+          16.375,
+          18.5,
+          18.75
+        ],
+        "mean": 12.33695652173913
+      },
+      "minutes_until_close": {
+        "n": 23,
+        "quantiles0_25_50_75_90_100": [
+          300.0,
+          300.0,
+          300.0,
+          300.0,
+          300.0,
+          300.0
+        ],
+        "mean": 300.0
+      },
+      "recognition_delay_lower": {
+        "n": 1,
+        "quantiles0_25_50_75_90_100": [
+          30.0,
+          30.0,
+          30.0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "mean": 30.0
+      },
+      "recognition_delay_upper": {
+        "n": 1,
+        "quantiles0_25_50_75_90_100": [
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0,
+          35.0
+        ],
+        "mean": 35.0
+      },
+      "strict_lead": {
+        "n": 3,
+        "quantiles0_25_50_75_90_100": [
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "mean": 10.0
+      },
+      "errors": {
+        "H": {
+          "n": 19,
+          "quantiles0_25_50_75_90_100": [
+            0.0,
+            21.125,
+            31.5,
+            65.25,
+            174.04999999999995,
+            398.75
+          ],
+          "mean": 68.48684210526316
+        },
+        "L": {
+          "n": 4,
+          "quantiles0_25_50_75_90_100": [
+            58.0,
+            79.375,
+            97.0,
+            194.0625,
+            349.87500000000006,
+            453.75
+          ],
+          "mean": 176.4375
+        }
+      },
+      "any_emitted": 23,
+      "minute_clock_all_days": {
+        "H": 3,
+        "L": 0,
+        "joint": 0,
+        "union": 3
+      },
+      "minute_clock_certifiable_days": 146,
+      "recognition_delay1m_lower": {
+        "n": 1,
+        "quantiles0_25_50_75_90_100": [
+          32.0,
+          32.0,
+          32.0,
+          32.0,
+          32.0,
+          32.0
+        ],
+        "mean": 32.0
+      },
+      "recognition_delay1m_upper": {
+        "n": 1,
+        "quantiles0_25_50_75_90_100": [
+          33.0,
+          33.0,
+          33.0,
+          33.0,
+          33.0,
+          33.0
+        ],
+        "mean": 33.0
+      }
+    }
+  },
+  "paired": {
+    "first_candidate/joint": {
+      "n": 155,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "first_candidate/union": {
+      "n": 155,
+      "delta_count": -24,
+      "delta_rate": -0.15483870967741936,
+      "ci95": [
+        -0.20512820512820512,
+        -0.1082578121660327
+      ],
+      "candidate_only": 0,
+      "reference_only": 24
+    },
+    "first_candidate/strict_joint": {
+      "n": 155,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "first_candidate/strict_union": {
+      "n": 155,
+      "delta_count": -10,
+      "delta_rate": -0.06451612903225806,
+      "ci95": [
+        -0.09375,
+        -0.03870347394540947
+      ],
+      "candidate_only": 0,
+      "reference_only": 10
+    },
+    "clock12/joint": {
+      "n": 155,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "clock12/union": {
+      "n": 155,
+      "delta_count": -4,
+      "delta_rate": -0.025806451612903226,
+      "ci95": [
+        -0.05625,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 4
+    },
+    "clock12/strict_joint": {
+      "n": 155,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "clock12/strict_union": {
+      "n": 155,
+      "delta_count": -3,
+      "delta_rate": -0.01935483870967742,
+      "ci95": [
+        -0.04516129032258064,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 3
+    }
+  }
+}

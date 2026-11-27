@@ -1,0 +1,11 @@
+{
+  "days": 1034,
+  "validation_days": 775,
+  "first": "2020-01-02",
+  "last": "2023-12-29",
+  "snapshots_available": 930,
+  "unknown_targets": 47,
+  "case_sha256": "d310acea17a9e26a6a5dcd862d61d597f8994b45c59a83a35e684f3083f184b8",
+  "no2026_prices_decoded": true,
+  "no_fit": true
+}

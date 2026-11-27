@@ -1,0 +1,80 @@
+{
+  "status": "post_results_pre2026_descriptive_no_fit_no_2026",
+  "n": 775,
+  "known_targets": 749,
+  "published_snapshots": 697,
+  "known_and_published": 682,
+  "minute_certified_days": 682,
+  "known_published_certified": 682,
+  "temporal_oracle_NOT_prediction": {
+    "H": 450,
+    "L": 420,
+    "joint": 205,
+    "union": 665
+  },
+  "extensions": {
+    "H": {
+      "n": 682,
+      "zero_count": 232,
+      "quantiles0_25_50_75_90_100": [
+        0.0,
+        0.0,
+        33.625,
+        105.0625,
+        184.45,
+        480.75
+      ]
+    },
+    "L": {
+      "n": 682,
+      "zero_count": 262,
+      "quantiles0_25_50_75_90_100": [
+        0.0,
+        0.0,
+        26.875,
+        99.25,
+        187.87499999999997,
+        645.5
+      ]
+    }
+  },
+  "errors": {
+    "U/H": {
+      "n": 682,
+      "absolute_error_median": 48.75,
+      "absolute_error_mean": 61.7467008797654,
+      "hits": 119,
+      "hits_zero_extension": 0,
+      "overproject_more20": 330,
+      "underproject_more20": 233
+    },
+    "P/H": {
+      "n": 682,
+      "absolute_error_median": 42.25,
+      "absolute_error_mean": 57.72947214076246,
+      "hits": 166,
+      "hits_zero_extension": 58,
+      "overproject_more20": 296,
+      "underproject_more20": 220
+    },
+    "U/L": {
+      "n": 682,
+      "absolute_error_median": 48.25,
+      "absolute_error_mean": 67.4241202346041,
+      "hits": 101,
+      "hits_zero_extension": 0,
+      "overproject_more20": 369,
+      "underproject_more20": 212
+    },
+    "P/L": {
+      "n": 682,
+      "absolute_error_median": 48.125,
+      "absolute_error_mean": 67.56158357771261,
+      "hits": 139,
+      "hits_zero_extension": 34,
+      "overproject_more20": 343,
+      "underproject_more20": 200
+    }
+  },
+  "script_sha256": "788dca77ea0581f98d481ae27984dc6773e3061ddb97b806ac700dba10b47d1b"
+}

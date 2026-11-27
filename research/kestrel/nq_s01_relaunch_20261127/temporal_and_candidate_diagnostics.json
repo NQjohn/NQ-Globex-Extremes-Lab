@@ -1,0 +1,208 @@
+{
+  "status": "descriptive_only_no_decision_or_gate_change",
+  "policies": {
+    "G": {
+      "point_fixed": {
+        "strict5m": {
+          "H": 0,
+          "L": 1,
+          "joint": 0,
+          "union": 1,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 2,
+          "near_formation": 2,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 2,
+          "median": 1.0
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 2,
+          "median": 4.0
+        }
+      },
+      "zone_fixed": {
+        "strict5m": {
+          "H": 4,
+          "L": 2,
+          "joint": 1,
+          "union": 5,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 7,
+          "near_formation": 2,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 7,
+          "median": 8.0
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 2,
+          "median": 4.0
+        }
+      },
+      "point_scaled": {
+        "strict5m": {
+          "H": 4,
+          "L": 2,
+          "joint": 0,
+          "union": 6,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 7,
+          "near_formation": 2,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 7,
+          "median": 8.0
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 2,
+          "median": 4.0
+        }
+      },
+      "zone_scaled": {
+        "strict5m": {
+          "H": 8,
+          "L": 6,
+          "joint": 1,
+          "union": 13,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 15,
+          "near_formation": 2,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 15,
+          "median": 14.0
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 2,
+          "median": 4.0
+        }
+      }
+    },
+    "V": {
+      "point_fixed": {
+        "strict5m": {
+          "H": 0,
+          "L": 1,
+          "joint": 0,
+          "union": 1,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 1,
+          "near_formation": 1,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 1,
+          "median": 1.0
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 1,
+          "median": 3.0
+        }
+      },
+      "zone_fixed": {
+        "strict5m": {
+          "H": 0,
+          "L": 2,
+          "joint": 0,
+          "union": 2,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 2,
+          "near_formation": 1,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 2,
+          "median": 4.5
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 1,
+          "median": 3.0
+        }
+      },
+      "point_scaled": {
+        "strict5m": {
+          "H": 0,
+          "L": 2,
+          "joint": 0,
+          "union": 2,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 2,
+          "near_formation": 1,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 2,
+          "median": 4.5
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 1,
+          "median": 3.0
+        }
+      },
+      "zone_scaled": {
+        "strict5m": {
+          "H": 0,
+          "L": 2,
+          "joint": 0,
+          "union": 2,
+          "n_sessions": 155
+        },
+        "correct_signal_timing1m": {
+          "anticipation": 2,
+          "near_formation": 1,
+          "late_confirmation": 0,
+          "uncertified": 0
+        },
+        "correct_future_lead_minutes": {
+          "n": 2,
+          "median": 4.5
+        },
+        "correct_nonfuture_delay_minutes": {
+          "n": 1,
+          "median": 3.0
+        }
+      }
+    }
+  },
+  "candidate_opportunities": {
+    "geometry_all": {
+      "candidates": 366,
+      "point_correct": 14,
+      "strict_point_correct": 3,
+      "not_a_budgeted_policy": true
+    },
+    "geometry_volume3_all": {
+      "candidates": 51,
+      "point_correct": 2,
+      "strict_point_correct": 1,
+      "not_a_budgeted_policy": true
+    }
+  },
+  "first5m_is_coarser_not_improved_or_worse_forecasting": true
+}

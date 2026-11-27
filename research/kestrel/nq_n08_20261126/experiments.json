@@ -1,0 +1,89 @@
+{
+  "preannounced_new_evaluations": 4,
+  "control_replays": 2,
+  "cumulative_preannounced_level_evaluations": 32,
+  "duplicate_diagnostics": {
+    "18:00": {
+      "raw_predictions_compared": 1979,
+      "raw_numeric_exact": true,
+      "max_raw_abs_difference": 0.0,
+      "publication_pairs_changed": 0,
+      "all_diagnostic_pairs_changed": 0,
+      "observed_publication_duplicate": true,
+      "not_independent_confirmation": true
+    },
+    "00:00": {
+      "raw_predictions_compared": 1978,
+      "raw_numeric_exact": true,
+      "max_raw_abs_difference": 0.0,
+      "publication_pairs_changed": 0,
+      "all_diagnostic_pairs_changed": 0,
+      "observed_publication_duplicate": true,
+      "not_independent_confirmation": true
+    }
+  },
+  "no_independent_studies": true,
+  "closed_no_retuning": true,
+  "trials": [
+    {
+      "clock": "18:00",
+      "method": "control11",
+      "new_evaluation": false,
+      "selected": false,
+      "validation_price": 30,
+      "reused2024_price": 9,
+      "reused2024_strict": 9,
+      "n2024": 259
+    },
+    {
+      "clock": "18:00",
+      "method": "blank13",
+      "new_evaluation": true,
+      "selected": false,
+      "validation_price": 30,
+      "reused2024_price": 9,
+      "reused2024_strict": 9,
+      "n2024": 259
+    },
+    {
+      "clock": "18:00",
+      "method": "weekday13",
+      "new_evaluation": true,
+      "selected": true,
+      "validation_price": 32,
+      "reused2024_price": 4,
+      "reused2024_strict": 4,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "control11",
+      "new_evaluation": false,
+      "selected": true,
+      "validation_price": 46,
+      "reused2024_price": 11,
+      "reused2024_strict": 5,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "blank13",
+      "new_evaluation": true,
+      "selected": false,
+      "validation_price": 46,
+      "reused2024_price": 11,
+      "reused2024_strict": 5,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "weekday13",
+      "new_evaluation": true,
+      "selected": false,
+      "validation_price": 39,
+      "reused2024_price": 9,
+      "reused2024_strict": 5,
+      "n2024": 259
+    }
+  ]
+}

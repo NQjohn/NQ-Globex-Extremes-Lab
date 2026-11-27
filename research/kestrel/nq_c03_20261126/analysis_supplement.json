@@ -1,0 +1,1723 @@
+{
+  "annual": {
+    "2017/H": {
+      "sessions": 257,
+      "known_targets": 242,
+      "C_presence": 147,
+      "C_absence": 43,
+      "indeterminate": 67,
+      "opportunity_table_C": {
+        "1/1": 301,
+        "1/0": 2363,
+        "1/-1": 49,
+        "0/1": 2378,
+        "0/0": 58609,
+        "0/-1": 1336,
+        "-1/1": 171,
+        "-1/0": 2244,
+        "-1/-1": 2356
+      },
+      "within20_first_sweep": 144
+    },
+    "2017/L": {
+      "sessions": 257,
+      "known_targets": 242,
+      "C_presence": 120,
+      "C_absence": 63,
+      "indeterminate": 74,
+      "opportunity_table_C": {
+        "1/1": 253,
+        "1/0": 1806,
+        "1/-1": 46,
+        "0/1": 2502,
+        "0/0": 59138,
+        "0/-1": 1354,
+        "-1/1": 173,
+        "-1/0": 2194,
+        "-1/-1": 2341
+      },
+      "within20_first_sweep": 109
+    },
+    "2018/H": {
+      "sessions": 257,
+      "known_targets": 247,
+      "C_presence": 139,
+      "C_absence": 54,
+      "indeterminate": 64,
+      "opportunity_table_C": {
+        "1/1": 312,
+        "1/0": 2579,
+        "1/-1": 5,
+        "0/1": 2410,
+        "0/0": 59356,
+        "0/-1": 253,
+        "-1/1": 203,
+        "-1/0": 2571,
+        "-1/-1": 2076
+      },
+      "within20_first_sweep": 120
+    },
+    "2018/L": {
+      "sessions": 257,
+      "known_targets": 247,
+      "C_presence": 138,
+      "C_absence": 52,
+      "indeterminate": 67,
+      "opportunity_table_C": {
+        "1/1": 328,
+        "1/0": 2223,
+        "1/-1": 5,
+        "0/1": 2484,
+        "0/0": 59822,
+        "0/-1": 252,
+        "-1/1": 183,
+        "-1/0": 2391,
+        "-1/-1": 2077
+      },
+      "within20_first_sweep": 107
+    },
+    "2019/H": {
+      "sessions": 258,
+      "known_targets": 241,
+      "C_presence": 138,
+      "C_absence": 40,
+      "indeterminate": 80,
+      "opportunity_table_C": {
+        "1/1": 313,
+        "1/0": 2674,
+        "1/-1": 83,
+        "0/1": 2328,
+        "0/0": 57725,
+        "0/-1": 1951,
+        "-1/1": 199,
+        "-1/0": 2554,
+        "-1/-1": 2211
+      },
+      "within20_first_sweep": 125
+    },
+    "2019/L": {
+      "sessions": 258,
+      "known_targets": 241,
+      "C_presence": 112,
+      "C_absence": 51,
+      "indeterminate": 95,
+      "opportunity_table_C": {
+        "1/1": 254,
+        "1/0": 2135,
+        "1/-1": 65,
+        "0/1": 2384,
+        "0/0": 58375,
+        "0/-1": 1975,
+        "-1/1": 214,
+        "-1/0": 2431,
+        "-1/-1": 2205
+      },
+      "within20_first_sweep": 86
+    },
+    "2020/H": {
+      "sessions": 259,
+      "known_targets": 238,
+      "C_presence": 129,
+      "C_absence": 48,
+      "indeterminate": 82,
+      "opportunity_table_C": {
+        "1/1": 300,
+        "1/0": 2943,
+        "1/-1": 128,
+        "0/1": 2193,
+        "0/0": 56769,
+        "0/-1": 2451,
+        "-1/1": 215,
+        "-1/0": 2554,
+        "-1/-1": 2800
+      },
+      "within20_first_sweep": 95
+    },
+    "2020/L": {
+      "sessions": 259,
+      "known_targets": 238,
+      "C_presence": 127,
+      "C_absence": 51,
+      "indeterminate": 81,
+      "opportunity_table_C": {
+        "1/1": 298,
+        "1/0": 2164,
+        "1/-1": 83,
+        "0/1": 2326,
+        "0/0": 57513,
+        "0/-1": 2474,
+        "-1/1": 199,
+        "-1/0": 2474,
+        "-1/-1": 2822
+      },
+      "within20_first_sweep": 56
+    },
+    "2021/H": {
+      "sessions": 259,
+      "known_targets": 251,
+      "C_presence": 162,
+      "C_absence": 41,
+      "indeterminate": 56,
+      "opportunity_table_C": {
+        "1/1": 380,
+        "1/0": 2978,
+        "1/-1": 0,
+        "0/1": 2519,
+        "0/0": 60465,
+        "0/-1": 59,
+        "-1/1": 142,
+        "-1/0": 2429,
+        "-1/-1": 1723
+      },
+      "within20_first_sweep": 110
+    },
+    "2021/L": {
+      "sessions": 259,
+      "known_targets": 251,
+      "C_presence": 159,
+      "C_absence": 43,
+      "indeterminate": 57,
+      "opportunity_table_C": {
+        "1/1": 367,
+        "1/0": 2439,
+        "1/-1": 0,
+        "0/1": 2569,
+        "0/0": 61063,
+        "0/-1": 63,
+        "-1/1": 141,
+        "-1/0": 2334,
+        "-1/-1": 1719
+      },
+      "within20_first_sweep": 88
+    },
+    "2022/H": {
+      "sessions": 258,
+      "known_targets": 250,
+      "C_presence": 147,
+      "C_absence": 59,
+      "indeterminate": 52,
+      "opportunity_table_C": {
+        "1/1": 352,
+        "1/0": 2937,
+        "1/-1": 0,
+        "0/1": 2637,
+        "0/0": 60905,
+        "0/-1": 62,
+        "-1/1": 110,
+        "-1/0": 2059,
+        "-1/-1": 1765
+      },
+      "within20_first_sweep": 69
+    },
+    "2022/L": {
+      "sessions": 258,
+      "known_targets": 250,
+      "C_presence": 149,
+      "C_absence": 57,
+      "indeterminate": 52,
+      "opportunity_table_C": {
+        "1/1": 357,
+        "1/0": 2847,
+        "1/-1": 0,
+        "0/1": 2681,
+        "0/0": 61014,
+        "0/-1": 61,
+        "-1/1": 106,
+        "-1/0": 1995,
+        "-1/-1": 1766
+      },
+      "within20_first_sweep": 74
+    },
+    "2023/H": {
+      "sessions": 258,
+      "known_targets": 248,
+      "C_presence": 155,
+      "C_absence": 52,
+      "indeterminate": 51,
+      "opportunity_table_C": {
+        "1/1": 358,
+        "1/0": 3113,
+        "1/-1": 0,
+        "0/1": 2597,
+        "0/0": 60199,
+        "0/-1": 68,
+        "-1/1": 107,
+        "-1/0": 2074,
+        "-1/-1": 2173
+      },
+      "within20_first_sweep": 105
+    },
+    "2023/L": {
+      "sessions": 258,
+      "known_targets": 248,
+      "C_presence": 160,
+      "C_absence": 45,
+      "indeterminate": 53,
+      "opportunity_table_C": {
+        "1/1": 380,
+        "1/0": 2705,
+        "1/-1": 0,
+        "0/1": 2636,
+        "0/0": 60612,
+        "0/-1": 69,
+        "-1/1": 106,
+        "-1/0": 2009,
+        "-1/-1": 2172
+      },
+      "within20_first_sweep": 102
+    },
+    "2024/H": {
+      "sessions": 259,
+      "known_targets": 247,
+      "C_presence": 153,
+      "C_absence": 58,
+      "indeterminate": 48,
+      "opportunity_table_C": {
+        "1/1": 369,
+        "1/0": 2951,
+        "1/-1": 0,
+        "0/1": 2630,
+        "0/0": 59930,
+        "0/-1": 190,
+        "-1/1": 81,
+        "-1/0": 2211,
+        "-1/-1": 2651
+      },
+      "within20_first_sweep": 103
+    },
+    "2024/L": {
+      "sessions": 259,
+      "known_targets": 247,
+      "C_presence": 143,
+      "C_absence": 54,
+      "indeterminate": 62,
+      "opportunity_table_C": {
+        "1/1": 351,
+        "1/0": 2698,
+        "1/-1": 6,
+        "0/1": 2584,
+        "0/0": 60521,
+        "0/-1": 184,
+        "-1/1": 116,
+        "-1/0": 1902,
+        "-1/-1": 2651
+      },
+      "within20_first_sweep": 70
+    }
+  },
+  "strict_temporal_decomposition": {
+    "initial/H": {
+      "counts": {
+        "strictly_before_extreme_bar": 312,
+        "after_extreme_bar": 113,
+        "within_extreme_bar": 101,
+        "at_extreme_bar_start_boundary": 27
+      },
+      "running_extreme_error": {
+        "n": 553,
+        "mean": -8.69258589511754,
+        "quantiles": [
+          -109.75,
+          -11.0,
+          -4.25,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "running_extreme_within20": 487,
+      "note": "running extremum known at confirmation; initial wick remains primary; neither selected by target price"
+    },
+    "initial/L": {
+      "counts": {
+        "after_extreme_bar": 107,
+        "at_extreme_bar_start_boundary": 31,
+        "strictly_before_extreme_bar": 267,
+        "within_extreme_bar": 92
+      },
+      "running_extreme_error": {
+        "n": 497,
+        "mean": 14.862676056338028,
+        "quantiles": [
+          0.0,
+          0.0,
+          7.25,
+          21.0,
+          37.650000000000034,
+          171.0
+        ]
+      },
+      "running_extreme_within20": 365,
+      "note": "running extremum known at confirmation; initial wick remains primary; neither selected by target price"
+    },
+    "validation/H": {
+      "counts": {
+        "strictly_before_extreme_bar": 263,
+        "after_extreme_bar": 87,
+        "within_extreme_bar": 87,
+        "at_extreme_bar_start_boundary": 27
+      },
+      "running_extreme_error": {
+        "n": 464,
+        "mean": -20.9375,
+        "quantiles": [
+          -193.0,
+          -30.3125,
+          -12.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "running_extreme_within20": 294,
+      "note": "running extremum known at confirmation; initial wick remains primary; neither selected by target price"
+    },
+    "validation/L": {
+      "counts": {
+        "within_extreme_bar": 96,
+        "after_extreme_bar": 81,
+        "strictly_before_extreme_bar": 269,
+        "at_extreme_bar_start_boundary": 22
+      },
+      "running_extreme_error": {
+        "n": 468,
+        "mean": 23.09722222222222,
+        "quantiles": [
+          0.0,
+          0.0,
+          12.625,
+          35.8125,
+          53.575,
+          205.75
+        ]
+      },
+      "running_extreme_within20": 277,
+      "note": "running extremum known at confirmation; initial wick remains primary; neither selected by target price"
+    },
+    "evaluation/H": {
+      "counts": {
+        "within_extreme_bar": 34,
+        "strictly_before_extreme_bar": 80,
+        "at_extreme_bar_start_boundary": 8,
+        "after_extreme_bar": 31
+      },
+      "running_extreme_error": {
+        "n": 153,
+        "mean": -18.71732026143791,
+        "quantiles": [
+          -168.5,
+          -26.25,
+          -9.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "running_extreme_within20": 106,
+      "note": "running extremum known at confirmation; initial wick remains primary; neither selected by target price"
+    },
+    "evaluation/L": {
+      "counts": {
+        "strictly_before_extreme_bar": 75,
+        "at_extreme_bar_start_boundary": 15,
+        "within_extreme_bar": 31,
+        "after_extreme_bar": 22
+      },
+      "running_extreme_error": {
+        "n": 143,
+        "mean": 29.12937062937063,
+        "quantiles": [
+          0.0,
+          0.0,
+          19.0,
+          46.625,
+          65.1,
+          191.0
+        ]
+      },
+      "running_extreme_within20": 72,
+      "note": "running extremum known at confirmation; initial wick remains primary; neither selected by target price"
+    }
+  },
+  "event_distributions": {
+    "initial/H": {
+      "confirmed": {
+        "depth_points": {
+          "n": 21518,
+          "mean": 2.5486220838367877,
+          "quantiles": [
+            0.25,
+            0.5,
+            1.25,
+            3.0,
+            6.0,
+            95.25
+          ]
+        },
+        "depth_D20": {
+          "n": 21117,
+          "mean": 0.02004974758559972,
+          "quantiles": [
+            0.0005830903790087463,
+            0.006211180124223602,
+            0.012618296529968454,
+            0.02481389578163772,
+            0.04426559356136821,
+            0.48623853211009177
+          ]
+        },
+        "open_displacement": {
+          "n": 17167,
+          "mean": 25.380104269820002,
+          "quantiles": [
+            -289.25,
+            2.25,
+            13.25,
+            37.5,
+            84.5,
+            1024.0
+          ]
+        },
+        "delay_seconds": {
+          "n": 21518,
+          "mean": 436.40672924993027,
+          "quantiles": [
+            300.0,
+            300.0,
+            300.0,
+            600.0,
+            900.0,
+            900.0
+          ]
+        },
+        "minutes_since_open00_available": {
+          "n": 17167,
+          "mean": 510.8009553212559,
+          "quantiles": [
+            0.0,
+            275.0,
+            540.0,
+            730.0,
+            885.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 21518,
+          "mean": 23.75629705362952,
+          "quantiles": [
+            0.0,
+            0.0,
+            4.0,
+            33.0,
+            79.0,
+            192.0
+          ]
+        }
+      },
+      "expired": {
+        "depth_points": {
+          "n": 11616,
+          "mean": 5.770209194214876,
+          "quantiles": [
+            0.25,
+            1.5,
+            3.25,
+            7.0,
+            13.5,
+            114.0
+          ]
+        },
+        "depth_D20": {
+          "n": 11357,
+          "mean": 0.0472693548060787,
+          "quantiles": [
+            0.0008948545861297539,
+            0.01762977473065622,
+            0.03211009174311927,
+            0.058823529411764705,
+            0.1,
+            0.776536312849162
+          ]
+        },
+        "open_displacement": {
+          "n": 9006,
+          "mean": 26.492838107928048,
+          "quantiles": [
+            -565.5,
+            3.5,
+            14.25,
+            37.75,
+            78.125,
+            759.75
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 9006,
+          "mean": 488.94903397734845,
+          "quantiles": [
+            0.0,
+            240.0,
+            502.5,
+            713.75,
+            875.0,
+            1000.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 11616,
+          "mean": 22.428288567493112,
+          "quantiles": [
+            0.0,
+            0.0,
+            3.0,
+            30.0,
+            76.0,
+            191.0
+          ]
+        }
+      },
+      "censored": {
+        "depth_points": {
+          "n": 196,
+          "mean": 4.482142857142857,
+          "quantiles": [
+            0.25,
+            1.25,
+            2.5,
+            4.5,
+            8.875,
+            65.0
+          ]
+        },
+        "depth_D20": {
+          "n": 188,
+          "mean": 0.04056892808920693,
+          "quantiles": [
+            0.0012414649286157666,
+            0.016271743596767568,
+            0.02966460215927167,
+            0.04968734267772449,
+            0.07627246307867304,
+            0.3082706766917293
+          ]
+        },
+        "open_displacement": {
+          "n": 196,
+          "mean": 44.64413265306123,
+          "quantiles": [
+            -588.25,
+            9.6875,
+            31.625,
+            74.6875,
+            133.25,
+            400.75
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 196,
+          "mean": 975.969387755102,
+          "quantiles": [
+            960.0,
+            960.0,
+            965.0,
+            1005.0,
+            1010.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 196,
+          "mean": 44.94387755102041,
+          "quantiles": [
+            0.0,
+            3.75,
+            8.0,
+            75.25,
+            154.5,
+            193.0
+          ]
+        }
+      }
+    },
+    "initial/L": {
+      "confirmed": {
+        "depth_points": {
+          "n": 18420,
+          "mean": 3.1669652551574377,
+          "quantiles": [
+            0.25,
+            0.75,
+            1.5,
+            3.75,
+            7.75,
+            61.0
+          ]
+        },
+        "depth_D20": {
+          "n": 18091,
+          "mean": 0.024961553748737774,
+          "quantiles": [
+            0.0005830903790087463,
+            0.00684931506849315,
+            0.014778325123152709,
+            0.0311284046692607,
+            0.057115198451113264,
+            0.4163265306122449
+          ]
+        },
+        "open_displacement": {
+          "n": 14683,
+          "mean": -21.322617993598037,
+          "quantiles": [
+            -688.75,
+            -32.5,
+            -10.0,
+            -0.375,
+            19.75,
+            468.0
+          ]
+        },
+        "delay_seconds": {
+          "n": 18420,
+          "mean": 434.7882736156352,
+          "quantiles": [
+            300.0,
+            300.0,
+            300.0,
+            600.0,
+            900.0,
+            900.0
+          ]
+        },
+        "minutes_since_open00_available": {
+          "n": 14683,
+          "mean": 493.5404890008854,
+          "quantiles": [
+            0.0,
+            245.0,
+            515.0,
+            710.0,
+            875.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 18420,
+          "mean": 18.42269272529859,
+          "quantiles": [
+            0.0,
+            0.0,
+            1.0,
+            21.0,
+            65.0,
+            193.0
+          ]
+        }
+      },
+      "expired": {
+        "depth_points": {
+          "n": 8850,
+          "mean": 7.232598870056497,
+          "quantiles": [
+            0.25,
+            1.75,
+            4.25,
+            9.0,
+            17.0,
+            130.5
+          ]
+        },
+        "depth_D20": {
+          "n": 8672,
+          "mean": 0.05772293190392891,
+          "quantiles": [
+            0.0011675423234092236,
+            0.02009291160196263,
+            0.038690628606995556,
+            0.07187118557309918,
+            0.1303008962868118,
+            1.2623941958887546
+          ]
+        },
+        "open_displacement": {
+          "n": 6893,
+          "mean": -24.943747279849124,
+          "quantiles": [
+            -686.75,
+            -34.25,
+            -11.75,
+            -2.0,
+            12.75,
+            615.0
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 6893,
+          "mean": 468.1133033512259,
+          "quantiles": [
+            0.0,
+            220.0,
+            480.0,
+            670.0,
+            860.0,
+            1000.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 8850,
+          "mean": 17.37457627118644,
+          "quantiles": [
+            0.0,
+            0.0,
+            1.0,
+            19.0,
+            61.0,
+            189.0
+          ]
+        }
+      },
+      "censored": {
+        "depth_points": {
+          "n": 109,
+          "mean": 6.834862385321101,
+          "quantiles": [
+            0.25,
+            2.0,
+            3.5,
+            8.25,
+            17.000000000000004,
+            61.25
+          ]
+        },
+        "depth_D20": {
+          "n": 108,
+          "mean": 0.05869736089390684,
+          "quantiles": [
+            0.0020325203252032522,
+            0.01820266564902759,
+            0.034899949925497054,
+            0.0636475870210163,
+            0.09453919972838297,
+            0.9210526315789473
+          ]
+        },
+        "open_displacement": {
+          "n": 109,
+          "mean": -32.78440366972477,
+          "quantiles": [
+            -414.5,
+            -62.0,
+            -19.25,
+            8.25,
+            41.650000000000034,
+            184.25
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 109,
+          "mean": 977.8440366972477,
+          "quantiles": [
+            960.0,
+            960.0,
+            965.0,
+            1005.0,
+            1010.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 109,
+          "mean": 28.238532110091743,
+          "quantiles": [
+            0.0,
+            0.0,
+            4.0,
+            23.0,
+            106.40000000000009,
+            192.0
+          ]
+        }
+      }
+    },
+    "validation/H": {
+      "confirmed": {
+        "depth_points": {
+          "n": 18016,
+          "mean": 4.729670848134991,
+          "quantiles": [
+            0.25,
+            1.25,
+            2.75,
+            5.75,
+            10.75,
+            94.0
+          ]
+        },
+        "depth_D20": {
+          "n": 18016,
+          "mean": 0.01790502040758524,
+          "quantiles": [
+            0.0004921259842519685,
+            0.00482392667631452,
+            0.010848126232741617,
+            0.02207505518763797,
+            0.040369088811995385,
+            0.3534932221063608
+          ]
+        },
+        "open_displacement": {
+          "n": 14255,
+          "mean": 47.95022799017889,
+          "quantiles": [
+            -570.0,
+            7.0,
+            29.75,
+            78.5,
+            164.0,
+            772.5
+          ]
+        },
+        "delay_seconds": {
+          "n": 18016,
+          "mean": 419.4271758436945,
+          "quantiles": [
+            300.0,
+            300.0,
+            300.0,
+            600.0,
+            600.0,
+            900.0
+          ]
+        },
+        "minutes_since_open00_available": {
+          "n": 14255,
+          "mean": 490.40512101017185,
+          "quantiles": [
+            0.0,
+            235.0,
+            505.0,
+            720.0,
+            880.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 18016,
+          "mean": 22.959591474245116,
+          "quantiles": [
+            0.0,
+            0.0,
+            4.0,
+            31.0,
+            78.0,
+            199.0
+          ]
+        }
+      },
+      "expired": {
+        "depth_points": {
+          "n": 8184,
+          "mean": 12.094299853372434,
+          "quantiles": [
+            0.25,
+            4.25,
+            8.0,
+            14.75,
+            25.5,
+            372.5
+          ]
+        },
+        "depth_D20": {
+          "n": 8184,
+          "mean": 0.045730175251934436,
+          "quantiles": [
+            0.000517464424320828,
+            0.01736806947227789,
+            0.030952975298956326,
+            0.05543304756787903,
+            0.09449085532146585,
+            1.1086309523809523
+          ]
+        },
+        "open_displacement": {
+          "n": 6498,
+          "mean": 57.02681594336719,
+          "quantiles": [
+            -630.0,
+            11.25,
+            37.75,
+            92.0,
+            173.0,
+            776.75
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 6498,
+          "mean": 492.16759002770084,
+          "quantiles": [
+            0.0,
+            235.0,
+            505.0,
+            720.0,
+            880.0,
+            1000.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 8184,
+          "mean": 23.264540566959923,
+          "quantiles": [
+            0.0,
+            0.0,
+            4.0,
+            31.0,
+            79.0,
+            196.0
+          ]
+        }
+      },
+      "censored": {
+        "depth_points": {
+          "n": 30,
+          "mean": 8.008333333333333,
+          "quantiles": [
+            1.0,
+            3.0625,
+            4.875,
+            7.4375,
+            12.8,
+            74.25
+          ]
+        },
+        "depth_D20": {
+          "n": 30,
+          "mean": 0.030487760018931016,
+          "quantiles": [
+            0.004489337822671156,
+            0.011852096966831033,
+            0.018048096953600393,
+            0.02872970681141867,
+            0.04636548583663355,
+            0.2524436889077773
+          ]
+        },
+        "open_displacement": {
+          "n": 30,
+          "mean": 105.45,
+          "quantiles": [
+            -158.25,
+            51.625,
+            136.25,
+            174.75,
+            205.5,
+            255.75
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 30,
+          "mean": 991.6666666666666,
+          "quantiles": [
+            960.0,
+            961.25,
+            1005.0,
+            1008.75,
+            1010.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 30,
+          "mean": 65.36666666666666,
+          "quantiles": [
+            0.0,
+            4.0,
+            44.0,
+            89.0,
+            180.3,
+            192.0
+          ]
+        }
+      }
+    },
+    "validation/L": {
+      "confirmed": {
+        "depth_points": {
+          "n": 16589,
+          "mean": 5.550409910181446,
+          "quantiles": [
+            0.25,
+            1.5,
+            3.25,
+            7.0,
+            13.0,
+            116.5
+          ]
+        },
+        "depth_D20": {
+          "n": 16589,
+          "mean": 0.021001276785106594,
+          "quantiles": [
+            0.0004921259842519685,
+            0.005492349941153394,
+            0.012618296529968454,
+            0.026588845654993514,
+            0.04878048780487805,
+            0.39014024649383766
+          ]
+        },
+        "open_displacement": {
+          "n": 13175,
+          "mean": -48.71170777988615,
+          "quantiles": [
+            -798.75,
+            -78.5,
+            -27.25,
+            -4.25,
+            31.65000000000009,
+            399.25
+          ]
+        },
+        "delay_seconds": {
+          "n": 16589,
+          "mean": 418.9945144372777,
+          "quantiles": [
+            300.0,
+            300.0,
+            300.0,
+            600.0,
+            600.0,
+            900.0
+          ]
+        },
+        "minutes_since_open00_available": {
+          "n": 13175,
+          "mean": 487.4512333965844,
+          "quantiles": [
+            0.0,
+            235.0,
+            505.0,
+            710.0,
+            870.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 16589,
+          "mean": 19.69781180300199,
+          "quantiles": [
+            0.0,
+            0.0,
+            2.0,
+            24.0,
+            70.0,
+            198.0
+          ]
+        }
+      },
+      "expired": {
+        "depth_points": {
+          "n": 7056,
+          "mean": 14.569657029478458,
+          "quantiles": [
+            0.25,
+            5.0,
+            9.75,
+            18.25,
+            30.75,
+            362.25
+          ]
+        },
+        "depth_D20": {
+          "n": 7056,
+          "mean": 0.05442877524938322,
+          "quantiles": [
+            0.0008605851979345956,
+            0.01925254813137033,
+            0.03706693816213614,
+            0.06757794979983056,
+            0.11275576528401435,
+            1.368271954674221
+          ]
+        },
+        "open_displacement": {
+          "n": 5613,
+          "mean": -60.77275966506325,
+          "quantiles": [
+            -761.75,
+            -94.0,
+            -34.75,
+            -8.75,
+            21.0,
+            385.25
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 5613,
+          "mean": 472.9734544806699,
+          "quantiles": [
+            0.0,
+            220.0,
+            490.0,
+            685.0,
+            860.0,
+            1000.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 7056,
+          "mean": 19.330215419501133,
+          "quantiles": [
+            0.0,
+            0.0,
+            2.0,
+            24.0,
+            67.0,
+            191.0
+          ]
+        }
+      },
+      "censored": {
+        "depth_points": {
+          "n": 23,
+          "mean": 8.152173913043478,
+          "quantiles": [
+            1.25,
+            2.5,
+            4.0,
+            5.625,
+            15.450000000000006,
+            72.5
+          ]
+        },
+        "depth_D20": {
+          "n": 23,
+          "mean": 0.036779863235205414,
+          "quantiles": [
+            0.004154549231408392,
+            0.011600243682154945,
+            0.018330921369995177,
+            0.02146877754459999,
+            0.0646116074473164,
+            0.36500943989930773
+          ]
+        },
+        "open_displacement": {
+          "n": 23,
+          "mean": -171.0108695652174,
+          "quantiles": [
+            -599.5,
+            -278.875,
+            -186.75,
+            -25.0,
+            86.10000000000002,
+            199.0
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 23,
+          "mean": 996.5217391304348,
+          "quantiles": [
+            960.0,
+            985.0,
+            1005.0,
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 23,
+          "mean": 78.56521739130434,
+          "quantiles": [
+            0.0,
+            2.0,
+            77.0,
+            147.5,
+            180.8,
+            193.0
+          ]
+        }
+      }
+    },
+    "evaluation/H": {
+      "confirmed": {
+        "depth_points": {
+          "n": 6212,
+          "mean": 4.976778815196394,
+          "quantiles": [
+            0.25,
+            1.25,
+            3.0,
+            6.0,
+            11.0,
+            168.5
+          ]
+        },
+        "depth_D20": {
+          "n": 6212,
+          "mean": 0.018134225196884117,
+          "quantiles": [
+            0.0004880429477794046,
+            0.004694835680751174,
+            0.010587105435444385,
+            0.021837349397590362,
+            0.04123193546215705,
+            0.5515548281505729
+          ]
+        },
+        "open_displacement": {
+          "n": 4888,
+          "mean": 49.065210720130935,
+          "quantiles": [
+            -648.5,
+            3.75,
+            29.5,
+            81.0625,
+            175.07500000000005,
+            564.25
+          ]
+        },
+        "delay_seconds": {
+          "n": 6212,
+          "mean": 426.6258853831294,
+          "quantiles": [
+            300.0,
+            300.0,
+            300.0,
+            600.0,
+            600.0,
+            900.0
+          ]
+        },
+        "minutes_since_open00_available": {
+          "n": 4888,
+          "mean": 490.8592471358429,
+          "quantiles": [
+            0.0,
+            245.0,
+            505.0,
+            705.0,
+            885.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 6212,
+          "mean": 23.41548615582743,
+          "quantiles": [
+            0.0,
+            0.0,
+            3.0,
+            31.0,
+            82.0,
+            198.0
+          ]
+        }
+      },
+      "expired": {
+        "depth_points": {
+          "n": 2827,
+          "mean": 11.346391934913335,
+          "quantiles": [
+            0.25,
+            4.0,
+            7.25,
+            13.0,
+            23.0,
+            207.5
+          ]
+        },
+        "depth_D20": {
+          "n": 2827,
+          "mean": 0.041138547382604855,
+          "quantiles": [
+            0.0006788866259334691,
+            0.014356435643564357,
+            0.027093596059113302,
+            0.04927888329470684,
+            0.08476631702164632,
+            0.6658644203770557
+          ]
+        },
+        "open_displacement": {
+          "n": 2211,
+          "mean": 57.480551786521936,
+          "quantiles": [
+            -362.5,
+            9.5,
+            36.0,
+            87.125,
+            179.0,
+            531.75
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 2211,
+          "mean": 475.6128448665762,
+          "quantiles": [
+            0.0,
+            217.5,
+            485.0,
+            697.5,
+            860.0,
+            995.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 2827,
+          "mean": 22.9515387336399,
+          "quantiles": [
+            0.0,
+            0.0,
+            3.0,
+            31.0,
+            81.40000000000009,
+            190.0
+          ]
+        }
+      },
+      "censored": {
+        "depth_points": {
+          "n": 8,
+          "mean": 2.0625,
+          "quantiles": [
+            0.5,
+            1.4375,
+            1.875,
+            2.5625,
+            3.575,
+            3.75
+          ]
+        },
+        "depth_D20": {
+          "n": 8,
+          "mean": 0.008453243244712551,
+          "quantiles": [
+            0.0021941854086670325,
+            0.004917411638489657,
+            0.006902122066523924,
+            0.011461671695673498,
+            0.015141533013924638,
+            0.017657445556209534
+          ]
+        },
+        "open_displacement": {
+          "n": 8,
+          "mean": 114.90625,
+          "quantiles": [
+            -44.5,
+            48.75,
+            114.875,
+            184.6875,
+            228.075,
+            263.25
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 8,
+          "mean": 1009.375,
+          "quantiles": [
+            1005.0,
+            1010.0,
+            1010.0,
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 8,
+          "mean": 70.0,
+          "quantiles": [
+            0.0,
+            37.75,
+            54.0,
+            111.75,
+            145.2,
+            148.0
+          ]
+        }
+      }
+    },
+    "evaluation/L": {
+      "confirmed": {
+        "depth_points": {
+          "n": 5444,
+          "mean": 6.417156502571639,
+          "quantiles": [
+            0.25,
+            1.5,
+            3.75,
+            8.0,
+            15.0,
+            128.5
+          ]
+        },
+        "depth_D20": {
+          "n": 5444,
+          "mean": 0.023590778870588146,
+          "quantiles": [
+            0.0004880429477794046,
+            0.005511539786427834,
+            0.013370035391270154,
+            0.030103648741908285,
+            0.055753336269318596,
+            0.45441527446300717
+          ]
+        },
+        "open_displacement": {
+          "n": 4461,
+          "mean": -47.66616229544945,
+          "quantiles": [
+            -1024.0,
+            -72.5,
+            -25.75,
+            -4.0,
+            44.25,
+            477.75
+          ]
+        },
+        "delay_seconds": {
+          "n": 5444,
+          "mean": 422.17119764878765,
+          "quantiles": [
+            300.0,
+            300.0,
+            300.0,
+            600.0,
+            600.0,
+            900.0
+          ]
+        },
+        "minutes_since_open00_available": {
+          "n": 4461,
+          "mean": 494.4003586639767,
+          "quantiles": [
+            0.0,
+            240.0,
+            515.0,
+            730.0,
+            885.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 5444,
+          "mean": 20.194709772226304,
+          "quantiles": [
+            0.0,
+            0.0,
+            2.0,
+            24.0,
+            68.0,
+            202.0
+          ]
+        }
+      },
+      "expired": {
+        "depth_points": {
+          "n": 2230,
+          "mean": 15.501121076233185,
+          "quantiles": [
+            0.25,
+            5.0,
+            10.0,
+            19.1875,
+            35.5,
+            261.75
+          ]
+        },
+        "depth_D20": {
+          "n": 2230,
+          "mean": 0.05753718583598577,
+          "quantiles": [
+            0.0010147133434804667,
+            0.018855798612795266,
+            0.037787023563088815,
+            0.07098014543337527,
+            0.12449746031520088,
+            1.1355748373101953
+          ]
+        },
+        "open_displacement": {
+          "n": 1779,
+          "mean": -63.04862282181001,
+          "quantiles": [
+            -794.75,
+            -97.5,
+            -35.5,
+            -10.625,
+            20.25,
+            442.5
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 1779,
+          "mean": 469.3844856661046,
+          "quantiles": [
+            0.0,
+            215.0,
+            490.0,
+            680.0,
+            860.0,
+            1000.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 2230,
+          "mean": 20.7304932735426,
+          "quantiles": [
+            0.0,
+            0.0,
+            3.0,
+            25.0,
+            69.0,
+            191.0
+          ]
+        }
+      },
+      "censored": {
+        "depth_points": {
+          "n": 8,
+          "mean": 9.03125,
+          "quantiles": [
+            3.25,
+            5.75,
+            9.375,
+            11.25,
+            13.424999999999999,
+            16.75
+          ]
+        },
+        "depth_D20": {
+          "n": 8,
+          "mean": 0.032388537305783734,
+          "quantiles": [
+            0.01008533747090768,
+            0.018026365929961125,
+            0.02760666042698225,
+            0.047278339888175515,
+            0.054472933009787686,
+            0.061075660893345485
+          ]
+        },
+        "open_displacement": {
+          "n": 8,
+          "mean": -68.71875,
+          "quantiles": [
+            -230.5,
+            -152.125,
+            -78.25,
+            -17.4375,
+            72.44999999999996,
+            192.5
+          ]
+        },
+        "delay_seconds": {
+          "n": 0,
+          "mean": null,
+          "quantiles": []
+        },
+        "minutes_since_open00_available": {
+          "n": 8,
+          "mean": 1008.125,
+          "quantiles": [
+            1005.0,
+            1005.0,
+            1010.0,
+            1010.0,
+            1010.0,
+            1010.0
+          ]
+        },
+        "prior_consecutive_side_closes": {
+          "n": 8,
+          "mean": 70.125,
+          "quantiles": [
+            0.0,
+            7.5,
+            63.5,
+            120.25,
+            156.1,
+            161.0
+          ]
+        }
+      }
+    }
+  },
+  "publication_snapshots": {
+    "18:00": {
+      "sessions": 2065,
+      "days_with_current_prefix_A1": 0,
+      "days_with_current_prefix_A4": 0,
+      "C_available_at_fixed_publication": 0,
+      "notes": "source-prefix event counts, not a predictive fitted feature"
+    },
+    "00:00": {
+      "sessions": 2065,
+      "days_with_current_prefix_A1": 1995,
+      "days_with_current_prefix_A4": 1309,
+      "C_available_at_fixed_publication": 0,
+      "notes": "source-prefix event counts, not a predictive fitted feature"
+    }
+  },
+  "analysis_sha256": "bdabc874951c679a437dea8fbdfcc65065956c225af4af513bb2157af49fbbde",
+  "event_definition_unchanged": true,
+  "no_STDV_or_N18_fit": true
+}

@@ -1,0 +1,15 @@
+# I02 — précisions numériques avant fits
+
+Deuxphases :sourcebuilder/9featuresgelésavantconstruction,puismoteurmodèle/politique/testsgelésAVANTpremierfit. Aucunseuilsupplémentaire. Les sources etrésultatsI01restent immuables.
+
+Poolparcôté :dernières252séances closes,àvéritécertifiable etavecaumoinsuncandidat9featuresvalide,pasles252derniersévénements. Lesjoursavecaucuncandidatrestent audénominateurd'évaluation. Positif/négatifminimum20joursdistinctsparclasse(unjourpeut appartenirauxdeux),min120jours. Poidschaquecandidat1/ncandidatsVALIDESdecejouretcôté,seulementpourfitaprèsclôture ;ce totaln'entrejamaisdanslesfeatures.
+
+RefitpremièresessionplanifiéedechaquemoisàsonOUVERTURE18NY,avanttoutcandidat. SéancesdefitleurendSTRICTEMENTavantcutoff. Calibration :mêmes252jours/minima,maisuniquementprévisionsbrutesproduiteshors-temps danslesmoisantérieurs,labelsclos ;chaquerawlogitconservesonfitcutoff/latestlabelend<sa publication. Pondération1parjour/côté. PentesbaseL210/intercept1e−6,standardisationpondéréeXpoolclos,variancefloor1e−6 ;Newton50pas,tolmaxstep1e−8,nonconvergence=modèleindisponible,pasderetry.
+
+Calibration pondérée intercept/pente logit,clipdu scorebrut[.001,.999],pente>=0,pénalités1e−6/10. SciPyL-BFGS-Bmaxiter100,ftol/gtol1e−9 ;insuffisanceouéchec=probabilitéindisponible. Pasd'utilisationduscorebrutpourfranchir leseuil. Le tauxpassésmoothed(base+1)/(poidstotal+2)sertdecomparateur,pas deprobabilitécourante inventée.
+
+Finalfit :cutofffixe**2026-01-01T00:00America/New_York**,poolpré2026uniquement ;coefficients,normalisations etcalibrateurs ensuiteinchangés2026. Lescadencesmensuelles2017–2025génèrentlesprédictionspréquentiellesdedéveloppement. Pasde miseàjour2026avecleslabels. HistoirescausalesdeD20/volume2026commefeaturesautorisées.
+
+TroisseuilspartagésH/L{.50,.65,.80},évaluésseulementsur2021–2023pourchoisir,jointprixglobalmax,tie pluspetitseuil. Témoinmidi fixé,aucuneheuresélectionnée. Enregistrer aussi si lemodèlechoisi dépasseSTRICTEMENTce témoinendéveloppement ;sinon conserver le témoincommecontrôle retenu,sanssupprimerl'évaluationdunouveaumodèle. Seulementdeuxsorties2026(modèleausseuilgelé,horlogemidi),pasles3seuilsrescoréspourchoisir2026.
+
+L'ordrechronologique des candidats àégalitéestH,puisL,puisidentitéstable ;unH/unLmax rendentcetordreneutresurcapglobal2. Périodedonnées2026Jan2–Aug6,155sessionsavec5inconnues. Leshorairesderéceptionrestenthypothèsebarendhistorique,pasfluxlivecertifié.

@@ -1,0 +1,8 @@
+{
+  "sessions": 155,
+  "policies": 3,
+  "unknown_days": 5,
+  "max_signals_per_policy_day": 2,
+  "freeze_sha256": "b6b07bb753bc11438308c74fa70d4aad228637541a8e072af34b367b759a7cb3",
+  "new_fits": 0
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS_independent_source_candidate_enumeration_first_signals_prices_and_captures",
+  "days": 155,
+  "candidates": 366,
+  "signal_rows": 172,
+  "current_price_centers_verified": true,
+  "full_candidate_enumeration_independent": true,
+  "summary_bootstrap_code_shared": true,
+  "minute_certification_reused_I05": true,
+  "availability": "bar_end_assumed_not_receipt",
+  "supplier_not_independently_certified": true,
+  "gate_passed": false
+}

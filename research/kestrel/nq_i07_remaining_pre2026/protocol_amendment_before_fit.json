@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-11-26T22:24:30.347777+00:00",
+  "status": "clarification_before_any_market_fit",
+  "source_build_session": 42155,
+  "execution_freeze_sha256": "48b42f485f1957f949b19785229c4c5df3afe71e10da1e26de44fce1756e4f13",
+  "actual_protocol_sha256": "caa56113fe633f4b1e8afaa2c7af9a3cc05cbdd664b212239952495efc261a51",
+  "initial_proposal_manifest_sha256": "17737a67177d093d02b2ece00b9adb43b9b9010cee354752a870fc559d29f6bc",
+  "initial_protocol_sha256": "7acd23e80e5bc405b3f1f7726c44de84c41565ff0dcacae47117971eca3ffbbe",
+  "archive_file": "proposal_protocol_r0.md",
+  "archive_provenance": "Reconstructed now by removing the exact RV clarification paragraph from current text; matched preexisting proposal hash. Not a claim of an original archived file or of earlier filesystem creation. No backdating.",
+  "change": "Explicit adjacent-close deltas, initial open-close delta, exclusion of scheduled pauses, RV square-root in points divided by D20, and half-even ticks. Execution freeze already binds this clarified version before build/fit.",
+  "no_market_fit_or_score_yet": true
+}

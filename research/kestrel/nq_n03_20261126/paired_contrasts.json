@@ -1,0 +1,46 @@
+{
+  "18:00/median": {
+    "n": 259,
+    "delta_count": 2,
+    "delta_rate": 0.007722007722007722,
+    "ci95": [
+      -0.02,
+      0.03802281368821293
+    ],
+    "candidate_only": 11,
+    "reference_only": 9
+  },
+  "18:00/kde_global": {
+    "n": 259,
+    "delta_count": 1,
+    "delta_rate": 0.003861003861003861,
+    "ci95": [
+      -0.0348871142882997,
+      0.04167062737642583
+    ],
+    "candidate_only": 11,
+    "reference_only": 10
+  },
+  "00:00/median": {
+    "n": 259,
+    "delta_count": -2,
+    "delta_rate": -0.007722007722007722,
+    "ci95": [
+      -0.03802281368821293,
+      0.019686984532071822
+    ],
+    "candidate_only": 4,
+    "reference_only": 6
+  },
+  "00:00/kde_context": {
+    "n": 259,
+    "delta_count": 0,
+    "delta_rate": 0.0,
+    "ci95": [
+      -0.023166023166023165,
+      0.023874663072775925
+    ],
+    "candidate_only": 4,
+    "reference_only": 4
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "contexts": 3612,
+  "references_reconstructed": 22106,
+  "source_prices_dates_contracts_and_known_labels_checked": true,
+  "all_pairs_and_oracles_reconstructed": true,
+  "no2024_capture_scores": true,
+  "holdout_price_rows_read": 0,
+  "source_sha256": "e167e7fe36e6a69c7bac01e8f319b130f2678ae327fd72d11b78d3a0f1c58a8e"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "threshold_frozen_before_any2026_model_aggregation",
+  "threshold": 0.5,
+  "validation": {
+    "0.5": {
+      "n": 775,
+      "signals": 1230,
+      "H": 421,
+      "L": 409,
+      "joint": 198,
+      "union": 632,
+      "strict_H": 64,
+      "strict_L": 52,
+      "strict_joint": 7,
+      "strict_union": 109
+    },
+    "0.65": {
+      "n": 775,
+      "signals": 788,
+      "H": 334,
+      "L": 330,
+      "joint": 112,
+      "union": 552,
+      "strict_H": 29,
+      "strict_L": 19,
+      "strict_joint": 0,
+      "strict_union": 48
+    },
+    "0.8": {
+      "n": 775,
+      "signals": 424,
+      "H": 214,
+      "L": 183,
+      "joint": 19,
+      "union": 378,
+      "strict_H": 10,
+      "strict_L": 5,
+      "strict_joint": 0,
+      "strict_union": 15
+    }
+  },
+  "clock12": {
+    "n": 775,
+    "signals": 1546,
+    "H": 516,
+    "L": 543,
+    "joint": 322,
+    "union": 737,
+    "strict_H": 76,
+    "strict_L": 57,
+    "strict_joint": 3,
+    "strict_union": 130
+  },
+  "model_beats_clock_in_validation": false,
+  "prepare_manifest_sha256": "9061dc76011bc049c7d1ce11a512c217c032b93d8b730162c986e669f520d9c3",
+  "final_models_sha256": "36cfef3e19a7da72f6dd0d8d797c08a0e4bf13dc902c30e6ceeb319a933b2cdb"
+}

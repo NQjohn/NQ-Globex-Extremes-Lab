@@ -1,0 +1,40 @@
+{
+  "status": "N05 completed; full-price joint50pct not demonstrated; no live worker",
+  "report": "docs/NQ_N05_RESULTS.md",
+  "protocol": "docs/NQ_N05_PROTOCOL.md",
+  "metric_clarification": "docs/NQ_METRIC_CLARIFICATION_2026-11-26.md",
+  "primary": "full_Globex_price_joint_all_scheduled_sessions",
+  "choices": {
+    "18:00": "conditional_scale",
+    "00:00": "hgb_residual_control"
+  },
+  "new_distinct_level_comparisons": 2,
+  "control_replays": 2,
+  "local_distinct_level_comparisons_cumulative": 24,
+  "pending_worker": false,
+  "designated_holdout_opened": false,
+  "R2_changed": false,
+  "production": false,
+  "next": "Audit duplication of multi-closed-session information (D5/D20, prior range/D20, sums of within-contract close-open5/20 overD20), then preregister a small separate N06 family; no N05 retuning",
+  "reproduction": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02 research.kestrel.test_nq_n03 research.kestrel.test_nq_n04 research.kestrel.test_nq_calibration_c01 research.kestrel.test_nq_n05",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n05",
+    "rtk proxy python -X utf8 -B -m research.kestrel.complete_nq_n05"
+  ],
+  "full_replay": "Clean licensed checkout: N04/C01 archives unchanged; nq_n05_diagnostic; nq_n05 prepare; select; freeze; evaluate; report_nq_n05; report_nq_n05_timing once; complete_nq_n05. Existing generated JSON files refuse overwrite.",
+  "limitations": [
+    "2017-2024 repeatedly reused development",
+    "partially certified calendar",
+    "actual receipt latency unknown",
+    "first_event not first-trade timestamp",
+    "designated holdout prior-access scope remains to audit"
+  ],
+  "preserve": [
+    "N01-N04 historical strict selections",
+    "R2 and alerts",
+    "NQ2025+ designated holdout",
+    "production caps",
+    "all negative results",
+    "parallel lab files"
+  ]
+}

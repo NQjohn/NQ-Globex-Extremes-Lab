@@ -1,0 +1,16 @@
+{
+  "registered_at": "2026-11-26T18:32:36.265935+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n16.py": "8e501360296dd40e8852e3d195a63a88cc6b7dd4b4518903531bfa4fa07a9cf4",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n16_source.py": "e5e457fe0298d6f09481a5433f7c72abed9bd5eaa3122f5efb0559153e23b9c4",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n16_source_20261126\\contexts.json": "022defd5596e1c8396f039ce0b26410b0d4e311e344714013748a2014eda230f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n16_source_20261126\\coverage_audit.json": "2df98b49d740bfc7aa7b37baf2067003602d54f9a6e3a2df8a0f8a488898d99c",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N16_INTRABAR_ORDER_SOURCE_PROTOCOL.md": "e5de6480a534dee2ce6b22c7718564583fa797863ed29e20c964bad89f578e63",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N16_PHASE_B_PROTOCOL.md": "69667a6bd094a04089fef0a99e49b9afb544ee80b66c35b9f207fd601543f951",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\manifest.json": "f3a0062f16bdac856120f50eda93f8b5b0630e7395c2019a3cc3d9408ab3845f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_q01_control_20261126\\manifest.json": "37fec7e294646364616c20ea09edc33c9a2a07fb278abb78aff95ba18533f006"
+  },
+  "status": "before_N16_model_scores",
+  "new_evaluations": 2,
+  "cumulative": 43
+}

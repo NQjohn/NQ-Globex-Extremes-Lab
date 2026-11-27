@@ -1,0 +1,64 @@
+{
+  "status": "independence_not_established_no_test_opening",
+  "source_sha256": "f76cb2c5a1c9e4034fc1c8a1f23a490cc8a41c244d298bc2483a091fa8b924b0",
+  "source_bytes": 2099660927,
+  "raw_rows_footer": 142610981,
+  "row_groups": 1541,
+  "last_timestamp": "2026-08-06 23:59:58+00:00",
+  "entirely_development_groups": 1317,
+  "boundary_groups": [
+    {
+      "group": 1317,
+      "start": "2024-12-30 09:30:04+00:00",
+      "end": "2025-01-02 19:31:50+00:00",
+      "kind": "boundary_unread"
+    }
+  ],
+  "reserve_groups": 223,
+  "designated_reserve_start": "2025-01-01T00:00:00Z",
+  "unread_boundary_groups": [
+    1317
+  ],
+  "known_fixture_dates": [
+    "2026-11-16"
+  ],
+  "fixture_dates_overlapping_this_raw_reserve": [],
+  "fixtures": [
+    {
+      "path": "research\\kestrel\\market_validation_v15.json",
+      "sha256": "c90818a68cc421f12910863dd1233fb4d00feae237940842b0891df4f3aec274",
+      "cases": [
+        {
+          "name": "NQ1! 1m recent November 16 evening longs",
+          "date": "2026-11-16"
+        }
+      ]
+    }
+  ],
+  "existing_manifest_access_claims": [
+    {
+      "path": "research\\kestrel\\selective_s01_20261126\\NQ_data_manifest.json",
+      "sha256": "2e099c141989b057433507f61bba21a2a9ec920ccc47504bf4b41289b632f2e6",
+      "reported_NQ2025_rows_read": 0,
+      "reported_test_opened": null
+    },
+    {
+      "path": "research\\kestrel\\selective_s02_20261126\\NQ_data_manifest.json",
+      "sha256": "2e099c141989b057433507f61bba21a2a9ec920ccc47504bf4b41289b632f2e6",
+      "reported_NQ2025_rows_read": 0,
+      "reported_test_opened": null
+    },
+    {
+      "path": "research\\kestrel\\nq_n01_20261126\\holdout_rollover_metadata.json",
+      "sha256": "17ca30de185e4fbf1262e818bcd0256f7cbcdc5162007c59f563bddfc5aac7fd",
+      "reported_NQ2025_rows_read": null,
+      "reported_test_opened": false
+    }
+  ],
+  "comprehensive_file_or_chat_access_log_found": false,
+  "reason": "Bounded manifests assert fenced reads; footer/mtime/SHA cannot establish all prior user/chat/project access. Existing NQ2026 fixtures are known exposure even if outside the named raw reserve.",
+  "no_new_price_row_groups_decoded": true,
+  "no_raw_price_or_level_values_parsed": true,
+  "final_test_opened": false,
+  "prospective_status": "prepare_only_not_started_no_current_source_or_receipt_adapter_established"
+}

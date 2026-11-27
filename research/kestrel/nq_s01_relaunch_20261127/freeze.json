@@ -1,0 +1,33 @@
+{
+  "status": "before_first_S01_score",
+  "registered_at": "2026-11-27T09:36:31.795419+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_s01.py": "ac1778094bf1402b594cacf11ffa4072e89fbf01b64cf7918924995241b857f1",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_s01_policy.py": "3cfbbbc1b8de0c206041c56169ac47ab74c25d03d671367d6c57e379f79e534d",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_s01.py": "0b4ee6eb0297d2635403a14bae88c7fa457313d21035c12de272d495035466a8",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_S01_VOLUME_STALL_PROTOCOL.md": "3c0c09c9e4ed91a28c95fa36e859328686f9e33b259eeccae12e9b3f52380887",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_RELAUNCH_2026-11-27.md": "20b6b178e943b8590c49ff5de8923c8db5be9a50bcff4685dcf794ac7b8b12a4",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i04_2026\\selected_contract_1min_2026.parquet": "3ebaa7292d8c6f3586491b9e5de89b3b62cecbd3c3b8b083abfe1231cbd82abc",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i04_support_2026\\source_manifest.json": "4bbbb6d38851017dd14685a237c21b64fa292ce1add5f0468b984ccba95f19a2",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i04_support_2026\\source_audit.json": "28dfea4aab5a614d9388a9b8f7240d63fd1e938928daded9f4905632c53117ee",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\normalizers.json": "16bb4786c594fb18bb7cd08e8d995be2a8350c9400de262c36680e61fcde1af8",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\events2026.json": "36c3164c7da93fdfd72e2ac33825106dcf564908905cfb68535afa949021bc93",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_s01_relaunch_20261127\\data_inventory.json": "cf1353e2c2f0a520462a693f7a8fde0d9f527b9847893cb9bce34bf7e37bf70d"
+  },
+  "Dref": 230.0,
+  "methods": [
+    "G",
+    "V"
+  ],
+  "new_fits": 0,
+  "bootstrap": {
+    "seed": 271127,
+    "replicates": 2000,
+    "unit": "whole_NY_session_week"
+  },
+  "primary_tolerance_total_points": 20,
+  "zone_total_points": 40,
+  "scaled_only_secondary": true,
+  "development_reused": true
+}

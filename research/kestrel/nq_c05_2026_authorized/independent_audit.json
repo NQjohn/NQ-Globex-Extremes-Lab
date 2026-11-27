@@ -1,0 +1,11 @@
+{
+  "status": "PASS_local_source_not_supplier_certification",
+  "snapshots": 155,
+  "decisions": 310,
+  "level_rows": 465,
+  "baseline_exact": true,
+  "all_candles_and_tick_optima_reconstructed": true,
+  "all_capture_and_temporal_flags_verified": true,
+  "unknown_days": 5,
+  "audit_sha256": "792953a2862b03c31431ca657927ff87365a65c55bb0c4c80848582726cb6dde"
+}

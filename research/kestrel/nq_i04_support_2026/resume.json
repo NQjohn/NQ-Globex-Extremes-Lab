@@ -1,0 +1,13 @@
+{
+  "status": "closed_diagnostic_no_model",
+  "sessions": 155,
+  "active_workers": [],
+  "report": "docs/NQ_I04_CLOSEOUT.md",
+  "next_proposal": "docs/NQ_I05_MINUTE_SELECTION_PROPOSAL.md",
+  "new_fits": 0,
+  "new_policies": 0,
+  "source_audit": "PASS",
+  "count_audit": "PASS",
+  "R2_changed": false,
+  "push_not_attempted": true
+}

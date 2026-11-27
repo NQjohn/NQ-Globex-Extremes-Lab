@@ -1,0 +1,16 @@
+{
+  "status": "closed_negative_sparse_volume_stall",
+  "mission": "relaunch_20261127_sparse_reliable_H_or_L",
+  "sessions": 155,
+  "weeks": 32,
+  "V_signals": 32,
+  "V_correct_point": 2,
+  "V_correct_zone": 3,
+  "gate_passed": false,
+  "audit": "PASS",
+  "active_workers": [],
+  "report": "docs/NQ_S01_CLOSEOUT.md",
+  "prospective_connected": false,
+  "next": "new information source gate; no automatic rule variant",
+  "push_not_attempted": true
+}

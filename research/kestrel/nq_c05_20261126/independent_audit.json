@@ -1,0 +1,14 @@
+{
+  "status": "PASS_local_source_arithmetic_not_supplier_certification",
+  "snapshots": 2065,
+  "decisions": 4130,
+  "rows": 6195,
+  "source_candles_checked": 4061,
+  "source_invalid_snapshots": 54,
+  "source_contract_calendar_and_boundaries_verified": true,
+  "independent_subset_optima_verified": true,
+  "all_N14_rows_exact": true,
+  "all_captures_and_contacts_verified": true,
+  "no2025plus_read": true,
+  "audit_sha256": "6663320ce1dab932d321a43de0cd6fe70469bd5637fe27eefa982e86e98e323a"
+}

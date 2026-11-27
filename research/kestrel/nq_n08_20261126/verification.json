@@ -1,0 +1,47 @@
+{
+  "audit": {
+    "samples": 4130,
+    "bank_records": 7588,
+    "sunday18_to_monday_sessions": 411,
+    "publication18_date_differs_from_target": 2065,
+    "UTC_hours18": [
+      22,
+      23
+    ],
+    "base_columns_exact": true,
+    "blank_exact_zero": true,
+    "max_weekday_coordinate_error": 0.0,
+    "max_archived_residual_error": 0.0,
+    "all_fit_and_bank_labels_closed": true,
+    "banks_separate_same_dates": true,
+    "blank_control_duplicates": {
+      "18:00": {
+        "raw_predictions_compared": 1979,
+        "raw_numeric_exact": true,
+        "max_raw_abs_difference": 0.0,
+        "publication_pairs_changed": 0,
+        "all_diagnostic_pairs_changed": 0,
+        "observed_publication_duplicate": true,
+        "not_independent_confirmation": true
+      },
+      "00:00": {
+        "raw_predictions_compared": 1978,
+        "raw_numeric_exact": true,
+        "max_raw_abs_difference": 0.0,
+        "publication_pairs_changed": 0,
+        "all_diagnostic_pairs_changed": 0,
+        "observed_publication_duplicate": true,
+        "not_independent_confirmation": true
+      }
+    }
+  },
+  "control_exact_N04": true,
+  "R2_sha256": {
+    "kestrel_pink_rsi2m7.pine": "8103a4aa0fb58c6ad5e80950db1b2f7656ce44c51fe2627113bf0bed5bb0dec9",
+    "kestrel_pink_rsi2m7_alerts.pine": "fa6e9acff77f4a4ce763ab634d2b513ba1dae9ee248c054ea8d8776d4e984e3f",
+    "kestrel_pink_rsi2m7_mtf.pine": "1747e37554cc47f714f065cc0163c242c09e4df9787d4f5e22d946548dfff8d9"
+  },
+  "designated_holdout_rows_read": 0,
+  "reporter_sha256": "059b58d3e58ce6be863af9211367d70caae58a743e1214427b9df80b864bb9d6",
+  "result_sha256": "850e3fda3d3850c8e2ab211994a9cbd949fffbe97e862db66ad61e98809f0358"
+}

@@ -1,0 +1,12 @@
+{
+  "cases": 2065,
+  "all_available_profiles_recomputed": 2055,
+  "native_source_samples": 21,
+  "native_parents_sampled": 1491,
+  "all_new_decisions_independently_maximized": 3828,
+  "raw_prediction_refits": 6,
+  "all_causal_histories_and_banks_verified": true,
+  "all_capture_and_timing_flags_verified": true,
+  "no2025plus_read": true,
+  "script_sha256": "28c9204b67a57edd48fd807566d81a0d2b06ce4d235361cd938f01653d6f8d53"
+}

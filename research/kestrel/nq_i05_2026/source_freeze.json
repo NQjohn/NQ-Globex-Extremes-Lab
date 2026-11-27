@@ -1,0 +1,21 @@
+{
+  "status": "before_minute_feature_build_no_fit",
+  "registered_at": "2026-11-26T21:17:14.205757+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_build.py": "fb5a43a60cb217d88c085b3ddb96afa2bb56f903cc1421741b8410b46e83858e",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_features.py": "bf93e8a52b65426a4bf6649652ae5615add5fb14e375c54c636d2cd064885eac",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i05_features.py": "2e6403cbeb6f03edd42c301222948674a7a11e038862e26a8be816c711d41c4b",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I05_MINUTE_SELECTION_PROPOSAL.md": "97cce9b5e9da32aaaa9e972e00b8f8af3f0ee4a5bfb9f0e245214596034fabcb",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I05_EXECUTION_CLARIFICATIONS.md": "65377d3f7cca199077de6b127c954cd93846c7275ef28ebbfa8ff6b62e115557",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\selected_contract_1min_2020_2025.parquet": "e8e99b82a9d1de6d654e64d5be6b6e22f39ff26f4e6b82e45d46c4ca600ad758",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\cache_freeze.json": "274c1c7213aae0affa2491b981d33564f694dd33ee3f06a1042f49bb0e5c9868",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\cache_manifest.json": "7e0e65878cd6e1aafc80e96632d6a0e68ae654b5bc851d90f903a012bb9f613b",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\cache_audit.json": "21f410206bb6e8b4fd8306e3ddf87cbcece84d9c149158d367c0e616fca1773d",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i04_2026\\selected_contract_1min_2026.parquet": "3ebaa7292d8c6f3586491b9e5de89b3b62cecbd3c3b8b083abfe1231cbd82abc",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i04_support_2026\\source_audit.json": "28dfea4aab5a614d9388a9b8f7240d63fd1e938928daded9f4905632c53117ee",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\development_events.json": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\events2026.json": "022067e69f1b2b84d2211f8005077ad80e7b84cbe19e510e793f549dcfbfd98c",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e"
+  },
+  "no_current_labels_in_feature_interface": true
+}

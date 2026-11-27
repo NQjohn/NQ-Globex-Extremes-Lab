@@ -1,0 +1,55 @@
+{
+  "source_sha256": "9e241b4990c9385fb5490b4f88e5e6579a425242e0f42f10b891a856d87011a3",
+  "dependency_sha256": {
+    "nq_n07_density.py": "b5f73e3b07578a590258ea73db839d733271147871e68df39dd6e158a03b68da",
+    "nq_geometry_cases.py": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+    "nq_n03.py": "2ce86d46139f3b1c5edb06d0ba5ffff3dd1e37584fa63dbc24a2aae9b026bb39",
+    "nq_n01.py": "adc58dc89a120f02b8a69161b90a4e96ca5be36f10e05c064def6dbd94ab578a"
+  },
+  "protocol_sha256": "a1a635c8242af69bae169e2eb17503a8b17d31b7eb818eb0cdca2cfaa20ebb0b",
+  "price_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "sklearn_version": "1.9.0",
+  "full_forest_params": {
+    "bootstrap": false,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 6,
+    "max_features": 0.8,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 20,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 128,
+    "n_jobs": 1,
+    "oob_score": false,
+    "random_state": 271828,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "threads": 1,
+  "reference_experiment": "EXP-20261125-022",
+  "reference_commit": "0806399ff065a3000aca66bdce4927931abfd9c0",
+  "reference_frozen_sha256": {
+    "configs/midnight_smooth_v12.json": "deb66d6db31e909d25786b803994b4c3b5ee27f4d67bde48f59c9d2b77c34ab3",
+    "docs/MIDNIGHT_SMOOTH_V12_PROTOCOL.md": "6b543b44f4c6cab3d26628ca596efefd8f5ce9b28d84a901a744560929a3a643",
+    "src/models/smooth_rectangle_v12.py": "ca1a90e93a4a36b44f27a344326f9a0da02d01c1f5e2ec4ec7c1308d811834d6",
+    "src/models/extension_distributions.py": "996b5d76eba505df23d54ce5a3fff3e76ab1a36aa3c4244ce8e22534bd0640d1"
+  },
+  "private_archive_sha256": {
+    "label_archive.json": "380385690823a6ce839396cceb2362db11a7f0a31d9b1b70587b58f44d76bb81",
+    "query_archive.json": "724fc6c4bb4f650d5a4b616682e810ef0e7a2560797e7f2b0afd046e31332bb4",
+    "fit_archive.json": "ac3a917ef4b3eb0bf577c9c4b514f4e7d86aa419471658216ccccbea3f44fb06"
+  },
+  "scheduled_sessions": 2065,
+  "known_targets": 1977,
+  "monthly_fits": 92,
+  "all_fit_labels_closed": true,
+  "same_support_and_candidates": true,
+  "new_distinct_level_comparisons": 2,
+  "local_distinct_level_comparisons_cumulative": 28,
+  "designated_holdout_rows_read": 0
+}

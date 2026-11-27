@@ -1,0 +1,47 @@
+{
+  "status": "protocol_and_bounded_source_review_only_no_new_fit_or_score",
+  "cumulative_level_evaluations": 43,
+  "N16": "closed_no_robust_future_capture_gain; local result commit cc75bf3",
+  "N17": {
+    "status": "not_executed_waiting_for_admissible_source",
+    "identified_local_IV_source": "root data/raw/fred_vxn_vix_2016_2024.csv; EXP010 antecedent, not NQ option skew",
+    "missing": [
+      "pre2025 NQ option surface/chain",
+      "PIT option underlying/strike/expiry/style definitions",
+      "IV/delta conventions",
+      "historical available_at/received_at evidence",
+      "rights/license provenance"
+    ],
+    "bounded_search_roots": [
+      "rootlab data/configs/docs/research",
+      "Kestrel data/research/kestrel"
+    ],
+    "active_market_data_connector_matches": [],
+    "not_claiming_exhaustive_cloud_or_account_inventory": true,
+    "no_purchase_or_contact": true
+  },
+  "N18": {
+    "status": "text_pending_review_no_model_or_score",
+    "general_candidate_classifier_already_tested_in": [
+      "EXP018",
+      "EXP020",
+      "EXP043",
+      "EXP044"
+    ],
+    "limited_hypothesis": "identical candidate-conditioned marginal classifiers, full-price label versus first-future full-price label; same grid/context/day weights/fits",
+    "proposed_grid": "20point increments from own known prefix, bound4*ownD20, own tick endpoint; no outcome-centered proposals",
+    "daily_side_weight": 1,
+    "no2026_test": true
+  },
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N17_OPTIONS_SKEW_SOURCE_AUDIT.md": "de12ad0c02504f3af51519f43ec95e6fe6c30a7203ba8728c1f1884f04136cd2",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N18_CANDIDATE_SCORING_REVIEW.md": "1dc92fd65a4b7ae26ceffb083a35054782d201ee9c452c6d79de3d9352d27a27",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\MIDNIGHT_COVERAGE_V9_PROTOCOL.md": "56bc7d1d7ae1f6b003a2b1f899739de25463cd0038a525a9d3f66eae2815f78f",
+    "D:\\Projets\\nq_globex_extreme_lab\\src\\models\\coverage_score_v9.py": "bf4fc232d93814458dd686ac031f0af57a2a3f96451addb2d8888f6a351a6698",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\MIDNIGHT_PAIRED_GATE_V10_PROTOCOL.md": "71fedd5ea2718551a8698c357bbef6108892129031f1f55fa8be20c1756e43f6",
+    "D:\\Projets\\nq_globex_extreme_lab\\src\\models\\paired_expert_gate_v10.py": "673aeeda7acf1852ce5e4d78cb9dd8d9e9dbac8b3e4278b58562af08c65d4a3f",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\MIDNIGHT_COVERAGE_POLICY_V35_PROTOCOL.md": "68640b774e5dbe5b7befefd10af5fed39b2c716d94517fb9b47df09770e28429",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\MIDNIGHT_TEMPORAL_COVERAGE_V36_PROTOCOL.md": "74a5f481de0819f94b7ffcc6dc6f484fb1623d949b67af97e835034f85554df7",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\IMPLIED_VOLATILITY_V6_PROTOCOL.md": "ceb161003e08d19c0872be0574490febf6b610c09e957f7d675b66424f2f452d"
+  }
+}

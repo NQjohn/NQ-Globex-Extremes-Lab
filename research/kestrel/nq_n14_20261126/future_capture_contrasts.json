@@ -1,0 +1,98 @@
+{
+  "status": "descriptive_temporal_diagnostics_not_reselection",
+  "results": {
+    "18:00": {
+      "H": {
+        "n": 259,
+        "delta_count": -10,
+        "delta_rate": -0.03861003861003861,
+        "ci95": [
+          -0.08745247148288973,
+          0.0038022813688212928
+        ],
+        "candidate_only": 10,
+        "reference_only": 20
+      },
+      "L": {
+        "n": 259,
+        "delta_count": -1,
+        "delta_rate": -0.003861003861003861,
+        "ci95": [
+          -0.046153846153846156,
+          0.03876726017441856
+        ],
+        "candidate_only": 23,
+        "reference_only": 24
+      },
+      "union": {
+        "n": 259,
+        "delta_count": -9,
+        "delta_rate": -0.03474903474903475,
+        "ci95": [
+          -0.10424710424710425,
+          0.027461917037731366
+        ],
+        "candidate_only": 28,
+        "reference_only": 37
+      },
+      "side_sum": {
+        "n": 259,
+        "delta_count": -11,
+        "delta_rate": -0.04247104247104247,
+        "ci95": [
+          -0.12121212121212122,
+          0.027456405487095995
+        ],
+        "candidate_only": 28,
+        "reference_only": 37
+      }
+    },
+    "00:00": {
+      "H": {
+        "n": 259,
+        "delta_count": 6,
+        "delta_rate": 0.023166023166023165,
+        "ci95": [
+          -0.019768774703557312,
+          0.0648854961832061
+        ],
+        "candidate_only": 25,
+        "reference_only": 19
+      },
+      "L": {
+        "n": 259,
+        "delta_count": 5,
+        "delta_rate": 0.019305019305019305,
+        "ci95": [
+          -0.019011406844106463,
+          0.05221409832879904
+        ],
+        "candidate_only": 16,
+        "reference_only": 11
+      },
+      "union": {
+        "n": 259,
+        "delta_count": 12,
+        "delta_rate": 0.04633204633204633,
+        "ci95": [
+          -0.0037739422527158376,
+          0.0933852140077821
+        ],
+        "candidate_only": 35,
+        "reference_only": 23
+      },
+      "side_sum": {
+        "n": 259,
+        "delta_count": 11,
+        "delta_rate": 0.04247104247104247,
+        "ci95": [
+          -0.019232625482625484,
+          0.10425720571069402
+        ],
+        "candidate_only": 37,
+        "reference_only": 28
+      }
+    }
+  },
+  "evaluation_sha256": "e75f7ecb30d8c57a5b9b569c470f2b8fffd293189616b350c55ee754f627735b"
+}

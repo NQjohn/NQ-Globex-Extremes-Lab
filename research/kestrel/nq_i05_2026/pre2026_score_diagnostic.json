@@ -1,0 +1,439 @@
+{
+  "status": "post_results_descriptive_pre2026_only_no_fit_or_threshold_change",
+  "results": {
+    "2020_warmup/H": {
+      "scheduled_days": 259,
+      "raw_available_days": 108,
+      "common_known_days": 0,
+      "positive_days": 0,
+      "negative_days": 0,
+      "event_rows": 0,
+      "sum_day_weights": 0.0,
+      "metrics": null,
+      "raw_distribution": {
+        "n": 0
+      },
+      "calibrated_distribution": {
+        "n": 0
+      },
+      "daily_max_raw": {
+        "n": 0
+      },
+      "daily_max_calibrated": {
+        "n": 0
+      }
+    },
+    "2020_warmup/L": {
+      "scheduled_days": 259,
+      "raw_available_days": 107,
+      "common_known_days": 0,
+      "positive_days": 0,
+      "negative_days": 0,
+      "event_rows": 0,
+      "sum_day_weights": 0.0,
+      "metrics": null,
+      "raw_distribution": {
+        "n": 0
+      },
+      "calibrated_distribution": {
+        "n": 0
+      },
+      "daily_max_raw": {
+        "n": 0
+      },
+      "daily_max_calibrated": {
+        "n": 0
+      }
+    },
+    "2021_2023_selection_reused/H": {
+      "scheduled_days": 775,
+      "raw_available_days": 773,
+      "common_known_days": 728,
+      "positive_days": 642,
+      "negative_days": 646,
+      "event_rows": 299489,
+      "sum_day_weights": 728.0,
+      "metrics": {
+        "raw": {
+          "Brier": 0.1868827670740385,
+          "logloss": 0.5596952793532984,
+          "day_weighted_AUC": 0.6039565324644245
+        },
+        "calibrated": {
+          "Brier": 0.19017584368060977,
+          "logloss": 0.5674286554381528,
+          "day_weighted_AUC": 0.5761522026252541
+        },
+        "past_frequency": {
+          "Brier": 0.19413552181192462,
+          "logloss": 0.5770294803684365,
+          "day_weighted_AUC": 0.5043056212008085
+        }
+      },
+      "raw_distribution": {
+        "n": 299489,
+        "min": 0.0977546068408831,
+        "median": 0.256149138098977,
+        "q90": 0.3825369184742478,
+        "max": 0.8552140196258385,
+        "std": 0.08433321696713814
+      },
+      "calibrated_distribution": {
+        "n": 299489,
+        "min": 0.165165330169922,
+        "median": 0.26519451961359597,
+        "q90": 0.35863757803683843,
+        "max": 0.647999488925206,
+        "std": 0.05607166230154559
+      },
+      "daily_max_raw": {
+        "n": 728,
+        "min": 0.2524529975659957,
+        "median": 0.44174922970189645,
+        "q90": 0.618345708508869,
+        "max": 0.8552140196258385,
+        "std": 0.11137250157204194
+      },
+      "daily_max_calibrated": {
+        "n": 728,
+        "min": 0.2391929004027784,
+        "median": 0.3325148616444412,
+        "q90": 0.47322391770157374,
+        "max": 0.647999488925206,
+        "std": 0.08106888468795347
+      }
+    },
+    "2021_2023_selection_reused/L": {
+      "scheduled_days": 775,
+      "raw_available_days": 767,
+      "common_known_days": 722,
+      "positive_days": 648,
+      "negative_days": 630,
+      "event_rows": 236380,
+      "sum_day_weights": 722.0,
+      "metrics": {
+        "raw": {
+          "Brier": 0.19006961674235315,
+          "logloss": 0.5675542170388682,
+          "day_weighted_AUC": 0.5720542078462727
+        },
+        "calibrated": {
+          "Brier": 0.1919002787930788,
+          "logloss": 0.5719497729702692,
+          "day_weighted_AUC": 0.549433081951643
+        },
+        "past_frequency": {
+          "Brier": 0.19340274494744322,
+          "logloss": 0.5757180300422726,
+          "day_weighted_AUC": 0.5188097096041063
+        }
+      },
+      "raw_distribution": {
+        "n": 236380,
+        "min": 0.05742776676807189,
+        "median": 0.24789549280063744,
+        "q90": 0.3401641927218382,
+        "max": 0.6253495364587774,
+        "std": 0.06564221732204041
+      },
+      "calibrated_distribution": {
+        "n": 236380,
+        "min": 0.16363595878344833,
+        "median": 0.258271766436095,
+        "q90": 0.31638085309027464,
+        "max": 0.3991170570479509,
+        "std": 0.04542869091545238
+      },
+      "daily_max_raw": {
+        "n": 722,
+        "min": 0.18854986045288738,
+        "median": 0.37593307256829733,
+        "q90": 0.4859704679476786,
+        "max": 0.6253495364587774,
+        "std": 0.0776316474089995
+      },
+      "daily_max_calibrated": {
+        "n": 722,
+        "min": 0.1788259605093164,
+        "median": 0.2937320781116072,
+        "q90": 0.34736381805647737,
+        "max": 0.3991170570479509,
+        "std": 0.052654158242157405
+      }
+    },
+    "2024_descriptive_reused/H": {
+      "scheduled_days": 259,
+      "raw_available_days": 258,
+      "common_known_days": 246,
+      "positive_days": 210,
+      "negative_days": 218,
+      "event_rows": 102029,
+      "sum_day_weights": 246.0,
+      "metrics": {
+        "raw": {
+          "Brier": 0.18223205101386966,
+          "logloss": 0.5495267279635592,
+          "day_weighted_AUC": 0.6131315147429579
+        },
+        "calibrated": {
+          "Brier": 0.1835721846818425,
+          "logloss": 0.5519607202043485,
+          "day_weighted_AUC": 0.6075719946105356
+        },
+        "past_frequency": {
+          "Brier": 0.1883607513902713,
+          "logloss": 0.5644365240646685,
+          "day_weighted_AUC": 0.4741829445657877
+        }
+      },
+      "raw_distribution": {
+        "n": 102029,
+        "min": 0.07894809002625457,
+        "median": 0.20839551968895162,
+        "q90": 0.33858248147988573,
+        "max": 0.811946094511171,
+        "std": 0.0827050600756899
+      },
+      "calibrated_distribution": {
+        "n": 102029,
+        "min": 0.12495864589627022,
+        "median": 0.22432785790516355,
+        "q90": 0.2977469220997626,
+        "max": 0.5840539596037658,
+        "std": 0.04893472727112782
+      },
+      "daily_max_raw": {
+        "n": 246,
+        "min": 0.27566454933825685,
+        "median": 0.48485940613112655,
+        "q90": 0.6058841886217321,
+        "max": 0.811946094511171,
+        "std": 0.09885400784149687
+      },
+      "daily_max_calibrated": {
+        "n": 246,
+        "min": 0.2566762514870494,
+        "median": 0.36805390663516835,
+        "q90": 0.44161483488134823,
+        "max": 0.5840539596037658,
+        "std": 0.05797933002397329
+      }
+    },
+    "2024_descriptive_reused/L": {
+      "scheduled_days": 259,
+      "raw_available_days": 258,
+      "common_known_days": 246,
+      "positive_days": 206,
+      "negative_days": 213,
+      "event_rows": 65725,
+      "sum_day_weights": 246.0,
+      "metrics": {
+        "raw": {
+          "Brier": 0.18146979675325953,
+          "logloss": 0.5481589389614681,
+          "day_weighted_AUC": 0.5832548583763479
+        },
+        "calibrated": {
+          "Brier": 0.1839328908181524,
+          "logloss": 0.5548492957883481,
+          "day_weighted_AUC": 0.5514502119536943
+        },
+        "past_frequency": {
+          "Brier": 0.18501807634705042,
+          "logloss": 0.5575404642214787,
+          "day_weighted_AUC": 0.5044588959020655
+        }
+      },
+      "raw_distribution": {
+        "n": 65725,
+        "min": 0.10240264033380989,
+        "median": 0.26450173641401814,
+        "q90": 0.33730933113134653,
+        "max": 0.6148635744441038,
+        "std": 0.05256314796356091
+      },
+      "calibrated_distribution": {
+        "n": 65725,
+        "min": 0.20402116384559732,
+        "median": 0.2878215063656092,
+        "q90": 0.3233969804523091,
+        "max": 0.3923132939429618,
+        "std": 0.02640629511871837
+      },
+      "daily_max_raw": {
+        "n": 246,
+        "min": 0.24650296001754216,
+        "median": 0.39221988518853235,
+        "q90": 0.5031893625045882,
+        "max": 0.6148635744441038,
+        "std": 0.07007032750762546
+      },
+      "daily_max_calibrated": {
+        "n": 246,
+        "min": 0.2714329576768322,
+        "median": 0.31252590167514,
+        "q90": 0.3661664031150458,
+        "max": 0.3923132939429618,
+        "std": 0.03192461484593048
+      }
+    },
+    "2025_initialization/H": {
+      "scheduled_days": 259,
+      "raw_available_days": 255,
+      "common_known_days": 243,
+      "positive_days": 208,
+      "negative_days": 216,
+      "event_rows": 74760,
+      "sum_day_weights": 243.0,
+      "metrics": {
+        "raw": {
+          "Brier": 0.18531518671437372,
+          "logloss": 0.5550644632327852,
+          "day_weighted_AUC": 0.6203372973598518
+        },
+        "calibrated": {
+          "Brier": 0.18865025447494163,
+          "logloss": 0.5635630663193327,
+          "day_weighted_AUC": 0.6004813652419043
+        },
+        "past_frequency": {
+          "Brier": 0.1924641494182945,
+          "logloss": 0.5734006088113229,
+          "day_weighted_AUC": 0.48509935662677484
+        }
+      },
+      "raw_distribution": {
+        "n": 74760,
+        "min": 0.10010432475468584,
+        "median": 0.22752774098108064,
+        "q90": 0.33208215192987717,
+        "max": 0.7111338736917028,
+        "std": 0.06818755977435542
+      },
+      "calibrated_distribution": {
+        "n": 74760,
+        "min": 0.1793182456354521,
+        "median": 0.2524177011599929,
+        "q90": 0.30523300046726015,
+        "max": 0.48772076986563595,
+        "std": 0.03423038195729472
+      },
+      "daily_max_raw": {
+        "n": 243,
+        "min": 0.20433355828927,
+        "median": 0.40014523600822627,
+        "q90": 0.5453951289970034,
+        "max": 0.7111338736917028,
+        "std": 0.09559781754801064
+      },
+      "daily_max_calibrated": {
+        "n": 243,
+        "min": 0.23489378354685567,
+        "median": 0.3196447472845108,
+        "q90": 0.3902658466244385,
+        "max": 0.48772076986563595,
+        "std": 0.04747945545702763
+      }
+    },
+    "2025_initialization/L": {
+      "scheduled_days": 259,
+      "raw_available_days": 250,
+      "common_known_days": 238,
+      "positive_days": 210,
+      "negative_days": 210,
+      "event_rows": 44530,
+      "sum_day_weights": 238.0,
+      "metrics": {
+        "raw": {
+          "Brier": 0.17406183288520022,
+          "logloss": 0.530357547666787,
+          "day_weighted_AUC": 0.6046939937357553
+        },
+        "calibrated": {
+          "Brier": 0.17800383969557546,
+          "logloss": 0.5407020955946612,
+          "day_weighted_AUC": 0.5552776613748448
+        },
+        "past_frequency": {
+          "Brier": 0.17995100043303744,
+          "logloss": 0.5461489112442389,
+          "day_weighted_AUC": 0.455182387454388
+        }
+      },
+      "raw_distribution": {
+        "n": 44530,
+        "min": 0.05709941850257986,
+        "median": 0.19674932706105908,
+        "q90": 0.27537900103675855,
+        "max": 0.4492562604127148,
+        "std": 0.052066530324187246
+      },
+      "calibrated_distribution": {
+        "n": 44530,
+        "min": 0.15063351504261674,
+        "median": 0.2143537224803876,
+        "q90": 0.24342660432786906,
+        "max": 0.3024645643101502,
+        "std": 0.019926628785654852
+      },
+      "daily_max_raw": {
+        "n": 238,
+        "min": 0.19780539335465536,
+        "median": 0.333021470954172,
+        "q90": 0.3896056186425422,
+        "max": 0.4492562604127148,
+        "std": 0.05232353216526966
+      },
+      "daily_max_calibrated": {
+        "n": 238,
+        "min": 0.2031019393437476,
+        "median": 0.25127465421680806,
+        "q90": 0.28315553203480787,
+        "max": 0.3024645643101502,
+        "std": 0.025361982196860148
+      }
+    }
+  },
+  "final_state": {
+    "H": {
+      "base_ready": true,
+      "calibration_ready": true,
+      "base_fit_days": 252,
+      "calibration_fit_days": 252,
+      "base_latest_end": 1767132000.0,
+      "calibration_latest_end": 1767132000.0,
+      "base_positive_days": 217,
+      "base_negative_days": 223,
+      "calibration_positive_days": 217,
+      "calibration_negative_days": 223,
+      "base_slope_l2": 0.479924616519695,
+      "nonzero_base_slopes": 7,
+      "calibration_slope_is_zero": false,
+      "calibration_monotone": true,
+      "full_coefficients_private": "final_models.json",
+      "final_model_sha256": "4f21ec9a9196cf824fe80ab7c28ec25df57ecf2b77fa38c45163620f93b301cb"
+    },
+    "L": {
+      "base_ready": true,
+      "calibration_ready": true,
+      "base_fit_days": 252,
+      "calibration_fit_days": 252,
+      "base_latest_end": 1767132000.0,
+      "calibration_latest_end": 1767132000.0,
+      "base_positive_days": 221,
+      "base_negative_days": 223,
+      "calibration_positive_days": 221,
+      "calibration_negative_days": 223,
+      "base_slope_l2": 0.43663437067760436,
+      "nonzero_base_slopes": 7,
+      "calibration_slope_is_zero": false,
+      "calibration_monotone": true,
+      "full_coefficients_private": "final_models.json",
+      "final_model_sha256": "4f21ec9a9196cf824fe80ab7c28ec25df57ecf2b77fa38c45163620f93b301cb"
+    }
+  },
+  "unit": "day-balanced event prediction of final-price persistence, not strict anticipation or cap2 policy value",
+  "caution": "pooled AUC mixes dates and monthly fits; event rows dependent; common known/calibratable rows only; not independently confirmatory",
+  "code_sha256": "6389b2528ea5e6237acff730d420ac8eec342954c4fa4fe7118954ca04647484",
+  "prequential_sha256": "fffa1222adfc6ea217398903bf0fdfb5a266b5c3e335ce279d4d15bea8d03104"
+}

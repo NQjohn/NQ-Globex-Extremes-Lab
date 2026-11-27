@@ -1,0 +1,14 @@
+{
+  "source_sha256": "0eefbd3c7491e4c3d51b584f53e2b1ce2b0d9b6e50cbaaf2d4f32d0a5f0f281f",
+  "tree_sha256": "545716d64348053884e2621aba088a5bf8db42cd0ea8c050b21a54d2ed1ab2da",
+  "protocol_sha256": "bc0e8fd6bc7e4dfe6cf202896b623669bfed2086787db2c70d5518a9ee6e97cc",
+  "control_manifest_sha256": "37fec7e294646364616c20ea09edc33c9a2a07fb278abb78aff95ba18533f006",
+  "params": {
+    "max_depth": 3,
+    "min_leaf": 40
+  },
+  "monthly_fits": 92,
+  "attempts_cumulative": 38,
+  "new_level_methods": 2,
+  "holdout_price_rows_read": 0
+}

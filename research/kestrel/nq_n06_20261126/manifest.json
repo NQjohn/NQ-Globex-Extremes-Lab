@@ -1,0 +1,61 @@
+{
+  "source_sha256": "b6b42f8bcbad7bff85c79a75e79e78b7cfaa437682e130ec1498b568f36d3b21",
+  "dependency_sha256": {
+    "nq_n06_features.py": "e3d68528c7f851563b3c956e7d9aa83dfc093669d61d029b8539ed34a3e866cc",
+    "nq_n04.py": "c6ad4cbe380143d836f83c99c67443814affb566d2fcd4c07227a0a057e9d5f1",
+    "nq_geometry_cases.py": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+    "nq_n03.py": "2ce86d46139f3b1c5edb06d0ba5ffff3dd1e37584fa63dbc24a2aae9b026bb39",
+    "joint_rectangle.py": "1e95f10342d2d00fcb2c59774bba1a5ec5537b85422f974497bf42b4a9c5218f"
+  },
+  "protocol_sha256": "400be7b8156b9b75eb8e2b7fdf598f78d972c360b5d90015b0eb3acea17fdb67",
+  "price_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "model_params": {
+    "loss": "squared_error",
+    "learning_rate": 0.05,
+    "max_iter": 80,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 25,
+    "l2_regularization": 10,
+    "max_bins": 64,
+    "early_stopping": false,
+    "random_state": 26026
+  },
+  "threads": 1,
+  "target_model_fits": 7914,
+  "source_trace_sha256": "a8b0d95b0d40180885dd7f89a344d7a6987038e5270dea59e8e1e23b0f71b89c",
+  "feature_trace_sha256": "5733713b3daf8417cf2a7e935532560156610ba55e04fd2c3cfb25e90f2f037b",
+  "source_archive_sha256": {
+    "development.json": "2a348ea98e5e2f0ec5676c8094d4717ea7827c42226e25d68ece3cedf5091328",
+    "evaluation_private.json": "0f149bc51dd4826340037fda94e52c524d82e12ae16016a0257d44021babfc7f"
+  },
+  "audit": [
+    {
+      "clock": "18:00",
+      "queries": 2065,
+      "base_available": 2043,
+      "extended_available": 2043,
+      "extra_unavailable_on_base_available": 0,
+      "residual_count": 1897,
+      "all_residuals_prequential": true,
+      "no_current_session_in_sources": true,
+      "D20_matches_base": true
+    },
+    {
+      "clock": "00:00",
+      "queries": 2065,
+      "base_available": 2042,
+      "extended_available": 2042,
+      "extra_unavailable_on_base_available": 0,
+      "residual_count": 1897,
+      "all_residuals_prequential": true,
+      "no_current_session_in_sources": true,
+      "D20_matches_base": true
+    }
+  ],
+  "control_exact_N04": true,
+  "new_distinct_level_comparisons": 2,
+  "control_replays": 2,
+  "local_distinct_level_comparisons_cumulative": 26,
+  "designated_holdout_rows_read": 0
+}

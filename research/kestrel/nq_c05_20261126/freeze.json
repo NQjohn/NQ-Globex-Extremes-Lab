@@ -1,0 +1,21 @@
+{
+  "status": "before_any_C05_score",
+  "registered_at": "2026-11-26T19:53:05.438920+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c05.py": "2f365542846f42cfe864c497750a9aa5fe07c29ab1042a365b57d877a51bf6aa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c05_projection.py": "5de96456683cf73a205a7668a553c01f022b7035322adec5ab55a0301a1126f4",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_c05.py": "427cebaffe4dcd732f30be1b256213dd5cdda41507ac1f5cbaacf2095ce14219",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c04.py": "ba6806d1aba3e8f4492fb6945bfd3051cc53c81065d01a6d00320599ca4cf10a",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c04_projection.py": "a8e6eb864404bb0c66d001c6efedffb49f7a05c0e2d6c2988aca5c7c08626cfa",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_C05_CLOSED_H1_H4_PROJECTION_PROTOCOL.md": "90bb68d03cbcbe162927cd70834abcd83e505e53a94843e5e894d09440b144d4",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2017_2024.parquet": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+    "D:\\Projets\\nq_globex_extreme_lab\\configs\\cme_nq_calendar_2017_2024_v2.csv": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\manifest.json": "f3a0062f16bdac856120f50eda93f8b5b0630e7395c2019a3cc3d9408ab3845f",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n14_20261126\\development.json": "b099b2c33eef2dc745f10a2476a06e0403e3e6c7fcd32b62991eebdb58477e85",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n14_20261126\\evaluation_private.json": "b16ba3e4af12a8008bfb2b55579d44d602052976ecf35c26a64b486f9ba67d74"
+  },
+  "new_methods": 2,
+  "prior_completed": 47,
+  "planned_completed": 49,
+  "new_fits": 0
+}

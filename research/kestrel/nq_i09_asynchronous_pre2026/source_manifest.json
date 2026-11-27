@@ -1,0 +1,8 @@
+{
+  "days": 1034,
+  "case_sha256": "3881b2a6d5c370ceaec90f8650d04fe5078fec6aa6378ebcd1ef40704cf5b9df",
+  "clocks_sha256": "8a8ed38f0b1df84162f3594b105da3373901eaaa75e6d34341a15757c1cff4e1",
+  "no2026_prices": true,
+  "minute_certification_reused_from": "I07 exact same sessions and contracts",
+  "source_minutes_before2020_extracted": false
+}

@@ -1,0 +1,38 @@
+{
+  "status": "source_only_not_predictive_result",
+  "summary": {
+    "initial": {
+      "sessions": 1031,
+      "available": 1022,
+      "reasons": {
+        "no_matching_native_contract": 1,
+        "available": 1022,
+        "parent_grid": 8
+      }
+    },
+    "validation": {
+      "sessions": 775,
+      "available": 775,
+      "reasons": {
+        "available": 775
+      }
+    },
+    "evaluation": {
+      "sessions": 259,
+      "available": 258,
+      "reasons": {
+        "available": 258,
+        "no_matching_native_contract": 1
+      }
+    }
+  },
+  "all_scheduled_sessions_retained": true,
+  "source_sha256": "31d236f32e27107434a5fb8cdc848f1e3e0b0f0b88e61bf75c0f1bc49a6ada94",
+  "contexts_sha256": "022defd5596e1c8396f039ce0b26410b0d4e311e344714013748a2014eda230f",
+  "builder_sha256": "dcb30ae04f3ea211bb1dceabf8a8afb752d0c9604603c8244985f06df1a4d42e",
+  "profile_sha256": "e5e457fe0298d6f09481a5433f7c72abed9bd5eaa3122f5efb0559153e23b9c4",
+  "native_contracts_seen": 2063,
+  "no_contract_substitution": true,
+  "no2025plus_decoded": true,
+  "new_level_evaluations": 0
+}

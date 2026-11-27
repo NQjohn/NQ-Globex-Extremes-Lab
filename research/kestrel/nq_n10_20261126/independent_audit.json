@@ -1,0 +1,12 @@
+{
+  "source_sha256": "9c454472e3699aeca1cbc84af4495dae4f7116c3dcc2cb8a2bfdc61eda05f18e",
+  "sessions": 2065,
+  "outputs_reconstructed": 4130,
+  "active_outputs": 2916,
+  "max_weight_error": 0.0,
+  "max_mass_error": 0.0,
+  "all_source_events_and_donors_reconstructed": true,
+  "unknown_abstention_failures_verified": true,
+  "shared_components": "Q01 case builder, physical projection and frozen exact rectangle solver; independent bars/events/edit-distance/weights/capture verification",
+  "holdout_price_rows_read": 0
+}

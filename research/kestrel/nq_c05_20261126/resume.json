@@ -1,0 +1,31 @@
+{
+  "status": "C05 bounded complete; no robust precision gain over N14",
+  "report": "docs/NQ_C05_RESULTS.md",
+  "protocol": "docs/NQ_C05_CLOSED_H1_H4_PROJECTION_PROTOCOL.md",
+  "audit": "research/kestrel/nq_c05_20261126/independent_audit.json",
+  "sessions": 2065,
+  "cumulative_level_evaluations": 49,
+  "new_fits": 0,
+  "active_workers": [],
+  "prepare_session": 30267,
+  "prepare_exit": 0,
+  "audit_session": 79085,
+  "audit_exit": 0,
+  "validation_choice": "projection271future sides vs269N14,268placebo",
+  "evaluation_future_union": {
+    "projection": 80,
+    "N14": 78,
+    "placebo": 71,
+    "n": 259
+  },
+  "interpretation": "future marginal H45/L37 unchanged; tiny union redistribution, CI includes0, full joint7vs9",
+  "source_context_available": 255,
+  "confluence": 76,
+  "modified_days": 47,
+  "no2025plus_read": true,
+  "R2_unchanged": true,
+  "next": "No coefficient/time/grid retuning. User STDV seven-coefficient convention still pending; next distinct hypothesis requires a bounded protocol.",
+  "push": "not retried after automatic refusal; direct user authorization pending",
+  "next_source_review": "docs/NQ_NEXT_INFORMATION_AND_PROSPECTIVE_REVIEW_2026-11-26.md",
+  "next_status": "CFTC source/version/publication audit proposed only; no builder fit or score"
+}

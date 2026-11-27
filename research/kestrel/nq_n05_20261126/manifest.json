@@ -1,0 +1,41 @@
+{
+  "source_sha256": "324247b6dd2e42930a6796a70e14f0bdb3e284ef0af8242d01bc76ebd8a7eaf2",
+  "dependency_sha256": {
+    "nq_n04.py": "c6ad4cbe380143d836f83c99c67443814affb566d2fcd4c07227a0a057e9d5f1",
+    "nq_geometry_cases.py": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+    "nq_n03.py": "2ce86d46139f3b1c5edb06d0ba5ffff3dd1e37584fa63dbc24a2aae9b026bb39",
+    "joint_rectangle.py": "1e95f10342d2d00fcb2c59774bba1a5ec5537b85422f974497bf42b4a9c5218f",
+    "nq_n05_diagnostic.py": "ea69123ab58b522aa6e9380bd031612dea75ae2e622ab052c3143af937a2b06c"
+  },
+  "protocol_sha256": "2a7a02a0cb8f1b214b691b4adaaac72a89ffd9aaf0022a6c784cd2efab0a9662",
+  "price_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "stage1_archive_sha256": {
+    "development.json": "2a348ea98e5e2f0ec5676c8094d4717ea7827c42226e25d68ece3cedf5091328",
+    "evaluation_private.json": "0f149bc51dd4826340037fda94e52c524d82e12ae16016a0257d44021babfc7f"
+  },
+  "scale_archive_sha256": "c0ff0e380db815115e9367a70682a99bf0a262cd739a2ffdee9bd8d3905c5764",
+  "audit": [
+    {
+      "clock": "18:00",
+      "residuals": 1897,
+      "historical_scales": 1837,
+      "stage1_causal": true,
+      "stage2_causal": true
+    },
+    {
+      "clock": "00:00",
+      "residuals": 1897,
+      "historical_scales": 1837,
+      "stage1_causal": true,
+      "stage2_causal": true
+    }
+  ],
+  "control_reproduced_all_rows": true,
+  "identity_error_transform_exact": true,
+  "sessions": 2065,
+  "new_nonduplicate_comparisons": 2,
+  "control_replays": 2,
+  "local_level_comparisons_cumulative": 24,
+  "designated_holdout_rows_read": 0
+}

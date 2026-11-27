@@ -1,0 +1,8 @@
+{
+  "midnight_cases": 2065,
+  "exact_Q01_and_N14_replays": 1914,
+  "all_current_label_poison_checks_pass": true,
+  "missing_prefix_fallback": 0,
+  "no2025_or2026_prices": true,
+  "freeze_sha256": "57ffbfaa7e786b7ad314caec01638036b6b6372498e7a893036aab0ca6813db4"
+}

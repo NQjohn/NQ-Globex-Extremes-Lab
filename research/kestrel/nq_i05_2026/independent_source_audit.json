@@ -1,0 +1,12 @@
+{
+  "status": "PASS_vectorized_source_features_labels_and_closed_normalizers",
+  "sessions": 1707,
+  "candidate_rows": 1085851,
+  "max_feature_absolute_difference": 0.0,
+  "minute_first_certifiable_days": 1497,
+  "controls_reconstructed": true,
+  "source_labels_shared_with_Q01": true,
+  "normalizers_from_real_minute_volume": true,
+  "audit_sha256": "d8fc03ad53e080dccb4f088a1da55b97553d30bbb670198e782b9985f038a5a1",
+  "source_manifest_sha256": "b525daac23f135078e3fa443e88042755de39a2ac8d5d4ae68f8c8d441eb6126"
+}

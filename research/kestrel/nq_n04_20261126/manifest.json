@@ -1,0 +1,51 @@
+{
+  "source_sha256": "c6ad4cbe380143d836f83c99c67443814affb566d2fcd4c07227a0a057e9d5f1",
+  "cases_sha256": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+  "placement_sha256": "2ce86d46139f3b1c5edb06d0ba5ffff3dd1e37584fa63dbc24a2aae9b026bb39",
+  "optimizer_sha256": "1e95f10342d2d00fcb2c59774bba1a5ec5537b85422f974497bf42b4a9c5218f",
+  "protocol_sha256": "ec29ddd3c7e3a3ce60c6cbf4ba93cdca4c30dc433385d7c65bc98bd71f2ee91f",
+  "price_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "sklearn_version": "1.9.0",
+  "model_params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 10,
+    "learning_rate": 0.05,
+    "loss": "squared_error",
+    "max_bins": 64,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 80,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 25,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 26026,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "threads": 1,
+  "target_model_fits": 7914,
+  "residual_audit": [
+    {
+      "clock": "18:00",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "00:00",
+      "residual_count": 1897,
+      "all_prequential": true
+    }
+  ],
+  "shared_raw_predictions": true,
+  "sessions": 2065,
+  "attempts_cumulative": 22,
+  "designated_holdout_rows_read": 0
+}

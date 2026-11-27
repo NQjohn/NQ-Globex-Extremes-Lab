@@ -1,0 +1,31 @@
+{
+  "status": "N03 lot completed, objective50pct not achieved, no live worker",
+  "report": "docs/NQ_N03_RESULTS.md",
+  "protocol": "docs/NQ_N03_PROTOCOL.md",
+  "choices": {
+    "18:00": "ridge_path_residual",
+    "00:00": "ridge_residual"
+  },
+  "attempts_cumulative": 18,
+  "pending_worker": false,
+  "designated_holdout_opened": false,
+  "next": "N04 preregister a genuinely different information hypothesis after lab deduplication; resolve first-trade availability from documented source before any opening-tick variant; no N03 retune",
+  "commands": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02 research.kestrel.test_nq_n03",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n03",
+    "rtk proxy python -X utf8 -B -m research.kestrel.complete_nq_n03"
+  ],
+  "limitations": [
+    "2017-2024 reused development",
+    "70 uncertified calendar exceptions",
+    "3 atypical pre18h bars",
+    "archive availability not measured receipt latency",
+    "holdout prior-access inventory incomplete"
+  ],
+  "preserve": [
+    "R2 and alerts",
+    "2025+ designated holdout",
+    "production caps",
+    "all failed experiments"
+  ]
+}

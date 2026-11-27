@@ -1,0 +1,25 @@
+{
+  "status": "before_C05_2026_aggregation",
+  "registered_at": "2026-11-26T20:06:27.237720+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c05_2026.py": "f357286f2f8eb31a5754573390eb72141f0a8e7c936f065a5cf891287ec63fb3",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_c05_2026.py": "ecb990a2b86a70be12cc3d2f9eb6813b44fc6a20559a387188015a181e54ca54",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c05.py": "2f365542846f42cfe864c497750a9aa5fe07c29ab1042a365b57d877a51bf6aa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c05_projection.py": "5de96456683cf73a205a7668a553c01f022b7035322adec5ab55a0301a1126f4",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c04_projection.py": "a8e6eb864404bb0c66d001c6efedffb49f7a05c0e2d6c2988aca5c7c08626cfa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_cases.py": "4b08b52f35687269084d6bd63c24555a0882e78a15b95010da19eb712d165673",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_C05_2026_FROZEN_PROTOCOL.md": "2029f7c4126aae08475ff3f7bfa1245fc94a3274965b01d1923731b59ac4f831",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\data_audit.json": "820609231e3308173167bc11f9ffd1a376f16c4ad4b37203d222cdfacd1edb5d",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2025_2026_user_authorized.parquet": "232dca05f7fa10656d72992d2b8c260ac4a3c3594799f98e176659f5c47fb3c5",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n14_2026_authorized\\predictions2026.json": "fcb820cf3d15ac9772a80ab01985f1e1fb1f8c9d54ad20ff5511788694f6d211"
+  },
+  "period": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "sessions": 155,
+  "new_variants": 0,
+  "new_fits": 0,
+  "period_status": "authorized_reused_development"
+}

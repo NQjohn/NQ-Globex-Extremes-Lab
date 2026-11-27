@@ -1,0 +1,87 @@
+{
+  "source_sha256": "3d60675ac1778303ac91c699d64f7a966f265e206102d2cd55e3e294486f7995",
+  "dependency_sha256": {
+    "nq_n08_features.py": "4e898afc81d611e910792a7b1f44723da203bdb00911ba796baf5f04d60448c6",
+    "nq_n04.py": "c6ad4cbe380143d836f83c99c67443814affb566d2fcd4c07227a0a057e9d5f1",
+    "nq_geometry_cases.py": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+    "nq_n03.py": "2ce86d46139f3b1c5edb06d0ba5ffff3dd1e37584fa63dbc24a2aae9b026bb39",
+    "joint_rectangle.py": "1e95f10342d2d00fcb2c59774bba1a5ec5537b85422f974497bf42b4a9c5218f"
+  },
+  "protocol_sha256": "4644c545ff47da3fcbb6ee520066aef5c25f9f2b7efe00710629f926e39a943c",
+  "price_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "sklearn_version": "1.9.0",
+  "numpy_version": "2.5.0",
+  "full_HGB_params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 10,
+    "learning_rate": 0.05,
+    "loss": "squared_error",
+    "max_bins": 64,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 80,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 25,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 26026,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "threads": 1,
+  "target_model_fits": {
+    "blank13": 7914,
+    "weekday13": 7914
+  },
+  "audit": [
+    {
+      "clock": "18:00",
+      "method": "blank13",
+      "residuals": 1897,
+      "all_prequential": true,
+      "same_dates_as_control": true
+    },
+    {
+      "clock": "18:00",
+      "method": "weekday13",
+      "residuals": 1897,
+      "all_prequential": true,
+      "same_dates_as_control": true
+    },
+    {
+      "clock": "00:00",
+      "method": "blank13",
+      "residuals": 1897,
+      "all_prequential": true,
+      "same_dates_as_control": true
+    },
+    {
+      "clock": "00:00",
+      "method": "weekday13",
+      "residuals": 1897,
+      "all_prequential": true,
+      "same_dates_as_control": true
+    }
+  ],
+  "control_exact_N04": true,
+  "private_archive_sha256": {
+    "samples.json": "c0b83a8066ec7a9b9982aca11d2f773f067c6104b6819b3348c31d1f936a9278",
+    "bank_archive.json": "0b3e1557a7164c37fd5ae1a199a2bb84e271f97ff2299fc1ea68374833c3700d"
+  },
+  "control_archive_sha256": {
+    "development.json": "2a348ea98e5e2f0ec5676c8094d4717ea7827c42226e25d68ece3cedf5091328",
+    "evaluation_private.json": "0f149bc51dd4826340037fda94e52c524d82e12ae16016a0257d44021babfc7f"
+  },
+  "new_evaluations_preannounced": 4,
+  "control_replays": 2,
+  "local_level_evaluations_cumulative": 32,
+  "duplicate_rule": "Report exact raw and publication duplicates separately; do not erase attempts or claim independent confirmation",
+  "designated_holdout_rows_read": 0
+}

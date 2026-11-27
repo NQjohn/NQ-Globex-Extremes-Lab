@@ -1,0 +1,22 @@
+{
+  "status": "before_joint_modal_market_action",
+  "registered_at": "2026-11-26T22:39:20.614096+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i08.py": "3f10a34a01eda55513ef1ffd8599728d0637fc158f8dd6a8fdbcaff5707980d4",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i08.py": "af5fd723f895d51b00a57d7b25336258fd819af775546583640edf1132b8799e",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n13_tree.py": "545716d64348053884e2621aba088a5bf8db42cd0ea8c050b21a54d2ed1ab2da",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\joint_rectangle.py": "1e95f10342d2d00fcb2c59774bba1a5ec5537b85422f974497bf42b4a9c5218f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i07.py": "d8f35d5425bffd203546ede769cdf47ac2b33fd03edc30314c6dc36134a689e9",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I08_JOINT_MODAL_LOSS_PROTOCOL.md": "0a2cc0310b15189433ffe71b8acc0d681f33e910cb428a2abe2847b2119e31ba",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i07_remaining_pre2026\\freeze.json": "48b42f485f1957f949b19785229c4c5df3afe71e10da1e26de44fce1756e4f13",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i07_remaining_pre2026\\evaluation_pre2026.json": "13406b5d3b6808c6af17514fb094bf85c3a3e3d96f737083fd13fb7a73147450",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i07_remaining_pre2026\\cases2020_2023.json": "d310acea17a9e26a6a5dcd862d61d597f8994b45c59a83a35e684f3083f184b8",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i07_remaining_pre2026\\predictions2020_2023.json": "93e9c9d0418891a2c839a15e42c5045b03b7edfc42f81c8e2b86b824a0d6866e"
+  },
+  "new_policies": 1,
+  "replays": [
+    "U",
+    "R"
+  ],
+  "no2026": true
+}

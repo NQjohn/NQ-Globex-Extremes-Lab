@@ -1,0 +1,57 @@
+{
+  "status": "PASS_streamed_return_labels_pools_final_gradients_and_2026_replay",
+  "stage_statistics": {
+    "1": {
+      "days": 1552,
+      "label_rows": 1034074,
+      "monthly_pools": 72
+    },
+    "2": {
+      "days": 1552,
+      "label_rows": 1034074,
+      "monthly_pools": 72
+    }
+  },
+  "final_gradient_checks": {
+    "1": {
+      "H": {
+        "base_max_gradient": 1.6327217355893708e-14,
+        "calibration_max_projected_gradient": 3.4449861008312155e-07
+      },
+      "L": {
+        "base_max_gradient": 2.2148949341271873e-14,
+        "calibration_max_projected_gradient": 3.7237566083980767e-06
+      }
+    },
+    "2": {
+      "H": {
+        "base_max_gradient": 1.4654943925052066e-14,
+        "calibration_max_projected_gradient": 2.795362165031179e-05
+      },
+      "L": {
+        "base_max_gradient": 3.9968028886505635e-14,
+        "calibration_max_projected_gradient": 2.3293624780151845e-06
+      }
+    }
+  },
+  "total_training_labels_checked": 2068148,
+  "all2026_predictions_replayed": true,
+  "emissions_checked": 617,
+  "modes_verified": true,
+  "strict5m_and_strict1m_checked": true,
+  "minute_uncertified_dates": [
+    "2026-01-06",
+    "2026-01-19",
+    "2026-02-16",
+    "2026-03-16",
+    "2026-04-03",
+    "2026-04-21",
+    "2026-05-25",
+    "2026-06-19",
+    "2026-07-03"
+  ],
+  "minute_certification_shared_with_audited_I05_source": true,
+  "shared_prediction_math": true,
+  "no_supplier_or_live_certification": true,
+  "audit_sha256": "fe56b736a634e8e74bed76a8bd8188c1682addb18b31d28d6cb6fb298b80e589"
+}

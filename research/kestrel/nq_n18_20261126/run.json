@@ -1,0 +1,10 @@
+{
+  "cases": 2065,
+  "monthly_fits": 96,
+  "ready_fit_months": 88,
+  "real_binary_models_fitted": 352,
+  "actual_new_level_evaluations": 2,
+  "cumulative_completed_level_evaluations": 47,
+  "no2025plus_read": true,
+  "freeze_sha256": "d9defbb70bf02f6d5299553ef657d3887ce5a05780538168b440277e05f74f8b"
+}

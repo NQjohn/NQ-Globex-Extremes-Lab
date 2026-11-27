@@ -1,0 +1,14 @@
+{
+  "status": "PASS_chronology_pools_replayed_predictions_and_immutable_signals",
+  "monthly_pools_verified": 72,
+  "final_pool_verified": true,
+  "selected_bundle_refits": 6,
+  "max_prediction_difference": 0.0,
+  "fit_algorithm_shared": true,
+  "all2026_predictions_replayed": true,
+  "emissions_checked": 320,
+  "session_method_pairs": 465,
+  "unknowns_and_abstentions_kept": true,
+  "no2026_supervised_labels": true,
+  "audit_sha256": "203a2095f1ac7d119aa673e0e147cfef368dc274d4ddb15ac42cb96026461904"
+}

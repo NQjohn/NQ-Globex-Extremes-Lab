@@ -1,0 +1,13 @@
+{
+  "source_sha256": "3a0d17341210874210927c88caa1ba8f03fe1847b1479bc8c17b5f696242e75a",
+  "bridge_sha256": "02750b084bd8b87e6cfab062ab31fe9f8f5b2a470c7951353a80cb4714604219",
+  "protocol_sha256": "18f635a4852fda5eb3f24bedeb82bd5bf4e5cbfd72e9f7ef0fd82c095df54c90",
+  "control_manifest_sha256": "37fec7e294646364616c20ea09edc33c9a2a07fb278abb78aff95ba18533f006",
+  "terminal_sha256": "4d9e38624dc4537c79d269c94c2a12a09e343d2c8b7231da4bf3135f099edaae",
+  "source_amendment_sha256": "219bba03b34f19d38cb6b85f8d1f5e529a877665da5396a02f60791db1bb0a43",
+  "attempts_cumulative": 36,
+  "new_level_methods": 2,
+  "invalid_initial_worker_preserved": true,
+  "sessions": 2065,
+  "holdout_price_rows_read": 0
+}

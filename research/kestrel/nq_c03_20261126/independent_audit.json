@@ -1,0 +1,13 @@
+{
+  "status": "implementation_and_source_arithmetic_audit_not_supplier_certification",
+  "events_independently_checked": 127336,
+  "source_reference_buckets": 46285,
+  "all_opportunity_labels_and_C_states_checked": 1126374,
+  "known_extreme_windows_checked": 3928,
+  "qualifying_H1_H4_priority_verified": true,
+  "frozen_run_sha256": "f3acca6b1d4d6707516598b1c57b5e091fb9ea8dadb6e702fa33cb1668e83dcf",
+  "source_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "audit_sha256": "e1685cae5d4f82e62a6cb90f9026f4d5d7b368694d12e202c7a97514e4a6abf6",
+  "no_STDV_or_N18_fit": true,
+  "no2025plus_source": true
+}

@@ -1,0 +1,20 @@
+{
+  "status": "C03 descriptive audit completed; not a fixed midnight forecast",
+  "sessions": 2065,
+  "cases": 4130,
+  "events": 127336,
+  "prepare_session": 47406,
+  "prepare_exit": 0,
+  "active_workers": [],
+  "report": "docs/NQ_C03_RESULTS.md",
+  "audit": "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_20261126\\independent_audit.json",
+  "new_level_methods": 0,
+  "cumulative_level_evaluations": 43,
+  "N18": "paused, six synthetic tests only, no real fit or score",
+  "next": "C04 protocol only awaiting review, no new score",
+  "STDV_user": "seven coefficients pending convention, no calculation",
+  "PDF_review": "docs/USER_HOD_LOD_PDF_REVIEW_2026-11-26.md",
+  "push": "not retried, direct human authorization pending after auto-review refusal",
+  "tests": "15 targeted pass; independent R15 exact benchmark fails five existing discrepancies",
+  "2025plus_read_in_this_lot": false
+}

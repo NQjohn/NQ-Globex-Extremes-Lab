@@ -1,0 +1,10 @@
+{
+  "source_sha256": "79fc7415471c0d49316c36ee28db214a8f168c93eae6515a7387f349ca522283",
+  "events_sha256": "30f70ab4a7ed736ceffa7489a6dfa487e519d227f4de1d7ca97bc8ac52a68945",
+  "protocol_sha256": "c757fb56cc733ac4517dc024759f20e7bc0ef54774deecc2da2a663574be047c",
+  "control_manifest_sha256": "37fec7e294646364616c20ea09edc33c9a2a07fb278abb78aff95ba18533f006",
+  "attempts_cumulative": 34,
+  "new_methods": 2,
+  "replay_exact": true,
+  "holdout_price_rows_read": 0
+}

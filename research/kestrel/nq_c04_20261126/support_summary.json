@@ -1,0 +1,120 @@
+{
+  "initial": {
+    "sessions": 1031,
+    "leg_counts": {
+      "0": 7,
+      "3": 1019,
+      "2": 5
+    },
+    "methods": {
+      "projection": {
+        "cluster_counts": {
+          "0": 182,
+          "1": 720,
+          "2": 129
+        },
+        "selected_side_counts": {
+          "0": 469,
+          "1": 550,
+          "2": 12
+        },
+        "reasons": {
+          "invalid_scale_or_catalogue_common": 22,
+          "valid": 1009
+        }
+      },
+      "placebo": {
+        "cluster_counts": {
+          "0": 182,
+          "1": 720,
+          "2": 129
+        },
+        "selected_side_counts": {
+          "0": 281,
+          "1": 748,
+          "2": 2
+        },
+        "reasons": {
+          "invalid_scale_or_catalogue_common": 22,
+          "valid": 1009
+        }
+      }
+    }
+  },
+  "validation": {
+    "sessions": 775,
+    "leg_counts": {
+      "3": 775
+    },
+    "methods": {
+      "projection": {
+        "cluster_counts": {
+          "1": 497,
+          "0": 252,
+          "2": 26
+        },
+        "selected_side_counts": {
+          "1": 416,
+          "0": 358,
+          "2": 1
+        },
+        "reasons": {
+          "valid": 775
+        }
+      },
+      "placebo": {
+        "cluster_counts": {
+          "1": 497,
+          "0": 252,
+          "2": 26
+        },
+        "selected_side_counts": {
+          "0": 289,
+          "1": 486
+        },
+        "reasons": {
+          "valid": 775
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "sessions": 259,
+    "leg_counts": {
+      "3": 258,
+      "0": 1
+    },
+    "methods": {
+      "projection": {
+        "cluster_counts": {
+          "1": 179,
+          "0": 75,
+          "2": 5
+        },
+        "selected_side_counts": {
+          "0": 112,
+          "1": 147
+        },
+        "reasons": {
+          "valid": 258,
+          "missing_baseline_or_prefix": 1
+        }
+      },
+      "placebo": {
+        "cluster_counts": {
+          "1": 179,
+          "0": 75,
+          "2": 5
+        },
+        "selected_side_counts": {
+          "1": 171,
+          "0": 88
+        },
+        "reasons": {
+          "valid": 258,
+          "missing_baseline_or_prefix": 1
+        }
+      }
+    }
+  }
+}

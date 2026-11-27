@@ -1,0 +1,556 @@
+{
+  "results": {
+    "G": {
+      "n_days": 155,
+      "signals": 140,
+      "signal_days": 112,
+      "no_signal_days": 43,
+      "weeks": 32,
+      "weeks_without_signal": 1,
+      "signals_per_week": 4.375,
+      "counts": {
+        "point_fixed": {
+          "correct": 4,
+          "false_or_unverified": 136,
+          "precision": 0.02857142857142857,
+          "correct_per_week": 0.125,
+          "H": 0,
+          "L": 4,
+          "joint": 0,
+          "union": 4,
+          "strict_H": 0,
+          "strict_L": 2,
+          "strict_joint": 0,
+          "strict_union": 2
+        },
+        "zone_fixed": {
+          "correct": 9,
+          "false_or_unverified": 131,
+          "precision": 0.06428571428571428,
+          "correct_per_week": 0.28125,
+          "H": 4,
+          "L": 5,
+          "joint": 2,
+          "union": 7,
+          "strict_H": 4,
+          "strict_L": 3,
+          "strict_joint": 1,
+          "strict_union": 6
+        },
+        "point_scaled": {
+          "correct": 9,
+          "false_or_unverified": 131,
+          "precision": 0.06428571428571428,
+          "correct_per_week": 0.28125,
+          "H": 4,
+          "L": 5,
+          "joint": 1,
+          "union": 8,
+          "strict_H": 4,
+          "strict_L": 3,
+          "strict_joint": 0,
+          "strict_union": 7
+        },
+        "zone_scaled": {
+          "correct": 17,
+          "false_or_unverified": 123,
+          "precision": 0.12142857142857143,
+          "correct_per_week": 0.53125,
+          "H": 8,
+          "L": 9,
+          "joint": 2,
+          "union": 15,
+          "strict_H": 8,
+          "strict_L": 7,
+          "strict_joint": 1,
+          "strict_union": 14
+        }
+      },
+      "timing_all_signals": {
+        "anticipation": 136,
+        "near_formation": 2,
+        "late_confirmation": 0,
+        "uncertified": 2
+      },
+      "abs_error_points": {
+        "n": 138,
+        "mean": 236.68297101449275,
+        "median": 163.625
+      },
+      "abs_error_ticks": {
+        "n": 138,
+        "mean": 946.731884057971,
+        "median": 654.5
+      },
+      "abs_error_bps": {
+        "n": 138,
+        "mean": 86.7980581801559,
+        "median": 61.61454697211276
+      },
+      "abs_error_D20": {
+        "n": 138,
+        "mean": 0.5033680427147139,
+        "median": 0.34704244030334874
+      },
+      "minutes_to_close": {
+        "n": 140,
+        "mean": 890.2,
+        "median": 989.5
+      },
+      "recognition_delay_minutes": {
+        "n": 2,
+        "mean": 4.0,
+        "median": 4.0
+      },
+      "current_price_distance_points": {
+        "n": 140,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "missing_error_targets": 2,
+      "scaled_point_halfwidth": {
+        "n": 140,
+        "mean": 21.021428571428572,
+        "median": 20.5
+      },
+      "scaled_zone_halfwidth": {
+        "n": 140,
+        "mean": 41.8875,
+        "median": 40.75
+      }
+    },
+    "V": {
+      "n_days": 155,
+      "signals": 32,
+      "signal_days": 31,
+      "no_signal_days": 124,
+      "weeks": 32,
+      "weeks_without_signal": 11,
+      "signals_per_week": 1.0,
+      "counts": {
+        "point_fixed": {
+          "correct": 2,
+          "false_or_unverified": 30,
+          "precision": 0.0625,
+          "correct_per_week": 0.0625,
+          "H": 0,
+          "L": 2,
+          "joint": 0,
+          "union": 2,
+          "strict_H": 0,
+          "strict_L": 1,
+          "strict_joint": 0,
+          "strict_union": 1
+        },
+        "zone_fixed": {
+          "correct": 3,
+          "false_or_unverified": 29,
+          "precision": 0.09375,
+          "correct_per_week": 0.09375,
+          "H": 0,
+          "L": 3,
+          "joint": 0,
+          "union": 3,
+          "strict_H": 0,
+          "strict_L": 2,
+          "strict_joint": 0,
+          "strict_union": 2
+        },
+        "point_scaled": {
+          "correct": 3,
+          "false_or_unverified": 29,
+          "precision": 0.09375,
+          "correct_per_week": 0.09375,
+          "H": 0,
+          "L": 3,
+          "joint": 0,
+          "union": 3,
+          "strict_H": 0,
+          "strict_L": 2,
+          "strict_joint": 0,
+          "strict_union": 2
+        },
+        "zone_scaled": {
+          "correct": 3,
+          "false_or_unverified": 29,
+          "precision": 0.09375,
+          "correct_per_week": 0.09375,
+          "H": 0,
+          "L": 3,
+          "joint": 0,
+          "union": 3,
+          "strict_H": 0,
+          "strict_L": 2,
+          "strict_joint": 0,
+          "strict_union": 2
+        }
+      },
+      "timing_all_signals": {
+        "anticipation": 30,
+        "near_formation": 1,
+        "late_confirmation": 0,
+        "uncertified": 1
+      },
+      "abs_error_points": {
+        "n": 31,
+        "mean": 204.9758064516129,
+        "median": 141.0
+      },
+      "abs_error_ticks": {
+        "n": 31,
+        "mean": 819.9032258064516,
+        "median": 564.0
+      },
+      "abs_error_bps": {
+        "n": 31,
+        "mean": 77.24907014641273,
+        "median": 48.55266358550231
+      },
+      "abs_error_D20": {
+        "n": 31,
+        "mean": 0.4880564144921987,
+        "median": 0.3600416233090531
+      },
+      "minutes_to_close": {
+        "n": 32,
+        "mean": 847.875,
+        "median": 873.0
+      },
+      "recognition_delay_minutes": {
+        "n": 1,
+        "mean": 3.0,
+        "median": 3.0
+      },
+      "current_price_distance_points": {
+        "n": 32,
+        "mean": 0.0,
+        "median": 0.0
+      },
+      "missing_error_targets": 1,
+      "scaled_point_halfwidth": {
+        "n": 32,
+        "mean": 18.6796875,
+        "median": 19.5
+      },
+      "scaled_zone_halfwidth": {
+        "n": 32,
+        "mean": 37.1796875,
+        "median": 38.875
+      }
+    }
+  },
+  "weekly": {
+    "G": {
+      "2025-12-29/2026-01-04": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-01-05/2026-01-11": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-01-12/2026-01-18": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-01-19/2026-01-25": {
+        "signals": 8,
+        "correct": 1
+      },
+      "2026-01-26/2026-02-01": {
+        "signals": 4,
+        "correct": 0
+      },
+      "2026-02-02/2026-02-08": {
+        "signals": 9,
+        "correct": 0
+      },
+      "2026-02-09/2026-02-15": {
+        "signals": 6,
+        "correct": 0
+      },
+      "2026-02-16/2026-02-22": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-02-23/2026-03-01": {
+        "signals": 4,
+        "correct": 0
+      },
+      "2026-03-02/2026-03-08": {
+        "signals": 8,
+        "correct": 2
+      },
+      "2026-03-09/2026-03-15": {
+        "signals": 6,
+        "correct": 0
+      },
+      "2026-03-16/2026-03-22": {
+        "signals": 7,
+        "correct": 1
+      },
+      "2026-03-23/2026-03-29": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-03-30/2026-04-05": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-04-06/2026-04-12": {
+        "signals": 3,
+        "correct": 0
+      },
+      "2026-04-13/2026-04-19": {
+        "signals": 4,
+        "correct": 0
+      },
+      "2026-04-20/2026-04-26": {
+        "signals": 3,
+        "correct": 0
+      },
+      "2026-04-27/2026-05-03": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-05-04/2026-05-10": {
+        "signals": 3,
+        "correct": 0
+      },
+      "2026-05-11/2026-05-17": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-05-18/2026-05-24": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-05-25/2026-05-31": {
+        "signals": 7,
+        "correct": 0
+      },
+      "2026-06-01/2026-06-07": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-06-08/2026-06-14": {
+        "signals": 6,
+        "correct": 0
+      },
+      "2026-06-15/2026-06-21": {
+        "signals": 3,
+        "correct": 0
+      },
+      "2026-06-22/2026-06-28": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-06-29/2026-07-05": {
+        "signals": 3,
+        "correct": 0
+      },
+      "2026-07-06/2026-07-12": {
+        "signals": 4,
+        "correct": 0
+      },
+      "2026-07-13/2026-07-19": {
+        "signals": 5,
+        "correct": 0
+      },
+      "2026-07-20/2026-07-26": {
+        "signals": 4,
+        "correct": 0
+      },
+      "2026-07-27/2026-08-02": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-08-03/2026-08-09": {
+        "signals": 3,
+        "correct": 0
+      }
+    },
+    "V": {
+      "2025-12-29/2026-01-04": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-01-05/2026-01-11": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-01-12/2026-01-18": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-01-19/2026-01-25": {
+        "signals": 5,
+        "correct": 1
+      },
+      "2026-01-26/2026-02-01": {
+        "signals": 2,
+        "correct": 0
+      },
+      "2026-02-02/2026-02-08": {
+        "signals": 3,
+        "correct": 0
+      },
+      "2026-02-09/2026-02-15": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-02-16/2026-02-22": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-02-23/2026-03-01": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-03-02/2026-03-08": {
+        "signals": 3,
+        "correct": 1
+      },
+      "2026-03-09/2026-03-15": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-03-16/2026-03-22": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-03-23/2026-03-29": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-03-30/2026-04-05": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-04-06/2026-04-12": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-04-13/2026-04-19": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-04-20/2026-04-26": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-04-27/2026-05-03": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-05-04/2026-05-10": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-05-11/2026-05-17": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-05-18/2026-05-24": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-05-25/2026-05-31": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-06-01/2026-06-07": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-06-08/2026-06-14": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-06-15/2026-06-21": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-06-22/2026-06-28": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-06-29/2026-07-05": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-07-06/2026-07-12": {
+        "signals": 1,
+        "correct": 0
+      },
+      "2026-07-13/2026-07-19": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-07-20/2026-07-26": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-07-27/2026-08-02": {
+        "signals": 0,
+        "correct": 0
+      },
+      "2026-08-03/2026-08-09": {
+        "signals": 1,
+        "correct": 0
+      }
+    }
+  },
+  "precision_delta_week_bootstrap": {
+    "ci95": [
+      -0.015267175572519083,
+      0.07323584234881873
+    ],
+    "valid_replicates": 2000,
+    "replicates": 2000,
+    "seed": 271127
+  },
+  "gate_passed": false,
+  "all_weeks_including_boundary_partial_weeks": [
+    "2025-12-29/2026-01-04",
+    "2026-01-05/2026-01-11",
+    "2026-01-12/2026-01-18",
+    "2026-01-19/2026-01-25",
+    "2026-01-26/2026-02-01",
+    "2026-02-02/2026-02-08",
+    "2026-02-09/2026-02-15",
+    "2026-02-16/2026-02-22",
+    "2026-02-23/2026-03-01",
+    "2026-03-02/2026-03-08",
+    "2026-03-09/2026-03-15",
+    "2026-03-16/2026-03-22",
+    "2026-03-23/2026-03-29",
+    "2026-03-30/2026-04-05",
+    "2026-04-06/2026-04-12",
+    "2026-04-13/2026-04-19",
+    "2026-04-20/2026-04-26",
+    "2026-04-27/2026-05-03",
+    "2026-05-04/2026-05-10",
+    "2026-05-11/2026-05-17",
+    "2026-05-18/2026-05-24",
+    "2026-05-25/2026-05-31",
+    "2026-06-01/2026-06-07",
+    "2026-06-08/2026-06-14",
+    "2026-06-15/2026-06-21",
+    "2026-06-22/2026-06-28",
+    "2026-06-29/2026-07-05",
+    "2026-07-06/2026-07-12",
+    "2026-07-13/2026-07-19",
+    "2026-07-20/2026-07-26",
+    "2026-07-27/2026-08-02",
+    "2026-08-03/2026-08-09"
+  ],
+  "development_reused": true,
+  "no_fit": true,
+  "freeze_sha256": "8e36f1182e7d39c5763a591882249ce390e8c346e84f58ca27380bc490a66a6c",
+  "unknown_targets": 5,
+  "source_dates": [
+    "2026-01-02",
+    "2026-08-06"
+  ]
+}

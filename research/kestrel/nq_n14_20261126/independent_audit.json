@@ -1,0 +1,10 @@
+{
+  "source_sha256": "626116db2f4ac2c0d2de8d0aad0e616941a63d00d425fb071f5d353adf0aeeff",
+  "cases": 4130,
+  "active_outputs": 3829,
+  "Q01_controls_exact": true,
+  "all_scenarios_donors_decisions_masses_captures_reconstructed": true,
+  "max_mass_error": 2.220446049250313e-16,
+  "independent_decision": "independent union-grid and direct per-H search over admissible L counts; full-tick synthetic tests separate",
+  "holdout_price_rows_read": 0
+}

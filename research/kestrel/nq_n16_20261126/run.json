@@ -1,0 +1,7 @@
+{
+  "cases": 2065,
+  "rows": 6195,
+  "all_training_and_residual_labels_closed": true,
+  "no2025plus_read": true,
+  "freeze_sha256": "cd957a7b9699fbdf6cb5517b3804931ea1371c16458a5b7187a29b1da60c6d27"
+}

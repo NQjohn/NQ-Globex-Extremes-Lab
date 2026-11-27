@@ -1,0 +1,18 @@
+{
+  "months": 108,
+  "development_days": 2324,
+  "no2026_labels_used": true,
+  "final_models_sha256": "36cfef3e19a7da72f6dd0d8d797c08a0e4bf13dc902c30e6ceeb319a933b2cdb",
+  "scores_sha256": "68328d64a9a23f3909c71e9fe644621b99a4170e67111b17f0e7c90cbb138ede",
+  "model_freeze_sha256": "83e46ad50a1cd0c8959fc88f9b00e2a01e739c8ec4929dc8c95459725ae5fa46",
+  "ready_final": {
+    "H": {
+      "base": true,
+      "calibration": true
+    },
+    "L": {
+      "base": true,
+      "calibration": true
+    }
+  }
+}

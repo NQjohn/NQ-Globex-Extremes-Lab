@@ -1,0 +1,44 @@
+{
+  "status": "bounded N16 contrast completed; no robust future-side gain established",
+  "report": "docs/NQ_N16_RESULTS.md",
+  "protocol": "docs/NQ_N16_PHASE_B_PROTOCOL.md",
+  "choice": "order13",
+  "cumulative_level_evaluations": 43,
+  "main_future_side_contrast": {
+    "n": 259,
+    "delta_count": 2,
+    "delta_rate": 0.007722007722007722,
+    "ci95": [
+      -0.03529411764705882,
+      0.05019305019305019
+    ]
+  },
+  "main_future_union_contrast": {
+    "n": 259,
+    "delta_count": 0,
+    "delta_rate": 0.0,
+    "ci95": [
+      -0.03543307086614173,
+      0.03076923076923077
+    ],
+    "candidate_only": 7,
+    "reference_only": 7
+  },
+  "source_and_audit": {
+    "cases": 2065,
+    "all_available_profiles_recomputed": 2055,
+    "native_source_samples": 21,
+    "native_parents_sampled": 1491,
+    "all_new_decisions_independently_maximized": 3828,
+    "raw_prediction_refits": 6,
+    "all_causal_histories_and_banks_verified": true,
+    "all_capture_and_timing_flags_verified": true,
+    "no2025plus_read": true,
+    "script_sha256": "28c9204b67a57edd48fd807566d81a0d2b06ce4d235361cd938f01653d6f8d53"
+  },
+  "tests": "11 targeted tests passed; includes4 N16 source tests",
+  "R2_unchanged": true,
+  "no2025plus_read": true,
+  "push": "not attempted after auto-review denial; direct human authorization pending",
+  "next": "Close this bounded representation without retuning; no automatic2026confirmation. Any next hypothesis must be separately justified and preregistered. Live source remains unconnected, not a reason to call development replay prospective."
+}

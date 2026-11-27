@@ -1,0 +1,15 @@
+# TradingView intégré — inventaire effectivement observé
+
+26novembre2026,après confirmation «c'est bon» de John. NavigateurINTÉGRÉuniquement,ongletTradingViewexistant. InstrumentaffichéCME_MINI:NQ1!,5minutes,sessionETH,timezoneNewYork,B-ADJcoché :**continu ajusté**,pas l'outrightDatabento. ComptePremium. Le marché était fermé ;aucune réceptiontempsréel ni latence n'a été vérifiée. R2affichait déjàRE10142avant inspection,aucune règle/source/alerte modifiée.
+
+Passage temporaire enVolumefootprint :statutexplicite **Up/down price volume**,rangéesAutoATR14,Buyandsell,tick-baseddécoché. Tentative normale de cocher lecalcul sur ticks :offre«Upgrade plan to get tick-based calculation»,Ultimateproposé. Option restée décochée,offre fermée,sansachat,contournement ou nouvelle permission.
+
+La [documentation officielle](https://www.tradingview.com/support/solutions/43000726164-volume-footprint-charts-a-complete-guide/) distingue le calcul intrabar par mouvement de prix du mode tick,pouvant utiliser côtéagresseur fourni,bid/askou direction des ticks selon source. La disponibilité annoncée surCME ne prouve pas que ce compte utilise le modeagresseur. `request.footprint()` ne doit pas être assimilé àun fluxCMEbid/ask certifié ;son comportement est àlire dans la [référencePine](https://www.tradingview.com/pine-script-docs/concepts/other-timeframes-and-data/#requestfootprint).
+
+Export UIréel enCSV,dansce mode :**357lignes,25novembre202606:15au26novembre12:55,UTC−5**. Champsbase=time,open,high,low,close ;autrescolonnes=indicateursdugraphique. **Aucune colonnevolume,buy,sell,deltaou footprintparprix**. Ce fichier ne constitue donc PAS un jeu de volume/footprint exploitable etne prouve pas la couvertureJan–Aug2026. OriginalDownloadedprivé `C:/Users/John/Downloads/CME_MINI_NQ1!, 5 (11).csv`,copieprojetprivée `data/databento/tradingview_volume_audit_20261126/CME_MINI_NQ1_5m_B_ADJ_footprint_export.csv`,SHA256 `9baf9d3b109dd5170aeab318b389da564513fd02565c1d42114bd513a90676d4`. Aucun extrait de ces indicateurs/algorithmes auGit.
+
+Une navigation bornée vers2janvier2026a atteint une borne«Last available bar»,visuellementdimanche16août2026à18h ;pas2janvier. C'est la limite observée pour CETTE configuration5mchargée,ni une preuve de limite universelleTradingView ni une couverture de toutaoût. Les vieilles bougies peuvent aussi perdre leur contenufootprintgranulaire ;aucun historique bid/askjanvier n'est revendiqué.
+
+Restauration :retour àlabarre récente,annulationduchangementdestyle ;Candles5mànouveaucoché,Volumefootprintdécoché,ETH/B-ADJ/symboleinchangés. Aucune sauvegardedefinaleFootprint demandée,aucune modification des indicateurs ni de leurs alertes. Le panneau reste surTradingViewutilisateur.
+
+Décision concrète :nepasattendre unexportdelta inexistant ni acheterUltimate. I01utilise levolumetotalOHLCVDatabentodéjàprésent2026,comparéàsonrégimehoraire,etun rejetcausal. C'est un proxy d'effort devolume,**pas une mesure des agresseurs ou une preuve d'absorption**. Une future sourcedelta doit indiquer méthode/fournisseur,contrat etprixnonajustés,granularité/historique/réceptionexportable avant exploitation. Pas de trades ni de production.

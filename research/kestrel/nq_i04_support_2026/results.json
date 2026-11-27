@@ -1,0 +1,2253 @@
+{
+  "status": "hindsight_support_NOT_prediction",
+  "sessions": 155,
+  "unknown_targets5m": 5,
+  "complete_minute_sessions": 146,
+  "certified_minute_first_sessions": 146,
+  "days_prefix_broken": 9,
+  "days_without_complete_prefix": 0,
+  "coverage": [
+    {
+      "day": "2026-01-02",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-05",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 1,
+      "prefix_broken": true,
+      "complete_prefix_closes": 298,
+      "invalid_or_absent_slots_before_cutoff": 1
+    },
+    {
+      "day": "2026-01-07",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-08",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-09",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-12",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-13",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-14",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-15",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-16",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-19",
+      "target_known5m": false,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 240,
+      "prefix_broken": true,
+      "complete_prefix_closes": 1140,
+      "invalid_or_absent_slots_before_cutoff": 180
+    },
+    {
+      "day": "2026-01-20",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-21",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-22",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-23",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-26",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-27",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-28",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-29",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-01-30",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-02",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-03",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-04",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-05",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-09",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-10",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-11",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-12",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-13",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-16",
+      "target_known5m": false,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 242,
+      "prefix_broken": true,
+      "complete_prefix_closes": 156,
+      "invalid_or_absent_slots_before_cutoff": 182
+    },
+    {
+      "day": "2026-02-17",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-18",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-19",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-20",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-23",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-24",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-25",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-26",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-02-27",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-02",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-03",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-04",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-05",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-09",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-10",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-11",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-12",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-13",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-16",
+      "target_known5m": true,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 1,
+      "prefix_broken": true,
+      "complete_prefix_closes": 317,
+      "invalid_or_absent_slots_before_cutoff": 1
+    },
+    {
+      "day": "2026-03-17",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-18",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-19",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-20",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-23",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-24",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-25",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-26",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-27",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-30",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-03-31",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-01",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-02",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-03",
+      "target_known5m": true,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 6,
+      "prefix_broken": true,
+      "complete_prefix_closes": 64,
+      "invalid_or_absent_slots_before_cutoff": 6
+    },
+    {
+      "day": "2026-04-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-07",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-08",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-09",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-10",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-13",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-14",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-15",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-16",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-17",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-20",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-21",
+      "target_known5m": true,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 1,
+      "prefix_broken": true,
+      "complete_prefix_closes": 461,
+      "invalid_or_absent_slots_before_cutoff": 1
+    },
+    {
+      "day": "2026-04-22",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-23",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-24",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-27",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-28",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-29",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-04-30",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-01",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-04",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-05",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-07",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-08",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-11",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-12",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-13",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-14",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-15",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-18",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-19",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-20",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-21",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-22",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-25",
+      "target_known5m": false,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 240,
+      "prefix_broken": true,
+      "complete_prefix_closes": 1140,
+      "invalid_or_absent_slots_before_cutoff": 180
+    },
+    {
+      "day": "2026-05-26",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-27",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-28",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-05-29",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-01",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-02",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-03",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-04",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-05",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-08",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-09",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-10",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-11",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-12",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-15",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-16",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-17",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-18",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-19",
+      "target_known5m": false,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 240,
+      "prefix_broken": true,
+      "complete_prefix_closes": 1140,
+      "invalid_or_absent_slots_before_cutoff": 180
+    },
+    {
+      "day": "2026-06-22",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-23",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-24",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-25",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-26",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-29",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-06-30",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-01",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-02",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-03",
+      "target_known5m": false,
+      "full_minute_grid_complete": false,
+      "minute_first_certifiable": false,
+      "missing_or_invalid_full_session": 241,
+      "prefix_broken": true,
+      "complete_prefix_closes": 748,
+      "invalid_or_absent_slots_before_cutoff": 181
+    },
+    {
+      "day": "2026-07-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-07",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-08",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-09",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-10",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-13",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-14",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-15",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-16",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-17",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-20",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-21",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-22",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-23",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-24",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-27",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-28",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-29",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-30",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-07-31",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-08-03",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-08-04",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-08-05",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    },
+    {
+      "day": "2026-08-06",
+      "target_known5m": true,
+      "full_minute_grid_complete": true,
+      "minute_first_certifiable": true,
+      "missing_or_invalid_full_session": 0,
+      "prefix_broken": false,
+      "complete_prefix_closes": 1320,
+      "invalid_or_absent_slots_before_cutoff": 0
+    }
+  ],
+  "results5m_clock": {
+    "records": {
+      "with_current_distance20": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 11240,
+        "candidates_within_current20": 10528,
+        "counts": {
+          "H": 121,
+          "L": 112,
+          "joint": 94,
+          "union": 139,
+          "strict_H": 86,
+          "strict_L": 63,
+          "strict_joint": 34,
+          "strict_union": 115,
+          "past_H": 111,
+          "past_L": 100,
+          "past_joint": 76,
+          "past_union": 135,
+          "boundary_H": 35,
+          "boundary_L": 22
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 233,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.25,
+              4.75,
+              8.5,
+              12.200000000000003,
+              20.0
+            ],
+            "mean": 5.834763948497854
+          },
+          "minutes_until_close": {
+            "n": 233,
+            "quantiles0_25_50_75_90_100": [
+              60.0,
+              311.0,
+              472.0,
+              1204.0,
+              1373.8,
+              1379.0
+            ],
+            "mean": 674.7296137339056
+          },
+          "recognition_delay_lower": {
+            "n": 68,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 68,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              2.0,
+              3.0,
+              5.0
+            ],
+            "mean": 1.7205882352941178
+          },
+          "strict_lead": {
+            "n": 149,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              5.0,
+              24.0,
+              79.0,
+              188.80000000000015,
+              996.0
+            ],
+            "mean": 76.23489932885906
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 300
+      },
+      "without_current_distance_filter": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 11240,
+        "candidates_within_current20": 10528,
+        "counts": {
+          "H": 134,
+          "L": 135,
+          "joint": 123,
+          "union": 146,
+          "strict_H": 91,
+          "strict_L": 76,
+          "strict_joint": 48,
+          "strict_union": 119,
+          "past_H": 132,
+          "past_L": 131,
+          "past_joint": 117,
+          "past_union": 146,
+          "boundary_H": 36,
+          "boundary_L": 26
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 269,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.75,
+              6.0,
+              15.25,
+              30.75000000000002,
+              157.5
+            ],
+            "mean": 13.215613382899628
+          },
+          "minutes_until_close": {
+            "n": 269,
+            "quantiles0_25_50_75_90_100": [
+              64.0,
+              328.0,
+              483.0,
+              1236.0,
+              1379.0,
+              1379.0
+            ],
+            "mean": 690.0520446096655
+          },
+          "recognition_delay_lower": {
+            "n": 87,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 87,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              2.5,
+              4.0,
+              5.0
+            ],
+            "mean": 1.8735632183908046
+          },
+          "strict_lead": {
+            "n": 167,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              5.5,
+              22.0,
+              85.0,
+              224.8,
+              996.0
+            ],
+            "mean": 86.26946107784431
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 300
+      }
+    },
+    "all_closes": {
+      "with_current_distance20": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 396368,
+        "candidates_within_current20": 51777,
+        "counts": {
+          "H": 127,
+          "L": 115,
+          "joint": 102,
+          "union": 140,
+          "strict_H": 89,
+          "strict_L": 74,
+          "strict_joint": 45,
+          "strict_union": 118,
+          "past_H": 119,
+          "past_L": 107,
+          "past_joint": 88,
+          "past_union": 138,
+          "boundary_H": 81,
+          "boundary_L": 58
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 242,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.3125,
+              5.0,
+              10.1875,
+              15.5,
+              20.0
+            ],
+            "mean": 6.697314049586777
+          },
+          "minutes_until_close": {
+            "n": 242,
+            "quantiles0_25_50_75_90_100": [
+              64.0,
+              304.25,
+              462.5,
+              1202.0,
+              1374.0,
+              1379.0
+            ],
+            "mean": 669.2148760330579
+          },
+          "recognition_delay_lower": {
+            "n": 67,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              78.0
+            ],
+            "mean": 1.2537313432835822
+          },
+          "recognition_delay_upper": {
+            "n": 67,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              2.0,
+              4.399999999999999,
+              83.0
+            ],
+            "mean": 3.2238805970149254
+          },
+          "strict_lead": {
+            "n": 163,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              5.0,
+              19.0,
+              77.0,
+              194.2000000000001,
+              996.0
+            ],
+            "mean": 73.62576687116564
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 300
+      },
+      "without_current_distance_filter": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 396368,
+        "candidates_within_current20": 51777,
+        "counts": {
+          "H": 134,
+          "L": 135,
+          "joint": 123,
+          "union": 146,
+          "strict_H": 91,
+          "strict_L": 76,
+          "strict_joint": 48,
+          "strict_union": 119,
+          "past_H": 132,
+          "past_L": 131,
+          "past_joint": 117,
+          "past_union": 146,
+          "boundary_H": 95,
+          "boundary_L": 83
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 269,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.75,
+              6.0,
+              15.25,
+              30.75000000000002,
+              157.5
+            ],
+            "mean": 13.215613382899628
+          },
+          "minutes_until_close": {
+            "n": 269,
+            "quantiles0_25_50_75_90_100": [
+              64.0,
+              328.0,
+              483.0,
+              1236.0,
+              1379.0,
+              1379.0
+            ],
+            "mean": 690.0520446096655
+          },
+          "recognition_delay_lower": {
+            "n": 87,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 87,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              2.5,
+              4.0,
+              5.0
+            ],
+            "mean": 1.8735632183908046
+          },
+          "strict_lead": {
+            "n": 167,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              5.5,
+              22.0,
+              85.0,
+              224.8,
+              996.0
+            ],
+            "mean": 86.26946107784431
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 300
+      }
+    }
+  },
+  "results1m_clock_certified_subset_all155_denominator": {
+    "records": {
+      "with_current_distance20": {
+        "sessions": 155,
+        "unknown_days": 9,
+        "total_candidates": 11240,
+        "candidates_within_current20": 10528,
+        "counts": {
+          "H": 121,
+          "L": 112,
+          "joint": 94,
+          "union": 139,
+          "strict_H": 94,
+          "strict_L": 75,
+          "strict_joint": 46,
+          "strict_union": 123,
+          "past_H": 107,
+          "past_L": 84,
+          "past_joint": 59,
+          "past_union": 132,
+          "boundary_H": 72,
+          "boundary_L": 57
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 233,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.25,
+              4.75,
+              8.5,
+              12.200000000000003,
+              20.0
+            ],
+            "mean": 5.834763948497854
+          },
+          "minutes_until_close": {
+            "n": 233,
+            "quantiles0_25_50_75_90_100": [
+              60.0,
+              311.0,
+              472.0,
+              1204.0,
+              1373.8,
+              1379.0
+            ],
+            "mean": 674.7296137339056
+          },
+          "recognition_delay_lower": {
+            "n": 24,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 24,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "mean": 1.0
+          },
+          "strict_lead": {
+            "n": 169,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              5.0,
+              17.0,
+              64.0,
+              176.80000000000024,
+              997.0
+            ],
+            "mean": 69.05325443786982
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 60
+      },
+      "without_current_distance_filter": {
+        "sessions": 155,
+        "unknown_days": 9,
+        "total_candidates": 11240,
+        "candidates_within_current20": 10528,
+        "counts": {
+          "H": 134,
+          "L": 134,
+          "joint": 123,
+          "union": 145,
+          "strict_H": 99,
+          "strict_L": 89,
+          "strict_joint": 62,
+          "strict_union": 126,
+          "past_H": 132,
+          "past_L": 130,
+          "past_joint": 117,
+          "past_union": 145,
+          "boundary_H": 73,
+          "boundary_L": 61
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 268,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.75,
+              6.0,
+              15.0625,
+              30.325000000000003,
+              157.5
+            ],
+            "mean": 13.051305970149254
+          },
+          "minutes_until_close": {
+            "n": 268,
+            "quantiles0_25_50_75_90_100": [
+              64.0,
+              328.0,
+              477.5,
+              1233.75,
+              1379.0,
+              1379.0
+            ],
+            "mean": 687.4813432835821
+          },
+          "recognition_delay_lower": {
+            "n": 45,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 45,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "mean": 1.0
+          },
+          "strict_lead": {
+            "n": 188,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              6.0,
+              17.0,
+              67.75,
+              204.1000000000003,
+              997.0
+            ],
+            "mean": 78.3936170212766
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 60
+      }
+    },
+    "all_closes": {
+      "with_current_distance20": {
+        "sessions": 155,
+        "unknown_days": 9,
+        "total_candidates": 396368,
+        "candidates_within_current20": 51777,
+        "counts": {
+          "H": 127,
+          "L": 115,
+          "joint": 102,
+          "union": 140,
+          "strict_H": 97,
+          "strict_L": 86,
+          "strict_joint": 59,
+          "strict_union": 124,
+          "past_H": 115,
+          "past_L": 95,
+          "past_joint": 75,
+          "past_union": 135,
+          "boundary_H": 109,
+          "boundary_L": 96
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 242,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.3125,
+              5.0,
+              10.1875,
+              15.5,
+              20.0
+            ],
+            "mean": 6.697314049586777
+          },
+          "minutes_until_close": {
+            "n": 242,
+            "quantiles0_25_50_75_90_100": [
+              64.0,
+              304.25,
+              462.5,
+              1202.0,
+              1374.0,
+              1379.0
+            ],
+            "mean": 669.2148760330579
+          },
+          "recognition_delay_lower": {
+            "n": 25,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              4.0,
+              78.0
+            ],
+            "mean": 3.92
+          },
+          "recognition_delay_upper": {
+            "n": 25,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              5.0,
+              79.0
+            ],
+            "mean": 4.92
+          },
+          "strict_lead": {
+            "n": 183,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              5.0,
+              17.0,
+              62.5,
+              185.20000000000016,
+              997.0
+            ],
+            "mean": 67.36612021857924
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 60
+      },
+      "without_current_distance_filter": {
+        "sessions": 155,
+        "unknown_days": 9,
+        "total_candidates": 396368,
+        "candidates_within_current20": 51777,
+        "counts": {
+          "H": 134,
+          "L": 134,
+          "joint": 123,
+          "union": 145,
+          "strict_H": 99,
+          "strict_L": 89,
+          "strict_joint": 62,
+          "strict_union": 126,
+          "past_H": 132,
+          "past_L": 130,
+          "past_joint": 117,
+          "past_union": 145,
+          "boundary_H": 113,
+          "boundary_L": 105
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 268,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              2.75,
+              6.0,
+              15.0625,
+              30.325000000000003,
+              157.5
+            ],
+            "mean": 13.051305970149254
+          },
+          "minutes_until_close": {
+            "n": 268,
+            "quantiles0_25_50_75_90_100": [
+              64.0,
+              328.0,
+              477.5,
+              1233.75,
+              1379.0,
+              1379.0
+            ],
+            "mean": 687.4813432835821
+          },
+          "recognition_delay_lower": {
+            "n": 45,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 45,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "mean": 1.0
+          },
+          "strict_lead": {
+            "n": 188,
+            "quantiles0_25_50_75_90_100": [
+              1.0,
+              6.0,
+              17.0,
+              67.75,
+              204.1000000000003,
+              997.0
+            ],
+            "mean": 78.3936170212766
+          }
+        },
+        "first_extreme_bar_resolution_seconds": 60
+      }
+    }
+  }
+}

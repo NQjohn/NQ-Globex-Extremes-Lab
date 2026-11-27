@@ -1,0 +1,28 @@
+{
+  "status": "closed_failed_pre2026_gate_no2026_test",
+  "n": 775,
+  "known_targets": 749,
+  "published_days": 697,
+  "minute_certified": 682,
+  "strict_union1m": {
+    "R": 113,
+    "U": 200,
+    "P": 196
+  },
+  "joint_full": {
+    "R": 47,
+    "U": 20,
+    "P": 42
+  },
+  "gate_passed": false,
+  "report": "docs/NQ_I07_CLOSEOUT.md",
+  "audit": "PASS",
+  "active_workers": [],
+  "source_session": 42155,
+  "prepare_session": 12454,
+  "audit_session": 34867,
+  "no2026_model_evaluation": true,
+  "next": "one joint40point objective comparison proposal, no new fit yet",
+  "R2_changed": false,
+  "push_not_attempted": true
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "report_date": "2017-01-03",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2017/futures/financial_lf010317.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2017-12-26",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2017/futures/financial_lf122617.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2018-01-02",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf010218.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2018-12-31",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2018/futures/financial_lf123118.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2019-01-08",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf010819.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2019-12-31",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2019/futures/financial_lf123119.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2020-01-07",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf010720.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2020-12-29",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2020/futures/financial_lf122920.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2021-01-05",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf010521.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2021-12-28",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2021/futures/financial_lf122821.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2022-01-04",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf010422.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2022-12-27",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2022/futures/financial_lf122722.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2023-01-03",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf010323.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2023-12-26",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2023/futures/financial_lf122623.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2024-01-02",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/financial_lf010224.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  },
+  {
+    "report_date": "2024-12-31",
+    "url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2024/futures/financial_lf123124.htm",
+    "parsed": true,
+    "fields_match_current_annual": true
+  }
+]

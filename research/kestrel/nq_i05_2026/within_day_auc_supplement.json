@@ -1,0 +1,104 @@
+{
+  "status": "descriptive_supplement_after_pooled_diagnostic_no_fit",
+  "results": {
+    "2021_2023/H": {
+      "scheduled_days": 775,
+      "variable_label_days": 560,
+      "constant_label_days_excluded": 168,
+      "unavailable_or_unknown_days": 47,
+      "mean_daily_AUC": {
+        "raw": 0.6473568147363225,
+        "calibrated": 0.6473568147363225,
+        "past_frequency": 0.5
+      },
+      "median_daily_AUC": {
+        "raw": 0.7174568096939735,
+        "calibrated": 0.7174568096939735,
+        "past_frequency": 0.5
+      }
+    },
+    "2021_2023/L": {
+      "scheduled_days": 775,
+      "variable_label_days": 556,
+      "constant_label_days_excluded": 166,
+      "unavailable_or_unknown_days": 53,
+      "mean_daily_AUC": {
+        "raw": 0.5300276399050641,
+        "calibrated": 0.5300276399050641,
+        "past_frequency": 0.5
+      },
+      "median_daily_AUC": {
+        "raw": 0.5385861578858615,
+        "calibrated": 0.5385861578858615,
+        "past_frequency": 0.5
+      }
+    },
+    "2024/H": {
+      "scheduled_days": 259,
+      "variable_label_days": 182,
+      "constant_label_days_excluded": 64,
+      "unavailable_or_unknown_days": 13,
+      "mean_daily_AUC": {
+        "raw": 0.6953969439611192,
+        "calibrated": 0.6953969439611192,
+        "past_frequency": 0.5
+      },
+      "median_daily_AUC": {
+        "raw": 0.8400342593695757,
+        "calibrated": 0.8400342593695757,
+        "past_frequency": 0.5
+      }
+    },
+    "2024/L": {
+      "scheduled_days": 259,
+      "variable_label_days": 173,
+      "constant_label_days_excluded": 73,
+      "unavailable_or_unknown_days": 13,
+      "mean_daily_AUC": {
+        "raw": 0.5950048343634132,
+        "calibrated": 0.5950048343634132,
+        "past_frequency": 0.5
+      },
+      "median_daily_AUC": {
+        "raw": 0.6178610625584325,
+        "calibrated": 0.6178610625584325,
+        "past_frequency": 0.5
+      }
+    },
+    "2025/H": {
+      "scheduled_days": 259,
+      "variable_label_days": 181,
+      "constant_label_days_excluded": 62,
+      "unavailable_or_unknown_days": 16,
+      "mean_daily_AUC": {
+        "raw": 0.6461750812965223,
+        "calibrated": 0.6461750812965223,
+        "past_frequency": 0.5
+      },
+      "median_daily_AUC": {
+        "raw": 0.7343511450381679,
+        "calibrated": 0.7343511450381679,
+        "past_frequency": 0.5
+      }
+    },
+    "2025/L": {
+      "scheduled_days": 259,
+      "variable_label_days": 182,
+      "constant_label_days_excluded": 56,
+      "unavailable_or_unknown_days": 21,
+      "mean_daily_AUC": {
+        "raw": 0.40634774524299433,
+        "calibrated": 0.40634774524299433,
+        "past_frequency": 0.5
+      },
+      "median_daily_AUC": {
+        "raw": 0.3701626962218502,
+        "calibrated": 0.3701626962218502,
+        "past_frequency": 0.5
+      }
+    }
+  },
+  "pre2026_only": true,
+  "no_new_threshold": true,
+  "code_sha256": "a4338d7d23ea9b7f392419725b2b02f7050592c6aae2ac99cf6db127836b664f"
+}

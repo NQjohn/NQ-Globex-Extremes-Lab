@@ -1,0 +1,12 @@
+{
+  "repo": "NQjohn/NQ-Globex-Extremes-Lab",
+  "cause": "requests missing from research dependency declaration",
+  "previous_failed_run": 45894766558,
+  "fix_commit": "9c0f4ded825e155263ead2944fbec854f1f01b5a",
+  "run": 45895550236,
+  "conclusion": "success",
+  "local_lf_tests_passed": 1926,
+  "notifications_or_workflows_disabled": false,
+  "local_rootlab_worktree_modified": false,
+  "private_data_or_model_uploaded": false
+}

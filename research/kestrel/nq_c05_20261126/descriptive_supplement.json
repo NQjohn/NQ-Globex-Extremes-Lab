@@ -1,0 +1,485 @@
+{
+  "initial": {
+    "sessions": 1031,
+    "legs": {
+      "H4": {
+        "amplitude_points": {
+          "n": 982,
+          "quantiles10_50_90": [
+            2.25,
+            12.0,
+            48.974999999999994
+          ]
+        },
+        "signed_open_close": {
+          "n": 982,
+          "quantiles10_50_90": [
+            -27.25,
+            2.25,
+            36.25
+          ]
+        },
+        "duration_minutes": {
+          "n": 982,
+          "quantiles10_50_90": [
+            240.0,
+            240.0,
+            240.0
+          ]
+        },
+        "minutes_available_before_publication": {
+          "n": 982,
+          "quantiles10_50_90": [
+            120.0,
+            120.0,
+            120.0
+          ]
+        }
+      },
+      "H1": {
+        "amplitude_points": {
+          "n": 982,
+          "quantiles10_50_90": [
+            0.5,
+            3.25,
+            14.724999999999994
+          ]
+        },
+        "signed_open_close": {
+          "n": 982,
+          "quantiles10_50_90": [
+            -8.474999999999998,
+            0.5,
+            8.974999999999994
+          ]
+        },
+        "duration_minutes": {
+          "n": 982,
+          "quantiles10_50_90": [
+            60.0,
+            60.0,
+            60.0
+          ]
+        },
+        "minutes_available_before_publication": {
+          "n": 982,
+          "quantiles10_50_90": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "projection_span_points": {
+      "n": 982,
+      "quantiles10_50_90": [
+        8.275000000000002,
+        47.75,
+        184.17499999999998
+      ]
+    },
+    "methods": {
+      "baseline": {
+        "active_selected_days": 0,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 828,
+            "MAE": 38.53049516908212,
+            "signed_mean": -21.782306763285025
+          },
+          "L": {
+            "n": 828,
+            "MAE": 45.42693236714976,
+            "signed_mean": 23.56340579710145
+          },
+          "C": {
+            "n": 828,
+            "MAE": 37.29815821256039,
+            "signed_mean": 0.8905495169082126
+          },
+          "R": {
+            "n": 828,
+            "MAE": 57.77626811594203,
+            "signed_mean": -45.345712560386474
+          }
+        }
+      },
+      "placebo": {
+        "active_selected_days": 312,
+        "diagnostic_only_selected_days": 69,
+        "errors": {
+          "H": {
+            "n": 828,
+            "MAE": 39.535628019323674,
+            "signed_mean": -18.180555555555557
+          },
+          "L": {
+            "n": 828,
+            "MAE": 45.755736714975846,
+            "signed_mean": 20.946557971014492
+          },
+          "C": {
+            "n": 828,
+            "MAE": 37.946105072463766,
+            "signed_mean": 1.3830012077294687
+          },
+          "R": {
+            "n": 828,
+            "MAE": 56.42844202898551,
+            "signed_mean": -39.12711352657005
+          }
+        }
+      },
+      "projection": {
+        "active_selected_days": 212,
+        "diagnostic_only_selected_days": 70,
+        "errors": {
+          "H": {
+            "n": 828,
+            "MAE": 39.164553140096615,
+            "signed_mean": -23.316123188405797
+          },
+          "L": {
+            "n": 828,
+            "MAE": 45.46950483091788,
+            "signed_mean": 24.47433574879227
+          },
+          "C": {
+            "n": 828,
+            "MAE": 37.5667270531401,
+            "signed_mean": 0.5791062801932367
+          },
+          "R": {
+            "n": 828,
+            "MAE": 58.82065217391305,
+            "signed_mean": -47.79045893719807
+          }
+        }
+      }
+    }
+  },
+  "validation": {
+    "sessions": 775,
+    "legs": {
+      "H4": {
+        "amplitude_points": {
+          "n": 774,
+          "quantiles10_50_90": [
+            4.25,
+            23.0,
+            74.77500000000003
+          ]
+        },
+        "signed_open_close": {
+          "n": 774,
+          "quantiles10_50_90": [
+            -53.599999999999994,
+            -0.875,
+            48.0
+          ]
+        },
+        "duration_minutes": {
+          "n": 774,
+          "quantiles10_50_90": [
+            240.0,
+            240.0,
+            240.0
+          ]
+        },
+        "minutes_available_before_publication": {
+          "n": 774,
+          "quantiles10_50_90": [
+            120.0,
+            120.0,
+            120.0
+          ]
+        }
+      },
+      "H1": {
+        "amplitude_points": {
+          "n": 774,
+          "quantiles10_50_90": [
+            1.5,
+            6.75,
+            24.850000000000023
+          ]
+        },
+        "signed_open_close": {
+          "n": 774,
+          "quantiles10_50_90": [
+            -15.0,
+            1.25,
+            17.100000000000023
+          ]
+        },
+        "duration_minutes": {
+          "n": 774,
+          "quantiles10_50_90": [
+            60.0,
+            60.0,
+            60.0
+          ]
+        },
+        "minutes_available_before_publication": {
+          "n": 774,
+          "quantiles10_50_90": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "projection_span_points": {
+      "n": 774,
+      "quantiles10_50_90": [
+        14.25,
+        94.75,
+        277.0
+      ]
+    },
+    "methods": {
+      "baseline": {
+        "active_selected_days": 0,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 749,
+            "MAE": 83.76134846461949,
+            "signed_mean": -53.774699599465954
+          },
+          "L": {
+            "n": 749,
+            "MAE": 93.29272363150868,
+            "signed_mean": 68.9349132176235
+          },
+          "C": {
+            "n": 749,
+            "MAE": 77.57843791722297,
+            "signed_mean": 7.580106809078772
+          },
+          "R": {
+            "n": 749,
+            "MAE": 131.5340453938585,
+            "signed_mean": -122.70961281708945
+          }
+        }
+      },
+      "placebo": {
+        "active_selected_days": 190,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 749,
+            "MAE": 83.81642189586115,
+            "signed_mean": -45.14352469959947
+          },
+          "L": {
+            "n": 749,
+            "MAE": 92.89886515353805,
+            "signed_mean": 61.10981308411215
+          },
+          "C": {
+            "n": 749,
+            "MAE": 78.83261014686248,
+            "signed_mean": 7.983144192256342
+          },
+          "R": {
+            "n": 749,
+            "MAE": 121.33210947930574,
+            "signed_mean": -106.25333778371161
+          }
+        }
+      },
+      "projection": {
+        "active_selected_days": 122,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 749,
+            "MAE": 85.19826435246996,
+            "signed_mean": -55.99198931909212
+          },
+          "L": {
+            "n": 749,
+            "MAE": 93.55273698264352,
+            "signed_mean": 69.6909212283044
+          },
+          "C": {
+            "n": 749,
+            "MAE": 77.7179572763685,
+            "signed_mean": 6.849465954606141
+          },
+          "R": {
+            "n": 749,
+            "MAE": 134.00133511348466,
+            "signed_mean": -125.68291054739653
+          }
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "sessions": 259,
+    "legs": {
+      "H4": {
+        "amplitude_points": {
+          "n": 255,
+          "quantiles10_50_90": [
+            5.3500000000000005,
+            24.5,
+            77.89999999999999
+          ]
+        },
+        "signed_open_close": {
+          "n": 255,
+          "quantiles10_50_90": [
+            -45.949999999999996,
+            5.75,
+            49.69999999999999
+          ]
+        },
+        "duration_minutes": {
+          "n": 255,
+          "quantiles10_50_90": [
+            240.0,
+            240.0,
+            240.0
+          ]
+        },
+        "minutes_available_before_publication": {
+          "n": 255,
+          "quantiles10_50_90": [
+            120.0,
+            120.0,
+            120.0
+          ]
+        }
+      },
+      "H1": {
+        "amplitude_points": {
+          "n": 255,
+          "quantiles10_50_90": [
+            1.450000000000001,
+            7.75,
+            24.65
+          ]
+        },
+        "signed_open_close": {
+          "n": 255,
+          "quantiles10_50_90": [
+            -15.399999999999999,
+            2.0,
+            18.9
+          ]
+        },
+        "duration_minutes": {
+          "n": 255,
+          "quantiles10_50_90": [
+            60.0,
+            60.0,
+            60.0
+          ]
+        },
+        "minutes_available_before_publication": {
+          "n": 255,
+          "quantiles10_50_90": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "projection_span_points": {
+      "n": 255,
+      "quantiles10_50_90": [
+        13.75,
+        78.0,
+        266.29999999999995
+      ]
+    },
+    "methods": {
+      "baseline": {
+        "active_selected_days": 0,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 247,
+            "MAE": 87.93522267206478,
+            "signed_mean": -68.29757085020243
+          },
+          "L": {
+            "n": 247,
+            "MAE": 101.71052631578948,
+            "signed_mean": 80.37044534412955
+          },
+          "C": {
+            "n": 247,
+            "MAE": 82.09412955465586,
+            "signed_mean": 6.036437246963563
+          },
+          "R": {
+            "n": 247,
+            "MAE": 151.77935222672065,
+            "signed_mean": -148.66801619433198
+          }
+        }
+      },
+      "placebo": {
+        "active_selected_days": 71,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 247,
+            "MAE": 89.23684210526316,
+            "signed_mean": -57.12955465587044
+          },
+          "L": {
+            "n": 247,
+            "MAE": 104.38259109311741,
+            "signed_mean": 71.24898785425101
+          },
+          "C": {
+            "n": 247,
+            "MAE": 85.02024291497976,
+            "signed_mean": 7.059716599190283
+          },
+          "R": {
+            "n": 247,
+            "MAE": 142.0080971659919,
+            "signed_mean": -128.37854251012146
+          }
+        }
+      },
+      "projection": {
+        "active_selected_days": 47,
+        "diagnostic_only_selected_days": 0,
+        "errors": {
+          "H": {
+            "n": 247,
+            "MAE": 88.6923076923077,
+            "signed_mean": -70.20445344129554
+          },
+          "L": {
+            "n": 247,
+            "MAE": 102.05971659919028,
+            "signed_mean": 81.35728744939271
+          },
+          "C": {
+            "n": 247,
+            "MAE": 81.82540485829959,
+            "signed_mean": 5.576417004048583
+          },
+          "R": {
+            "n": 247,
+            "MAE": 154.71356275303643,
+            "signed_mean": -151.56174089068827
+          }
+        }
+      }
+    }
+  }
+}

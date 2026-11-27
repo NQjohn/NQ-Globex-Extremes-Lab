@@ -1,0 +1,22 @@
+{
+  "audit": {
+    "labels_reconstructed": 1957,
+    "monthly_fits_rebuilt": 92,
+    "queries_audited": 1978,
+    "max_leaf_weight_error": 0.0,
+    "max_kernel_mass_error": 6.661338147750939e-16,
+    "max_candidate_optimum_gap": 0.0,
+    "same_support_candidates": true,
+    "all_labels_closed_before_fit": true,
+    "current_query_contains_no_final_label": true,
+    "implementation_disclosure": "ExtraTrees fitting shared; weights manually checked; canonical archived float weights used for tick-grid replay; support chronology, survival integrals and paired mass reconstruction separate"
+  },
+  "R2_sha256": {
+    "kestrel_pink_rsi2m7.pine": "8103a4aa0fb58c6ad5e80950db1b2f7656ce44c51fe2627113bf0bed5bb0dec9",
+    "kestrel_pink_rsi2m7_alerts.pine": "fa6e9acff77f4a4ce763ab634d2b513ba1dae9ee248c054ea8d8776d4e984e3f",
+    "kestrel_pink_rsi2m7_mtf.pine": "1747e37554cc47f714f065cc0163c242c09e4df9787d4f5e22d946548dfff8d9"
+  },
+  "designated_holdout_rows_read": 0,
+  "reporter_sha256": "744320b148650f11a301c04816b900f087ebbd753665ac7d0cd5058de5875756",
+  "result_sha256": "b9b9acb29ff214809971c36d64a26196e0ac9d412c203d1f0f81c70832aa5cd7"
+}

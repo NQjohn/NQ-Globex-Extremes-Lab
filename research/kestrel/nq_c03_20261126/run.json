@@ -1,0 +1,15 @@
+{
+  "sessions": 2065,
+  "extreme_cases": 4130,
+  "opportunities": 1126374,
+  "events": 127336,
+  "known_targets": 1964,
+  "offcalendar_first_extreme_bars": 0,
+  "reference_cache_entries": 59515,
+  "source_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "opportunities_sha256": "bc6c6ea528586288b74aac57731eb86650fa5cf7e2cf5c3b8e2e43d1480d3ff4",
+  "freeze_sha256": "df3ed0a30ab3f58cc8470c6882fc131b085d9dd6f1b12194abc098986b6a7868",
+  "no2025plus_source": true,
+  "STDV_not_executed": true,
+  "N18_not_fitted": true
+}

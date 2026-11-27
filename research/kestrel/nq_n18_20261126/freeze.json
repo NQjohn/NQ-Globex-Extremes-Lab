@@ -1,0 +1,42 @@
+{
+  "registered_at": "2026-11-26T19:39:46.577982+00:00",
+  "status": "before_real_fit_or_score",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n18.py": "c7dcde378f7bec8944689272408b91f56dfe92be90490471ec1d25a605aa3e9f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n18_classifier.py": "1dfdddb38f76fe1067dbf33eb6f4d5cd6c5a7e0323e800b7f4420dae781821d5",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N18_CANDIDATE_SCORING_REVIEW.md": "1dc92fd65a4b7ae26ceffb083a35054782d201ee9c452c6d79de3d9352d27a27",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N18_EXECUTION_CLARIFICATIONS.md": "ff8116615704e260f34a83e9d537ae8c091039537a4052896d35060b54eb7a6f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\manifest.json": "f3a0062f16bdac856120f50eda93f8b5b0630e7395c2019a3cc3d9408ab3845f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\selection.json": "749e98f72e7b41c8453744923d5a8af54d7b8d5a3ef81d4461a4f71e904b3da1",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2017_2024.parquet": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+    "D:\\Projets\\nq_globex_extreme_lab\\configs\\cme_nq_calendar_2017_2024_v2.csv": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1"
+  },
+  "sklearn": "1.9.0",
+  "classifier_params": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 10,
+    "learning_rate": 0.05,
+    "loss": "log_loss",
+    "max_bins": 64,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 80,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 25,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 26026,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "planned_new_level_evaluations": 2,
+  "prior_completed_level_evaluations": 45,
+  "completed_after_execution": 47,
+  "tests": "6 synthetic geometry/weight/label/fence/driver-poison tests pass; no real classifier fit in tests"
+}

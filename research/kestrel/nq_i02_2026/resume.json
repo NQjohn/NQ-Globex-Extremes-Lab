@@ -1,0 +1,59 @@
+{
+  "status": "closed_negative_no_retuning",
+  "period": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "sessions": 155,
+  "unknown_days": 5,
+  "report": "docs/NQ_I02_2026_RESULTS.md",
+  "closeout": "docs/NQ_I02_CLOSEOUT.md",
+  "feasibility_report": "docs/NQ_I02_REJECTION_FEASIBILITY_RESULTS.md",
+  "active_workers": [],
+  "source_build_session": 29355,
+  "prepare_session": 21473,
+  "audit_session": 99334,
+  "feasibility_session": 13938,
+  "max_signals_total": 2,
+  "max_each_side": 1,
+  "epsilon_points": 20,
+  "cutoff_minutes_before_close": 60,
+  "selected_threshold": 0.5,
+  "all_fits_before2026": true,
+  "year2026_status": "authorized_reused_development",
+  "temporal": {
+    "joint": 43,
+    "union": 130,
+    "strict_joint": 0,
+    "strict_union": 10,
+    "signals": 251
+  },
+  "clock12": {
+    "joint": 62,
+    "union": 147,
+    "strict_joint": 0,
+    "strict_union": 13,
+    "signals": 308
+  },
+  "oracle_wick_near20": {
+    "H": 60,
+    "L": 26,
+    "joint": 12,
+    "union": 74,
+    "strict_H": 21,
+    "strict_L": 8,
+    "strict_joint": 2,
+    "strict_union": 27
+  },
+  "oracle_is_not_a_prediction": true,
+  "fixed_variants_completed": 49,
+  "I01_policies": 3,
+  "I02_development_thresholds": 3,
+  "I02_evaluated2026_policies": 2,
+  "next_step": "Diagnostic support of prefix record bars versus every closed 5m bar, before any new fit; no optimized delay.",
+  "proximity20_is_only_a_diagnostic_not_a_general_prediction_constraint": true,
+  "live_feed_certified": false,
+  "production": false,
+  "R2_changed": false,
+  "push": "not_attempted_pending_direct_authorization"
+}

@@ -1,0 +1,11 @@
+{
+  "source_sha256": "86a930eac37e3d9ddb35d7dad4ae348fc29ed7a0cc53be6626551415cb4a9f1b",
+  "monthly_fits": 92,
+  "nodes": 1240,
+  "leaves": 712,
+  "queries": 4130,
+  "all_modal_optima_splits_histories_levels_captures_reconstructed": true,
+  "control_archive_exact": true,
+  "independent_optimizer": "sorted lower/upper interval endpoint counts, no RangeMaximum reuse",
+  "holdout_price_rows_read": 0
+}

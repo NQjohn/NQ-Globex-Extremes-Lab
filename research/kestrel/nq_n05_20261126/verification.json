@@ -1,0 +1,32 @@
+{
+  "all_ledger_rows": 8260,
+  "same_first_stage_raw_predictions": true,
+  "control_exact_N04_all_dates": true,
+  "support_dates_equal": true,
+  "all_labels_closed_for_both_stages": true,
+  "historical_standardized_residuals_unchanged": true,
+  "independent_scale_reconstruction": {
+    "counts": {
+      "18:00": {
+        "errors": 1897,
+        "scales_reconstructed": 1837
+      },
+      "00:00": {
+        "errors": 1897,
+        "scales_reconstructed": 1837
+      }
+    },
+    "max_scale_reconstruction_error": 1.0602629885170245e-14,
+    "method": "independent_augmented_least_squares_same_closed_inputs_no_future_scaler"
+  },
+  "R2_sha256": {
+    "kestrel_pink_rsi2m7.pine": "8103a4aa0fb58c6ad5e80950db1b2f7656ce44c51fe2627113bf0bed5bb0dec9",
+    "kestrel_pink_rsi2m7_alerts.pine": "fa6e9acff77f4a4ce763ab634d2b513ba1dae9ee248c054ea8d8776d4e984e3f",
+    "kestrel_pink_rsi2m7_mtf.pine": "1747e37554cc47f714f065cc0163c242c09e4df9787d4f5e22d946548dfff8d9"
+  },
+  "ordered_tick_aligned": true,
+  "CR_identity": true,
+  "designated_holdout_rows_read": 0,
+  "reporter_sha256": "62df62ad5179113d298bc4d4f89005db147fda7371d56595f1f570f8fba0aad9",
+  "result_sha256": "5c9fbed4f2d2bacca6bd4493414b66da8dcaa415f8a6764738c4d100fd7d9096"
+}

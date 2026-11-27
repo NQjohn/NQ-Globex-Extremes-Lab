@@ -1,0 +1,116 @@
+{
+  "18:00/conditional_minus_N04": {
+    "price": {
+      "n": 259,
+      "delta_count": -6,
+      "delta_rate": -0.023166023166023165,
+      "ci95": [
+        -0.041666666666666664,
+        -0.004182378566386014
+      ],
+      "candidate_only": 1,
+      "reference_only": 7
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": -6,
+      "delta_rate": -0.023166023166023165,
+      "ci95": [
+        -0.041666666666666664,
+        -0.004182378566386014
+      ],
+      "candidate_only": 1,
+      "reference_only": 7
+    },
+    "energy": {
+      "n": 247,
+      "mean_delta": 0.001961809180661241,
+      "ci95": [
+        -0.0017251110693607798,
+        0.00508011635758156
+      ],
+      "lower_is_better": true
+    }
+  },
+  "18:00/conditional_minus_N03path": {
+    "price": {
+      "n": 259,
+      "delta_count": -8,
+      "delta_rate": -0.03088803088803089,
+      "ci95": [
+        -0.0577091439688716,
+        -0.0039996015936255005
+      ],
+      "candidate_only": 3,
+      "reference_only": 11
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": -8,
+      "delta_rate": -0.03088803088803089,
+      "ci95": [
+        -0.0577091439688716,
+        -0.0039996015936255005
+      ],
+      "candidate_only": 3,
+      "reference_only": 11
+    }
+  },
+  "00:00/conditional_minus_N04": {
+    "price": {
+      "n": 259,
+      "delta_count": 7,
+      "delta_rate": 0.02702702702702703,
+      "ci95": [
+        0.0,
+        0.05384615384615385
+      ],
+      "candidate_only": 15,
+      "reference_only": 8
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": 5,
+      "delta_rate": 0.019305019305019305,
+      "ci95": [
+        -0.003875968992248062,
+        0.04150943396226415
+      ],
+      "candidate_only": 8,
+      "reference_only": 3
+    },
+    "energy": {
+      "n": 247,
+      "mean_delta": 0.0010151109372392028,
+      "ci95": [
+        -0.0017078679285123814,
+        0.004026083007709764
+      ],
+      "lower_is_better": true
+    }
+  },
+  "00:00/conditional_minus_N03path": {
+    "price": {
+      "n": 259,
+      "delta_count": 10,
+      "delta_rate": 0.03861003861003861,
+      "ci95": [
+        0.015209125475285171,
+        0.0625
+      ],
+      "candidate_only": 16,
+      "reference_only": 6
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": 6,
+      "delta_rate": 0.023166023166023165,
+      "ci95": [
+        0.0,
+        0.04528730703259003
+      ],
+      "candidate_only": 8,
+      "reference_only": 2
+    }
+  }
+}

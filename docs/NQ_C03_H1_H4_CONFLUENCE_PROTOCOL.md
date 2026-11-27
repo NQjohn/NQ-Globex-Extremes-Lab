@@ -1,0 +1,62 @@
+# C03 — protocole descriptif HOD/LOD, sweeps H1/H4 et open minuit
+
+26novembre2026. Priorité explicite de John : chercher des facteurs communs aux HOD/LOD, notamment passage sous/sur l’open de minuit et prises d’anciens bas/hauts H1/H4. **Protocole àrelire avant implémentation, seuils/comptages ou scores ; aucun résultat C03 calculé.** N18 est sauvegardé sans fit réel, sans gel d’exécution ni worker ;6tests synthétiques passent, dont boucle mensuelle et poison des résultats courants avec faux modèles constants. Les43évaluations de niveaux réalisées restent43.
+
+Volet supplémentaire demandé ensuite : [STDV, jambes et alignements](NQ_C03_STDV_LEGS_ADDENDUM.md). Sa formule/placement0/1attend la clarification de John ; aucun calcul STDV n’est autorisé par une supposition. Ce volet ne remplace pas les définitions H1/H4ci-dessous.
+
+## Question et antécédents
+
+Une confluence définie ci-dessous est-elle plus fréquente près des vrais extrêmes que près de points ordinaires comparables ? Combien de confluences surviennent sans extrême proche, et combien d’extrêmes sans confluence ? Une présence chez>50 % des extrêmes n’est pas une précision prédictive. «Manipulation» n’est pas une cause observée : on compte des franchissements et clôtures.
+
+Racine EXP011/012, `EXTENSION_MODELS_V7_PROTOCOL.md` et `src/features/extension_context.py::liquidity_features` : références jour/semaine/mois terminés, pas événements autour HOD/LOD sur derniers H1/H4clos. `INDICATOR_ABLATION_V4_PROTOCOL.md` et `reference_indicators.py::quant_frame` : sweep/reclaim de bandesVWAP±2SD ; Josh utilise une autre confirmation, non une preuve pour ce protocole. `MARKET_MATH_V8_PROTOCOL.md` conserve/augmente ces contextes pour prévisions fixes, pas le présent tableau événementiel. Aucune déduplication exacte trouvée dans ces implémentations.
+
+Antécédent local précis : [NQ_SWING100_CONFLUENCES_2026-11-23.md](NQ_SWING100_CONFLUENCES_2026-11-23.md), petite étude distincte de swings100pts sur30s : dépassement/réintégration d’un range glissant15min présent109/166origines correspondantes(65,7 %), contre35,6 % d’autres pivots ; rejet71,4 % contre68,6 %. Ces chiffres publiés décrivent des swings/pivots, pas les HOD/LOD ; aucune majorité transférée, aucun seuil ATR ou échantillon novembre2026 repris. Seul le rapport existant est consulté, pas ses prix.
+
+## Population, sources et horloges
+
+NQ2017–2024 uniquement, calendrier et sélection de contrat Q01 inchangés,2065dates prévues ; aucune donnée2025/2026. Vérités : HOD/LOD complets du contrat Q01, première bougie5min qui atteint chaque extrême. Toutes les dates restent au dénominateur, ycompris les101cibles Q01inconnues ; aucune vérité imputée. Égalités ultérieures séparables, mais le cas principal est la première occurrence. Les5min ne donnent pas l’heure exacte du tick.
+
+Pour reconstruire les références, uniquement le même instrument_id/contrat que la séance étudiée, dans le cache all-contracts pré2025. Même contrat de part et d’autre d’un rollover : pas de continu ajusté, soustraction intercontrats ou substitution par le contrat primaire. Les métadonnées de quarantaine Q01 restent traçables ; elles ne deviennent pas des signaux. La qualité finale du jour courant ne supprime pas rétroactivement un événement observé auparavant. Seules les vérités certifiables reçoivent une étiquette d’extrême ; source observée et certification du fournisseur restent distinctes.
+
+Ancrage **America/New_York**, session18h. H1 :18–19,19–20,etc. H4 :18–22,22–02,02–06,06–10,10–14,14–18. Respecter calendrier, pauses, DST et demi-séances ; aucun slot pendant fermeture n’est inventé. Un bucketH4peut contenir moins de4heures actives (ex.14–18avec clôture17h) : il reste ce bucket d’horloge, durée active/troncature enregistrées, disponibilité conservatrice àsa borne droite18h. Les buckets sans aucune activité prévue ne sont pas des bougies. Pas de variante d’ancrage.
+
+Àl’ouverture de chaque5min s, choisir pour chaque horizon le **dernier bucket non vide prévu par le calendrier dont borne droite<=s**, avant examen de qualité. Agréger tous ses slots actifs attendus du même contrat ; trous/doublons/hors-grille/OHLCnonfinis ou incohérents rendent ce niveau indisponible. Aucun retour àun bucket plus ancien «qui marche». Ses H/L sont ceux d’une bougie close, PAS des swing-pivots. La référence ne contient jamais la bougie du sweep. Un pivot confirmé exigerait une autre définition, non ajoutée ici.
+
+## Événements fixés et symétriques
+
+Tick0,25. Pour le côtéLOD, référence bas R du dernierH1/H4clos : tentative si clôture5min immédiatement précédente>=R et low de la bougie courante<=R−0,25. CôtéHOD : clôture précédente<=Rhaut et high>=Rhaut+0,25. La clôture précédente doit être contiguë, même contrat, connue au début du sweep ; un gap/pause sans continuité est annoté séparément, pas assimilé àun franchissement observé.
+
+Figer la référence àcette tentative. Réintégration si une clôture est strictement revenue àl’intérieur : close>R pourLOD, close<R pourHOD, **dans la bougie de sweep ou les deux5min suivantes**, donc disponibilité au plus15min après le début du sweep. Première clôture satisfaisante, sinon tentative expirée. Fin de séance ou trou de continuité annule la confirmation et la rend censurée/inconnue, pas faux échec. Au plus une tentative en cours par côté×horizon ; nouveaux franchissements ignorés tant qu’elle est en cours. Après confirmation/expiration, réarmement seulement via une nouvelle clôture précédente àl’intérieur de la référence alors applicable. Ne pas déplacer un niveau pendant une tentative.
+
+Le sweep est connu au plus tôt àla clôture de sa bougie, la confluence àla clôture de confirmation ; jamais datée rétroactivement sur sa mèche. Deux sweeps opposés dans une même5min restent ambigus quant àleur ordre. Une clôture revenue dedans confirme une réintégration, pas la séquence exacte O→H→L→C. Enregistrer ces cas sans choisir le sens gagnant.
+
+## Open minuit et confluence unique
+
+`O00_bar` = open de la5min00:00–00:05NY du contrat courant, disponibilité nominale00:05, et non prix exact reçu à00:00. L’archive ne prouve ni premier tick ni ts_recv. La dernière clôture connue à00:00 reste une autre ancre, jamais rebaptisée O00.
+
+B_LOD : low de la bougie de sweep<=O00_bar−0,25 ; B_HOD : high>=O00_bar+0,25. **O00_bar doit être disponible dès le début du sweep** : événements avant00:05 sans ce champ restent indisponibles pourB, pas remplis àl’aide du futur. Une position ex-post d’un extrême antérieur à00:05 face àO00 peut être annotée, explicitement rétrospective et hors confluence primaire.
+
+A1/A4 = sweep+réintégration H1/H4confirmés. B_sweep est attaché àla bougie de sweep de CHAQUEévénement : **C1=A1 ET B_sweep1 ; C4=A4 ET B_sweep4 ; C=C1 OU C4**. Aucune combinaison du B d’un horizon avec le sweep d’un autre. Rapporter A1/A4, B_bar(position de chaque barre, indépendante d’une tentative) et B_sweep(seulement tentatives/confirmations) avec leurs propres dénominateurs. Si confirmations simultanées, choisir H1puisH4 **parmi les seuls événements Cqualifiants**, jamais effacer un C4vrai parce qu’un A1a Bfaux/inconnu. Une seule occurrence C par côté/horloge, aucun choix selon la vérité.
+
+Logique àtrois états : un C1/C4confirmé prend la valeur de son B_sweep ; sans confirmation il est faux uniquement si les sources permettent de vérifier tous les débuts de tentative qui auraient pu confirmer àcette horloge, sinon inconnu. Cela exige les trois barres de début possibles et leurs clôtures précédentes contiguës/références valides ; le tampon d’observabilité est réinitialisé aux trous/pauses/limites de séance. C est vrai si au moins un C1/C4vrai, faux si tous deux faux, inconnu sinon. Aucun C observé n’est pas synonyme de Cabsent dans une fenêtre incomplète.
+
+Cette C ne peut pas être une information disponible pour une prévision fixe à00:00 puisqu’elle exige O00_bar connu à00:05. A1/A4déjàconfirmés peuvent être disponibles dans un snapshot18h/00h ; chaque champ portera son propre available_at. Les événements plus tardifs décrivent/reconnaissent des configurations, sans devenir des features de la prévision fixe.
+
+## Fenêtre unique et témoins
+
+Ancre d’un extrême = **clôture de sa première5min extrême**, E. Fenêtre unique de confirmation C : `[E−30min,E+30min]`, temps réel UTC, pas30barres actives. Pas d’autres fenêtres. Rapporter confirmations avant le début de la bougie extrême, dans cette bougie, après sa clôture ; aucune de ces catégories n’est àelle seule une prévision de prix publiée.
+
+Cas par séance×côté : présence d’au moins une C dans cette fenêtre. Une occurrence vraie suffit àprésence, même si le reste est incomplet ; absence seulement si toute la fenêtre prévue est vérifiable et aucun C ; sinon inconnu. Tracer troncature avant/après séance, trous et observabilité par composante ; une pause documentée n’est pas interpolée. Pour les distances de prix, choisir **la première confirmation chronologique dans la fenêtre**, tieH1puisH4parmiqualifiantsC, pas celle la plus proche du vrai prix. Prix de mèche du sweep, clôture de confirmation et référence sont trois prix distincts. Mesurer leur erreur signée/absolue face au vrai extrême, notamment<=20pts, avec n connu ; le prix d’une mèche reconnu après réintégration n’était pas publié àl’instant du sommet/creux.
+
+Témoins horaires : pour chaque cas, au plus deux points ordinaires, dans d’autres séances du **même mois/année et même weekday**, àla **même heure/minuteNY**. Choisir le plus proche antérieur et le plus proche postérieur, avec source/calendrier comparables, hors±30min de leur propre première extrême du même côté. Pas de relâchement si aucun témoin :0/1/2témoins disponibles déclarés. Aucun choix selon A/B/C. Ce matching utilise des labels rétrospectifs uniquement pour le diagnostic, jamais une règle exploitable ; répétitions de témoins tracées. Les statistiques globales ci-dessous ne sont pas estimées depuis ce sous-échantillon cas-témoins.
+
+La prévalence de base du tableau d’enrichissement utilisera les mêmes horloges où C et vérité sont tous deux vérifiables ; celle de toutes les horloges àvérité connue sera également conservée, avec effectifs/inconnues. Les timestamps/identités des buckets de référence indisponibles, troncatures et nombres de slots non observables seront tracés dans les fenêtres. Les snapshots18/00porteront uniquement les événements déjàconfirmés dans le préfixe de la séance courante et les références closes connues, pas des événements futurs ni un O00inventé.
+
+## Deux tableaux obligatoires et descriptions
+
+1. **Par extrême/journée**, séparémentHOD/LOD et années/cohortes : toutes dates, cibles connues/inconnues, source vérifiable/inconnue, C présente/absente/indéterminée ; mêmes comptes A1/A4/B ; fréquence opérationnelle des extrêmes vérifiés avecC/toutes dates et fréquence conditionnelle avec effectif. Comparer aux points témoins et donner les cas sans témoin. Ne pas annoncer une majorité si elle n’apparaît pas.
+2. **Toutes les opportunités5min**, par côté : Cprésente/absente/inconnue × horloge à±30min d’un extrême/point ordinaire/vérité inconnue. Donner TP/FP/FN/TNdes cases vérifiables, prévalence de base des horloges proches d’extrêmes, proportion TP/(TP+FP), spécificité et enrichissement sur la base, avec effectifs. Les inconnues ne sont pas affirmées fauxpositifs ; donner aussi succès vérifiés/toutes occurrences comme mesure conservatrice. Comptes de tentatives nonréintégrées, expirées et censurées séparés. Il s’agit de proximité rétrospective, pas de winrate de trade ni de prédiction intraday validée.
+
+Déplacements : profondeur du dépassement en points, distance signée àO00, D20connu au sweep si disponible (sinon normalisation inconnue, pas retrait), délai jusqu’àconfirmation, minutes depuis disponibilitéO00 et nombre de clôtures consécutives du côté balayé avant le sweep. Distributions descriptives, pas de seuils appris. Tous les calculs H/L sont symétriques. La présence dans une fenêtre n’exige pas être à±20pts : ces deux diagnostics restent séparés.
+
+CI descriptifs par bootstrap circulaire de blocs4semaines,2000tirages,seed26011, journées et leurs deux côtés/opportunités rééchantillonnés ensemble ; pas des milliers de bougies indépendantes. Présenter2017–2020,2021–2023,2024réutilisé séparément, sans choisir la meilleure année. Aucun score calculé avant revue de ce texte, aucune grille de seuils, combinaison opportuniste, fit, ordre de trading, activation R2 ou nouveau2026.

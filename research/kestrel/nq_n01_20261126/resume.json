@@ -1,0 +1,17 @@
+{
+  "status": "Lot N01/N02 complete;50pct objective not achieved; continue research",
+  "report": "docs/NQ_N01_N02_RESULTS.md",
+  "branch": "codex/research-extremes-nq-gc",
+  "protocols": ["docs/NQ_N01_PROTOCOL.md", "docs/NQ_N02_PROTOCOL.md"],
+  "commands": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n01_n02",
+    "rtk proxy python -X utf8 -B scripts/check_project.py"
+  ],
+  "full_replay": "In a clean clone with identical licensed local inputs: nq_n01 --prepare; --select; freeze; --evaluate; then nq_n02 similarly. Existing outputs refuse overwrite.",
+  "pending_worker": false,
+  "next": "Review pilot feedback and preregister N03 midpoint/log-range regularized paired-residual hypothesis; no new parameter grid or holdout consumption",
+  "data_quality_pending": ["70historical holiday exceptions", "Three pre18h source bars ending exactly18h outside usual break", "Actual live receipt availability versus inferred bar_end", "Final holdout prior-access inventory"],
+  "must_preserve": ["R2 and alerts", "Existing negative studies", "NQ2025+designated holdout", "Production zone caps"],
+  "must_not_resume": ["GC studies", "Recognition08h", "Kestrel inputs"]
+}

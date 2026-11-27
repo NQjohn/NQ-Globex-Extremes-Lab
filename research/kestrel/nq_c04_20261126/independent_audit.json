@@ -1,0 +1,12 @@
+{
+  "status": "PASS_batch_reconstruction_local_source_not_supplier_certification",
+  "prefix_snapshots": 2065,
+  "decisions": 4130,
+  "level_rows": 6195,
+  "all_baselines_exact": true,
+  "all_pivots_and_selected_levels_reconstructed": true,
+  "all_capture_flags_checked": true,
+  "no2025plus_read": true,
+  "source_hash": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "code_hash": "1d9710b34b749d4ed748daa4e112888796776ebee2df28b929f2a0fa5b72ad62"
+}

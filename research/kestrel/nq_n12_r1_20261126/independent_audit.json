@@ -1,0 +1,14 @@
+{
+  "source_sha256": "2f1db8954247c361b463c2f92de88de3ac804c96a59cc84245eb848b03565edc",
+  "contexts": 2065,
+  "outputs": 4130,
+  "active_outputs": 3942,
+  "terminal_labels": 1944,
+  "rejected_terminal_grids": 0,
+  "outside_active_bars_excluded": 68,
+  "max_posterior_weight_error": 2.220446049250313e-16,
+  "max_mass_error": 3.3306690738754696e-16,
+  "all_sources_donors_paths_levels_captures_reconstructed": true,
+  "shared_components": "Q01 cases/calendar and exact rectangle solver; independent source grid, Y/Q, posterior via scipy logpdf and bridge reconstruction",
+  "holdout_price_rows_read": 0
+}

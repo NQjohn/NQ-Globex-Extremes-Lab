@@ -1,0 +1,15 @@
+{
+  "status": "PASS_local_source_and_chronology_not_supplier_or_live_certification",
+  "source_days": 2479,
+  "feature_rows_reconstructed": 91512,
+  "clock_snapshots_reconstructed": 2454,
+  "all_monthly_pools_verified": 108,
+  "selected_bundle_refits": 11,
+  "max_replayed_score_difference": 0.0,
+  "fit_algorithm_shared_in_replays": true,
+  "all2026scores_replayed": true,
+  "signals2026": 559,
+  "all_caps_and_emission_hashes_verified": true,
+  "all_fits_and_calibrations_exclude2026_labels": true,
+  "audit_sha256": "8f823afa9ca7289e69a80e34cc00c81354d1a3712224b0f1d463bbf766b959de"
+}

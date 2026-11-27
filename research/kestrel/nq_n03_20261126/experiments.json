@@ -1,0 +1,61 @@
+{
+  "status": "closed_frozen_family_no_retuning",
+  "local_cumulative_comparisons": 18,
+  "parallel_lots_reviewed": 55,
+  "trials": [
+    {
+      "clock": "18:00",
+      "method": "ridge_point",
+      "selected": false,
+      "validation_strict": 27,
+      "evaluation2024_strict": 4,
+      "evaluation2024_price": 4,
+      "n2024": 259
+    },
+    {
+      "clock": "18:00",
+      "method": "ridge_residual",
+      "selected": false,
+      "validation_strict": 26,
+      "evaluation2024_strict": 7,
+      "evaluation2024_price": 7,
+      "n2024": 259
+    },
+    {
+      "clock": "18:00",
+      "method": "ridge_path_residual",
+      "selected": true,
+      "validation_strict": 33,
+      "evaluation2024_strict": 11,
+      "evaluation2024_price": 11,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "ridge_point",
+      "selected": false,
+      "validation_strict": 21,
+      "evaluation2024_strict": 4,
+      "evaluation2024_price": 4,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "ridge_residual",
+      "selected": true,
+      "validation_strict": 24,
+      "evaluation2024_strict": 4,
+      "evaluation2024_price": 6,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "ridge_path_residual",
+      "selected": false,
+      "validation_strict": 23,
+      "evaluation2024_strict": 4,
+      "evaluation2024_price": 8,
+      "n2024": 259
+    }
+  ]
+}

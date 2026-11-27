@@ -1,0 +1,14 @@
+{
+  "status": "private_source_cache_no_scores",
+  "cache_sha256": "3ebaa7292d8c6f3586491b9e5de89b3b62cecbd3c3b8b083abfe1231cbd82abc",
+  "source_sha256": "f76cb2c5a1c9e4034fc1c8a1f23a490cc8a41c244d298bc2483a091fa8b924b0",
+  "source_rowgroups_read": 102,
+  "source_rows_read": 8652792,
+  "selected_second_rows": 8108278,
+  "minute_rows": 212223,
+  "first": "2026-01-01 23:00:00+00:00",
+  "last": "2026-08-06 20:59:00+00:00",
+  "selected_contracts_only": true,
+  "no_gap_fills": true,
+  "availability": "minute_end_assumption_not_received_at"
+}

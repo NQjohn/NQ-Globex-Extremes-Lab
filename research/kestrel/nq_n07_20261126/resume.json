@@ -1,0 +1,38 @@
+{
+  "status": "N07 complete; selected midnight forest5/259 full-price captures;50pct not demonstrated",
+  "report": "docs/NQ_N07_RESULTS.md",
+  "protocol": "docs/NQ_N07_PROTOCOL.md",
+  "primary": "full_Globex_price_joint_all_scheduled_sessions",
+  "choices": {
+    "00:00": "leaf_forest"
+  },
+  "clock18_preserved_no_new18_variant": true,
+  "local_distinct_level_comparisons_cumulative": 28,
+  "new_methods": 2,
+  "pending_worker": false,
+  "designated_holdout_opened": false,
+  "R2_changed": false,
+  "production": false,
+  "next": "Audit calendar-information hypothesis and lab antecedents with point-in-time availability; no N07 hyperparameter or candidate grid, no old C01 confidence reuse",
+  "reproduction": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02 research.kestrel.test_nq_n03 research.kestrel.test_nq_n04 research.kestrel.test_nq_calibration_c01 research.kestrel.test_nq_n05 research.kestrel.test_nq_n06 research.kestrel.test_nq_n07",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n07",
+    "rtk proxy python -X utf8 -B -m research.kestrel.complete_nq_n07"
+  ],
+  "full_replay": "Clean licensed checkout: nq_n07 prepare; select; freeze choice; evaluate; report_nq_n07; report_nq_n07_timing once; complete_nq_n07. Existing JSON outputs refuse overwrite.",
+  "preserve": [
+    "R2 and alerts",
+    "N01-N06 sources and negative archives",
+    "18h historical protocols",
+    "NQ2025+ designated holdout",
+    "production caps",
+    "parallel lab files"
+  ],
+  "limitations": [
+    "2017-2024 repeatedly reused development",
+    "70 uncertified calendar exceptions",
+    "actual receipt latency not measured",
+    "designated holdout access scope to audit",
+    "candidate optimization approximate and kernel masses uncalibrated"
+  ]
+}

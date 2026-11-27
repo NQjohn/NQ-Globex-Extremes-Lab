@@ -1,0 +1,18 @@
+{
+  "status": "closed_failed_anticipation_gate",
+  "n": 775,
+  "joint_full": {
+    "M": 74,
+    "U": 20
+  },
+  "joint_strict1m": {
+    "M": 18,
+    "U": 20
+  },
+  "audit": "PASS",
+  "active_workers": [],
+  "no2026_model_evaluation": true,
+  "report": "docs/NQ_I08_CLOSEOUT.md",
+  "next": "I09 asynchronous clocks and future objective; protocol only",
+  "push_not_attempted": true
+}

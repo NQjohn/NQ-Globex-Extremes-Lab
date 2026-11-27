@@ -1,0 +1,36 @@
+{
+  "source_sha256": "2ce86d46139f3b1c5edb06d0ba5ffff3dd1e37584fa63dbc24a2aae9b026bb39",
+  "cases_sha256": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+  "protocol_sha256": "3d5434a7dcb2307c1c56344b35fac197dfbfa34ed3e4a1eea3d0a429f0e8519e",
+  "price_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "calendar_sha256": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+  "residual_audit": [
+    {
+      "clock": "18:00",
+      "features": "base",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "18:00",
+      "features": "path",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "00:00",
+      "features": "base",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "00:00",
+      "features": "path",
+      "residual_count": 1897,
+      "all_prequential": true
+    }
+  ],
+  "sessions": 2065,
+  "attempts_cumulative": 18,
+  "designated_holdout_rows_read": 0
+}

@@ -1,0 +1,25 @@
+{
+  "local_distinct_level_comparisons_cumulative": 28,
+  "new_methods": 2,
+  "clock": "00:00",
+  "no_18h_variants": true,
+  "closed_no_retuning": true,
+  "trials": [
+    {
+      "method": "uniform",
+      "selected": false,
+      "validation_price": 36,
+      "reused2024_price": 5,
+      "reused2024_strict": 2,
+      "n2024": 259
+    },
+    {
+      "method": "leaf_forest",
+      "selected": true,
+      "validation_price": 41,
+      "reused2024_price": 5,
+      "reused2024_strict": 1,
+      "n2024": 259
+    }
+  ]
+}

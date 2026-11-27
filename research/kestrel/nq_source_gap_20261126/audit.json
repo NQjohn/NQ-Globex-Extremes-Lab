@@ -1,0 +1,40 @@
+{
+  "status": "bounded_existing_source_audit_no_price_decode",
+  "candidate_hypothesis": "genuine prepublication NQ directional trade/quote information to test center direction, not candle-volume proxy",
+  "current_NQ_raw_schema": [
+    "ts_event",
+    "rtype",
+    "publisher_id",
+    "instrument_id",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "symbol"
+  ],
+  "raw_rows_footer_only": 142610981,
+  "required_trade_event_fields": [
+    "price",
+    "size",
+    "side",
+    "action",
+    "ts_recv"
+  ],
+  "missing_required_fields": [
+    "price",
+    "size",
+    "side",
+    "action",
+    "ts_recv"
+  ],
+  "existing_inventory_raw_event_candidates": [],
+  "existing_inventory_parquet_schemas_checked": 455,
+  "inventory_sha256": "c8d4a6325aa34e3982bf6d121ba8243d039c873227dadcb425a89021232fd86e",
+  "tick_inventory_sha256": "301a8e09fe3f618cb704acaebadffd16932185635ab396cbf604dd9d5f272f18",
+  "cache_source_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "holdout_price_rows_read": 0,
+  "source_acquisition_attempted": false,
+  "claim_limit": "No adequate events established in inspected local source and bounded prior inventory; not proof of absence in every drive/account/archive",
+  "new_predictive_models": 0
+}

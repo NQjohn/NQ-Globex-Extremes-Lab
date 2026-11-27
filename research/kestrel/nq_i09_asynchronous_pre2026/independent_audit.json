@@ -1,0 +1,11 @@
+{
+  "status": "PASS_clock_quantiles_pools_counts_payloads_and_shared_emission_replay",
+  "cases": 1034,
+  "months": 48,
+  "forecast_rows": 2068,
+  "clock_formula_independent": true,
+  "modal_optimum_not_independently_resolved": true,
+  "emission_code_shared": true,
+  "minute_certification_reused_I07": true,
+  "no2026": true
+}

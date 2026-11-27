@@ -1,0 +1,146 @@
+{
+  "18:00/weekday_minus_blank": {
+    "price": {
+      "n": 259,
+      "delta_count": -5,
+      "delta_rate": -0.019305019305019305,
+      "ci95": [
+        -0.03906632965686274,
+        0.0
+      ],
+      "candidate_only": 2,
+      "reference_only": 7
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": -5,
+      "delta_rate": -0.019305019305019305,
+      "ci95": [
+        -0.03906632965686274,
+        0.0
+      ],
+      "candidate_only": 2,
+      "reference_only": 7
+    }
+  },
+  "18:00/blank_minus_control": {
+    "price": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    }
+  },
+  "18:00/weekday_minus_control": {
+    "price": {
+      "n": 259,
+      "delta_count": -5,
+      "delta_rate": -0.019305019305019305,
+      "ci95": [
+        -0.03906632965686274,
+        0.0
+      ],
+      "candidate_only": 2,
+      "reference_only": 7
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": -5,
+      "delta_rate": -0.019305019305019305,
+      "ci95": [
+        -0.03906632965686274,
+        0.0
+      ],
+      "candidate_only": 2,
+      "reference_only": 7
+    }
+  },
+  "00:00/weekday_minus_blank": {
+    "price": {
+      "n": 259,
+      "delta_count": -2,
+      "delta_rate": -0.007722007722007722,
+      "ci95": [
+        -0.030418250950570342,
+        0.01509433962264151
+      ],
+      "candidate_only": 7,
+      "reference_only": 9
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.015748031496062992,
+        0.01568627450980392
+      ],
+      "candidate_only": 3,
+      "reference_only": 3
+    }
+  },
+  "00:00/blank_minus_control": {
+    "price": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    }
+  },
+  "00:00/weekday_minus_control": {
+    "price": {
+      "n": 259,
+      "delta_count": -2,
+      "delta_rate": -0.007722007722007722,
+      "ci95": [
+        -0.030418250950570342,
+        0.01509433962264151
+      ],
+      "candidate_only": 7,
+      "reference_only": 9
+    },
+    "strict": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.015748031496062992,
+        0.01568627450980392
+      ],
+      "candidate_only": 3,
+      "reference_only": 3
+    }
+  }
+}

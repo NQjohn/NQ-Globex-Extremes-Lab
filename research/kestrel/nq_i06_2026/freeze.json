@@ -1,0 +1,22 @@
+{
+  "status": "before_first_continuation_fit",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i06.py": "295881fd69af9fb642164ebdbd9ab40a49d406b632bad5cb4cc1b4ae9d902099",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i06_labels.py": "cc38ee670c6462d387fbf241a0263cc538faec3b5ce5da4b7b292a0835332eb0",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i06_policy.py": "5e9e093e19bf3dbf5d4f3fee324d8a79f7973f2ed45ec85d90c4d19acec452d0",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i06.py": "f058cacc3570819049a8bf19f3ab257ca70b2e7ac7f9e47f2210056c148411f6",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05.py": "254b5df8155a194778693a05466242de830018946fb97cd91a8be34eac40a39f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02.py": "93ec66c87541aa811e11efc36b06f55c84b4c081a95503c12ecfdd853a9625aa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_model.py": "6a32122c07e6b8bb450be3f568e9c6d23204ca891cb887a28651b32560adc27d",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I06_CONTINUATION_POLICY_PROPOSAL.md": "1162dd977c00e63f780af49bb1027e43add1ccd4f2008ebb14da6457cbe8c902",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I06_EXECUTION_CLARIFICATIONS.md": "ed7bf60e699a753abb80ab1738cec5d6362ba7e9c26b56494d3eabbc974f6b64",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\prepare_manifest.json": "f6eacf66932abd185882e8d31cd8e7ba969c4e4faaafff9458740ebd33316001",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\prequential_scores.json": "fffa1222adfc6ea217398903bf0fdfb5a266b5c3e335ce279d4d15bea8d03104",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\final_models.json": "4f21ec9a9196cf824fe80ab7c28ec25df57ecf2b77fa38c45163620f93b301cb",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\scored2026.json": "430402b2c3ca9da869fbef11f0db34edb605465c3fd6152e96aa226c865daef1"
+  },
+  "registered_at": "2026-11-26T21:45:09.298640+00:00",
+  "improvements": 2,
+  "policy_evaluated": "pi2_only_no_stage_selection",
+  "final_cutoff": 1767243600.0
+}

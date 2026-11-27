@@ -1,0 +1,25 @@
+{
+  "annual_requested": 8,
+  "annual_acquired": 8,
+  "years_parsed": {
+    "2017": 52,
+    "2018": 53,
+    "2019": 52,
+    "2020": 52,
+    "2021": 52,
+    "2022": 52,
+    "2023": 52,
+    "2024": 53
+  },
+  "reports_inventoried": 418,
+  "fully_PIT_admissible": 0,
+  "not_demonstrated": 418,
+  "documents_requested": 6,
+  "documents_acquired": 6,
+  "weekly_requested": 16,
+  "weekly_acquired": 16,
+  "weekly_compared": 16,
+  "schema_errors": [],
+  "no_NQ_price_join": true,
+  "no_feature_fit_or_score": true
+}

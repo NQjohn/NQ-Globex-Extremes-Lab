@@ -1,0 +1,19 @@
+{
+  "registered_at": "2026-11-26T19:15:15.491133+00:00",
+  "status": "before_C03_real_event_counts",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03.py": "2c0334ed7cf62f2abc68ab25ecc361d1c4d1c81a8968782554a7d75df8e240b3",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_events.py": "fe7c3c25c3b80bbe3e2ae93af2e0156f7fd9abf67df6a62343164cd8706bd735",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_source.py": "72a38020798163575be6800fdbbdf4f06a0b79f55834000d48c1533246cb08d3",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\c03_pilot_acceptance.json": "7f1c086eb4a2e4fa927c4908978fd4dbeaa44cd5dda50d492b4bc0f738edf604",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_C03_H1_H4_CONFLUENCE_PROTOCOL.md": "31e77b2b75b180275bf52a9619ea1e5012bada1112dc3de4750dc8a3433bb471",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2017_2024.parquet": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+    "D:\\Projets\\nq_globex_extreme_lab\\configs\\cme_nq_calendar_2017_2024_v2.csv": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\manifest.json": "f3a0062f16bdac856120f50eda93f8b5b0630e7395c2019a3cc3d9408ab3845f"
+  },
+  "source_acceptance_cases_from": "D:/Projets/nq_globex_extreme_lab/research/pilot_c03_review_cases.json",
+  "new_level_models": 0,
+  "completed_level_evaluations": 43,
+  "N18": "paused; no real fit/score/worker",
+  "STDV": "pending user convention; not executed"
+}

@@ -10,3 +10,6 @@ data/processed/*
 *.pkl
 *.joblib
 logs/*.log
+
+# Private imported research inputs, model states and per-signal ledgers.
+/data/databento/

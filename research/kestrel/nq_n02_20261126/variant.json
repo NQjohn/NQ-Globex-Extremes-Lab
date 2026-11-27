@@ -1,0 +1,11 @@
+{
+  "wrapper_sha256": "755b213ddca0b1755640d6ea9709915928b4f78b6dce1a148f74527e8216ddfd",
+  "core_sha256": "adc58dc89a120f02b8a69161b90a4e96ca5be36f10e05c064def6dbd94ab578a",
+  "protocol_sha256": "b9ec2b53fa04ffa7cf31d2272f8708c5b0d68e84a553b934aeaf220dbf5d4b32",
+  "methods": [
+    "kde_global",
+    "kde_context"
+  ],
+  "designated_holdout_rows_read": 0,
+  "signal_files_read": 0
+}

@@ -1,0 +1,19 @@
+{
+  "status": "before_I02_source_build_no_fit",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_build.py": "c0793a0f0e15337cd5ea8bad8c2d20d58ba5c4a6b0002b7045174c46cec2f096",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_features.py": "dea6b30aa1b42a9b4aa609e60fa7822cd942ff89e333907efa33fedc6158e583",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i02_features.py": "a124188996ab7e7065b4cfcf81148ca4f254321cd773c86c071ad926fc222261",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_source.py": "72a38020798163575be6800fdbbdf4f06a0b79f55834000d48c1533246cb08d3",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_events.py": "fe7c3c25c3b80bbe3e2ae93af2e0156f7fd9abf67df6a62343164cd8706bd735",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i01_policy.py": "b7c4ebe3e71160d55127c7994c99df94f3182ed60be171a9fd596c5add9f9efc",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I02_TEMPORAL_SELECTION_PROPOSAL.md": "4647e4f9ce76f47c994154271b0abf72e48b56bad877fca262dc5afa912d75f2",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2017_2024.parquet": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2025_2026_user_authorized.parquet": "232dca05f7fa10656d72992d2b8c260ac4a3c3594799f98e176659f5c47fb3c5",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\data_audit.json": "820609231e3308173167bc11f9ffd1a376f16c4ad4b37203d222cdfacd1edb5d"
+  },
+  "registered_at": "2026-11-26T20:32:40.550054+00:00",
+  "feature_count": 9,
+  "labels_never_in_predictive_interface": true
+}

@@ -1,0 +1,20 @@
+{
+  "stage": 1,
+  "months": 72,
+  "days": 1552,
+  "no2026_labels": true,
+  "training_sha256": "910bbc0e15c12e358f704fa598529bb6c9e1cd9796124279319e2814e21903b3",
+  "scores_sha256": "f0e71e637a43d0e37180cbb1fdc4c08cbc27159fdbe81d1cf3925477fa42dc31",
+  "final_sha256": "865ad8e02dafcd29ba1128e868cc859524406f4408592cb22d221a2087599a92",
+  "freeze_sha256": "9d8900f536820e3a24b4a2c4718bc5ce4e0b3b3e7c34d4b38bc11f13d0ab2b90",
+  "ready": {
+    "H": {
+      "base": true,
+      "calibration": true
+    },
+    "L": {
+      "base": true,
+      "calibration": true
+    }
+  }
+}

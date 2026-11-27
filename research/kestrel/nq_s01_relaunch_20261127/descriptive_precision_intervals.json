@@ -1,0 +1,13 @@
+{
+  "method": "Wilson95_descriptive_signals_not_independent_prospective_proof",
+  "intervals": {
+    "G": [
+      0.011165776841333588,
+      0.07115721207839866
+    ],
+    "V": [
+      0.017310567031640967,
+      0.2014712314415458
+    ]
+  }
+}

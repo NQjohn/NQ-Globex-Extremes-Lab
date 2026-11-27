@@ -1,0 +1,39 @@
+{
+  "active_objective": "NQ only; fixed18h/00h independent daily HOD+LOD levels; epsilon20 each; target50pct joint all eligible sessions",
+  "scope_correction_verified": "Human instruction in pilot chat01a217c6-7d53-7e12-8cfb-c975361112d1",
+  "GC_and_late_recognition_stopped": true,
+  "Kestrel_inputs_excluded": true,
+  "primary_comparisons": 12,
+  "families": [
+    {
+      "id": "N01",
+      "hypothesis": "Exact joint rectangle placement and observable price context improve over marginal median levels",
+      "protocol": "docs/NQ_N01_PROTOCOL.md",
+      "methods": ["median", "joint_global", "joint_context", "joint_kernel"],
+      "clocks": ["18:00", "00:00"],
+      "source_freeze": "d18eb40; epoch unit fix8ffc775 before any selection",
+      "selection_freeze": "15c2ac8",
+      "decision": "No stable improvement; validation-selected joint_kernel falls to2/259and3/259anticipated joint hits on2024",
+      "negative_results_preserved": true
+    },
+    {
+      "id": "N02",
+      "hypothesis": "Joint density smoothing reduces selection of accidental sparse historical clusters",
+      "protocol": "docs/NQ_N02_PROTOCOL.md",
+      "methods": ["kde_global", "kde_context"],
+      "clocks": ["18:00", "00:00"],
+      "source_freeze": "a005516",
+      "selection_freeze": "f1a2d44",
+      "decision": "Selected18h=10/259versus baseline9/259; selected00h=4/259predictive. No demonstrated gain near50pct",
+      "negative_results_preserved": true
+    }
+  ],
+  "technical_invalid_run": "invalid_calendar_units: archived pandasus/ns conversion error, not a model performance trial",
+  "data_status": "All2017-2024 reused development.1977known targets/2065scheduled;70uncertified exception windows remain failures",
+  "designated_final_holdout_consumed": false,
+  "global_2025plus_intact_certified": false,
+  "next_recommended_family": "N03: regularized conditional midpoint/log-positive-range model with paired leave-one-out residuals and a bounded preregistered ablation",
+  "R2_changed": false,
+  "production_activation": false,
+  "research_complete": false
+}

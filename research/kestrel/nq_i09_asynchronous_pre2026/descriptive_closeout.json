@@ -1,0 +1,184 @@
+{
+  "n": 775,
+  "known_targets": 749,
+  "unknown_targets": 26,
+  "minute_certified": 682,
+  "methods": {
+    "C": {
+      "sides": {
+        "H": {
+          "signals": 698,
+          "hit_full": 137,
+          "strict1m": 96,
+          "conditional_full": 0.19627507163323782,
+          "conditional_strict": 0.13753581661891118,
+          "absolute_error_points": {
+            "n": 682,
+            "median": 63.5,
+            "mean": 81.52602639296188
+          },
+          "signed_error_points": {
+            "n": 682,
+            "median": 4.875,
+            "mean": -11.504765395894427
+          },
+          "missing_error_targets": 16,
+          "current_distance_points": {
+            "n": 698,
+            "median": 111.5,
+            "mean": 129.7919054441261
+          },
+          "minutes_to_close": {
+            "n": 698,
+            "median": 721.0,
+            "mean": 709.538681948424
+          },
+          "past_capture_delay_minutes": {
+            "n": 41,
+            "median": 473.0,
+            "mean": 400.2682926829268
+          },
+          "future_capture_lead_minutes": {
+            "n": 96,
+            "median": 379.5,
+            "mean": 401.1770833333333
+          }
+        },
+        "L": {
+          "signals": 703,
+          "hit_full": 203,
+          "strict1m": 107,
+          "conditional_full": 0.2887624466571835,
+          "conditional_strict": 0.15220483641536273,
+          "absolute_error_points": {
+            "n": 687,
+            "median": 52.5,
+            "mean": 93.27838427947599
+          },
+          "signed_error_points": {
+            "n": 687,
+            "median": 37.25,
+            "mean": 74.64883551673945
+          },
+          "missing_error_targets": 16,
+          "current_distance_points": {
+            "n": 703,
+            "median": 60.5,
+            "mean": 77.75853485064012
+          },
+          "minutes_to_close": {
+            "n": 703,
+            "median": 806.0,
+            "mean": 845.7439544807966
+          },
+          "past_capture_delay_minutes": {
+            "n": 96,
+            "median": 407.0,
+            "mean": 368.25
+          },
+          "future_capture_lead_minutes": {
+            "n": 107,
+            "median": 372.0,
+            "mean": 381.39252336448595
+          }
+        }
+      },
+      "joint_timing_decomposition": {
+        "both_past": 0,
+        "mixed": 19,
+        "both_future": 23,
+        "uncertified": 0
+      },
+      "days_with_any_signal": 703,
+      "days_with_both_signals": 698
+    },
+    "F": {
+      "sides": {
+        "H": {
+          "signals": 698,
+          "hit_full": 163,
+          "strict1m": 118,
+          "conditional_full": 0.2335243553008596,
+          "conditional_strict": 0.16905444126074498,
+          "absolute_error_points": {
+            "n": 682,
+            "median": 50.25,
+            "mean": 75.26063049853373
+          },
+          "signed_error_points": {
+            "n": 682,
+            "median": -17.875,
+            "mean": -38.16458944281525
+          },
+          "missing_error_targets": 16,
+          "current_distance_points": {
+            "n": 698,
+            "median": 82.0,
+            "mean": 103.1343123209169
+          },
+          "minutes_to_close": {
+            "n": 698,
+            "median": 721.0,
+            "mean": 709.538681948424
+          },
+          "past_capture_delay_minutes": {
+            "n": 45,
+            "median": 473.0,
+            "mean": 382.9555555555556
+          },
+          "future_capture_lead_minutes": {
+            "n": 118,
+            "median": 369.5,
+            "mean": 405.0
+          }
+        },
+        "L": {
+          "signals": 703,
+          "hit_full": 148,
+          "strict1m": 112,
+          "conditional_full": 0.21052631578947367,
+          "conditional_strict": 0.1593172119487909,
+          "absolute_error_points": {
+            "n": 687,
+            "median": 51.75,
+            "mean": 86.6098981077147
+          },
+          "signed_error_points": {
+            "n": 687,
+            "median": 16.0,
+            "mean": 54.3646288209607
+          },
+          "missing_error_targets": 16,
+          "current_distance_points": {
+            "n": 703,
+            "median": 89.25,
+            "mean": 97.90398293029872
+          },
+          "minutes_to_close": {
+            "n": 703,
+            "median": 806.0,
+            "mean": 845.7439544807966
+          },
+          "past_capture_delay_minutes": {
+            "n": 36,
+            "median": 361.0,
+            "mean": 326.5
+          },
+          "future_capture_lead_minutes": {
+            "n": 112,
+            "median": 403.5,
+            "mean": 423.7857142857143
+          }
+        }
+      },
+      "joint_timing_decomposition": {
+        "both_past": 0,
+        "mixed": 8,
+        "both_future": 27,
+        "uncertified": 0
+      },
+      "days_with_any_signal": 703,
+      "days_with_both_signals": 698
+    }
+  }
+}

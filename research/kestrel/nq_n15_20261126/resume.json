@@ -1,0 +1,11 @@
+{
+  "status": "N15 bounded negative completed; no retuning",
+  "selection": "extension_sum selected before2024 aggregation on2021\u201323 future-side sum",
+  "evaluation": "70/259=27.03%future union vs78/259=30.12%N14; paired CI includes0",
+  "full_joint": "7/259=2.70%",
+  "report": "docs/NQ_N15_RESULTS.md",
+  "attempts_cumulative": 41,
+  "holdout": "No2025plus read inN15;2026 consumed separately by authorizedN14 test",
+  "next": "Keep N14 frozen and do not promote N15. Changing payoff alone did not improve future union in reused2024. A further family needs a separate predictive-information/distribution hypothesis, not retuning this indicator or rescoring2026.",
+  "push": "pending explicit human authorization after automatic approval rejection"
+}

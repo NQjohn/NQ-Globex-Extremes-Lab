@@ -1,0 +1,1186 @@
+{
+  "status": "adaptive_reused2024_not_confirmation",
+  "choice": "projection",
+  "results": {
+    "baseline": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 9,
+        "rate": 0.03474903474903475,
+        "ci95": [
+          0.015502379455867828,
+          0.05426356589147287
+        ]
+      },
+      "strict_joint": {
+        "count": 4,
+        "rate": 0.015444015444015444,
+        "ci95": [
+          0.0037735849056603774,
+          0.031007751937984496
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 9,
+        "rate": 0.03474903474903475,
+        "ci95": [
+          0.015502379455867828,
+          0.05426356589147287
+        ]
+      },
+      "future_joint": {
+        "count": 4,
+        "rate": 0.015444015444015444,
+        "ci95": [
+          0.0037735849056603774,
+          0.031007751937984496
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.03488372093023256,
+      "conditional_predictive_joint": 0.015503875968992248,
+      "H": {
+        "captures": 72,
+        "price_capture_rate": 0.277992277992278,
+        "anticipated_captures": 45,
+        "future_level_contacts": 174,
+        "future_zone_contacts": 199,
+        "error_n": 247,
+        "error_quantiles": [
+          0.25,
+          19.75,
+          53.0,
+          121.75,
+          238.35000000000002,
+          488.5
+        ]
+      },
+      "L": {
+        "captures": 73,
+        "price_capture_rate": 0.28185328185328185,
+        "anticipated_captures": 37,
+        "future_level_contacts": 163,
+        "future_zone_contacts": 186,
+        "error_n": 247,
+        "error_quantiles": [
+          0.75,
+          20.0,
+          56.5,
+          121.0,
+          277.25,
+          875.0
+        ]
+      },
+      "captures": {
+        "H": {
+          "count": 72,
+          "rate": 0.277992277992278,
+          "ci95": [
+            0.22924297740095947,
+            0.32954545454545453
+          ]
+        },
+        "L": {
+          "count": 73,
+          "rate": 0.28185328185328185,
+          "ci95": [
+            0.23921138973517694,
+            0.3230798479087452
+          ]
+        },
+        "joint": {
+          "count": 9,
+          "rate": 0.03474903474903475,
+          "ci95": [
+            0.015502379455867828,
+            0.05426356589147287
+          ]
+        },
+        "union": {
+          "count": 136,
+          "rate": 0.525096525096525,
+          "ci95": [
+            0.46874384842519684,
+            0.5795509816059428
+          ]
+        },
+        "future_H": {
+          "count": 45,
+          "rate": 0.17374517374517376,
+          "ci95": [
+            0.12878787878787878,
+            0.22054226722079753
+          ]
+        },
+        "future_L": {
+          "count": 37,
+          "rate": 0.14285714285714285,
+          "ci95": [
+            0.10935380329457364,
+            0.17624521072796934
+          ]
+        },
+        "future_sum": {
+          "count": 82,
+          "rate": 0.3166023166023166,
+          "ci95": [
+            0.2625482625482625,
+            0.3711075939894635
+          ]
+        },
+        "future_union": {
+          "count": 78,
+          "rate": 0.30115830115830117,
+          "ci95": [
+            0.24803149606299213,
+            0.35135663006756757
+          ]
+        },
+        "strict_joint": {
+          "count": 4,
+          "rate": 0.015444015444015444,
+          "ci95": [
+            0.0037735849056603774,
+            0.031007751937984496
+          ]
+        },
+        "past_only": {
+          "count": 58,
+          "rate": 0.22393822393822393,
+          "ci95": [
+            0.17869030130199332,
+            0.27200933852140075
+          ]
+        },
+        "mixed": {
+          "count": 5,
+          "rate": 0.019305019305019305,
+          "ci95": [
+            0.0039058700145914397,
+            0.03787878787878788
+          ]
+        },
+        "boundary_capture": {
+          "count": 0,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "errors": {
+        "H": {
+          "n": 247,
+          "MAE": 87.93522267206478,
+          "signed_mean": -68.29757085020243
+        },
+        "L": {
+          "n": 247,
+          "MAE": 101.71052631578948,
+          "signed_mean": 80.37044534412955
+        }
+      },
+      "selected_sides": {
+        "0": 259,
+        "1": 0,
+        "2": 0
+      },
+      "changed_sides": {
+        "0": 259,
+        "1": 0,
+        "2": 0
+      },
+      "invalid_common_fallback": 0
+    },
+    "placebo": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 12,
+        "rate": 0.04633204633204633,
+        "ci95": [
+          0.023346303501945526,
+          0.0694980694980695
+        ]
+      },
+      "strict_joint": {
+        "count": 6,
+        "rate": 0.023166023166023165,
+        "ci95": [
+          0.004064629209045128,
+          0.045454545454545456
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 12,
+        "rate": 0.04633204633204633,
+        "ci95": [
+          0.023346303501945526,
+          0.0694980694980695
+        ]
+      },
+      "future_joint": {
+        "count": 6,
+        "rate": 0.023166023166023165,
+        "ci95": [
+          0.004064629209045128,
+          0.045454545454545456
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.046511627906976744,
+      "conditional_predictive_joint": 0.023255813953488372,
+      "H": {
+        "captures": 69,
+        "price_capture_rate": 0.26640926640926643,
+        "anticipated_captures": 44,
+        "future_level_contacts": 163,
+        "future_zone_contacts": 186,
+        "error_n": 247,
+        "error_quantiles": [
+          0.5,
+          19.75,
+          57.5,
+          124.875,
+          234.70000000000002,
+          488.5
+        ]
+      },
+      "L": {
+        "captures": 64,
+        "price_capture_rate": 0.2471042471042471,
+        "anticipated_captures": 33,
+        "future_level_contacts": 156,
+        "future_zone_contacts": 177,
+        "error_n": 247,
+        "error_quantiles": [
+          0.75,
+          20.0,
+          62.25,
+          126.0,
+          271.95000000000005,
+          875.0
+        ]
+      },
+      "captures": {
+        "H": {
+          "count": 69,
+          "rate": 0.26640926640926643,
+          "ci95": [
+            0.22007722007722008,
+            0.31538973384030417
+          ]
+        },
+        "L": {
+          "count": 64,
+          "rate": 0.2471042471042471,
+          "ci95": [
+            0.2101009673797696,
+            0.2824427480916031
+          ]
+        },
+        "joint": {
+          "count": 12,
+          "rate": 0.04633204633204633,
+          "ci95": [
+            0.023346303501945526,
+            0.0694980694980695
+          ]
+        },
+        "union": {
+          "count": 121,
+          "rate": 0.4671814671814672,
+          "ci95": [
+            0.41796875,
+            0.5189393939393939
+          ]
+        },
+        "future_H": {
+          "count": 44,
+          "rate": 0.16988416988416988,
+          "ci95": [
+            0.11810424837579712,
+            0.2197045454545454
+          ]
+        },
+        "future_L": {
+          "count": 33,
+          "rate": 0.1274131274131274,
+          "ci95": [
+            0.09195402298850575,
+            0.1634980988593156
+          ]
+        },
+        "future_sum": {
+          "count": 77,
+          "rate": 0.2972972972972973,
+          "ci95": [
+            0.23529411764705882,
+            0.36260389342450405
+          ]
+        },
+        "future_union": {
+          "count": 71,
+          "rate": 0.27413127413127414,
+          "ci95": [
+            0.22352829768270946,
+            0.32684824902723736
+          ]
+        },
+        "strict_joint": {
+          "count": 6,
+          "rate": 0.023166023166023165,
+          "ci95": [
+            0.004064629209045128,
+            0.045454545454545456
+          ]
+        },
+        "past_only": {
+          "count": 50,
+          "rate": 0.19305019305019305,
+          "ci95": [
+            0.14859045557228914,
+            0.24126869528210104
+          ]
+        },
+        "mixed": {
+          "count": 6,
+          "rate": 0.023166023166023165,
+          "ci95": [
+            0.0038461538461538464,
+            0.04924242424242424
+          ]
+        },
+        "boundary_capture": {
+          "count": 0,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "errors": {
+        "H": {
+          "n": 247,
+          "MAE": 89.23684210526316,
+          "signed_mean": -57.12955465587044
+        },
+        "L": {
+          "n": 247,
+          "MAE": 104.38259109311741,
+          "signed_mean": 71.24898785425101
+        }
+      },
+      "selected_sides": {
+        "0": 188,
+        "1": 71,
+        "2": 0
+      },
+      "changed_sides": {
+        "0": 188,
+        "1": 71,
+        "2": 0
+      },
+      "invalid_common_fallback": 0
+    },
+    "projection": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 7,
+        "rate": 0.02702702702702703,
+        "ci95": [
+          0.011363636363636364,
+          0.045627376425855515
+        ]
+      },
+      "strict_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.022815865091574017
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 7,
+        "rate": 0.02702702702702703,
+        "ci95": [
+          0.011363636363636364,
+          0.045627376425855515
+        ]
+      },
+      "future_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.022815865091574017
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.027131782945736434,
+      "conditional_predictive_joint": 0.007751937984496124,
+      "H": {
+        "captures": 72,
+        "price_capture_rate": 0.277992277992278,
+        "anticipated_captures": 45,
+        "future_level_contacts": 175,
+        "future_zone_contacts": 203,
+        "error_n": 247,
+        "error_quantiles": [
+          0.25,
+          19.75,
+          55.25,
+          124.0,
+          238.35000000000002,
+          488.5
+        ]
+      },
+      "L": {
+        "captures": 73,
+        "price_capture_rate": 0.28185328185328185,
+        "anticipated_captures": 37,
+        "future_level_contacts": 167,
+        "future_zone_contacts": 189,
+        "error_n": 247,
+        "error_quantiles": [
+          0.75,
+          20.0,
+          56.5,
+          121.0,
+          277.25,
+          875.0
+        ]
+      },
+      "captures": {
+        "H": {
+          "count": 72,
+          "rate": 0.277992277992278,
+          "ci95": [
+            0.22393822393822393,
+            0.3346011260602515
+          ]
+        },
+        "L": {
+          "count": 73,
+          "rate": 0.28185328185328185,
+          "ci95": [
+            0.23773584905660378,
+            0.32322217654917257
+          ]
+        },
+        "joint": {
+          "count": 7,
+          "rate": 0.02702702702702703,
+          "ci95": [
+            0.011363636363636364,
+            0.045627376425855515
+          ]
+        },
+        "union": {
+          "count": 138,
+          "rate": 0.5328185328185329,
+          "ci95": [
+            0.48046875,
+            0.5855513307984791
+          ]
+        },
+        "future_H": {
+          "count": 45,
+          "rate": 0.17374517374517376,
+          "ci95": [
+            0.11920275590551183,
+            0.22813688212927757
+          ]
+        },
+        "future_L": {
+          "count": 37,
+          "rate": 0.14285714285714285,
+          "ci95": [
+            0.10768924302788845,
+            0.1776061776061776
+          ]
+        },
+        "future_sum": {
+          "count": 82,
+          "rate": 0.3166023166023166,
+          "ci95": [
+            0.2596899224806202,
+            0.37405759085148393
+          ]
+        },
+        "future_union": {
+          "count": 80,
+          "rate": 0.3088803088803089,
+          "ci95": [
+            0.2549019607843137,
+            0.3650190114068441
+          ]
+        },
+        "strict_joint": {
+          "count": 2,
+          "rate": 0.007722007722007722,
+          "ci95": [
+            0.0,
+            0.022815865091574017
+          ]
+        },
+        "past_only": {
+          "count": 58,
+          "rate": 0.22393822393822393,
+          "ci95": [
+            0.17869030130199332,
+            0.27200933852140075
+          ]
+        },
+        "mixed": {
+          "count": 5,
+          "rate": 0.019305019305019305,
+          "ci95": [
+            0.0039058700145914397,
+            0.03787878787878788
+          ]
+        },
+        "boundary_capture": {
+          "count": 0,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "errors": {
+        "H": {
+          "n": 247,
+          "MAE": 88.6923076923077,
+          "signed_mean": -70.20445344129554
+        },
+        "L": {
+          "n": 247,
+          "MAE": 102.05971659919028,
+          "signed_mean": 81.35728744939271
+        }
+      },
+      "selected_sides": {
+        "0": 212,
+        "1": 47,
+        "2": 0
+      },
+      "changed_sides": {
+        "0": 212,
+        "1": 47,
+        "2": 0
+      },
+      "invalid_common_fallback": 0
+    }
+  },
+  "paired": {
+    "baseline/H": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.023346303501945526,
+        0.03065134099616858
+      ],
+      "candidate_only": 5,
+      "reference_only": 5
+    },
+    "baseline/L": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.011494252873563218,
+        0.011494252873563218
+      ],
+      "candidate_only": 1,
+      "reference_only": 1
+    },
+    "baseline/joint": {
+      "n": 259,
+      "delta_count": -2,
+      "delta_rate": -0.007722007722007722,
+      "ci95": [
+        -0.019230769230769232,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 2
+    },
+    "baseline/union": {
+      "n": 259,
+      "delta_count": 2,
+      "delta_rate": 0.007722007722007722,
+      "ci95": [
+        -0.016067508902004778,
+        0.038461538461538464
+      ],
+      "candidate_only": 6,
+      "reference_only": 4
+    },
+    "baseline/future_H": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.023346303501945526,
+        0.03065134099616858
+      ],
+      "candidate_only": 5,
+      "reference_only": 5
+    },
+    "baseline/future_L": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.011494252873563218,
+        0.011494252873563218
+      ],
+      "candidate_only": 1,
+      "reference_only": 1
+    },
+    "baseline/future_sum": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        -0.026615969581749048,
+        0.03088803088803089
+      ]
+    },
+    "baseline/future_union": {
+      "n": 259,
+      "delta_count": 2,
+      "delta_rate": 0.007722007722007722,
+      "ci95": [
+        -0.016067508902004778,
+        0.038461538461538464
+      ],
+      "candidate_only": 6,
+      "reference_only": 4
+    },
+    "baseline/strict_joint": {
+      "n": 259,
+      "delta_count": -2,
+      "delta_rate": -0.007722007722007722,
+      "ci95": [
+        -0.019230769230769232,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 2
+    },
+    "baseline/past_only": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "baseline/mixed": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "baseline/boundary_capture": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    },
+    "placebo/H": {
+      "n": 259,
+      "delta_count": 3,
+      "delta_rate": 0.011583011583011582,
+      "ci95": [
+        -0.023809523809523808,
+        0.050791246309055064
+      ],
+      "candidate_only": 13,
+      "reference_only": 10
+    },
+    "placebo/L": {
+      "n": 259,
+      "delta_count": 9,
+      "delta_rate": 0.03474903474903475,
+      "ci95": [
+        0.0038314176245210726,
+        0.07169811320754717
+      ],
+      "candidate_only": 12,
+      "reference_only": 3
+    },
+    "placebo/joint": {
+      "n": 259,
+      "delta_count": -5,
+      "delta_rate": -0.019305019305019305,
+      "ci95": [
+        -0.03461538461538462,
+        -0.0038606326106326127
+      ],
+      "candidate_only": 1,
+      "reference_only": 6
+    },
+    "placebo/union": {
+      "n": 259,
+      "delta_count": 17,
+      "delta_rate": 0.06563706563706563,
+      "ci95": [
+        0.0311284046692607,
+        0.09615384615384616
+      ],
+      "candidate_only": 22,
+      "reference_only": 5
+    },
+    "placebo/future_H": {
+      "n": 259,
+      "delta_count": 1,
+      "delta_rate": 0.003861003861003861,
+      "ci95": [
+        -0.03137254901960784,
+        0.0398446215139442
+      ],
+      "candidate_only": 11,
+      "reference_only": 10
+    },
+    "placebo/future_L": {
+      "n": 259,
+      "delta_count": 4,
+      "delta_rate": 0.015444015444015444,
+      "ci95": [
+        -0.007692307692307693,
+        0.039373969064143644
+      ],
+      "candidate_only": 7,
+      "reference_only": 3
+    },
+    "placebo/future_sum": {
+      "n": 259,
+      "delta_count": 5,
+      "delta_rate": 0.019305019305019305,
+      "ci95": [
+        -0.023168267935709794,
+        0.05668361244019137
+      ]
+    },
+    "placebo/future_union": {
+      "n": 259,
+      "delta_count": 9,
+      "delta_rate": 0.03474903474903475,
+      "ci95": [
+        0.0,
+        0.06666666666666667
+      ],
+      "candidate_only": 16,
+      "reference_only": 7
+    },
+    "placebo/strict_joint": {
+      "n": 259,
+      "delta_count": -4,
+      "delta_rate": -0.015444015444015444,
+      "ci95": [
+        -0.030418250950570342,
+        -0.003787878787878788
+      ],
+      "candidate_only": 0,
+      "reference_only": 4
+    },
+    "placebo/past_only": {
+      "n": 259,
+      "delta_count": 8,
+      "delta_rate": 0.03088803088803089,
+      "ci95": [
+        0.01509433962264151,
+        0.049623073323389166
+      ],
+      "candidate_only": 8,
+      "reference_only": 0
+    },
+    "placebo/mixed": {
+      "n": 259,
+      "delta_count": -1,
+      "delta_rate": -0.003861003861003861,
+      "ci95": [
+        -0.015873015873015872,
+        0.0078125
+      ],
+      "candidate_only": 1,
+      "reference_only": 2
+    },
+    "placebo/boundary_capture": {
+      "n": 259,
+      "delta_count": 0,
+      "delta_rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "candidate_only": 0,
+      "reference_only": 0
+    }
+  },
+  "support": {
+    "initial": {
+      "sessions": 1031,
+      "source_legs_available": 982,
+      "methods": {
+        "projection": {
+          "cluster_available": 427,
+          "selected_sides": [
+            749,
+            282,
+            0
+          ]
+        },
+        "placebo": {
+          "cluster_available": 427,
+          "selected_sides": [
+            650,
+            381,
+            0
+          ]
+        }
+      }
+    },
+    "validation": {
+      "sessions": 775,
+      "source_legs_available": 774,
+      "methods": {
+        "projection": {
+          "cluster_available": 200,
+          "selected_sides": [
+            653,
+            122,
+            0
+          ]
+        },
+        "placebo": {
+          "cluster_available": 200,
+          "selected_sides": [
+            585,
+            190,
+            0
+          ]
+        }
+      }
+    },
+    "evaluation": {
+      "sessions": 259,
+      "source_legs_available": 255,
+      "methods": {
+        "projection": {
+          "cluster_available": 76,
+          "selected_sides": [
+            212,
+            47,
+            0
+          ]
+        },
+        "placebo": {
+          "cluster_available": 76,
+          "selected_sides": [
+            188,
+            71,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "selection_sha256": "6f4787459c627ed71311fb28b615ed9b01a581902971777477d28191406d6251"
+}

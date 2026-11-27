@@ -1,0 +1,70 @@
+{
+  "results": {
+    "C": {
+      "n": 775,
+      "signals": 1401,
+      "side_absences": 149,
+      "side_common_reference": 0,
+      "counts5m": {
+        "H": 137,
+        "L": 203,
+        "joint": 42,
+        "union": 298,
+        "strict_H": 96,
+        "strict_L": 107,
+        "strict_joint": 23,
+        "strict_union": 180
+      },
+      "counts1m": {
+        "H": 137,
+        "L": 203,
+        "joint": 42,
+        "union": 298,
+        "strict_H": 96,
+        "strict_L": 107,
+        "strict_joint": 23,
+        "strict_union": 180
+      }
+    },
+    "F": {
+      "n": 775,
+      "signals": 1401,
+      "side_absences": 149,
+      "side_common_reference": 0,
+      "counts5m": {
+        "H": 163,
+        "L": 148,
+        "joint": 35,
+        "union": 276,
+        "strict_H": 118,
+        "strict_L": 112,
+        "strict_joint": 27,
+        "strict_union": 203
+      },
+      "counts1m": {
+        "H": 163,
+        "L": 148,
+        "joint": 35,
+        "union": 276,
+        "strict_H": 118,
+        "strict_L": 112,
+        "strict_joint": 27,
+        "strict_union": 203
+      }
+    }
+  },
+  "paired_strict_joint1m": {
+    "n": 775,
+    "delta_count": 4,
+    "delta_rate": 0.005161290322580645,
+    "ci95": [
+      -0.006476893947030637,
+      0.018111254851228976
+    ],
+    "candidate_only": 16,
+    "reference_only": 12
+  },
+  "gate_passed": false,
+  "no2026_model_score": true,
+  "freeze_sha256": "1bfd67d1136368a4c4079326af14d281f8250a8623da3cd401644b4451dcc56b"
+}

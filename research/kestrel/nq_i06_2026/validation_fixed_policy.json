@@ -1,0 +1,13 @@
+{
+  "status": "pi2_fixed_no_selection_or_threshold",
+  "n": 775,
+  "counts": {
+    "H": 91,
+    "L": 99,
+    "joint": 1,
+    "union": 189,
+    "strict_joint": 1,
+    "strict_union": 125
+  },
+  "stage2_manifest_sha256": "0cfc4338ef7bbfdf85d904fe5725af60b857f0279715259d05935fdf7aacd1db"
+}

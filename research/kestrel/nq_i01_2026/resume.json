@@ -1,0 +1,59 @@
+{
+  "status": "I01 first intraday attempt negative, volume filter degrades, no live feed or production",
+  "report": "docs/NQ_I01_2026_RESULTS.md",
+  "protocol": "docs/NQ_I01_INTRADAY_PROTOCOL.md",
+  "mission": "docs/NQ_MISSION_INTRADAY_AMENDMENT_2026-11-26.md",
+  "period": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "sessions": 155,
+  "unknown_days": 5,
+  "max_signals_total": 2,
+  "max_HOD": 1,
+  "max_LOD": 1,
+  "end_buffer_minutes": 60,
+  "fixed_variants_completed": 49,
+  "intraday_policies_completed": 3,
+  "active_workers": [],
+  "prepare_session": 21556,
+  "audit_session": 78396,
+  "captures": {
+    "first_rejection": {
+      "H": 10,
+      "L": 9,
+      "joint": 0,
+      "union": 19,
+      "strict_H": 5,
+      "strict_L": 3,
+      "strict_joint": 0,
+      "strict_union": 8
+    },
+    "effort_rejection": {
+      "H": 6,
+      "L": 2,
+      "joint": 0,
+      "union": 8,
+      "strict_H": 2,
+      "strict_L": 1,
+      "strict_joint": 0,
+      "strict_union": 3
+    },
+    "matched_running_extreme": {
+      "H": 32,
+      "L": 32,
+      "joint": 2,
+      "union": 62,
+      "strict_H": 2,
+      "strict_L": 4,
+      "strict_joint": 0,
+      "strict_union": 6
+    }
+  },
+  "new_fits": 0,
+  "R2_unchanged": true,
+  "TradingView": "Integrated inspected and restored; Premium, tick-mode upgrade blocked normally,357bar CSV no volume or delta; adjusted continuous separate",
+  "CFTC": "paused after8annuals418reports16weekly6docs; no feature or fit",
+  "next": "No I01 retuning. New timing/flow hypothesis must be separately bounded; no retrospective best event.",
+  "push": "not retried after auto-review refusal; direct authorization pending"
+}

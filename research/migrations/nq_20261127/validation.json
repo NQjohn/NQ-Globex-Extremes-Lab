@@ -1,0 +1,28 @@
+{
+  "status": "PASS_migration_checks",
+  "imported_files": 601,
+  "byte_identical_source_files": 600,
+  "explicit_unexecuted_path_adapter": 1,
+  "index_blob_checks_passed": 601,
+  "imported_tests": 171,
+  "imported_subtests": 8,
+  "laboratory_tests": 2238,
+  "laboratory_test_seconds": 158.12,
+  "S01_replay": {
+    "days": 155,
+    "candidates": 366,
+    "signals": 172,
+    "source_write_guard": true
+  },
+  "source_HEAD_and_worktree_unchanged": true,
+  "preexisting_Fed_changes_not_staged": true,
+  "CI_requests_fix_already_in_history": true,
+  "historical_EOF_exceptions": [
+    "research/kestrel/nq_n14_2026_cases.py",
+    "research/kestrel/nq_q01_cases.py"
+  ],
+  "diff_check_passed": true,
+  "raw_data_staged": false,
+  "private_artifact_copy": false,
+  "S02_scored": false
+}

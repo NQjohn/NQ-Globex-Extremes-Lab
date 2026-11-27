@@ -1,0 +1,560 @@
+{
+  "status": "RETROSPECTIVE_ORACLES_USE_FUTURE_NOT_FEASIBLE_PREDICTIONS",
+  "identity": "max(abs(Hhat-H),abs(Lhat-L)) = abs(Chat-C) + abs(Rhat-R)/2",
+  "results": {
+    "validation/18:00/median": {
+      "known_forecast_sessions": 749,
+      "price_joint": 32,
+      "C_abs_quantiles": [
+        27.75,
+        66.875,
+        116.5,
+        174.45000000000007
+      ],
+      "R_abs_quantiles": [
+        29.25,
+        61.75,
+        115.75,
+        209.55000000000007
+      ],
+      "C_MAE": 81.94859813084112,
+      "R_MAE": 90.36315086782376,
+      "range_underestimated": 477,
+      "oracle_future_center_known_count": 249,
+      "oracle_future_range_known_count": 144,
+      "corr_C_error_known_D": 0.29319126684216334,
+      "corr_R_error_known_D": 0.12661318389365323
+    },
+    "validation/18:00/joint_global": {
+      "known_forecast_sessions": 749,
+      "price_joint": 22,
+      "C_abs_quantiles": [
+        28.625,
+        66.125,
+        117.5,
+        180.32500000000013
+      ],
+      "R_abs_quantiles": [
+        35.25,
+        75.5,
+        142.25,
+        242.85000000000002
+      ],
+      "C_MAE": 84.2074432576769,
+      "R_MAE": 110.34813084112149,
+      "range_underestimated": 568,
+      "oracle_future_center_known_count": 218,
+      "oracle_future_range_known_count": 127,
+      "corr_C_error_known_D": 0.3068045077455487,
+      "corr_R_error_known_D": 0.17698507140047012
+    },
+    "validation/18:00/joint_context": {
+      "known_forecast_sessions": 749,
+      "price_joint": 25,
+      "C_abs_quantiles": [
+        35.5,
+        75.0,
+        140.0,
+        203.77500000000003
+      ],
+      "R_abs_quantiles": [
+        36.75,
+        78.5,
+        144.0,
+        241.10000000000053
+      ],
+      "C_MAE": 97.26368491321762,
+      "R_MAE": 109.64953271028037,
+      "range_underestimated": 559,
+      "oracle_future_center_known_count": 209,
+      "oracle_future_range_known_count": 98,
+      "corr_C_error_known_D": 0.369499571349762,
+      "corr_R_error_known_D": 0.18755845628977527
+    },
+    "validation/18:00/joint_kernel": {
+      "known_forecast_sessions": 749,
+      "price_joint": 32,
+      "C_abs_quantiles": [
+        33.0,
+        72.875,
+        148.75,
+        211.22500000000002
+      ],
+      "R_abs_quantiles": [
+        35.25,
+        70.75,
+        134.5,
+        218.3
+      ],
+      "C_MAE": 98.40370493991989,
+      "R_MAE": 101.62249666221629,
+      "range_underestimated": 540,
+      "oracle_future_center_known_count": 214,
+      "oracle_future_range_known_count": 108,
+      "corr_C_error_known_D": 0.38373835294321573,
+      "corr_R_error_known_D": 0.11958052512465205
+    },
+    "validation/18:00/kde_global": {
+      "known_forecast_sessions": 749,
+      "price_joint": 30,
+      "C_abs_quantiles": [
+        28.375,
+        66.875,
+        116.25,
+        176.77500000000006
+      ],
+      "R_abs_quantiles": [
+        32.25,
+        69.0,
+        128.0,
+        237.3
+      ],
+      "C_MAE": 82.69659546061415,
+      "R_MAE": 99.82176234979973,
+      "range_underestimated": 556,
+      "oracle_future_center_known_count": 231,
+      "oracle_future_range_known_count": 134,
+      "corr_C_error_known_D": 0.28718216629411414,
+      "corr_R_error_known_D": 0.12859420845611544
+    },
+    "validation/18:00/kde_context": {
+      "known_forecast_sessions": 749,
+      "price_joint": 27,
+      "C_abs_quantiles": [
+        31.5,
+        68.25,
+        127.75,
+        184.025
+      ],
+      "R_abs_quantiles": [
+        31.0,
+        65.0,
+        125.75,
+        237.50000000000023
+      ],
+      "C_MAE": 87.0216955941255,
+      "R_MAE": 98.44859813084112,
+      "range_underestimated": 547,
+      "oracle_future_center_known_count": 247,
+      "oracle_future_range_known_count": 118,
+      "corr_C_error_known_D": 0.3241797620628597,
+      "corr_R_error_known_D": 0.17519161821067417
+    },
+    "validation/00:00/median": {
+      "known_forecast_sessions": 749,
+      "price_joint": 25,
+      "C_abs_quantiles": [
+        29.875,
+        63.375,
+        101.875,
+        150.1500000000001
+      ],
+      "R_abs_quantiles": [
+        28.0,
+        61.75,
+        115.0,
+        206.2000000000001
+      ],
+      "C_MAE": 74.98331108144193,
+      "R_MAE": 89.50200267022697,
+      "range_underestimated": 507,
+      "oracle_future_center_known_count": 252,
+      "oracle_future_range_known_count": 130,
+      "corr_C_error_known_D": 0.2852577929840838,
+      "corr_R_error_known_D": 0.1260188753116975
+    },
+    "validation/00:00/joint_global": {
+      "known_forecast_sessions": 749,
+      "price_joint": 45,
+      "C_abs_quantiles": [
+        30.25,
+        67.25,
+        115.25,
+        172.17500000000004
+      ],
+      "R_abs_quantiles": [
+        32.75,
+        69.0,
+        127.5,
+        232.90000000000003
+      ],
+      "C_MAE": 82.60463951935914,
+      "R_MAE": 98.54706275033378,
+      "range_underestimated": 557,
+      "oracle_future_center_known_count": 239,
+      "oracle_future_range_known_count": 108,
+      "corr_C_error_known_D": 0.3184122186071451,
+      "corr_R_error_known_D": 0.15750707627161567
+    },
+    "validation/00:00/joint_context": {
+      "known_forecast_sessions": 749,
+      "price_joint": 41,
+      "C_abs_quantiles": [
+        31.875,
+        68.125,
+        116.125,
+        188.32500000000002
+      ],
+      "R_abs_quantiles": [
+        33.5,
+        72.75,
+        135.25,
+        235.2500000000001
+      ],
+      "C_MAE": 86.06875834445928,
+      "R_MAE": 103.09078771695594,
+      "range_underestimated": 550,
+      "oracle_future_center_known_count": 212,
+      "oracle_future_range_known_count": 117,
+      "corr_C_error_known_D": 0.2998985672220278,
+      "corr_R_error_known_D": 0.2309362947444208
+    },
+    "validation/00:00/joint_kernel": {
+      "known_forecast_sessions": 749,
+      "price_joint": 42,
+      "C_abs_quantiles": [
+        29.875,
+        68.625,
+        117.625,
+        190.35000000000014
+      ],
+      "R_abs_quantiles": [
+        33.0,
+        71.0,
+        133.25,
+        221.0
+      ],
+      "C_MAE": 86.47730307076101,
+      "R_MAE": 100.31975967957277,
+      "range_underestimated": 542,
+      "oracle_future_center_known_count": 211,
+      "oracle_future_range_known_count": 119,
+      "corr_C_error_known_D": 0.3135023709570108,
+      "corr_R_error_known_D": 0.2110383384483789
+    },
+    "validation/00:00/kde_global": {
+      "known_forecast_sessions": 749,
+      "price_joint": 29,
+      "C_abs_quantiles": [
+        29.125,
+        65.5,
+        110.75,
+        162.80000000000004
+      ],
+      "R_abs_quantiles": [
+        46.0,
+        99.25,
+        183.5,
+        290.6
+      ],
+      "C_MAE": 79.5277036048064,
+      "R_MAE": 132.61081441922565,
+      "range_underestimated": 636,
+      "oracle_future_center_known_count": 160,
+      "oracle_future_range_known_count": 122,
+      "corr_C_error_known_D": 0.3011669927098387,
+      "corr_R_error_known_D": 0.3749098993170852
+    },
+    "validation/00:00/kde_context": {
+      "known_forecast_sessions": 749,
+      "price_joint": 31,
+      "C_abs_quantiles": [
+        29.625,
+        64.625,
+        108.0,
+        158.42500000000007
+      ],
+      "R_abs_quantiles": [
+        69.5,
+        125.75,
+        202.0,
+        318.75000000000006
+      ],
+      "C_MAE": 76.89719626168224,
+      "R_MAE": 153.48197596795728,
+      "range_underestimated": 685,
+      "oracle_future_center_known_count": 102,
+      "oracle_future_range_known_count": 134,
+      "corr_C_error_known_D": 0.2837285332854804,
+      "corr_R_error_known_D": 0.3665596213760782
+    },
+    "evaluation/18:00/median": {
+      "known_forecast_sessions": 247,
+      "price_joint": 9,
+      "C_abs_quantiles": [
+        32.0,
+        72.75,
+        119.25,
+        187.72500000000002
+      ],
+      "R_abs_quantiles": [
+        39.125,
+        80.5,
+        159.25,
+        255.20000000000005
+      ],
+      "C_MAE": 92.03087044534414,
+      "R_MAE": 119.55566801619433,
+      "range_underestimated": 163,
+      "oracle_future_center_known_count": 65,
+      "oracle_future_range_known_count": 42,
+      "corr_C_error_known_D": 0.11791900422725003,
+      "corr_R_error_known_D": 0.1467949164703956
+    },
+    "evaluation/18:00/joint_global": {
+      "known_forecast_sessions": 247,
+      "price_joint": 8,
+      "C_abs_quantiles": [
+        32.625,
+        81.625,
+        137.375,
+        198.55
+      ],
+      "R_abs_quantiles": [
+        45.625,
+        97.5,
+        200.625,
+        294.7
+      ],
+      "C_MAE": 98.66244939271255,
+      "R_MAE": 141.65485829959513,
+      "range_underestimated": 189,
+      "oracle_future_center_known_count": 55,
+      "oracle_future_range_known_count": 36,
+      "corr_C_error_known_D": 0.20828520582088894,
+      "corr_R_error_known_D": 0.11073578528407654
+    },
+    "evaluation/18:00/joint_context": {
+      "known_forecast_sessions": 247,
+      "price_joint": 2,
+      "C_abs_quantiles": [
+        37.25,
+        74.875,
+        138.3125,
+        203.95
+      ],
+      "R_abs_quantiles": [
+        39.5,
+        89.75,
+        176.5,
+        273.55
+      ],
+      "C_MAE": 101.83704453441295,
+      "R_MAE": 129.98178137651823,
+      "range_underestimated": 180,
+      "oracle_future_center_known_count": 65,
+      "oracle_future_range_known_count": 26,
+      "corr_C_error_known_D": 0.13833062986993336,
+      "corr_R_error_known_D": 0.1465744185914067
+    },
+    "evaluation/18:00/joint_kernel": {
+      "known_forecast_sessions": 247,
+      "price_joint": 2,
+      "C_abs_quantiles": [
+        35.875,
+        74.875,
+        138.875,
+        198.35000000000005
+      ],
+      "R_abs_quantiles": [
+        39.625,
+        86.5,
+        162.875,
+        272.65000000000003
+      ],
+      "C_MAE": 101.8830971659919,
+      "R_MAE": 126.27024291497976,
+      "range_underestimated": 173,
+      "oracle_future_center_known_count": 64,
+      "oracle_future_range_known_count": 27,
+      "corr_C_error_known_D": 0.0710475342997687,
+      "corr_R_error_known_D": 0.12261770814831338
+    },
+    "evaluation/18:00/kde_global": {
+      "known_forecast_sessions": 247,
+      "price_joint": 10,
+      "C_abs_quantiles": [
+        27.5,
+        74.0,
+        121.625,
+        185.35
+      ],
+      "R_abs_quantiles": [
+        37.125,
+        90.25,
+        175.375,
+        278.55
+      ],
+      "C_MAE": 91.76467611336032,
+      "R_MAE": 129.335020242915,
+      "range_underestimated": 184,
+      "oracle_future_center_known_count": 67,
+      "oracle_future_range_known_count": 44,
+      "corr_C_error_known_D": 0.13082761573149512,
+      "corr_R_error_known_D": 0.09400073172296983
+    },
+    "evaluation/18:00/kde_context": {
+      "known_forecast_sessions": 247,
+      "price_joint": 5,
+      "C_abs_quantiles": [
+        37.4375,
+        73.25,
+        121.75,
+        188.275
+      ],
+      "R_abs_quantiles": [
+        34.5,
+        80.5,
+        164.75,
+        249.75000000000003
+      ],
+      "C_MAE": 95.11740890688259,
+      "R_MAE": 119.70647773279352,
+      "range_underestimated": 174,
+      "oracle_future_center_known_count": 70,
+      "oracle_future_range_known_count": 31,
+      "corr_C_error_known_D": 0.11486797406699131,
+      "corr_R_error_known_D": 0.1179553986999121
+    },
+    "evaluation/00:00/median": {
+      "known_forecast_sessions": 247,
+      "price_joint": 7,
+      "C_abs_quantiles": [
+        33.5,
+        73.5,
+        114.4375,
+        159.0
+      ],
+      "R_abs_quantiles": [
+        35.375,
+        84.5,
+        165.75,
+        257.35
+      ],
+      "C_MAE": 82.23987854251013,
+      "R_MAE": 117.31781376518218,
+      "range_underestimated": 171,
+      "oracle_future_center_known_count": 68,
+      "oracle_future_range_known_count": 37,
+      "corr_C_error_known_D": 0.0781170792064828,
+      "corr_R_error_known_D": 0.10124153922740091
+    },
+    "evaluation/00:00/joint_global": {
+      "known_forecast_sessions": 247,
+      "price_joint": 5,
+      "C_abs_quantiles": [
+        43.8125,
+        94.125,
+        143.625,
+        204.975
+      ],
+      "R_abs_quantiles": [
+        42.0,
+        93.5,
+        184.875,
+        281.5
+      ],
+      "C_MAE": 103.84919028340082,
+      "R_MAE": 132.39676113360323,
+      "range_underestimated": 166,
+      "oracle_future_center_known_count": 58,
+      "oracle_future_range_known_count": 26,
+      "corr_C_error_known_D": 0.30910564027772564,
+      "corr_R_error_known_D": 0.20416595616478714
+    },
+    "evaluation/00:00/joint_context": {
+      "known_forecast_sessions": 247,
+      "price_joint": 3,
+      "C_abs_quantiles": [
+        39.5,
+        81.75,
+        130.375,
+        196.5
+      ],
+      "R_abs_quantiles": [
+        44.875,
+        83.5,
+        161.125,
+        252.45000000000002
+      ],
+      "C_MAE": 93.71963562753037,
+      "R_MAE": 120.35425101214575,
+      "range_underestimated": 168,
+      "oracle_future_center_known_count": 53,
+      "oracle_future_range_known_count": 22,
+      "corr_C_error_known_D": 0.09467125377729421,
+      "corr_R_error_known_D": 0.10077096445150419
+    },
+    "evaluation/00:00/joint_kernel": {
+      "known_forecast_sessions": 247,
+      "price_joint": 4,
+      "C_abs_quantiles": [
+        41.5625,
+        78.25,
+        129.8125,
+        193.27500000000003
+      ],
+      "R_abs_quantiles": [
+        44.375,
+        82.0,
+        162.375,
+        255.3
+      ],
+      "C_MAE": 92.77024291497976,
+      "R_MAE": 118.18218623481782,
+      "range_underestimated": 169,
+      "oracle_future_center_known_count": 55,
+      "oracle_future_range_known_count": 26,
+      "corr_C_error_known_D": 0.039762632757416844,
+      "corr_R_error_known_D": 0.13743987749467607
+    },
+    "evaluation/00:00/kde_global": {
+      "known_forecast_sessions": 247,
+      "price_joint": 8,
+      "C_abs_quantiles": [
+        31.8125,
+        64.625,
+        119.625,
+        162.15000000000003
+      ],
+      "R_abs_quantiles": [
+        65.125,
+        131.25,
+        219.875,
+        338.9
+      ],
+      "C_MAE": 81.46356275303644,
+      "R_MAE": 166.06477732793522,
+      "range_underestimated": 226,
+      "oracle_future_center_known_count": 34,
+      "oracle_future_range_known_count": 45,
+      "corr_C_error_known_D": 0.10160651790276196,
+      "corr_R_error_known_D": 0.17541028895034363
+    },
+    "evaluation/00:00/kde_context": {
+      "known_forecast_sessions": 247,
+      "price_joint": 5,
+      "C_abs_quantiles": [
+        28.875,
+        65.875,
+        113.375,
+        166.07500000000002
+      ],
+      "R_abs_quantiles": [
+        82.375,
+        138.5,
+        229.875,
+        339.8
+      ],
+      "C_MAE": 80.6998987854251,
+      "R_MAE": 173.5334008097166,
+      "range_underestimated": 233,
+      "oracle_future_center_known_count": 22,
+      "oracle_future_range_known_count": 43,
+      "corr_C_error_known_D": 0.09372728990168237,
+      "corr_R_error_known_D": 0.13874311685064622
+    }
+  },
+  "source_sha256": "bb99ab73af172052e4b649e26f4a285a16dff04ada312055eabcd733732834c2",
+  "baseline_label_check": "all known N01/N02 errors reproduced from identical raw full-session targets"
+}

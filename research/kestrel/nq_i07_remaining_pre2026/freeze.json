@@ -1,0 +1,46 @@
+{
+  "status": "before_pre2026_projection_fit",
+  "registered_at": "2026-11-26T22:22:02.053584+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i07.py": "d8f35d5425bffd203546ede769cdf47ac2b33fd03edc30314c6dc36134a689e9",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i07_snapshot.py": "26955806b9b6cd1b0aacd0f9bb3f3f0bf501651351a75a3f72c1a7055064e435",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i07.py": "7b39202a306048fee11bd9cb3bdeb1cdb771d2384606590034e776fe836fc7fa",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I07_REMAINING_PROJECTION_PROTOCOL.md": "caa56113fe633f4b1e8afaa2c7af9a3cc05cbdd664b212239952495efc261a51",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I07_MECHANISM_COMPARISON.md": "663907e0f61f38b1bc11c930fe9e712f6eeb042da63f9d723dae0e09275201ba",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\selected_contract_1min_2020_2025.parquet": "e8e99b82a9d1de6d654e64d5be6b6e22f39ff26f4e6b82e45d46c4ca600ad758",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\normalizers.json": "16bb4786c594fb18bb7cd08e8d995be2a8350c9400de262c36680e61fcde1af8",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\development_events.json": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e"
+  },
+  "sklearn": "1.9.0",
+  "params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 10,
+    "learning_rate": 0.05,
+    "loss": "squared_error",
+    "max_bins": 64,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 80,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 25,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "quantile": null,
+    "random_state": 26026,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "policies": [
+    "R",
+    "U",
+    "P"
+  ],
+  "snapshot_NY": "09:25",
+  "pre2026_only": true
+}

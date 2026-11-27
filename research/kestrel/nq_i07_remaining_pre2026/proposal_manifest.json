@@ -1,0 +1,15 @@
+{
+  "status": "selected_mechanism_A_protocol_only_no_fit",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I07_MECHANISM_COMPARISON.md": "663907e0f61f38b1bc11c930fe9e712f6eeb042da63f9d723dae0e09275201ba",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I07_REMAINING_PROJECTION_PROTOCOL.md": "7acd23e80e5bc405b3f1f7726c44de84c41565ff0dcacae47117971eca3ffbbe",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I07_PATH_ANTICIPATION_PROTOCOL.md": "c8b035801ba29278e5fc5b095994c93b2efb8ec445ddf060a91a8ed8b8f5c222"
+  },
+  "previous_completed_I06_commit": "aebdc1c",
+  "alternative_path_protocol": "retained_not_selected_not_executed",
+  "new_2026_evaluation": false,
+  "active_workers": [],
+  "new_sources": 0,
+  "primary_mission_joint_target": 0.5,
+  "intermediate_gate_not_replacing_mission": true
+}

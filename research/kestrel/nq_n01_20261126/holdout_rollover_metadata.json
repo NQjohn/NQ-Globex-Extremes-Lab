@@ -1,0 +1,237 @@
+{
+  "status": "metadata_audit_not_global_holdout_integrity_certificate",
+  "selected_contract_changes": 32,
+  "backward_maturity_changes": 0,
+  "unique_ID_symbol_mapping": true,
+  "distinct_contracts": 37,
+  "transitions": [
+    {
+      "day": "2017-03-13",
+      "previous": "NQH7",
+      "selected": "NQM7",
+      "backward": false
+    },
+    {
+      "day": "2017-06-12",
+      "previous": "NQM7",
+      "selected": "NQU7",
+      "backward": false
+    },
+    {
+      "day": "2017-09-11",
+      "previous": "NQU7",
+      "selected": "NQZ7",
+      "backward": false
+    },
+    {
+      "day": "2017-12-11",
+      "previous": "NQZ7",
+      "selected": "NQH8",
+      "backward": false
+    },
+    {
+      "day": "2018-03-12",
+      "previous": "NQH8",
+      "selected": "NQM8",
+      "backward": false
+    },
+    {
+      "day": "2018-06-11",
+      "previous": "NQM8",
+      "selected": "NQU8",
+      "backward": false
+    },
+    {
+      "day": "2018-09-17",
+      "previous": "NQU8",
+      "selected": "NQZ8",
+      "backward": false
+    },
+    {
+      "day": "2018-12-17",
+      "previous": "NQZ8",
+      "selected": "NQH9",
+      "backward": false
+    },
+    {
+      "day": "2019-03-11",
+      "previous": "NQH9",
+      "selected": "NQM9",
+      "backward": false
+    },
+    {
+      "day": "2019-06-17",
+      "previous": "NQM9",
+      "selected": "NQU9",
+      "backward": false
+    },
+    {
+      "day": "2019-09-16",
+      "previous": "NQU9",
+      "selected": "NQZ9",
+      "backward": false
+    },
+    {
+      "day": "2019-12-16",
+      "previous": "NQZ9",
+      "selected": "NQH0",
+      "backward": false
+    },
+    {
+      "day": "2020-03-17",
+      "previous": "NQH0",
+      "selected": "NQM0",
+      "backward": false
+    },
+    {
+      "day": "2020-06-16",
+      "previous": "NQM0",
+      "selected": "NQU0",
+      "backward": false
+    },
+    {
+      "day": "2020-09-15",
+      "previous": "NQU0",
+      "selected": "NQZ0",
+      "backward": false
+    },
+    {
+      "day": "2020-12-15",
+      "previous": "NQZ0",
+      "selected": "NQH1",
+      "backward": false
+    },
+    {
+      "day": "2021-03-16",
+      "previous": "NQH1",
+      "selected": "NQM1",
+      "backward": false
+    },
+    {
+      "day": "2021-06-15",
+      "previous": "NQM1",
+      "selected": "NQU1",
+      "backward": false
+    },
+    {
+      "day": "2021-09-14",
+      "previous": "NQU1",
+      "selected": "NQZ1",
+      "backward": false
+    },
+    {
+      "day": "2021-12-13",
+      "previous": "NQZ1",
+      "selected": "NQH2",
+      "backward": false
+    },
+    {
+      "day": "2022-03-15",
+      "previous": "NQH2",
+      "selected": "NQM2",
+      "backward": false
+    },
+    {
+      "day": "2022-06-14",
+      "previous": "NQM2",
+      "selected": "NQU2",
+      "backward": false
+    },
+    {
+      "day": "2022-09-13",
+      "previous": "NQU2",
+      "selected": "NQZ2",
+      "backward": false
+    },
+    {
+      "day": "2022-12-13",
+      "previous": "NQZ2",
+      "selected": "NQH3",
+      "backward": false
+    },
+    {
+      "day": "2023-03-14",
+      "previous": "NQH3",
+      "selected": "NQM3",
+      "backward": false
+    },
+    {
+      "day": "2023-06-13",
+      "previous": "NQM3",
+      "selected": "NQU3",
+      "backward": false
+    },
+    {
+      "day": "2023-09-12",
+      "previous": "NQU3",
+      "selected": "NQZ3",
+      "backward": false
+    },
+    {
+      "day": "2023-12-12",
+      "previous": "NQZ3",
+      "selected": "NQH4",
+      "backward": false
+    },
+    {
+      "day": "2024-03-12",
+      "previous": "NQH4",
+      "selected": "NQM4",
+      "backward": false
+    },
+    {
+      "day": "2024-06-18",
+      "previous": "NQM4",
+      "selected": "NQU4",
+      "backward": false
+    },
+    {
+      "day": "2024-09-17",
+      "previous": "NQU4",
+      "selected": "NQZ4",
+      "backward": false
+    },
+    {
+      "day": "2024-12-18",
+      "previous": "NQZ4",
+      "selected": "NQH5",
+      "backward": false
+    }
+  ],
+  "anchor_age": {
+    "18:00": {
+      "n": 2064,
+      "quantiles_seconds": [
+        0.0,
+        3600.0,
+        176400.0,
+        276300.0
+      ]
+    },
+    "00:00": {
+      "n": 2064,
+      "quantiles_seconds": [
+        0.0,
+        0.0,
+        0.0,
+        69900.0
+      ]
+    }
+  },
+  "isolated_data_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "raw_metadata": {
+    "path": "C:\\Users\\John\\Documents\\NQ.parquet",
+    "rows": 142610981,
+    "row_groups": 1541,
+    "groups_entirely_before2025": 1317,
+    "boundary_groups": 1,
+    "groups_starting2025plus": 223,
+    "last_timestamp": "2026-08-06 23:59:58+00:00",
+    "price_row_groups_decoded": 0
+  },
+  "final_test_opened": false,
+  "global_all2025plus_unseen": false,
+  "known_prior_exposure": "Existing Kestrel NQ fixtures in November2026; these dates are outside this raw file ending August2026",
+  "conclusion": "No designated holdout consumed here. Global integrity cannot be certified from filesystem metadata; scope and prior access inventory required before any use.",
+  "source_sha256": "0eb65960ce5e68c2adc3181430cd51573bed227d7db8f46fe8a496dc363ca64b"
+}

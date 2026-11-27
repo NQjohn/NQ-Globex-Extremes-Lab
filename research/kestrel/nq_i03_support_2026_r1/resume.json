@@ -1,0 +1,12 @@
+{
+  "status": "closed_descriptive_no_model",
+  "active_workers": [],
+  "sessions": 155,
+  "unknown_targets": 5,
+  "report": "docs/NQ_I03_CLOSEOUT.md",
+  "next": "one_minute_source_audit_then_same_support_diagnostic",
+  "new_fits": 0,
+  "new_policies": 0,
+  "R2_changed": false,
+  "push_not_attempted": true
+}

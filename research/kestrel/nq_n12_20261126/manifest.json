@@ -1,0 +1,10 @@
+{
+  "source_sha256": "b3460d2e37da35d09c4fe6607c0d64e4cad5f2d802e816418356708d5e2f7ee1",
+  "bridge_sha256": "02750b084bd8b87e6cfab062ab31fe9f8f5b2a470c7951353a80cb4714604219",
+  "protocol_sha256": "18f635a4852fda5eb3f24bedeb82bd5bf4e5cbfd72e9f7ef0fd82c095df54c90",
+  "control_manifest_sha256": "37fec7e294646364616c20ea09edc33c9a2a07fb278abb78aff95ba18533f006",
+  "attempts_cumulative": 36,
+  "new_level_methods": 2,
+  "sessions": 2065,
+  "holdout_price_rows_read": 0
+}

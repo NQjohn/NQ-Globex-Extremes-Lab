@@ -1,0 +1,19 @@
+{
+  "status": "closed_failed_pre2026_gate",
+  "n": 775,
+  "strict_joint": {
+    "C": 23,
+    "F": 27
+  },
+  "joint_full": {
+    "C": 42,
+    "F": 35
+  },
+  "gate_passed": false,
+  "audit": "PASS",
+  "active_workers": [],
+  "no2026_model_evaluation": true,
+  "report": "docs/NQ_I09_CLOSEOUT.md",
+  "next": "assess missing information before any further model; no new fit launched",
+  "push_not_attempted": true
+}

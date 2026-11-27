@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "checks": {
+    "nq_n01": {
+      "validation": {
+        "rows": 6200,
+        "passed": true
+      },
+      "evaluation": {
+        "rows": 2072,
+        "passed": true
+      }
+    },
+    "nq_n02": {
+      "validation": {
+        "rows": 3100,
+        "passed": true
+      },
+      "evaluation": {
+        "rows": 1036,
+        "passed": true
+      }
+    }
+  },
+  "R2_unchanged": true,
+  "designated_final_test_opened": false,
+  "signal_files_read": 0,
+  "GC_price_files_read": 0,
+  "primary_comparisons": 12,
+  "report_sha256": "dd7e9812a8b3b2fe6439cb3bd54e075b0037259429c8e40eb0257da3ea7fa466",
+  "threshold_freeze_commits": {
+    "N01": "15c2ac8",
+    "N02": "f1a2d44"
+  },
+  "source_sha256": "2e02be718e5f48cf95cddcf5aa03db0f51012a8e44bdcbeb500f328d39384b79"
+}

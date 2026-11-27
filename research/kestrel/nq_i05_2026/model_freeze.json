@@ -1,0 +1,32 @@
+{
+  "status": "before_first_market_fit_and_selection",
+  "registered_at": "2026-11-26T21:21:18.806634+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05.py": "254b5df8155a194778693a05466242de830018946fb97cd91a8be34eac40a39f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02.py": "93ec66c87541aa811e11efc36b06f55c84b4c081a95503c12ecfdd853a9625aa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_model.py": "6a32122c07e6b8bb450be3f568e9c6d23204ca891cb887a28651b32560adc27d",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c02.py": "b04ec8b6433e4dc2bac71f2298d3d25107dc0bfaa7b89c157e51832ab6faaf6a",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i05_model.py": "7259fe9997a71aa73e7cc2e68a560f5085fb0d4605f644929f61e509396a37de",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i01.py": "154d2dbbe760ff4b8824bcfe013e6e85110dfa07cff200fef8c59fcb8ccf88d0",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\complete_nq_n03.py": "50e08c3bf068b5e512901fa15487fc75490bd641dd24cbe55134d7ca26e8bc92",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I05_MINUTE_SELECTION_PROPOSAL.md": "97cce9b5e9da32aaaa9e972e00b8f8af3f0ee4a5bfb9f0e245214596034fabcb",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I05_EXECUTION_CLARIFICATIONS.md": "65377d3f7cca199077de6b127c954cd93846c7275ef28ebbfa8ff6b62e115557",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\source_freeze.json": "1c400c98b1519e0e8c882cd29471b2fabe62ef60a477d721b7a54bc4156ed093",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\source_manifest.json": "b525daac23f135078e3fa443e88042755de39a2ac8d5d4ae68f8c8d441eb6126",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\development_events.json": "15c3997acc823d6c3fe12e9d074df6f56a1493c8229da3e8ed6f059d8730b06d",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\events2026.json": "36c3164c7da93fdfd72e2ac33825106dcf564908905cfb68535afa949021bc93"
+  },
+  "thresholds": [
+    0.5,
+    0.65,
+    0.8
+  ],
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "policies": [
+    "temporal",
+    "first_candidate",
+    "clock12"
+  ],
+  "final_cutoff": 1767243600.0
+}

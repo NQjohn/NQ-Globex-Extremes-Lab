@@ -1,0 +1,1303 @@
+{
+  "status": "reused2024_development_not_independent_final_test",
+  "results": {
+    "18:00/median": {
+      "sessions": 259,
+      "forecasts": 259,
+      "abstentions": 0,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 9,
+        "rate": 0.03474903474903475,
+        "ci95": [
+          0.015384615384615385,
+          0.05660377358490566
+        ]
+      },
+      "strict_joint": {
+        "count": 9,
+        "rate": 0.03474903474903475,
+        "ci95": [
+          0.015384615384615385,
+          0.05660377358490566
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 9,
+        "rate": 0.03474903474903475,
+        "ci95": [
+          0.015384615384615385,
+          0.05660377358490566
+        ]
+      },
+      "future_joint": {
+        "count": 9,
+        "rate": 0.03474903474903475,
+        "ci95": [
+          0.015384615384615385,
+          0.05660377358490566
+        ]
+      },
+      "both_future": {
+        "count": 220,
+        "rate": 0.8494208494208494,
+        "ci95": [
+          0.8,
+          0.9015166428060128
+        ]
+      },
+      "first_H_future": {
+        "count": 234,
+        "rate": 0.9034749034749034,
+        "ci95": [
+          0.8641509433962264,
+          0.9425287356321839
+        ]
+      },
+      "first_L_future": {
+        "count": 233,
+        "rate": 0.8996138996138996,
+        "ci95": [
+          0.8582677165354331,
+          0.9391634980988594
+        ]
+      },
+      "boundary": {
+        "count": 27,
+        "rate": 0.10424710424710425,
+        "ci95": [
+          0.0625,
+          0.14671814671814673
+        ]
+      },
+      "forecast_frequency": 1.0,
+      "conditional_joint": 0.03474903474903475,
+      "conditional_predictive_joint": 0.03474903474903475,
+      "H": {
+        "captures": 33,
+        "price_capture_rate": 0.1274131274131274,
+        "anticipated_captures": 33,
+        "future_level_contacts": 121,
+        "future_zone_contacts": 142,
+        "error_n": 247,
+        "error_quantiles": [
+          0.25,
+          37.125,
+          76.25,
+          124.25,
+          204.20000000000005,
+          648.0
+        ]
+      },
+      "L": {
+        "captures": 38,
+        "price_capture_rate": 0.14671814671814673,
+        "anticipated_captures": 38,
+        "future_level_contacts": 130,
+        "future_zone_contacts": 147,
+        "error_n": 247,
+        "error_quantiles": [
+          0.25,
+          34.75,
+          69.0,
+          126.25,
+          256.8000000000001,
+          1012.75
+        ]
+      }
+    },
+    "18:00/joint_global": {
+      "sessions": 259,
+      "forecasts": 259,
+      "abstentions": 0,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 8,
+        "rate": 0.03088803088803089,
+        "ci95": [
+          0.011405763912893191,
+          0.05384615384615385
+        ]
+      },
+      "strict_joint": {
+        "count": 8,
+        "rate": 0.03088803088803089,
+        "ci95": [
+          0.011405763912893191,
+          0.05384615384615385
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 8,
+        "rate": 0.03088803088803089,
+        "ci95": [
+          0.011405763912893191,
+          0.05384615384615385
+        ]
+      },
+      "future_joint": {
+        "count": 8,
+        "rate": 0.03088803088803089,
+        "ci95": [
+          0.011405763912893191,
+          0.05384615384615385
+        ]
+      },
+      "both_future": {
+        "count": 220,
+        "rate": 0.8494208494208494,
+        "ci95": [
+          0.8,
+          0.9015166428060128
+        ]
+      },
+      "first_H_future": {
+        "count": 234,
+        "rate": 0.9034749034749034,
+        "ci95": [
+          0.8641509433962264,
+          0.9425287356321839
+        ]
+      },
+      "first_L_future": {
+        "count": 233,
+        "rate": 0.8996138996138996,
+        "ci95": [
+          0.8582677165354331,
+          0.9391634980988594
+        ]
+      },
+      "boundary": {
+        "count": 27,
+        "rate": 0.10424710424710425,
+        "ci95": [
+          0.0625,
+          0.14671814671814673
+        ]
+      },
+      "forecast_frequency": 1.0,
+      "conditional_joint": 0.03088803088803089,
+      "conditional_predictive_joint": 0.03088803088803089,
+      "H": {
+        "captures": 52,
+        "price_capture_rate": 0.20077220077220076,
+        "anticipated_captures": 52,
+        "future_level_contacts": 170,
+        "future_zone_contacts": 195,
+        "error_n": 247,
+        "error_quantiles": [
+          0.5,
+          27.75,
+          65.0,
+          148.0,
+          243.50000000000003,
+          664.75
+        ]
+      },
+      "L": {
+        "captures": 29,
+        "price_capture_rate": 0.11196911196911197,
+        "anticipated_captures": 29,
+        "future_level_contacts": 130,
+        "future_zone_contacts": 149,
+        "error_n": 247,
+        "error_quantiles": [
+          0.25,
+          42.625,
+          76.75,
+          141.75,
+          271.85,
+          999.5
+        ]
+      }
+    },
+    "18:00/joint_context": {
+      "sessions": 259,
+      "forecasts": 259,
+      "abstentions": 0,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "strict_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "future_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "both_future": {
+        "count": 220,
+        "rate": 0.8494208494208494,
+        "ci95": [
+          0.8,
+          0.9015166428060128
+        ]
+      },
+      "first_H_future": {
+        "count": 234,
+        "rate": 0.9034749034749034,
+        "ci95": [
+          0.8641509433962264,
+          0.9425287356321839
+        ]
+      },
+      "first_L_future": {
+        "count": 233,
+        "rate": 0.8996138996138996,
+        "ci95": [
+          0.8582677165354331,
+          0.9391634980988594
+        ]
+      },
+      "boundary": {
+        "count": 27,
+        "rate": 0.10424710424710425,
+        "ci95": [
+          0.0625,
+          0.14671814671814673
+        ]
+      },
+      "forecast_frequency": 1.0,
+      "conditional_joint": 0.007722007722007722,
+      "conditional_predictive_joint": 0.007722007722007722,
+      "H": {
+        "captures": 37,
+        "price_capture_rate": 0.14285714285714285,
+        "anticipated_captures": 37,
+        "future_level_contacts": 143,
+        "future_zone_contacts": 164,
+        "error_n": 247,
+        "error_quantiles": [
+          0.5,
+          30.75,
+          79.25,
+          152.5,
+          244.6,
+          556.5
+        ]
+      },
+      "L": {
+        "captures": 31,
+        "price_capture_rate": 0.11969111969111969,
+        "anticipated_captures": 31,
+        "future_level_contacts": 144,
+        "future_zone_contacts": 163,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          38.0,
+          78.5,
+          130.5,
+          262.6,
+          986.0
+        ]
+      }
+    },
+    "18:00/joint_kernel": {
+      "sessions": 259,
+      "forecasts": 259,
+      "abstentions": 0,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "strict_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "future_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.019157088122605363
+        ]
+      },
+      "both_future": {
+        "count": 220,
+        "rate": 0.8494208494208494,
+        "ci95": [
+          0.8,
+          0.9015166428060128
+        ]
+      },
+      "first_H_future": {
+        "count": 234,
+        "rate": 0.9034749034749034,
+        "ci95": [
+          0.8641509433962264,
+          0.9425287356321839
+        ]
+      },
+      "first_L_future": {
+        "count": 233,
+        "rate": 0.8996138996138996,
+        "ci95": [
+          0.8582677165354331,
+          0.9391634980988594
+        ]
+      },
+      "boundary": {
+        "count": 27,
+        "rate": 0.10424710424710425,
+        "ci95": [
+          0.0625,
+          0.14671814671814673
+        ]
+      },
+      "forecast_frequency": 1.0,
+      "conditional_joint": 0.007722007722007722,
+      "conditional_predictive_joint": 0.007722007722007722,
+      "H": {
+        "captures": 33,
+        "price_capture_rate": 0.1274131274131274,
+        "anticipated_captures": 33,
+        "future_level_contacts": 125,
+        "future_zone_contacts": 145,
+        "error_n": 247,
+        "error_quantiles": [
+          2.0,
+          35.125,
+          79.5,
+          151.625,
+          224.65,
+          556.5
+        ]
+      },
+      "L": {
+        "captures": 35,
+        "price_capture_rate": 0.13513513513513514,
+        "anticipated_captures": 34,
+        "future_level_contacts": 155,
+        "future_zone_contacts": 174,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          36.75,
+          77.75,
+          128.75,
+          273.8500000000001,
+          1134.5
+        ]
+      }
+    },
+    "00:00/median": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 7,
+        "rate": 0.02702702702702703,
+        "ci95": [
+          0.011320754716981131,
+          0.047058823529411764
+        ]
+      },
+      "strict_joint": {
+        "count": 6,
+        "rate": 0.023166023166023165,
+        "ci95": [
+          0.007547169811320755,
+          0.043137254901960784
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 7,
+        "rate": 0.02702702702702703,
+        "ci95": [
+          0.011320754716981131,
+          0.047058823529411764
+        ]
+      },
+      "future_joint": {
+        "count": 6,
+        "rate": 0.023166023166023165,
+        "ci95": [
+          0.007547169811320755,
+          0.043137254901960784
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.027131782945736434,
+      "conditional_predictive_joint": 0.023255813953488372,
+      "H": {
+        "captures": 43,
+        "price_capture_rate": 0.16602316602316602,
+        "anticipated_captures": 39,
+        "future_level_contacts": 115,
+        "future_zone_contacts": 141,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          32.125,
+          67.0,
+          106.25,
+          195.95000000000002,
+          400.75
+        ]
+      },
+      "L": {
+        "captures": 51,
+        "price_capture_rate": 0.1969111969111969,
+        "anticipated_captures": 38,
+        "future_level_contacts": 133,
+        "future_zone_contacts": 158,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          27.625,
+          56.0,
+          103.375,
+          249.95000000000005,
+          895.0
+        ]
+      }
+    },
+    "00:00/joint_global": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 5,
+        "rate": 0.019305019305019305,
+        "ci95": [
+          0.003816793893129771,
+          0.03846525096525095
+        ]
+      },
+      "strict_joint": {
+        "count": 4,
+        "rate": 0.015444015444015444,
+        "ci95": [
+          0.0,
+          0.034220532319391636
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 5,
+        "rate": 0.019305019305019305,
+        "ci95": [
+          0.003816793893129771,
+          0.03846525096525095
+        ]
+      },
+      "future_joint": {
+        "count": 5,
+        "rate": 0.019305019305019305,
+        "ci95": [
+          0.003816793893129771,
+          0.03846525096525095
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.01937984496124031,
+      "conditional_predictive_joint": 0.015503875968992248,
+      "H": {
+        "captures": 51,
+        "price_capture_rate": 0.1969111969111969,
+        "anticipated_captures": 28,
+        "future_level_contacts": 120,
+        "future_zone_contacts": 138,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          29.25,
+          74.75,
+          181.125,
+          266.4,
+          457.0
+        ]
+      },
+      "L": {
+        "captures": 66,
+        "price_capture_rate": 0.2548262548262548,
+        "anticipated_captures": 31,
+        "future_level_contacts": 149,
+        "future_zone_contacts": 170,
+        "error_n": 247,
+        "error_quantiles": [
+          0.75,
+          20.0,
+          69.5,
+          140.125,
+          261.35,
+          875.0
+        ]
+      }
+    },
+    "00:00/joint_context": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 3,
+        "rate": 0.011583011583011582,
+        "ci95": [
+          0.0,
+          0.027346430759803905
+        ]
+      },
+      "strict_joint": {
+        "count": 1,
+        "rate": 0.003861003861003861,
+        "ci95": [
+          0.0,
+          0.011627906976744186
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 3,
+        "rate": 0.011583011583011582,
+        "ci95": [
+          0.0,
+          0.027346430759803905
+        ]
+      },
+      "future_joint": {
+        "count": 2,
+        "rate": 0.007722007722007722,
+        "ci95": [
+          0.0,
+          0.01938173016016649
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.011627906976744186,
+      "conditional_predictive_joint": 0.003875968992248062,
+      "H": {
+        "captures": 49,
+        "price_capture_rate": 0.1891891891891892,
+        "anticipated_captures": 34,
+        "future_level_contacts": 130,
+        "future_zone_contacts": 152,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          28.75,
+          74.25,
+          127.25,
+          213.85000000000002,
+          469.5
+        ]
+      },
+      "L": {
+        "captures": 63,
+        "price_capture_rate": 0.24324324324324326,
+        "anticipated_captures": 31,
+        "future_level_contacts": 137,
+        "future_zone_contacts": 156,
+        "error_n": 247,
+        "error_quantiles": [
+          0.5,
+          20.0,
+          69.0,
+          139.5,
+          260.8,
+          875.0
+        ]
+      }
+    },
+    "00:00/joint_kernel": {
+      "sessions": 259,
+      "forecasts": 258,
+      "abstentions": 1,
+      "diagnostic_pairs": 259,
+      "unknown_targets": 12,
+      "weeks": 53,
+      "joint": {
+        "count": 4,
+        "rate": 0.015444015444015444,
+        "ci95": [
+          0.0038022813688212928,
+          0.027888446215139442
+        ]
+      },
+      "strict_joint": {
+        "count": 3,
+        "rate": 0.011583011583011582,
+        "ci95": [
+          0.0,
+          0.023166023166023165
+        ]
+      },
+      "weekly_predictive_joint_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "diagnostic_joint": {
+        "count": 4,
+        "rate": 0.015444015444015444,
+        "ci95": [
+          0.0038022813688212928,
+          0.027888446215139442
+        ]
+      },
+      "future_joint": {
+        "count": 4,
+        "rate": 0.015444015444015444,
+        "ci95": [
+          0.0038022813688212928,
+          0.027888446215139442
+        ]
+      },
+      "both_future": {
+        "count": 167,
+        "rate": 0.6447876447876448,
+        "ci95": [
+          0.5882181277180133,
+          0.7072243346007605
+        ]
+      },
+      "first_H_future": {
+        "count": 215,
+        "rate": 0.8301158301158301,
+        "ci95": [
+          0.7795275590551181,
+          0.8712121212121212
+        ]
+      },
+      "first_L_future": {
+        "count": 199,
+        "rate": 0.7683397683397684,
+        "ci95": [
+          0.7269230769230769,
+          0.8145200211732471
+        ]
+      },
+      "boundary": {
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "forecast_frequency": 0.9961389961389961,
+      "conditional_joint": 0.015503875968992248,
+      "conditional_predictive_joint": 0.011627906976744186,
+      "H": {
+        "captures": 45,
+        "price_capture_rate": 0.17374517374517376,
+        "anticipated_captures": 31,
+        "future_level_contacts": 119,
+        "future_zone_contacts": 141,
+        "error_n": 247,
+        "error_quantiles": [
+          0.0,
+          35.75,
+          78.0,
+          135.25,
+          202.05,
+          444.5
+        ]
+      },
+      "L": {
+        "captures": 66,
+        "price_capture_rate": 0.2548262548262548,
+        "anticipated_captures": 30,
+        "future_level_contacts": 144,
+        "future_zone_contacts": 161,
+        "error_n": 247,
+        "error_quantiles": [
+          0.75,
+          20.0,
+          66.0,
+          135.625,
+          260.8,
+          875.0
+        ]
+      }
+    }
+  },
+  "selection_sha256": "4cf608bb9b30fcec4253846ee4b4db7ac738a08d0863bfd5cc971e53938557b9",
+  "designated_holdout_rows_read": 0
+}

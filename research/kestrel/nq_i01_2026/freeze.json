@@ -1,0 +1,19 @@
+{
+  "status": "before_first_I01_score",
+  "registered_at": "2026-11-26T20:19:56.237363+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i01.py": "154d2dbbe760ff4b8824bcfe013e6e85110dfa07cff200fef8c59fcb8ccf88d0",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i01_policy.py": "b7c4ebe3e71160d55127c7994c99df94f3182ed60be171a9fd596c5add9f9efc",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i01.py": "6ba4d5fb7a9767e03b6156166c0d3a004e10e412aa45417c1290db0089d5e4bd",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_events.py": "fe7c3c25c3b80bbe3e2ae93af2e0156f7fd9abf67df6a62343164cd8706bd735",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c03_source.py": "72a38020798163575be6800fdbbdf4f06a0b79f55834000d48c1533246cb08d3",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I01_INTRADAY_PROTOCOL.md": "44aa218d608d01a2e001fd6093732eb87234657f964349c5b8e300700fe767dd",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2025_2026_user_authorized.parquet": "232dca05f7fa10656d72992d2b8c260ac4a3c3594799f98e176659f5c47fb3c5",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_2026_authorized\\data_audit.json": "820609231e3308173167bc11f9ffd1a376f16c4ad4b37203d222cdfacd1edb5d"
+  },
+  "intraday_policies": 3,
+  "fixed_variants_unchanged": 49,
+  "new_fits": 0,
+  "end_buffer_minutes": 60
+}

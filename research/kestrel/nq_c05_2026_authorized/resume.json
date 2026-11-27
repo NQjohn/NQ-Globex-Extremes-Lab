@@ -1,0 +1,28 @@
+{
+  "status": "authorized2026 frozen C05 complete; small descriptive gain, not robust",
+  "report": "docs/NQ_C05_2026_RESULTS.md",
+  "protocol": "docs/NQ_C05_2026_FROZEN_PROTOCOL.md",
+  "sessions": 155,
+  "period": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "unknown_days": 5,
+  "future_union": {
+    "C05": 21,
+    "N14": 19
+  },
+  "joint": {
+    "C05": 4,
+    "N14": 3
+  },
+  "new_fits": 0,
+  "new_variants": 0,
+  "local_variant_count": 49,
+  "prepare_session": 95984,
+  "audit_session": 88513,
+  "active_workers": [],
+  "source_CFTC": "paused,8annuals418reports16weekly6docs acquired; no feature/fit",
+  "next": "TradingView integrated volume/footprint source audit authorized; no trades or purchases",
+  "push": "pending direct authorization, not retried"
+}

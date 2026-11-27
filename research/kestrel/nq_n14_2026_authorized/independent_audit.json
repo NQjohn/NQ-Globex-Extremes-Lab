@@ -1,0 +1,9 @@
+{
+  "decisions_reconstructed": 465,
+  "independent_model_refits": 6,
+  "all_banks_and_fit_dates_reconstructed": true,
+  "no2025_capture_aggregation": true,
+  "forecast_false_is_failure": true,
+  "price_sha256": "232dca05f7fa10656d72992d2b8c260ac4a3c3594799f98e176659f5c47fb3c5",
+  "script_sha256": "cd5729c8317efca84e180976aec8548c196a07c25d41503eba9fc55a0d51f807"
+}

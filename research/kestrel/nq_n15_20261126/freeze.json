@@ -1,0 +1,17 @@
+{
+  "status": "before_N15_scores",
+  "registered_at": "2026-11-26T18:14:56.759280+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n15.py": "6e9ffaafdd1b721946c7eb7abfb9de2918df4fcf6becb6709f21d54f6a0a0df0",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n15_payoff.py": "07d8315afbfc203fa8bc79dcf82450cdd176d78c2fa61d6459032f6666724812",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_N15_EXTENSION_PAYOFF_PROTOCOL.md": "94b00130f69d04a5ea0488df9854a02cbbcf92c0dcc0ef53f08a1e8d3c5e5db8",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\manifest.json": "f3a0062f16bdac856120f50eda93f8b5b0630e7395c2019a3cc3d9408ab3845f",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_n14_20261126\\selection.json": "749e98f72e7b41c8453744923d5a8af54d7b8d5a3ef81d4461a4f71e904b3da1",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_q01_control_20261126\\manifest.json": "37fec7e294646364616c20ea09edc33c9a2a07fb278abb78aff95ba18533f006",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\processed\\databento_5m_all_contracts_2017_2024.parquet": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+    "D:\\Projets\\nq_globex_extreme_lab\\configs\\cme_nq_calendar_2017_2024_v2.csv": "f9120ce44244f7da6539f338dffb36c4fd26cd7eeae95a0df910f5edaddf06a1"
+  },
+  "new_evaluations": 1,
+  "cumulative": 41,
+  "no2026_prices": true
+}

@@ -1,0 +1,457 @@
+{
+  "status": "adaptive_reused_development_no_N09_model_scores",
+  "chosen_family": null,
+  "rule": "max minabs stable-sign Spearman across2features x2signed errors; threshold.10; age tie priority",
+  "correlations": {
+    "ages": {
+      "initial": {
+        "n": 901,
+        "spearman": [
+          [
+            -0.03190390303081137,
+            0.04482370433083158
+          ],
+          [
+            -0.03053648112116671,
+            0.011427522649322194
+          ]
+        ]
+      },
+      "validation": {
+        "n": 749,
+        "spearman": [
+          [
+            0.03921447587699357,
+            0.005824628739807401
+          ],
+          [
+            0.01806903130782189,
+            0.028987220049330985
+          ]
+        ]
+      }
+    },
+    "semivariance": {
+      "initial": {
+        "n": 901,
+        "spearman": [
+          [
+            0.03422149816291826,
+            0.10844563772042723
+          ],
+          [
+            0.029568534057044828,
+            0.10200555719072736
+          ]
+        ]
+      },
+      "validation": {
+        "n": 749,
+        "spearman": [
+          [
+            0.038434333121523875,
+            -0.00612801382235137
+          ],
+          [
+            0.04097473279881196,
+            0.0005310181846740395
+          ]
+        ]
+      }
+    }
+  },
+  "scores": {
+    "ages": {
+      "score": 0.011427522649322194,
+      "best_pair": {
+        "feature_coordinate": 1,
+        "error_coordinate": 1,
+        "rho_initial": 0.011427522649322194,
+        "rho_validation": 0.028987220049330985,
+        "stable_score": 0.011427522649322194
+      },
+      "all_pairs": [
+        {
+          "feature_coordinate": 0,
+          "error_coordinate": 0,
+          "rho_initial": -0.03190390303081137,
+          "rho_validation": 0.03921447587699357,
+          "stable_score": 0.0
+        },
+        {
+          "feature_coordinate": 0,
+          "error_coordinate": 1,
+          "rho_initial": 0.04482370433083158,
+          "rho_validation": 0.005824628739807401,
+          "stable_score": 0.005824628739807401
+        },
+        {
+          "feature_coordinate": 1,
+          "error_coordinate": 0,
+          "rho_initial": -0.03053648112116671,
+          "rho_validation": 0.01806903130782189,
+          "stable_score": 0.0
+        },
+        {
+          "feature_coordinate": 1,
+          "error_coordinate": 1,
+          "rho_initial": 0.011427522649322194,
+          "rho_validation": 0.028987220049330985,
+          "stable_score": 0.011427522649322194
+        }
+      ]
+    },
+    "semivariance": {
+      "score": 0.03422149816291826,
+      "best_pair": {
+        "feature_coordinate": 0,
+        "error_coordinate": 0,
+        "rho_initial": 0.03422149816291826,
+        "rho_validation": 0.038434333121523875,
+        "stable_score": 0.03422149816291826
+      },
+      "all_pairs": [
+        {
+          "feature_coordinate": 0,
+          "error_coordinate": 0,
+          "rho_initial": 0.03422149816291826,
+          "rho_validation": 0.038434333121523875,
+          "stable_score": 0.03422149816291826
+        },
+        {
+          "feature_coordinate": 0,
+          "error_coordinate": 1,
+          "rho_initial": 0.10844563772042723,
+          "rho_validation": -0.00612801382235137,
+          "stable_score": 0.0
+        },
+        {
+          "feature_coordinate": 1,
+          "error_coordinate": 0,
+          "rho_initial": 0.029568534057044828,
+          "rho_validation": 0.04097473279881196,
+          "stable_score": 0.029568534057044828
+        },
+        {
+          "feature_coordinate": 1,
+          "error_coordinate": 1,
+          "rho_initial": 0.10200555719072736,
+          "rho_validation": 0.0005310181846740395,
+          "stable_score": 0.0005310181846740395
+        }
+      ]
+    }
+  },
+  "quartiles": {
+    "ages/0": {
+      "initial_cutpoints": [
+        1.5,
+        3.1666666666666665,
+        5.333333333333333
+      ],
+      "cohorts": {
+        "initial": [
+          {
+            "n": 213,
+            "mean_signed_C": -0.018061718325221847,
+            "mean_signed_logR": -0.017522911234557702,
+            "mean_abs_C": 0.26344537982949195,
+            "mean_abs_logR": 0.32197628473312134
+          },
+          {
+            "n": 226,
+            "mean_signed_C": 0.002070294701378809,
+            "mean_signed_logR": -0.006877555462594316,
+            "mean_abs_C": 0.26645279412382333,
+            "mean_abs_logR": 0.31664209919155684
+          },
+          {
+            "n": 230,
+            "mean_signed_C": 0.011011011515071008,
+            "mean_signed_logR": -0.0035106785606364922,
+            "mean_abs_C": 0.3038479178961504,
+            "mean_abs_logR": 0.32844804023960583
+          },
+          {
+            "n": 232,
+            "mean_signed_C": -0.05264200471176242,
+            "mean_signed_logR": 0.0346402169679864,
+            "mean_abs_C": 0.3441860769803932,
+            "mean_abs_logR": 0.34619544639369565
+          }
+        ],
+        "validation": [
+          {
+            "n": 152,
+            "mean_signed_C": -0.01068114328466958,
+            "mean_signed_logR": -6.178354510238375e-05,
+            "mean_abs_C": 0.28268310956155296,
+            "mean_abs_logR": 0.29749914508092773
+          },
+          {
+            "n": 173,
+            "mean_signed_C": 0.013302936863490841,
+            "mean_signed_logR": -0.00852691572362488,
+            "mean_abs_C": 0.2763442215856144,
+            "mean_abs_logR": 0.2799058210193018
+          },
+          {
+            "n": 216,
+            "mean_signed_C": 0.02966332466757176,
+            "mean_signed_logR": -0.015835542751629014,
+            "mean_abs_C": 0.30288214629025856,
+            "mean_abs_logR": 0.2902802796433596
+          },
+          {
+            "n": 208,
+            "mean_signed_C": 0.02615836702577747,
+            "mean_signed_logR": 0.01758266100277469,
+            "mean_abs_C": 0.3004329358059209,
+            "mean_abs_logR": 0.322512884568528
+          }
+        ]
+      }
+    },
+    "ages/1": {
+      "initial_cutpoints": [
+        2.25,
+        3.9166666666666665,
+        5.833333333333333
+      ],
+      "cohorts": {
+        "initial": [
+          {
+            "n": 221,
+            "mean_signed_C": -0.00035298539838632967,
+            "mean_signed_logR": 0.011603118416225324,
+            "mean_abs_C": 0.3060886497125492,
+            "mean_abs_logR": 0.305881634204324
+          },
+          {
+            "n": 218,
+            "mean_signed_C": -0.0027337959021973496,
+            "mean_signed_logR": -0.036179304253856216,
+            "mean_abs_C": 0.3039045112990502,
+            "mean_abs_logR": 0.34577668666772177
+          },
+          {
+            "n": 227,
+            "mean_signed_C": -0.03365399458667058,
+            "mean_signed_logR": 0.004201622260040236,
+            "mean_abs_C": 0.29571521501630693,
+            "mean_abs_logR": 0.3304112745137294
+          },
+          {
+            "n": 235,
+            "mean_signed_C": -0.020196756572453504,
+            "mean_signed_logR": 0.026857010827425837,
+            "mean_abs_C": 0.27678408294835616,
+            "mean_abs_logR": 0.3319997349640761
+          }
+        ],
+        "validation": [
+          {
+            "n": 202,
+            "mean_signed_C": -0.004298283722328719,
+            "mean_signed_logR": -0.007964422479438873,
+            "mean_abs_C": 0.2763823189960797,
+            "mean_abs_logR": 0.30079070797622387
+          },
+          {
+            "n": 216,
+            "mean_signed_C": 0.021892020642391603,
+            "mean_signed_logR": 0.0008199039291613183,
+            "mean_abs_C": 0.2889905733871697,
+            "mean_abs_logR": 0.30732202170832146
+          },
+          {
+            "n": 183,
+            "mean_signed_C": 0.03515354808970818,
+            "mean_signed_logR": 0.006584103650085306,
+            "mean_abs_C": 0.29582234226412274,
+            "mean_abs_logR": 0.29493975420601376
+          },
+          {
+            "n": 148,
+            "mean_signed_C": 0.015084934597355208,
+            "mean_signed_logR": -0.006898703652940556,
+            "mean_abs_C": 0.3128465966947534,
+            "mean_abs_logR": 0.2858888024457064
+          }
+        ]
+      }
+    },
+    "semivariance/0": {
+      "initial_cutpoints": [
+        0.010700222371062546,
+        0.017792586422324033,
+        0.03223593964334705
+      ],
+      "cohorts": {
+        "initial": [
+          {
+            "n": 225,
+            "mean_signed_C": -0.012696327915008354,
+            "mean_signed_logR": -0.06360651611583629,
+            "mean_abs_C": 0.23444821812630398,
+            "mean_abs_logR": 0.3227692944685165
+          },
+          {
+            "n": 225,
+            "mean_signed_C": -0.018509965832503805,
+            "mean_signed_logR": 0.020369439547038983,
+            "mean_abs_C": 0.28197833733920324,
+            "mean_abs_logR": 0.31947268441502996
+          },
+          {
+            "n": 225,
+            "mean_signed_C": -0.013166606772135757,
+            "mean_signed_logR": -0.032530918763438846,
+            "mean_abs_C": 0.29039838989596584,
+            "mean_abs_logR": 0.3288914283243165
+          },
+          {
+            "n": 226,
+            "mean_signed_C": -0.013609598356205382,
+            "mean_signed_logR": 0.08402728137111715,
+            "mean_abs_C": 0.3740388302871693,
+            "mean_abs_logR": 0.3429090232837357
+          }
+        ],
+        "validation": [
+          {
+            "n": 386,
+            "mean_signed_C": 0.020306176995541523,
+            "mean_signed_logR": 0.006245971143678183,
+            "mean_abs_C": 0.28937740187188615,
+            "mean_abs_logR": 0.31696834955852626
+          },
+          {
+            "n": 169,
+            "mean_signed_C": 0.01376537802768429,
+            "mean_signed_logR": -0.02907874820097444,
+            "mean_abs_C": 0.26685924720756626,
+            "mean_abs_logR": 0.28037420446229944
+          },
+          {
+            "n": 110,
+            "mean_signed_C": -0.04262004061270598,
+            "mean_signed_logR": 0.035374586377147396,
+            "mean_abs_C": 0.3159823953221812,
+            "mean_abs_logR": 0.300098758004134
+          },
+          {
+            "n": 84,
+            "mean_signed_C": 0.08392576223942065,
+            "mean_signed_logR": -0.03137704978331796,
+            "mean_abs_C": 0.3229883791420006,
+            "mean_abs_logR": 0.246225126401015
+          }
+        ]
+      }
+    },
+    "semivariance/1": {
+      "initial_cutpoints": [
+        0.009117524721920326,
+        0.01703222509323447,
+        0.031044776119402984
+      ],
+      "cohorts": {
+        "initial": [
+          {
+            "n": 225,
+            "mean_signed_C": -0.02439946468675314,
+            "mean_signed_logR": -0.05063168156252494,
+            "mean_abs_C": 0.2202180942527682,
+            "mean_abs_logR": 0.31941102489509965
+          },
+          {
+            "n": 225,
+            "mean_signed_C": 0.013669256638081245,
+            "mean_signed_logR": 0.0034367428471840256,
+            "mean_abs_C": 0.289132675263066,
+            "mean_abs_logR": 0.33391885042984915
+          },
+          {
+            "n": 225,
+            "mean_signed_C": -0.04944858546546021,
+            "mean_signed_logR": 0.010733701188913515,
+            "mean_abs_C": 0.3180727109256859,
+            "mean_abs_logR": 0.3369429750915223
+          },
+          {
+            "n": 226,
+            "mean_signed_C": 0.002126357058657205,
+            "mean_signed_logR": 0.04489444727241375,
+            "mean_abs_C": 0.35353143916765334,
+            "mean_abs_logR": 0.3238542678769355
+          }
+        ],
+        "validation": [
+          {
+            "n": 340,
+            "mean_signed_C": 0.017782405282877736,
+            "mean_signed_logR": -0.00480412821982808,
+            "mean_abs_C": 0.278493434477562,
+            "mean_abs_logR": 0.29052910686884975
+          },
+          {
+            "n": 193,
+            "mean_signed_C": 0.002057491756440603,
+            "mean_signed_logR": 0.008334076658281661,
+            "mean_abs_C": 0.2754488531387145,
+            "mean_abs_logR": 0.3328502961495515
+          },
+          {
+            "n": 107,
+            "mean_signed_C": 0.022264894901581227,
+            "mean_signed_logR": -0.0034041231847629807,
+            "mean_abs_C": 0.33963412210797217,
+            "mean_abs_logR": 0.30151560362548335
+          },
+          {
+            "n": 109,
+            "mean_signed_C": 0.03395078264248345,
+            "mean_signed_logR": -0.007877644810592421,
+            "mean_abs_C": 0.31649293385595184,
+            "mean_abs_logR": 0.25820756331798783
+          }
+        ]
+      }
+    }
+  },
+  "availability": {
+    "initial": {
+      "sessions": 1031,
+      "ages_available": 1030,
+      "semivariance_available": 1009,
+      "final_unknown_with_ages_available": 49,
+      "base_context_available": 1009
+    },
+    "validation": {
+      "sessions": 775,
+      "ages_available": 775,
+      "semivariance_available": 775,
+      "final_unknown_with_ages_available": 26,
+      "base_context_available": 775
+    },
+    "evaluation": {
+      "sessions": 259,
+      "ages_available": 258,
+      "semivariance_available": 258,
+      "final_unknown_with_ages_available": 11,
+      "base_context_available": 258
+    }
+  },
+  "no2024_error_associations_used": true,
+  "all2017_2024_already_development": true,
+  "features_reconstructed2024_for_availability_only": true,
+  "source_sha256": "952e2d0af4a9c688a1b2fca258dcf53aca2e4042880fabe13dc7e3d1ae732660",
+  "prefix_module_sha256": "b0bb43d6617e521274cc5bebbe6767a58b5f245fb862e74d9a02634e500e5826",
+  "protocol_sha256": "d762fc509da7abfd3214d88fcc2e6afe0fdd25d4324c22ba7adb7b452b4f0589",
+  "blank_source_sha256": {
+    "development.json": "e4b30603fb411d0ff010828a98904572202768b414ac9a1f714004421382f56f",
+    "evaluation_private.json": "1c4f249a49be9a83e9fd4a24dbe651964de12e0743754ddfe726a858ee6ca232"
+  },
+  "designated_holdout_rows_read": 0
+}

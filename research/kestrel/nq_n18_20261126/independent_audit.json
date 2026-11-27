@@ -1,0 +1,23 @@
+{
+  "status": "PASS_local_reconstruction_not_supplier_certification",
+  "cases": 2065,
+  "monthly_pools": 96,
+  "scored_methods_rows": 4130,
+  "independent_refit_months": [
+    "2017-09",
+    "2018-01",
+    "2019-01",
+    "2020-01",
+    "2021-01",
+    "2022-01",
+    "2023-01",
+    "2024-01"
+  ],
+  "independent_binary_refits": 32,
+  "max_probability_difference": 0.0,
+  "all_day_weights_and_labels_verified": true,
+  "all_grid_maxima_and_fallbacks_verified": true,
+  "N14_references_exact": true,
+  "no2025plus_read": true,
+  "audit_sha256": "8db27ebbd250ef5afc640bd94cee077a0bcc4d43121efe00b20887d329a52a92"
+}

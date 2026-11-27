@@ -1,0 +1,12 @@
+{
+  "cohort": "2017\u20132020 initial, no capture-based selection",
+  "leg_observations": 3067,
+  "duration_quantiles_10_50_90_minutes": [
+    5.0,
+    15.0,
+    40.0
+  ],
+  "fraction_strictly_under60minutes": 0.9726116726442778,
+  "source_sha256": "f0e701bd98742f6b8072a8842931999b70a3311818c585b79fde5213627f3d4d",
+  "reads_only_day_and_leg_endpoint_times": true
+}

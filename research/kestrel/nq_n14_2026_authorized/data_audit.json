@@ -1,0 +1,4212 @@
+{
+  "sessions": [
+    {
+      "day": "2025-01-02",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-03",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-06",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-07",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-08",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-09",
+      "contract": 42288528,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 90,
+      "extra_slots": 0,
+      "first_missing": [
+        1736433000.0,
+        1736433300.0,
+        1736433600.0
+      ],
+      "rows": 186
+    },
+    {
+      "day": "2025-01-10",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-13",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-14",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-15",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-16",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-17",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-20",
+      "contract": 42288528,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1737396000.0,
+        1737396300.0,
+        1737396600.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-01-21",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-22",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-23",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-24",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-27",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-28",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-29",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-30",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-01-31",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-03",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-04",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-05",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-06",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-07",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-10",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-11",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-12",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-13",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-14",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-17",
+      "contract": 42288528,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1739815200.0,
+        1739815500.0,
+        1739815800.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-02-18",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-19",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-20",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-21",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-24",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-25",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-26",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-27",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-02-28",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-03",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-04",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-05",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-06",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-07",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-10",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-11",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-12",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-13",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-14",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-17",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-18",
+      "contract": 42288528,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-19",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-20",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-21",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-24",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-25",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-26",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-27",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-28",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-03-31",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-01",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-02",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-03",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-04",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-07",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-08",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-09",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-10",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-11",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-14",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-15",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-16",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-17",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-18",
+      "contract": 42005804,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 276,
+      "extra_slots": 0,
+      "first_missing": [
+        1744927200.0,
+        1744927500.0,
+        1744927800.0
+      ],
+      "rows": 0
+    },
+    {
+      "day": "2025-04-21",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-22",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-23",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-24",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-25",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-28",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-29",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-04-30",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-01",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-02",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-05",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-06",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-07",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-08",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-09",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-12",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-13",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-14",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-15",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-16",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-19",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-20",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-21",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-22",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-23",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-26",
+      "contract": 42005804,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1748278800.0,
+        1748279100.0,
+        1748279400.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-05-27",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-28",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-29",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-05-30",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-02",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-03",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-04",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-05",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-06",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-09",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-10",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-11",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-12",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-13",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-16",
+      "contract": 42005804,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-17",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-18",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-19",
+      "contract": 42008487,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1750352400.0,
+        1750352700.0,
+        1750353000.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-06-20",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-23",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-24",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-25",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-26",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-27",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-06-30",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-01",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-02",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-03",
+      "contract": 42008487,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 45,
+      "extra_slots": 0,
+      "first_missing": [
+        1751562900.0,
+        1751563200.0,
+        1751563500.0
+      ],
+      "rows": 231
+    },
+    {
+      "day": "2025-07-04",
+      "contract": 42008487,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1751648400.0,
+        1751648700.0,
+        1751649000.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-07-07",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-08",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-09",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-10",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-11",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-14",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-15",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-16",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-17",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-18",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-21",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-22",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-23",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-24",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-25",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-28",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-29",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-30",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-07-31",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-01",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-04",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-05",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-06",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-07",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-08",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-11",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-12",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-13",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-14",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-15",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-18",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-19",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-20",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-21",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-22",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-25",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-26",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-27",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-28",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-08-29",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-01",
+      "contract": 42008487,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1756746000.0,
+        1756746300.0,
+        1756746600.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-09-02",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-03",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-04",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-05",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-08",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-09",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-10",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-11",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-12",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-15",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-16",
+      "contract": 42008487,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-17",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-18",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-19",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-22",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-23",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-24",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-25",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-26",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-29",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-09-30",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-01",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-02",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-03",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-06",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-07",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-08",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-09",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-10",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-13",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-14",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-15",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-16",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-17",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-20",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-21",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-22",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-23",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-24",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-27",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-28",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-29",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-30",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-10-31",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-03",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-04",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-05",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-06",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-07",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-10",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-11",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-12",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-13",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-14",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-17",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-18",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-19",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-20",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-21",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-24",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-25",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-26",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-11-27",
+      "contract": 158704,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1764266400.0,
+        1764266700.0,
+        1764267000.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2025-11-28",
+      "contract": 158704,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 174,
+      "extra_slots": 0,
+      "first_missing": [
+        1764297900.0,
+        1764298200.0,
+        1764298500.0
+      ],
+      "rows": 102
+    },
+    {
+      "day": "2025-12-01",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-02",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-03",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-04",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-05",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-08",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-09",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-10",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-11",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-12",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-15",
+      "contract": 158704,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-16",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-17",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-18",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-19",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-22",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-23",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-24",
+      "contract": 42002475,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 45,
+      "extra_slots": 0,
+      "first_missing": [
+        1766600100.0,
+        1766600400.0,
+        1766600700.0
+      ],
+      "rows": 231
+    },
+    {
+      "day": "2025-12-26",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-29",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-30",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2025-12-31",
+      "contract": 42002475,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-02",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-05",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-06",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-07",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-08",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-09",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-12",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-13",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-14",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-15",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-16",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-19",
+      "contract": 42002475,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1768845600.0,
+        1768845900.0,
+        1768846200.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2026-01-20",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-21",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-22",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-23",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-26",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-27",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-28",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-29",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-01-30",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-02",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-03",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-04",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-05",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-06",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-09",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-10",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-11",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-12",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-13",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-16",
+      "contract": 42002475,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1771264800.0,
+        1771265100.0,
+        1771265400.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2026-02-17",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-18",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-19",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-20",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-23",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-24",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-25",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-26",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-02-27",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-02",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-03",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-04",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-05",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-06",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-09",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-10",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-11",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-12",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-13",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-16",
+      "contract": 42002475,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-17",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-18",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-19",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-20",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-23",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-24",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-25",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-26",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-27",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-30",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-03-31",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-01",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-02",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-03",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 183
+    },
+    {
+      "day": "2026-04-06",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-07",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-08",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-09",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-10",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-13",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-14",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-15",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-16",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-17",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-20",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-21",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-22",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-23",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-24",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-27",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-28",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-29",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-04-30",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-01",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-04",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-05",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-06",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-07",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-08",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-11",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-12",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-13",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-14",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-15",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-18",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-19",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-20",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-21",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-22",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-25",
+      "contract": 42004058,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1779728400.0,
+        1779728700.0,
+        1779729000.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2026-05-26",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-27",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-28",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-05-29",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-01",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-02",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-03",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-04",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-05",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-08",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-09",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-10",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-11",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-12",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-15",
+      "contract": 42004058,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-16",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-17",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-18",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-19",
+      "contract": 42004177,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1781888400.0,
+        1781888700.0,
+        1781889000.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2026-06-22",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-23",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-24",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-25",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-26",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-29",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-06-30",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-01",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-02",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-03",
+      "contract": 42004177,
+      "target_known": false,
+      "calendar_verified": false,
+      "missing_slots": 48,
+      "extra_slots": 0,
+      "first_missing": [
+        1783098000.0,
+        1783098300.0,
+        1783098600.0
+      ],
+      "rows": 228
+    },
+    {
+      "day": "2026-07-06",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-07",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-08",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-09",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-10",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-13",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-14",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-15",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-16",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-17",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-20",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-21",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-22",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-23",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-24",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-27",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-28",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-29",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-30",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-07-31",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-08-03",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-08-04",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-08-05",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    },
+    {
+      "day": "2026-08-06",
+      "contract": 42004177,
+      "target_known": true,
+      "calendar_verified": true,
+      "missing_slots": 0,
+      "extra_slots": 0,
+      "first_missing": [],
+      "rows": 276
+    }
+  ]
+}

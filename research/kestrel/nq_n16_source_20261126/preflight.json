@@ -1,0 +1,23 @@
+{
+  "status": "source_feasible_metadata_only_no_real_feature_or_predictive_scores",
+  "source_sha256": "31d236f32e27107434a5fb8cdc848f1e3e0b0f0b88e61bf75c0f1bc49a6ada94",
+  "manifest_sha256": "fa21142ed307a8aef6ea53c9f075a05dee99f1848ea2adeddf75768bef19f410",
+  "schema": "session: large_string\ncontract: large_string\ntimestamp: timestamp[ns, tz=UTC]\nopen: double\nhigh: double\nlow: double\nclose: double\nvolume: uint64\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1006",
+  "rows": 28284993,
+  "rowgroups": 1901,
+  "first": "2017-01-03 23:00:00+00:00",
+  "last": "2024-12-30 09:30:00+00:00",
+  "native_payload_rows_decoded": 0,
+  "old_5m_identity_columns_only": true,
+  "coverage_not_yet_established": true,
+  "contract_metadata_summary": {
+    "same_contract": 821,
+    "different_or_ambiguous_contract": 0,
+    "no_unambiguous_native_metadata": 1244
+  },
+  "source_code_sha256": "e5e457fe0298d6f09481a5433f7c72abed9bd5eaa3122f5efb0559153e23b9c4",
+  "protocol_sha256": "e5de6480a534dee2ce6b22c7718564583fa797863ed29e20c964bad89f578e63",
+  "next": "Stream only fenced native cache; source-only71parent parity/availability audit before any fit, no contract substitution",
+  "new_level_evaluations": 0,
+  "cumulative_level_evaluations": 41
+}

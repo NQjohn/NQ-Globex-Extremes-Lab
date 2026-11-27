@@ -4,3 +4,12 @@ results/EXP-20261126-061.json -text whitespace=blank-at-eol,blank-at-eof,space-b
 data/manifests/EXP-20261126-061.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 results/EXP-20261126-061_VERIFICATION.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 results/EXP-20261126-061_LEADERBOARD.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve original imported research bytes, including nine historical CRLF files.
+research/kestrel/** -text whitespace=cr-at-eol
+docs/NQ*.md -text whitespace=cr-at-eol
+docs/USER_HOD_LOD_PDF_REVIEW_2026-11-26.md -text whitespace=cr-at-eol
+docs/GITHUB_CI_REQUESTS_FIX_2026-11-26.md -text whitespace=cr-at-eol
+# Historical blank EOFs are part of these exact frozen source artifacts.
+research/kestrel/nq_n14_2026_cases.py -text whitespace=cr-at-eol,-blank-at-eof
+research/kestrel/nq_q01_cases.py -text whitespace=cr-at-eol,-blank-at-eof

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_recorded_events_and_all_first_triggers_local_source_not_supplier_certification",
+  "sessions": 155,
+  "events_checked": 10253,
+  "signals_checked": 756,
+  "all_source_normalizers_reconstructed": true,
+  "all_first_trigger_choices_and_scores_verified": true,
+  "cap_two_total_one_per_side_verified": true,
+  "end_buffer60_verified": true,
+  "limit": "validates recorded attempts and first choices among them, not independent completeness of event generation",
+  "audit_sha256": "c7b789c24fc961fac6e24a401ea5c4f3f7b6a7ef6e7d380a7b74776811565b48"
+}

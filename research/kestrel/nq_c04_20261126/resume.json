@@ -1,0 +1,27 @@
+{
+  "status": "C04 closed; no improvement over N14 in reused2024",
+  "report": "docs/NQ_C04_RESULTS.md",
+  "audit": "research/kestrel/nq_c04_20261126/independent_audit.json",
+  "sessions": 2065,
+  "cumulative_level_evaluations": 45,
+  "new_models_fit": 0,
+  "active_workers": [],
+  "prepare_session": 56695,
+  "prepare_exit": 0,
+  "audit_session": 38006,
+  "audit_exit": 0,
+  "selected_on_validation": "projection,270future sides vs269baseline and252placebo; very small advantage",
+  "evaluation_future_union": {
+    "projection": 76,
+    "N14": 78,
+    "placebo": 64,
+    "n": 259
+  },
+  "paired_N14_future_union_delta_pp": -0.7722007722007722,
+  "next": "No coefficient grid or2026retest. Await user STDV convention; any distinct next experiment requires a new bounded protocol.",
+  "N18": "paused, no real fit or score",
+  "R2_unchanged": true,
+  "no2025plus_read": true,
+  "tests": "21 targeted tests PASS; five historical independent R15 discrepancies persist",
+  "push": "pending direct user authorization after auto-review denial; no retry"
+}

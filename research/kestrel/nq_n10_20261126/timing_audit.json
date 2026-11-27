@@ -1,0 +1,162 @@
+{
+  "status": "retrospective_utility_diagnostic_not_model_selection",
+  "results": {
+    "00:00/control": {
+      "sessions": 259,
+      "price_joint": 11,
+      "strict_joint": 5,
+      "joint_with_at_least_one_past_extreme": 6,
+      "joint_boundary_without_past_extreme": 0,
+      "sides": {
+        "H": {
+          "level": {
+            "pre_observed": 1,
+            "post_observed": 133,
+            "boundary_compatible": 0,
+            "pre_and_post": 0,
+            "pre_without_post": 1,
+            "pre_without_any_later_compatible_certified": 1,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "zone": {
+            "pre_observed": 97,
+            "post_observed": 149,
+            "boundary_compatible": 4,
+            "pre_and_post": 78,
+            "pre_without_post": 19,
+            "pre_without_any_later_compatible_certified": 18,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "full_captures_with_final_extreme_already_formed": 20
+        },
+        "L": {
+          "level": {
+            "pre_observed": 0,
+            "post_observed": 141,
+            "boundary_compatible": 0,
+            "pre_and_post": 0,
+            "pre_without_post": 0,
+            "pre_without_any_later_compatible_certified": 0,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "zone": {
+            "pre_observed": 135,
+            "post_observed": 161,
+            "boundary_compatible": 0,
+            "pre_and_post": 100,
+            "pre_without_post": 35,
+            "pre_without_any_later_compatible_certified": 31,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "full_captures_with_final_extreme_already_formed": 31
+        }
+      }
+    },
+    "00:00/placebo": {
+      "sessions": 259,
+      "price_joint": 7,
+      "strict_joint": 4,
+      "joint_with_at_least_one_past_extreme": 3,
+      "joint_boundary_without_past_extreme": 0,
+      "sides": {
+        "H": {
+          "level": {
+            "pre_observed": 1,
+            "post_observed": 126,
+            "boundary_compatible": 0,
+            "pre_and_post": 0,
+            "pre_without_post": 1,
+            "pre_without_any_later_compatible_certified": 1,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "zone": {
+            "pre_observed": 87,
+            "post_observed": 141,
+            "boundary_compatible": 4,
+            "pre_and_post": 70,
+            "pre_without_post": 17,
+            "pre_without_any_later_compatible_certified": 16,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "full_captures_with_final_extreme_already_formed": 18
+        },
+        "L": {
+          "level": {
+            "pre_observed": 0,
+            "post_observed": 143,
+            "boundary_compatible": 0,
+            "pre_and_post": 0,
+            "pre_without_post": 0,
+            "pre_without_any_later_compatible_certified": 0,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "zone": {
+            "pre_observed": 146,
+            "post_observed": 162,
+            "boundary_compatible": 0,
+            "pre_and_post": 111,
+            "pre_without_post": 35,
+            "pre_without_any_later_compatible_certified": 31,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "full_captures_with_final_extreme_already_formed": 31
+        }
+      }
+    },
+    "00:00/event": {
+      "sessions": 259,
+      "price_joint": 7,
+      "strict_joint": 3,
+      "joint_with_at_least_one_past_extreme": 4,
+      "joint_boundary_without_past_extreme": 0,
+      "sides": {
+        "H": {
+          "level": {
+            "pre_observed": 1,
+            "post_observed": 124,
+            "boundary_compatible": 0,
+            "pre_and_post": 0,
+            "pre_without_post": 1,
+            "pre_without_any_later_compatible_certified": 1,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "zone": {
+            "pre_observed": 84,
+            "post_observed": 138,
+            "boundary_compatible": 2,
+            "pre_and_post": 68,
+            "pre_without_post": 16,
+            "pre_without_any_later_compatible_certified": 15,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "full_captures_with_final_extreme_already_formed": 17
+        },
+        "L": {
+          "level": {
+            "pre_observed": 0,
+            "post_observed": 146,
+            "boundary_compatible": 0,
+            "pre_and_post": 0,
+            "pre_without_post": 0,
+            "pre_without_any_later_compatible_certified": 0,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "zone": {
+            "pre_observed": 148,
+            "post_observed": 167,
+            "boundary_compatible": 1,
+            "pre_and_post": 114,
+            "pre_without_post": 34,
+            "pre_without_any_later_compatible_certified": 30,
+            "pre_only_boundary_ambiguous": 0
+          },
+          "full_captures_with_final_extreme_already_formed": 30
+        }
+      }
+    }
+  },
+  "contacts": "OHLC compatible, post excludes boundary5m; certified no-later-compatible also excludes any boundary compatibility and requires known complete target",
+  "source_sha256": "d41dd6214155ef21a69be32023b277854bc839b91f357774df1f525c35095fc3",
+  "result_sha256": "93991635b1edb8c5734b52f325a29df7bec9be14397bfda9651f14f72948a7a8",
+  "designated_holdout_rows_read": 0
+}

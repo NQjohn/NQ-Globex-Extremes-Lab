@@ -1,0 +1,26 @@
+{
+  "status": "N18 closed negative; N14 retained on validation",
+  "report": "docs/NQ_N18_RESULTS.md",
+  "protocol": "docs/NQ_N18_EXECUTION_CLARIFICATIONS.md",
+  "audit": "research/kestrel/nq_n18_20261126/independent_audit.json",
+  "prepare_session": 35868,
+  "prepare_exit": 0,
+  "audit_session": 29208,
+  "audit_exit": 0,
+  "active_workers": [],
+  "scheduled_sessions": 2065,
+  "cumulative_level_evaluations": 47,
+  "choice": "reference11",
+  "evaluation_future_union": {
+    "N14": 78,
+    "full_label": 63,
+    "future_label": 63,
+    "n": 259
+  },
+  "no2025plus_read": true,
+  "R2_unchanged": true,
+  "tests": "21 targeted PASS, including6N18; existing5R15 independent discrepancies unchanged",
+  "next": "Close label contrast without retuning. Any next distinct hypothesis needs bounded protocol. User STDV convention still pending.",
+  "push": "not retried after auto-review denial; direct user reply pending",
+  "next_protocol": "docs/NQ_C05_CLOSED_H1_H4_PROJECTION_PROTOCOL.md"
+}

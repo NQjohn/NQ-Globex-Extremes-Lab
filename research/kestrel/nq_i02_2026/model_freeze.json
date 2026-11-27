@@ -1,0 +1,27 @@
+{
+  "status": "before_first_market_fit_and_threshold_score",
+  "registered_at": "2026-11-26T20:39:03.409279+00:00",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02.py": "93ec66c87541aa811e11efc36b06f55c84b4c081a95503c12ecfdd853a9625aa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_model.py": "6a32122c07e6b8bb450be3f568e9c6d23204ca891cb887a28651b32560adc27d",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\test_nq_i02_model.py": "274f9afc0535cc783a206007f08e2f5b46f610c0b17fc9f3010cf777fcd468ce",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_c02.py": "b04ec8b6433e4dc2bac71f2298d3d25107dc0bfaa7b89c157e51832ab6faaf6a",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i01.py": "154d2dbbe760ff4b8824bcfe013e6e85110dfa07cff200fef8c59fcb8ccf88d0",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I02_TEMPORAL_SELECTION_PROPOSAL.md": "4647e4f9ce76f47c994154271b0abf72e48b56bad877fca262dc5afa912d75f2",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I02_EXECUTION_CLARIFICATIONS.md": "b982728044c5cc6c6da60ce3873b19dce877d353fc43028062ced95e75c45558",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_2026\\source_freeze.json": "e25680a85b18b55724b818e2fd2af0f1b52b18193ace5d55ccd2325b78968e49",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i02_2026\\source_manifest.json": "4f75b21195906972ea2466ffb71a0507ba1e261b4f4a14580e218b512f99ca1a",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\development_events.json": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\events2026.json": "022067e69f1b2b84d2211f8005077ad80e7b84cbe19e510e793f549dcfbfd98c"
+  },
+  "thresholds": [
+    0.5,
+    0.65,
+    0.8
+  ],
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "final_training_cutoff": 1767243600.0,
+  "model_tests": "synthetic only before freeze",
+  "policies2026": 2
+}

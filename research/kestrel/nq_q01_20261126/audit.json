@@ -1,0 +1,124 @@
+{
+  "policy": "Q01_conservative_UTC_capture_quarantine",
+  "status": "uncertainty_not_proven_OHLCV_corruption",
+  "sessions": [
+    {
+      "day": "2017-11-13",
+      "utc_degraded_dates": [
+        "2017-11-13"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2017-11-14",
+      "utc_degraded_dates": [
+        "2017-11-13"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-01-15",
+      "utc_degraded_dates": [
+        "2019-01-15"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-01-16",
+      "utc_degraded_dates": [
+        "2019-01-15"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-02-22",
+      "utc_degraded_dates": [
+        "2019-02-22"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-03-13",
+      "utc_degraded_dates": [
+        "2019-03-13"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-03-14",
+      "utc_degraded_dates": [
+        "2019-03-13"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-03-26",
+      "utc_degraded_dates": [
+        "2019-03-26"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2019-03-27",
+      "utc_degraded_dates": [
+        "2019-03-26"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2020-02-27",
+      "utc_degraded_dates": [
+        "2020-02-27"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2020-02-28",
+      "utc_degraded_dates": [
+        "2020-02-27",
+        "2020-02-28"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2020-06-30",
+      "utc_degraded_dates": [
+        "2020-06-30"
+      ],
+      "previous_target_known": true
+    },
+    {
+      "day": "2020-07-01",
+      "utc_degraded_dates": [
+        "2020-06-30",
+        "2020-07-01"
+      ],
+      "previous_target_known": false
+    },
+    {
+      "day": "2020-07-02",
+      "utc_degraded_dates": [
+        "2020-07-01"
+      ],
+      "previous_target_known": true
+    }
+  ],
+  "affected_sessions": 14,
+  "newly_unknown": 13,
+  "eligible_sessions": 2065,
+  "old_known_targets": 1977,
+  "revised_known_targets": 1964,
+  "cache_sha256": "02a7109680991c9d3a76acf4b69b9077474511d3eacd19592ccb632d5ba10353",
+  "manifest_sha256": "a2e2f8ae60d95381766c3e64d12b0219f9f75e5baaa8ac82144c39a26099f51d",
+  "schema": "timestamp: timestamp[ns, tz=UTC]\ncontract: large_string\ninstrument_id: uint32\nfirst_event: timestamp[ns, tz=UTC]\nlast_event: timestamp[ns, tz=UTC]\nopen: double\nhigh: double\nlow: double\nclose: double\nvolume: uint64\nprinted_seconds: int64\nbar_end: timestamp[ns, tz=UTC]\navailable_at: timestamp[ns, tz=UTC]\n-- schema metadata --\npandas: '{\"index_columns\": [], \"column_indexes\": [], \"columns\": [{\"name\":' + 1732",
+  "metadata_keys": [
+    "pandas",
+    "ARROW:schema"
+  ],
+  "correction_certificate_found_in_inspected_metadata": false,
+  "capture_identifier_found_in_inspected_metadata": false,
+  "provenance": "Local OHLCV1s aggregated to5m; exact bytes linked by manifest SHA, no vendor correction version linked",
+  "holdout_price_rows_read": 0,
+  "old_modules_changed": false,
+  "source_url": "https://issues.databento.com/b/6vrl98vl/feature-ideas/glbxmdp3-degraded-dates-prior-to-2024-12-09-can-have-stuck-orders"
+}

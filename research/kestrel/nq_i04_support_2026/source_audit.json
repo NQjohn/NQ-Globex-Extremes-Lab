@@ -1,0 +1,18 @@
+{
+  "status": "PASS_source_aggregation_parity_not_receipt_certification",
+  "minute_rows": 212223,
+  "compared_five_minute_bars": 42447,
+  "max_absolute_OHLCV_differences": {
+    "open": 0.0,
+    "high": 0.0,
+    "low": 0.0,
+    "close": 0.0,
+    "volume": 0.0
+  },
+  "raw_groups_checked": 102,
+  "globally_ordered_timestamps": true,
+  "equal_timestamp_group_boundaries": 4,
+  "duplicate_second_keys_across_boundaries": 0,
+  "source_manifest_sha256": "4bbbb6d38851017dd14685a237c21b64fa292ce1add5f0468b984ccba95f19a2",
+  "script_sha256": "447bb45ae2d7524072d7dc96fc4a92302384f2f0ab91c17f819e64bca1e254b4"
+}

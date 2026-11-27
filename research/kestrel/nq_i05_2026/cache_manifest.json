@@ -1,0 +1,16 @@
+{
+  "status": "historical_minute_cache_no_fit_or_score",
+  "sessions": 1552,
+  "rowgroups_read": 751,
+  "raw_rows_read": 81187721,
+  "selected_second_rows": 74793697,
+  "minute_rows": 2118194,
+  "first": "2020-01-01 23:00:00+00:00",
+  "last": "2025-12-31 21:59:00+00:00",
+  "cache_sha256": "e8e99b82a9d1de6d654e64d5be6b6e22f39ff26f4e6b82e45d46c4ca600ad758",
+  "equal_timestamp_boundaries": 20,
+  "duplicate_second_keys": 0,
+  "fill_policy": "none",
+  "contracts": "unchanged_I02_Q01",
+  "availability": "minute_end_assumption"
+}

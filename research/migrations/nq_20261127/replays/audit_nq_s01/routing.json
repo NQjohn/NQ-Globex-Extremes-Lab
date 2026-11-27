@@ -1,0 +1,103 @@
+{
+  "status": "archived_audit_replayed_from_lab_with_source_write_guard",
+  "audit": "audit_nq_s01",
+  "legacy_inputs": [
+    {
+      "module": "research.kestrel.nq_n01",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n01_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_q01_cases",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n03_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_geometry_cases",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n03_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_n03",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n03_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_q01_control",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_q01_control_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_n14",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n14_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_n14_2026",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n14_2026_authorized"
+    },
+    {
+      "module": "research.kestrel.nq_n14_2026_cases",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n03_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_i02_build",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026"
+    },
+    {
+      "module": "research.kestrel.nq_c02",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_c02_20261126"
+    },
+    {
+      "module": "research.kestrel.complete_nq_n03",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_n03_20261126"
+    },
+    {
+      "module": "research.kestrel.nq_i01",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i01_2026"
+    },
+    {
+      "module": "research.kestrel.nq_i02",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026"
+    },
+    {
+      "module": "research.kestrel.nq_i04_build",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i04_2026"
+    },
+    {
+      "module": "research.kestrel.nq_i04_build",
+      "attribute": "CACHE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i04_2026\\selected_contract_1min_2026.parquet"
+    },
+    {
+      "module": "research.kestrel.nq_i05_cache",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026"
+    },
+    {
+      "module": "research.kestrel.nq_i05_cache",
+      "attribute": "CACHE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\selected_contract_1min_2020_2025.parquet"
+    },
+    {
+      "module": "research.kestrel.nq_i05_build",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026"
+    },
+    {
+      "module": "research.kestrel.nq_s01",
+      "attribute": "PRIVATE",
+      "legacy_input": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_s01_relaunch_20261127"
+    }
+  ],
+  "new_report_root": "D:\\Projets\\nq_globex_extreme_lab\\research\\migrations\\nq_20261127\\replays\\audit_nq_s01",
+  "no_raw_data_copied": true
+}

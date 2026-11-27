@@ -1,0 +1,7 @@
+{
+  "script_sha256": "e5d5a7a1c0561828adc312ca74b0d552b3ae2a7089b0cf8e543d0969853933e9",
+  "protocol_sha256": "ce92f2f0c79eb9fb07e519552e88d5b6353b18caad421f7d7455e36d84ac4db1",
+  "source_cases_sha256": "022067e69f1b2b84d2211f8005077ad80e7b84cbe19e510e793f549dcfbfd98c",
+  "status": "descriptive_reused2026_no_fit",
+  "revision": "r0 serialization failure: numpy int64 coverage count; explicit int conversion only, no rule or threshold change; failed outputs preserved separately"
+}

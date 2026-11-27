@@ -1,0 +1,16 @@
+{
+  "status": "pre2026_diagnostics_completed_I06_proposal_only",
+  "sha256": {
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\pre2026_score_diagnostic.json": "3deebae8d9cb4369101828d5ffb80b91c6d2f0ca1bb602c9301b6aa00b8107aa",
+    "D:\\Projets\\Kestrel\\source\\research\\kestrel\\nq_i05_2026\\within_day_auc_supplement.json": "74d13dce2ab3959bc7e4e2e2494ab29b8c044087f556002eb0dd67351f090823",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I05_DIAGNOSTIC_CONCLUSIONS.md": "612eb0951387b403fb422c71e4d69c3123a2aad169507c39ea9a05ecc163ad0c",
+    "D:\\Projets\\Kestrel\\source\\docs\\NQ_I06_CONTINUATION_POLICY_PROPOSAL.md": "1162dd977c00e63f780af49bb1027e43add1ccd4f2008ebb14da6457cbe8c902"
+  },
+  "I05_local_commit": "e4a2f91",
+  "active_workers": [],
+  "new_fits": 0,
+  "new_thresholds": 0,
+  "new_2026_model_evaluation": false,
+  "next": "review_I06_policy_continuation_protocol_before_implementation",
+  "push_not_attempted": true
+}

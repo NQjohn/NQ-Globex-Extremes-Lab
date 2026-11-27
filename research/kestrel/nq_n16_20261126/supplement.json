@@ -1,0 +1,87 @@
+{
+  "source_coverage": {
+    "initial": {
+      "sessions": 1031,
+      "available": 1022,
+      "reasons": {
+        "no_matching_native_contract": 1,
+        "available": 1022,
+        "parent_grid": 8
+      }
+    },
+    "validation": {
+      "sessions": 775,
+      "available": 775,
+      "reasons": {
+        "available": 775
+      }
+    },
+    "evaluation": {
+      "sessions": 259,
+      "available": 258,
+      "reasons": {
+        "available": 258,
+        "no_matching_native_contract": 1
+      }
+    }
+  },
+  "quality_reference_equality": {
+    "validation": {
+      "sessions": 775,
+      "quality_levels_equal_reference": 775,
+      "quality_status_equal_reference": 775
+    },
+    "evaluation": {
+      "sessions": 259,
+      "quality_levels_equal_reference": 259,
+      "quality_status_equal_reference": 259
+    }
+  },
+  "errors": {
+    "reference11": {
+      "n": 247,
+      "C_MAE": 82.09412955465586,
+      "R_MAE": 151.77935222672065,
+      "sides": {
+        "H": {
+          "MAE": 87.93522267206478,
+          "bias": -68.29757085020243
+        },
+        "L": {
+          "MAE": 101.71052631578948,
+          "bias": 80.37044534412955
+        }
+      }
+    },
+    "quality13": {
+      "n": 247,
+      "C_MAE": 82.09412955465586,
+      "R_MAE": 151.77935222672065,
+      "sides": {
+        "H": {
+          "MAE": 87.93522267206478,
+          "bias": -68.29757085020243
+        },
+        "L": {
+          "MAE": 101.71052631578948,
+          "bias": 80.37044534412955
+        }
+      }
+    },
+    "order13": {
+      "n": 247,
+      "C_MAE": 82.39321862348179,
+      "R_MAE": 147.97064777327935,
+      "sides": {
+        "H": {
+          "MAE": 88.55668016194332,
+          "bias": -67.37044534412955
+        },
+        "L": {
+          "MAE": 100.86740890688259,
+          "bias": 76.43623481781377
+        }
+      }
+    }
+  }
+}

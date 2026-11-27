@@ -1,0 +1,19 @@
+{
+  "status": "authorized2026 test completed, formula remains frozen, no activation",
+  "report": "docs/NQ_N14_2026_RESULTS.md",
+  "protocol": "docs/NQ_N14_2026_AUTHORIZED_PROTOCOL.md",
+  "sessions": 155,
+  "period": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "midnight_N14_future_union": "19/155=12.26%; paired advantage +2, CI includes0",
+  "midnight_N14_union": "86/155=55.48%; 67 captured days past-only",
+  "midnight_N14_joint": "3/155=1.94%",
+  "comparison_count": 40,
+  "new_level_methods": 0,
+  "history2025": "causal initialization read, no aggregate capture scores",
+  "holdout2026": "explicitly authorized and consumed, not certified independent",
+  "prospective_pack": "saved, paused; no real feed connected",
+  "next": "No N14 retuning on2026. Report loss of anticipation; new research needs a separate predeclared hypothesis and fresh validation. No permission or technical worker pending."
+}

@@ -1,0 +1,7 @@
+{
+  "legacy_read_only_root": "D:/Projets/Kestrel/source/data/databento",
+  "new_output_root": "D:\\Projets\\nq_globex_extreme_lab\\data\\databento",
+  "raw_copy_permitted": false,
+  "historical_freeze_paths": "preserved original absolute paths; provenance, not a certificate of migrated execution",
+  "future_S02_source_export_root": "D:/Projets/Kestrel/source/data/databento/nq_source_access_20261127"
+}

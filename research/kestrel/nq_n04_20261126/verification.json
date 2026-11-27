@@ -1,0 +1,17 @@
+{
+  "all_ledger_rows": 8260,
+  "same_raw_point_residual_predictions": true,
+  "same_cohorts_contracts_anchors_availability_as_N03": true,
+  "labels_strictly_closed_before_use": true,
+  "ordered_tick_aligned": true,
+  "CR_identity": true,
+  "R2_sha256": {
+    "kestrel_pink_rsi2m7.pine": "8103a4aa0fb58c6ad5e80950db1b2f7656ce44c51fe2627113bf0bed5bb0dec9",
+    "kestrel_pink_rsi2m7_alerts.pine": "fa6e9acff77f4a4ce763ab634d2b513ba1dae9ee248c054ea8d8776d4e984e3f",
+    "kestrel_pink_rsi2m7_mtf.pine": "1747e37554cc47f714f065cc0163c242c09e4df9787d4f5e22d946548dfff8d9"
+  },
+  "designated_holdout_rows_read": 0,
+  "raw_log_range_guard_activations": 0,
+  "reporter_sha256": "eccce4891971fd129897469293eb6ad981426e978d361dbd33eddcd28ccf9421",
+  "evaluation_sha256": "f16f3c17061fd272af6bf3fd231ade0ed60214b8499cdde0ec212cbdcf314b6b"
+}

@@ -1,0 +1,1592 @@
+{
+  "status": "hindsight_support_NOT_forecast",
+  "sessions": 155,
+  "unknown_targets": 5,
+  "days_prefix_broken": 5,
+  "days_without_any_complete_prefix": 0,
+  "known_targets_prefix_broken": 0,
+  "coverage": [
+    {
+      "day": "2026-01-02",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-05",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-07",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-08",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-09",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-12",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-13",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-14",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-15",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-16",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-19",
+      "target_known": false,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 228,
+      "missing_or_invalid_slots": 36,
+      "prefix_broken": true
+    },
+    {
+      "day": "2026-01-20",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-21",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-22",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-23",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-26",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-27",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-28",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-29",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-01-30",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-02",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-03",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-04",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-05",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-09",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-10",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-11",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-12",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-13",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-16",
+      "target_known": false,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 228,
+      "missing_or_invalid_slots": 36,
+      "prefix_broken": true
+    },
+    {
+      "day": "2026-02-17",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-18",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-19",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-20",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-23",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-24",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-25",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-26",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-02-27",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-02",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-03",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-04",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-05",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-09",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-10",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-11",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-12",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-13",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-16",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-17",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-18",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-19",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-20",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-23",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-24",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-25",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-26",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-27",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-30",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-03-31",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-01",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-02",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-03",
+      "target_known": true,
+      "expected_slots_before_cutoff": 171,
+      "complete_prefix_closes": 171,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-07",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-08",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-09",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-10",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-13",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-14",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-15",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-16",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-17",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-20",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-21",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-22",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-23",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-24",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-27",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-28",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-29",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-04-30",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-01",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-04",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-05",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-07",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-08",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-11",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-12",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-13",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-14",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-15",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-18",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-19",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-20",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-21",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-22",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-25",
+      "target_known": false,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 228,
+      "missing_or_invalid_slots": 36,
+      "prefix_broken": true
+    },
+    {
+      "day": "2026-05-26",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-27",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-28",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-05-29",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-01",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-02",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-03",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-04",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-05",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-08",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-09",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-10",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-11",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-12",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-15",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-16",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-17",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-18",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-19",
+      "target_known": false,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 228,
+      "missing_or_invalid_slots": 36,
+      "prefix_broken": true
+    },
+    {
+      "day": "2026-06-22",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-23",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-24",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-25",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-26",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-29",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-06-30",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-01",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-02",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-03",
+      "target_known": false,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 228,
+      "missing_or_invalid_slots": 36,
+      "prefix_broken": true
+    },
+    {
+      "day": "2026-07-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-07",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-08",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-09",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-10",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-13",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-14",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-15",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-16",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-17",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-20",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-21",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-22",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-23",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-24",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-27",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-28",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-29",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-30",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-07-31",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-08-03",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-08-04",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-08-05",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    },
+    {
+      "day": "2026-08-06",
+      "target_known": true,
+      "expected_slots_before_cutoff": 264,
+      "complete_prefix_closes": 264,
+      "missing_or_invalid_slots": 0,
+      "prefix_broken": false
+    }
+  ],
+  "results": {
+    "records": {
+      "with_current_distance20": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 5722,
+        "candidates_within_current20": 4441,
+        "counts": {
+          "H": 108,
+          "L": 83,
+          "joint": 58,
+          "union": 133,
+          "strict_H": 67,
+          "strict_L": 35,
+          "strict_joint": 18,
+          "strict_union": 84,
+          "past_H": 75,
+          "past_L": 52,
+          "past_joint": 26,
+          "past_union": 101,
+          "boundary_H": 57,
+          "boundary_L": 38
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 191,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              3.875,
+              7.75,
+              12.625,
+              18.0,
+              20.0
+            ],
+            "mean": 8.734293193717278
+          },
+          "minutes_until_close": {
+            "n": 191,
+            "quantiles0_25_50_75_90_100": [
+              60.0,
+              287.5,
+              470.0,
+              1147.5,
+              1355.0,
+              1375.0
+            ],
+            "mean": 661.5445026178011
+          },
+          "recognition_delay_lower": {
+            "n": 38,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 38,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              5.0
+            ],
+            "mean": 5.0
+          },
+          "strict_lead": {
+            "n": 102,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              10.0,
+              35.0,
+              85.0,
+              194.00000000000006,
+              995.0
+            ],
+            "mean": 89.01960784313725
+          }
+        }
+      },
+      "without_current_distance_filter": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 5722,
+        "candidates_within_current20": 4441,
+        "counts": {
+          "H": 138,
+          "L": 138,
+          "joint": 127,
+          "union": 149,
+          "strict_H": 78,
+          "strict_L": 58,
+          "strict_joint": 35,
+          "strict_union": 101,
+          "past_H": 136,
+          "past_L": 133,
+          "past_joint": 120,
+          "past_union": 149,
+          "boundary_H": 58,
+          "boundary_L": 47
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 276,
+            "quantiles0_25_50_75_90_100": [
+              0.25,
+              6.5,
+              17.0,
+              34.9375,
+              64.75,
+              307.75
+            ],
+            "mean": 27.81340579710145
+          },
+          "minutes_until_close": {
+            "n": 276,
+            "quantiles0_25_50_75_90_100": [
+              60.0,
+              322.5,
+              475.0,
+              1226.25,
+              1375.0,
+              1375.0
+            ],
+            "mean": 680.5615942028985
+          },
+          "recognition_delay_lower": {
+            "n": 90,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 90,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              5.0
+            ],
+            "mean": 5.0
+          },
+          "strict_lead": {
+            "n": 136,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              10.0,
+              35.0,
+              105.0,
+              257.5,
+              995.0
+            ],
+            "mean": 106.3970588235294
+          }
+        }
+      }
+    },
+    "all_closes": {
+      "with_current_distance20": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 81294,
+        "candidates_within_current20": 10593,
+        "counts": {
+          "H": 116,
+          "L": 89,
+          "joint": 67,
+          "union": 138,
+          "strict_H": 72,
+          "strict_L": 41,
+          "strict_joint": 24,
+          "strict_union": 89,
+          "past_H": 86,
+          "past_L": 62,
+          "past_joint": 36,
+          "past_union": 112,
+          "boundary_H": 83,
+          "boundary_L": 59
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 205,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              4.25,
+              9.25,
+              14.75,
+              18.4,
+              20.0
+            ],
+            "mean": 9.551219512195122
+          },
+          "minutes_until_close": {
+            "n": 205,
+            "quantiles0_25_50_75_90_100": [
+              60.0,
+              290.0,
+              455.0,
+              1140.0,
+              1360.0,
+              1375.0
+            ],
+            "mean": 656.2926829268292
+          },
+          "recognition_delay_lower": {
+            "n": 39,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              24.000000000000057,
+              555.0
+            ],
+            "mean": 20.256410256410255
+          },
+          "recognition_delay_upper": {
+            "n": 39,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              29.000000000000057,
+              560.0
+            ],
+            "mean": 25.256410256410255
+          },
+          "strict_lead": {
+            "n": 113,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              10.0,
+              35.0,
+              90.0,
+              195.0,
+              995.0
+            ],
+            "mean": 87.96460176991151
+          }
+        }
+      },
+      "without_current_distance_filter": {
+        "sessions": 155,
+        "unknown_days": 5,
+        "total_candidates": 81294,
+        "candidates_within_current20": 10593,
+        "counts": {
+          "H": 138,
+          "L": 138,
+          "joint": 127,
+          "union": 149,
+          "strict_H": 78,
+          "strict_L": 58,
+          "strict_joint": 35,
+          "strict_union": 101,
+          "past_H": 136,
+          "past_L": 133,
+          "past_joint": 120,
+          "past_union": 149,
+          "boundary_H": 97,
+          "boundary_L": 84
+        },
+        "first_oracle_choice_stats": {
+          "current_distance": {
+            "n": 276,
+            "quantiles0_25_50_75_90_100": [
+              0.25,
+              6.5,
+              17.0,
+              34.9375,
+              64.75,
+              307.75
+            ],
+            "mean": 27.81340579710145
+          },
+          "minutes_until_close": {
+            "n": 276,
+            "quantiles0_25_50_75_90_100": [
+              60.0,
+              322.5,
+              475.0,
+              1226.25,
+              1375.0,
+              1375.0
+            ],
+            "mean": 680.5615942028985
+          },
+          "recognition_delay_lower": {
+            "n": 90,
+            "quantiles0_25_50_75_90_100": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0
+          },
+          "recognition_delay_upper": {
+            "n": 90,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              5.0,
+              5.0
+            ],
+            "mean": 5.0
+          },
+          "strict_lead": {
+            "n": 136,
+            "quantiles0_25_50_75_90_100": [
+              5.0,
+              10.0,
+              35.0,
+              105.0,
+              257.5,
+              995.0
+            ],
+            "mean": 106.3970588235294
+          }
+        }
+      }
+    }
+  }
+}

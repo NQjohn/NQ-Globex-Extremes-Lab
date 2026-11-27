@@ -1,0 +1,106 @@
+{
+  "status": "single_new_modal_rule_pre2026_only",
+  "results": {
+    "R": {
+      "n": 775,
+      "emission_days": 697,
+      "counts5m": {
+        "H": 296,
+        "L": 318,
+        "joint": 47,
+        "union": 567,
+        "strict_H": 64,
+        "strict_L": 53,
+        "strict_joint": 7,
+        "strict_union": 110
+      },
+      "counts1m": {
+        "H": 296,
+        "L": 318,
+        "joint": 47,
+        "union": 567,
+        "strict_H": 64,
+        "strict_L": 56,
+        "strict_joint": 7,
+        "strict_union": 113
+      },
+      "common_reference_days": 0
+    },
+    "U": {
+      "n": 775,
+      "emission_days": 697,
+      "counts5m": {
+        "H": 119,
+        "L": 101,
+        "joint": 20,
+        "union": 200,
+        "strict_H": 119,
+        "strict_L": 101,
+        "strict_joint": 20,
+        "strict_union": 200
+      },
+      "counts1m": {
+        "H": 119,
+        "L": 101,
+        "joint": 20,
+        "union": 200,
+        "strict_H": 119,
+        "strict_L": 101,
+        "strict_joint": 20,
+        "strict_union": 200
+      },
+      "common_reference_days": 0
+    },
+    "M": {
+      "n": 775,
+      "emission_days": 697,
+      "counts5m": {
+        "H": 198,
+        "L": 295,
+        "joint": 74,
+        "union": 419,
+        "strict_H": 104,
+        "strict_L": 84,
+        "strict_joint": 17,
+        "strict_union": 171
+      },
+      "counts1m": {
+        "H": 198,
+        "L": 295,
+        "joint": 74,
+        "union": 419,
+        "strict_H": 105,
+        "strict_L": 88,
+        "strict_joint": 18,
+        "strict_union": 175
+      },
+      "common_reference_days": 0
+    }
+  },
+  "paired_joint_full": {
+    "n": 775,
+    "delta_count": 54,
+    "delta_rate": 0.0696774193548387,
+    "ci95": [
+      0.041342335583895974,
+      0.09832142450180642
+    ],
+    "candidate_only": 72,
+    "reference_only": 18
+  },
+  "paired_joint_strict1m": {
+    "n": 775,
+    "delta_count": -2,
+    "delta_rate": -0.0025806451612903226,
+    "ci95": [
+      -0.01673101673101673,
+      0.01164294954721863
+    ],
+    "candidate_only": 16,
+    "reference_only": 18
+  },
+  "gate_passed": false,
+  "archived_U_R_replayed_exactly": true,
+  "no2026_model_score": true,
+  "freeze_sha256": "78f57efae10aa7cf66311ff76ed41aa70d60f3ddc48cc7a0b4aac255540b7f6d"
+}

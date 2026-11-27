@@ -1,0 +1,12 @@
+{
+  "cases": 4130,
+  "daily_denominator": 2065,
+  "known_targets": 1964,
+  "newly_unknown": 13,
+  "scale_changed_case_count": 230,
+  "D20_independently_reconstructed": true,
+  "all_D20_sources_closed_before_publication": true,
+  "contracts_anchors_prefix_post_unchanged": true,
+  "quarantined_targets_and_labels_absent": true,
+  "holdout_price_rows_read": 0
+}

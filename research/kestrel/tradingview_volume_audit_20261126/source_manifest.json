@@ -1,0 +1,27 @@
+{
+  "status": "integrated_UI_inspected_restored_no_tick_entitlement_or_live_certification",
+  "symbol": "CME_MINI:NQ1!",
+  "adjusted_continuous": true,
+  "timeframe": "5m",
+  "session": "ETH",
+  "default_footprint": "Up/down price volume",
+  "tick_attempt": "Ultimate upgrade offer; remained unchecked; no purchase",
+  "export_rows": 357,
+  "export_period": [
+    "2026-11-25T06:15:00-05:00",
+    "2026-11-26T12:55:00-05:00"
+  ],
+  "base_columns": [
+    "time",
+    "open",
+    "high",
+    "low",
+    "close"
+  ],
+  "has_volume_column": false,
+  "has_delta_column": false,
+  "has_footprint_rows": false,
+  "private_export_sha256": "9baf9d3b109dd5170aeab318b389da564513fd02565c1d42114bd513a90676d4",
+  "go_to_2026_01_02": "Reached last available bar visually Aug16 18h; configuration-specific, not universal coverage claim",
+  "restored": "Candles5m,NQ1!,ETH,B-ADJ; no indicator or alert edited"
+}

@@ -1,0 +1,35 @@
+{
+  "same_baseline_cohort": true,
+  "all_known_identities": true,
+  "levels_ordered_and_tick_aligned": true,
+  "label_end_strictly_before_publication": true,
+  "prequential_residual_audit": [
+    {
+      "clock": "18:00",
+      "features": "base",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "18:00",
+      "features": "path",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "00:00",
+      "features": "base",
+      "residual_count": 1897,
+      "all_prequential": true
+    },
+    {
+      "clock": "00:00",
+      "features": "path",
+      "residual_count": 1897,
+      "all_prequential": true
+    }
+  ],
+  "designated_holdout_rows_read": 0,
+  "source_sha256": "2b2f8f0ca7bddef5c887317f67df343389240ba91b973b3627fb2503434e3fcf",
+  "result_sha256": "8a7be193c1aaf32c10e9385a7b3dae1357376cacd0b7838985005d9810cadd10"
+}

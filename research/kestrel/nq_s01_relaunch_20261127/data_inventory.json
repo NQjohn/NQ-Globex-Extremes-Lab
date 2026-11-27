@@ -1,0 +1,45 @@
+{
+  "received_now": "2026-11-27T09:36:31.773068+00:00",
+  "NQ_minute_cache": {
+    "rows": 212223,
+    "sessions": 155,
+    "first": "2026-01-02",
+    "last": "2026-08-06",
+    "known_targets": 150,
+    "certified_minute_days": 146,
+    "schema": "OHLCV aggregated minute; no aggressor or book",
+    "availability": "minute_end_assumption_not_received_at"
+  },
+  "TV_current": {
+    "symbol": "CME_MINI:MNQ1!",
+    "interval": "30S",
+    "continuous_back_adjusted": true,
+    "market_UI": "open_not_latency_certificate",
+    "chart_style": "Candles",
+    "rows": 343,
+    "first": "2026-11-27T01:38:30-05:00",
+    "last": "2026-11-27T04:29:30-05:00",
+    "columns": [
+      "time",
+      "open",
+      "high",
+      "low",
+      "close",
+      "Chars",
+      "Chars",
+      "Chars",
+      "Chars",
+      "Chars",
+      "Chars",
+      "Chars"
+    ],
+    "volume_present": false,
+    "delta_present": false,
+    "sha256": "4c48a34e9249452b499283a16028b6c19a6dbbca406b78e0c7558e68de9a027d",
+    "footprint_menu_present": true,
+    "calculation_and_plan_current_not_certified": true
+  },
+  "Dref_2020": 230.0,
+  "no_NQ_November_complete_dataset_identified": true,
+  "no_live_collection_connected": true
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_vectorized_source_count_not_supplier_or_independent_target_audit",
+  "days": 155,
+  "all_capture_counts_reconstructed": true,
+  "total_candidates": {
+    "records": 5722,
+    "all_closes": 81294
+  },
+  "near_candidates": {
+    "records": 4441,
+    "all_closes": 10593
+  },
+  "results_sha256": "9be10b1ac918f9222ff89376fa6bcbb710907feb1a2721bd98134cdf5ca25075",
+  "audit_sha256": "1c776c1bee48ed645c2a882000dbf02e20c19f149eacebeb898ab80ef8dd0ed0",
+  "limitation": "same Q01 target/first labels and raw supplier source; no executable forecast or independent supplier certification"
+}

@@ -1,0 +1,49 @@
+{
+  "local_distinct_level_comparisons_cumulative": 26,
+  "new_distinct_rules": 2,
+  "control_replays": 2,
+  "parallel_registry_reviewed_through": 56,
+  "closed_no_retuning": true,
+  "trials": [
+    {
+      "clock": "18:00",
+      "method": "hgb_control11",
+      "is_new_rule": false,
+      "selected": true,
+      "validation_price": 30,
+      "reused2024_price": 9,
+      "reused2024_strict": 9,
+      "n2024": 259
+    },
+    {
+      "clock": "18:00",
+      "method": "hgb_multiday14",
+      "is_new_rule": true,
+      "selected": false,
+      "validation_price": 26,
+      "reused2024_price": 9,
+      "reused2024_strict": 9,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "hgb_control11",
+      "is_new_rule": false,
+      "selected": true,
+      "validation_price": 46,
+      "reused2024_price": 11,
+      "reused2024_strict": 5,
+      "n2024": 259
+    },
+    {
+      "clock": "00:00",
+      "method": "hgb_multiday14",
+      "is_new_rule": true,
+      "selected": false,
+      "validation_price": 46,
+      "reused2024_price": 10,
+      "reused2024_strict": 4,
+      "n2024": 259
+    }
+  ]
+}

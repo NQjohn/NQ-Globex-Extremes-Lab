@@ -1,0 +1,39 @@
+{
+  "status": "N06 completed; no demonstrated50pct full-price joint; no live worker",
+  "report": "docs/NQ_N06_RESULTS.md",
+  "protocol": "docs/NQ_N06_PROTOCOL.md",
+  "primary": "full_Globex_price_joint_all_scheduled_sessions",
+  "choices": {
+    "18:00": "hgb_control11",
+    "00:00": "hgb_control11"
+  },
+  "new_distinct_level_comparisons": 2,
+  "control_replays": 2,
+  "local_distinct_level_comparisons_cumulative": 26,
+  "pending_worker": false,
+  "designated_holdout_opened": false,
+  "R2_changed": false,
+  "production": false,
+  "next": "Audit and deduplicate small calendar-information hypothesis with point-in-time availability; no N06 window/feature retuning, no automatic use of old C01 confidence",
+  "reproduction": [
+    "rtk proxy python -X utf8 -B -m unittest research.kestrel.test_nq_n01 research.kestrel.test_nq_n02 research.kestrel.test_nq_n03 research.kestrel.test_nq_n04 research.kestrel.test_nq_calibration_c01 research.kestrel.test_nq_n05 research.kestrel.test_nq_n06",
+    "rtk proxy python -X utf8 -B -m research.kestrel.report_nq_n06",
+    "rtk proxy python -X utf8 -B -m research.kestrel.complete_nq_n06"
+  ],
+  "full_replay": "Clean licensed checkout with original N04/C01 archives: nq_n06 prepare; select; freeze; evaluate; report_nq_n06; report_nq_n06_timing once; complete_nq_n06. Existing generated JSON refuses overwrite.",
+  "preserve": [
+    "All N01-N05 source modules, protocols and archives",
+    "R2 and alerts",
+    "NQ2025+ designated holdout",
+    "production caps",
+    "all negative outcomes",
+    "parallel lab files"
+  ],
+  "limitations": [
+    "2017-2024 repeatedly reused",
+    "70 uncertified calendar exceptions",
+    "receipt latency not measured",
+    "first_event not first-trade proof",
+    "designated holdout prior-access scope to audit"
+  ]
+}

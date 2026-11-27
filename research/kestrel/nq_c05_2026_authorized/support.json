@@ -1,0 +1,14 @@
+{
+  "projection": {
+    "source_legs_available": 154,
+    "confluence": 8,
+    "selected_H": 2,
+    "selected_L": 5
+  },
+  "placebo": {
+    "source_legs_available": 154,
+    "confluence": 8,
+    "selected_H": 2,
+    "selected_L": 6
+  }
+}

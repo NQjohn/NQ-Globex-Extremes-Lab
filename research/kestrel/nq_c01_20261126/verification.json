@@ -1,0 +1,10 @@
+{
+  "chronological_rows": 8260,
+  "all_fit_labels_closed_before_publication": true,
+  "levels_unchanged": true,
+  "confidence_status": "unverified_research",
+  "source_sha256": "d6943b16e9c55fc8d8f6b4bea43d020cce64d0eb9596a1a910887ac1e29eed3b",
+  "results_sha256": "5b9ab0f0c8fd247fc83cfebfd6ac27730dad5347d0b05fb00b1d91a14ecd9172",
+  "figure_sha256": "48e08984392cb9ba369def6e8d9b4bd17c6a112535e299b06efa478450f686f5",
+  "designated_holdout_rows_read": 0
+}

@@ -1,0 +1,10 @@
+{
+  "development_days": 2324,
+  "days2026": 155,
+  "candidates_development": 85376,
+  "candidates2026": 6136,
+  "source_freeze_sha256": "e25680a85b18b55724b818e2fd2af0f1b52b18193ace5d55ccd2325b78968e49",
+  "development_sha256": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+  "events2026_sha256": "022067e69f1b2b84d2211f8005077ad80e7b84cbe19e510e793f549dcfbfd98c",
+  "no_fit_or_threshold_score": true
+}
