@@ -1,0 +1,10 @@
+{
+  "status": "PASS_normalizers_clocks_current_prices_labels_and_shared_policy_replay",
+  "days": 13,
+  "signal_rows": 3,
+  "clock_steps": 2620,
+  "normalizers_and_clocks_independent": true,
+  "policy_replay_shared": true,
+  "source": "TradingView_NQZ2026_local_regular_grid_not_supplier_certification",
+  "gate_passed": false
+}

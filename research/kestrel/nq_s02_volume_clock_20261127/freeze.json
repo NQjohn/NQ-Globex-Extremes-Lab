@@ -1,0 +1,24 @@
+{
+  "status": "before_first_S02_score",
+  "registered_at": "2026-11-27T10:30:34.203107+00:00",
+  "sha256": {
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\nq_s02.py": "7b421044cfa21d564b19da10cefbf145eb26b8ddc048881da7070d32629b2457",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\nq_s02_policy.py": "3316acafd37fcdfd2df0455c950b36e0add2594a4cd6441fa9d4105adb9ac35d",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\test_nq_s02.py": "7605d57c93c660e828e0d3a2468a9d5427a28080e903e2bb7883b70fab2e6812",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\nq_s01.py": "ac1778094bf1402b594cacf11ffa4072e89fbf01b64cf7918924995241b857f1",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\NQ_S02_VOLUME_CLOCK_RETEST_PROTOCOL.md": "3486254fd8ebdc5e3154b6a3fa37883a3469a18f268ae4aa4563d440b9b2391e",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\NQ_SOURCE_ACCESS_AND_NEXT_TEST_2026-11-27.md": "cbafcb0dd44a2733cfdfc0b015f382fbffbcc59318292ba964fa338a5baa6709",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_source_access_20261127\\CME_MINI_NQZ2026, 1 (1).csv": "307d864d384cbb31e1d9cdf4bcd6a9e65e2b7188c2b69073465a44f9588feb3b",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\nq_source_access_20261127\\source_audit.json": "0838bb72f7455a3c8455487addaf38ea75c4b581d81c254dc7f63a6843efe8fa"
+  },
+  "methods": [
+    "T",
+    "V"
+  ],
+  "source_days": 18,
+  "warmup_days": 5,
+  "evaluation_days": 13,
+  "no_fit": true,
+  "development_exploratory": true,
+  "no_holiday_or_partial_session_scored": true
+}

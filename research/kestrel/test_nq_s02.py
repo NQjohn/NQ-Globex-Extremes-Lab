@@ -5,7 +5,7 @@ from .nq_s02_policy import replay
 
 
 def fixture():
-    tt=np.arange(55,dtype=float)*60;c=np.full(55,100.);c[14:40]=94.;a=np.array([[t,v,101.,min(v,99.),v,10.,t+60] for t,v in zip(tt,c)])
+    tt=np.arange(55,dtype=float)*60;c=np.full(55,100.);c[14:40]=88.;a=np.array([[t,v,101.,min(v,99.),v,10.,t+60] for t,v in zip(tt,c)])
     return a,tt
 
 
@@ -22,6 +22,11 @@ class ClockTests(unittest.TestCase):
     def test_overshoot_one_step_per_minute_and_missing_normalizer(self):
         a,t=fixture();a=a[:1];t=t[:1];a[0,5]=1000.;s,tr,q=replay(a,t,10000,100.,140.);self.assertEqual(q['steps']['V'],1);self.assertEqual(q['final_volume_residue'],20.)
         s,_,_=replay(a,t,10000,None,140.);self.assertEqual(s,dict(T={},V={}))
+
+    def test_pullback_must_leave_the_retest_band(self):
+        a,t=fixture();a[14:40,4]=94.;a[14:40,1]=94.;a[14:40,3]=94.
+        s,_,_=replay(a,t,10000,100.,140.)
+        self.assertNotIn('H',s['T']);self.assertNotIn('H',s['V'])
 
 
 if __name__=='__main__':unittest.main()

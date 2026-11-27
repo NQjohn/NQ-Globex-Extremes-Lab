@@ -31,7 +31,9 @@ def replay(values,expected,end,D5,Q):
                     if abs(close-record)<=10:
                         state[method][side]=dict(anchor=record,phase='armed',available_at=pub);trace.append(dict(method=method,side=side,time=pub,kind='armed',anchor=record))
                 elif old['phase']=='armed':
-                    if sign*(old['anchor']-close)>=.05*D5:
+                    # A retest requires first leaving the +/-10 band. This
+                    # geometric guard is fixed before the first S02 score.
+                    if sign*(old['anchor']-close)>=max(10.25,.05*D5):
                         old['phase']='retraced';old['retraced_at']=pub;trace.append(dict(method=method,side=side,time=pub,kind='retraced'))
                 elif abs(close-old['anchor'])<=10:
                     assert pub>old['retraced_at']>old['available_at']

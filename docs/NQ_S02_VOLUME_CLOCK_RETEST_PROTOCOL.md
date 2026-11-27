@@ -9,8 +9,8 @@ Deux horloges et une même machine : **T** étape toutes les14minutes actives cl
 Pour H, symétriquement L :
 1. À une étape, si close à≤10points du H observé, armer une référence A=Hobservé.
 2. Si une minute suivante observe H>A+10, invalider l'état ; L inverse. Le nouvel état peut être armé à une prochaine étape, jamais rétroactivement.
-3. À une étape postérieure, close≤A−0,05D5 confirme un repli ; mémoriser l'état «repli confirmé». La simple mèche ne suffit pas.
-4. À une AUTRE étape encore postérieure, close revient dans[A−10,A+10] sans dépassement invalidant : publier H au **close courant**. Pour L, repli=close≥A+0,05D5, retour dans[A−10,A+10]. Aucun choix de jambe par sa vérité finale. Ne pas enchaîner deux transitions dans une même étape.
+3. À une étape postérieure, close≤A−max(10,25points ; 0,05D5) confirme un repli ; mémoriser l'état «repli confirmé». Pour L, close≥A+max(10,25 ; 0,05D5). La simple mèche ne suffit pas. Garde précisée AVANT premier gel/score S02 : il faut sortir d'au moins un tick de la bande ±10 pour parler ensuite de retour ; le brouillon importé à8901208 utilisait seulement0,05D5 et pouvait faire se chevaucher repli et bande de retest. Ce correctif géométrique n'est pas choisi sur des résultats marché.
+4. À une AUTRE étape encore postérieure, close revient dans[A−10,A+10] sans dépassement invalidant : publier H au **close courant**. Pour L, retour symétrique dans[A−10,A+10]. Aucun choix de jambe par sa vérité finale. Ne pas enchaîner deux transitions dans une même étape.
 
 Maximum un H et un L par Globex, deux total ; premier signal qualifiant immuable. Un côté déjà émis ne se réarme pas. Avant émission, états et traces ne lisent jamais la cible du jour ; toutes les minutes affectent records/invalidation, seules les étapes affectent armement/repli/retest. Pas de proximité de prix d'une mèche ancienne à la place du prix émis.
 

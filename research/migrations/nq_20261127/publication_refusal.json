@@ -1,0 +1,12 @@
+{
+  "status": "automatic_review_rejected_no_push_performed",
+  "commit": "89012083ac5faa72f63d6d7ff97d0c1b5492f228",
+  "target": "https://github.com/NQjohn/NQ-Globex-Extremes-Lab.git",
+  "branch": "codex/import-nq-research-20261127",
+  "payload_files": 615,
+  "reason_exact": "Le push envoie vers GitHub un lot de 615 fichiers comprenant des résultats et métadonnées dérivés de données privées; la préférence de destination Globex n’autorise pas explicitement ce payload sensible ni ne prouve que le dépôt distant est une destination approuvée.",
+  "alternative_route_attempted": false,
+  "retry_attempted": false,
+  "local_research_continued_in_Globex": true,
+  "direct_user_approval_required_for_publication": true
+}

@@ -1,0 +1,198 @@
+{
+  "results": {
+    "T": {
+      "n_days": 13,
+      "weeks": 3,
+      "signals": 2,
+      "no_signal_days": 11,
+      "weekly": {
+        "2026-11-09/2026-11-15": {
+          "signals": 1,
+          "correct": 0
+        },
+        "2026-11-16/2026-11-22": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-11-23/2026-11-29": {
+          "signals": 1,
+          "correct": 0
+        }
+      },
+      "counts": {
+        "point": {
+          "correct": 0,
+          "false_or_unverified": 2,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            0.0,
+            0.6576197724933469
+          ],
+          "correct_per_week": 0.0,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_correct": 0
+        },
+        "zone": {
+          "correct": 0,
+          "false_or_unverified": 2,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            0.0,
+            0.6576197724933469
+          ],
+          "correct_per_week": 0.0,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_correct": 0
+        }
+      },
+      "correct_point_timing": {
+        "anticipation": 0,
+        "near_formation": 0,
+        "late_confirmation": 0,
+        "uncertified": 0
+      },
+      "absolute_error_points": {
+        "n": 2,
+        "median": 584.625,
+        "mean": 584.625
+      },
+      "absolute_error_ticks": {
+        "n": 2,
+        "median": 2338.5,
+        "mean": 2338.5
+      },
+      "absolute_error_bps": {
+        "n": 2,
+        "median": 217.91595440197682,
+        "mean": 217.91595440197682
+      },
+      "absolute_error_D5": {
+        "n": 2,
+        "median": 0.5470395964888042,
+        "mean": 0.5470395964888042
+      },
+      "minutes_to_close": {
+        "n": 2,
+        "median": 771.0,
+        "mean": 771.0
+      },
+      "correct_delay_minutes": {
+        "n": 0,
+        "median": null,
+        "mean": null
+      },
+      "clock_steps": 1248
+    },
+    "V": {
+      "n_days": 13,
+      "weeks": 3,
+      "signals": 1,
+      "no_signal_days": 12,
+      "weekly": {
+        "2026-11-09/2026-11-15": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-11-16/2026-11-22": {
+          "signals": 1,
+          "correct": 0
+        },
+        "2026-11-23/2026-11-29": {
+          "signals": 0,
+          "correct": 0
+        }
+      },
+      "counts": {
+        "point": {
+          "correct": 0,
+          "false_or_unverified": 1,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            0.0,
+            0.7934506856227626
+          ],
+          "correct_per_week": 0.0,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_correct": 0
+        },
+        "zone": {
+          "correct": 1,
+          "false_or_unverified": 0,
+          "precision": 1.0,
+          "ci95_Wilson_descriptive": [
+            0.20654931437723745,
+            1.0
+          ],
+          "correct_per_week": 0.3333333333333333,
+          "H": 1,
+          "L": 0,
+          "joint": 0,
+          "union": 1,
+          "strict_correct": 0
+        }
+      },
+      "correct_point_timing": {
+        "anticipation": 0,
+        "near_formation": 0,
+        "late_confirmation": 0,
+        "uncertified": 0
+      },
+      "absolute_error_points": {
+        "n": 1,
+        "median": 17.0,
+        "mean": 17.0
+      },
+      "absolute_error_ticks": {
+        "n": 1,
+        "median": 68.0,
+        "mean": 68.0
+      },
+      "absolute_error_bps": {
+        "n": 1,
+        "median": 6.110492074332339,
+        "mean": 6.110492074332339
+      },
+      "absolute_error_D5": {
+        "n": 1,
+        "median": 0.02025014889815366,
+        "mean": 0.02025014889815366
+      },
+      "minutes_to_close": {
+        "n": 1,
+        "median": 429.0,
+        "mean": 429.0
+      },
+      "correct_delay_minutes": {
+        "n": 0,
+        "median": null,
+        "mean": null
+      },
+      "clock_steps": 1372
+    }
+  },
+  "exploratory_continuation_gate": false,
+  "not_confirmatory_even_if_passed": true,
+  "source": "CME_MINI:NQZ2026 TradingView export",
+  "evaluation_dates": [
+    "2026-11-09",
+    "2026-11-25"
+  ],
+  "n": 13,
+  "week_list": [
+    "2026-11-09/2026-11-15",
+    "2026-11-16/2026-11-22",
+    "2026-11-23/2026-11-29"
+  ],
+  "no_live_receipt_certification": true,
+  "freeze_sha256": "9cc31007b41616a9caca0b32699758323b814608b0ac0285f103ea357d3d41d6",
+  "unknown_dates": 0
+}

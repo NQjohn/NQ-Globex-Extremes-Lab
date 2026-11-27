@@ -1,0 +1,16 @@
+{
+  "status": "closed_failed_point_signal_gate",
+  "repository": "NQjohn/NQ-Globex-Extremes-Lab",
+  "evaluation_sessions": 13,
+  "volume_clock_signals": 1,
+  "volume_clock_correct_point": 0,
+  "volume_clock_correct_zone": 1,
+  "time_clock_signals": 2,
+  "time_clock_correct_point": 0,
+  "audit": "PASS",
+  "active_workers": [],
+  "report": "docs/NQ_S02_CLOSEOUT.md",
+  "no_post_score_tuning": true,
+  "publication_blocked_separately": true,
+  "next": "new distinct hypothesis or source audit; no automatic S02 threshold variant"
+}
