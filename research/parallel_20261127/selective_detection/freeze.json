@@ -1,0 +1,46 @@
+{
+  "status": "before_first_classifier_fit_or_score",
+  "registered_at": "2026-11-27T10:51:53.014063+00:00",
+  "sha256": {
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\selective_detection\\run.py": "38911b8b8e03d325e5cd7a8e4c12724772e5b49e8542e2ea8441cae8bee202fb",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\selective_detection\\features.py": "73bf0d6d374f9dc73368d8786875e3f661550574a61ab152ad00ba8a53496367",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\selective_detection\\test_selective.py": "6d6068b1724b4c158f1a33caf196a01d04bc6473540c79f543236bd74132256b",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\PARALLEL_SELECTIVE_DETECTION_20261127.md": "4cf4c724230c167451b9e23fc19cc87b2413b79087664fb80b107b38fbad4629",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\selected_contract_1min_2020_2025.parquet": "e8e99b82a9d1de6d654e64d5be6b6e22f39ff26f4e6b82e45d46c4ca600ad758",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\development_events.json": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\normalizers.json": "16bb4786c594fb18bb7cd08e8d995be2a8350c9400de262c36680e61fcde1af8",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e"
+  },
+  "params": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 10,
+    "learning_rate": 0.05,
+    "loss": "log_loss",
+    "max_bins": 64,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 80,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 100,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 271127,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "sklearn": "1.9.0",
+  "q": 0.99,
+  "threshold_freeze": "monthly_before_first_session_open",
+  "methods": [
+    "TIME",
+    "PATH"
+  ],
+  "new_methods": 2,
+  "no2026": true
+}

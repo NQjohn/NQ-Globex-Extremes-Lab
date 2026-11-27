@@ -1,0 +1,216 @@
+{
+  "n_sessions": 18,
+  "results": {
+    "B": {
+      "n_sessions": 18,
+      "signals": 3,
+      "signal_days": 3,
+      "no_signal_days": 15,
+      "weeks": 4,
+      "weekly": {
+        "2026-11-02/2026-11-08": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-11-09/2026-11-15": {
+          "signals": 2,
+          "correct": 0
+        },
+        "2026-11-16/2026-11-22": {
+          "signals": 1,
+          "correct": 0
+        },
+        "2026-11-23/2026-11-29": {
+          "signals": 0,
+          "correct": 0
+        }
+      },
+      "counts": {
+        "point": {
+          "correct": 0,
+          "signals": 3,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ],
+          "false_or_unknown": 3,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0,
+          "correct_per_week": 0.0
+        },
+        "zone": {
+          "correct": 0,
+          "signals": 3,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ],
+          "false_or_unknown": 3,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0,
+          "correct_per_week": 0.0
+        }
+      },
+      "point_correct_timing": {
+        "future": 0,
+        "boundary": 0,
+        "near": 0,
+        "late": 0
+      },
+      "absolute_error_points": {
+        "n": 3,
+        "median": 324.5
+      },
+      "absolute_error_ticks": {
+        "n": 3,
+        "median": 1298.0
+      },
+      "absolute_error_bps": {
+        "n": 3,
+        "median": 116.70667781584082
+      },
+      "absolute_error_prefix_range": {
+        "n": 3,
+        "median": 0.305987741631306
+      },
+      "minutes_to_close": {
+        "n": 3,
+        "median": 319.0
+      },
+      "current_distance": {
+        "n": 3,
+        "median": 0.0
+      }
+    },
+    "D": {
+      "n_sessions": 18,
+      "signals": 1,
+      "signal_days": 1,
+      "no_signal_days": 17,
+      "weeks": 4,
+      "weekly": {
+        "2026-11-02/2026-11-08": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-11-09/2026-11-15": {
+          "signals": 1,
+          "correct": 0
+        },
+        "2026-11-16/2026-11-22": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-11-23/2026-11-29": {
+          "signals": 0,
+          "correct": 0
+        }
+      },
+      "counts": {
+        "point": {
+          "correct": 0,
+          "signals": 1,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            0.0,
+            0.7934506856227626
+          ],
+          "false_or_unknown": 1,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0,
+          "correct_per_week": 0.0
+        },
+        "zone": {
+          "correct": 0,
+          "signals": 1,
+          "precision": 0.0,
+          "ci95_Wilson_descriptive": [
+            0.0,
+            0.7934506856227626
+          ],
+          "false_or_unknown": 1,
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0,
+          "correct_per_week": 0.0
+        }
+      },
+      "point_correct_timing": {
+        "future": 0,
+        "boundary": 0,
+        "near": 0,
+        "late": 0
+      },
+      "absolute_error_points": {
+        "n": 1,
+        "median": 324.5
+      },
+      "absolute_error_ticks": {
+        "n": 1,
+        "median": 1298.0
+      },
+      "absolute_error_bps": {
+        "n": 1,
+        "median": 116.70667781584082
+      },
+      "absolute_error_prefix_range": {
+        "n": 1,
+        "median": 0.305987741631306
+      },
+      "minutes_to_close": {
+        "n": 1,
+        "median": 408.0
+      },
+      "current_distance": {
+        "n": 1,
+        "median": 0.0
+      }
+    }
+  },
+  "gate_passed": false,
+  "no_independent_validation_claim": true,
+  "no_fit": true,
+  "candidate_table": {
+    "all_rejections": {
+      "n": 3,
+      "point_correct": 0,
+      "zone_correct": 0
+    },
+    "ES_divergent": {
+      "n": 1,
+      "point_correct": 0,
+      "zone_correct": 0
+    },
+    "ES_confirmed": {
+      "n": 2,
+      "point_correct": 0,
+      "zone_correct": 0
+    }
+  },
+  "freeze_sha256": "019024e12c586ff690566c04ed0adb71706e49cfe6ffd5d65c60bcb09064120d"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "closed_negative_no_signals_no_discrimination_established",
+  "sessions": 155,
+  "known_targets": 150,
+  "minute_certified": 146,
+  "scorable_sessions": 154,
+  "all_candidate_rows": 22256,
+  "known_candidate_rows": 21764,
+  "unknown_candidate_rows": 492,
+  "policies": {"T": {"signals": 0}, "V": {"signals": 0}},
+  "maximum_scores": {"H": {"T": 0.5, "V": 0.7}, "L": {"T": 0.45, "V": 0.48333333333333334}},
+  "matched_exact_minute_true_minus_false": {"T": -0.0022684586055931356, "V": -0.0025279930922632605, "groups": 693},
+  "tests_passed": 4,
+  "audit": "PASS_22256_causal_queries_163_independent_source_reconstructions",
+  "active_processes": [],
+  "prepare_session": 40760,
+  "prepare_exit_code": 0,
+  "no_threshold_retuning": true,
+  "no_git_actions": true,
+  "next": "parent synthesis; do not reopen this threshold family after outcomes"
+}

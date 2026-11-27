@@ -1,0 +1,213 @@
+{
+  "status": "source_gate_passed_for_nominal_bar_end_replay",
+  "local_continuous_sources": [
+    {
+      "symbol": "ES",
+      "path": "D:\\Projets\\PKiller\\data\\bars\\ES_1m.csv",
+      "rows": 100001,
+      "first": "2026-07-01T12:28:00+00:00",
+      "last": "2026-10-12T08:14:00+00:00",
+      "sha256": "941452e16f88caba7d79b9622133f42c72186ae59e485a128890b9dd70d1210f",
+      "unchanged_since_v25": true,
+      "common_NQ_timestamps": 36151,
+      "duplicates": 0,
+      "contract_adjustment_verified": false,
+      "no_November": true,
+      "prices_not_decoded": true
+    },
+    {
+      "symbol": "YM",
+      "path": "D:\\Projets\\PKiller\\data\\bars\\YM_1m.csv",
+      "rows": 99941,
+      "first": "2026-06-29T18:59:00+00:00",
+      "last": "2026-10-12T08:17:00+00:00",
+      "sha256": "302337681e4ba7884c65713988a3fa5bb8f0839d0dfdd125e8acd961d500cb0b",
+      "unchanged_since_v25": true,
+      "common_NQ_timestamps": 38031,
+      "duplicates": 0,
+      "contract_adjustment_verified": false,
+      "no_November": true,
+      "prices_not_decoded": true
+    },
+    {
+      "symbol": "RTY",
+      "path": "D:\\Projets\\PKiller\\data\\bars\\RTY_1m.csv",
+      "rows": 100001,
+      "first": "2026-06-29T22:06:00+00:00",
+      "last": "2026-10-12T08:20:00+00:00",
+      "sha256": "18516df4373ccdc9ae97a26097e21e67e3ec073d99b1e76e3c1ade7d2f23f28a",
+      "unchanged_since_v25": true,
+      "common_NQ_timestamps": 37892,
+      "duplicates": 0,
+      "contract_adjustment_verified": false,
+      "no_November": true,
+      "prices_not_decoded": true
+    }
+  ],
+  "NY_naive_sources": [
+    {
+      "path": "D:\\Projets\\lod_hod_final\\data\\es_1m.parquet",
+      "rows": 25281,
+      "stored_first": "2026-08-30 18:00:00",
+      "corrected_UTC_first": "2026-08-30T22:00:00+00:00",
+      "corrected_UTC_last": "2026-09-24T09:24:00+00:00",
+      "timezone": "NY_naive_proven_by_build_dataset.py_lines20_60",
+      "sha256": "f0acd792e98a0b7b97cd37a6009b59afdda13af2415d91afdf4ade57a33f5e4a",
+      "prices_not_decoded": true
+    },
+    {
+      "path": "D:\\Projets\\lod_hod_final\\data\\es_5m.parquet",
+      "rows": 20142,
+      "stored_first": "2026-06-14 18:00:00",
+      "corrected_UTC_first": "2026-06-14T22:00:00+00:00",
+      "corrected_UTC_last": "2026-09-24T09:25:00+00:00",
+      "timezone": "NY_naive_proven_by_build_dataset.py_lines20_60",
+      "sha256": "e656e9da6c4e45979a0ccd06d8414dc6ce84afbfc3eac0de951eea178f51a629",
+      "prices_not_decoded": true
+    }
+  ],
+  "November_outrights": {
+    "NQ": {
+      "path": "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_source_access_20261127\\CME_MINI_NQZ2026, 1 (1).csv",
+      "sha256": "307d864d384cbb31e1d9cdf4bcd6a9e65e2b7188c2b69073465a44f9588feb3b",
+      "rows": 26641,
+      "first": "2026-11-01T23:00:00+00:00",
+      "last": "2026-11-27T10:00:00+00:00",
+      "valid_OHLCV": true,
+      "ticks_valid": true,
+      "duplicates": 0,
+      "contract": "NQZ2026",
+      "delivery": "not_historical_received_at_certified"
+    },
+    "ES": {
+      "path": "D:\\Projets\\nq_globex_extreme_lab\\data\\databento\\parallel_20261127\\es_contract_source\\ESZ2026_1m_20261127.csv",
+      "sha256": "ebbced4fc8d659dfa22dbc20c18d5322be0337662c573fd383f9204fd60ca0d1",
+      "rows": 26687,
+      "first": "2026-11-01T23:00:00+00:00",
+      "last": "2026-11-27T10:46:00+00:00",
+      "valid_OHLCV": true,
+      "ticks_valid": true,
+      "duplicates": 0,
+      "contract": "ESZ2026",
+      "delivery": "not_historical_received_at_certified"
+    }
+  },
+  "regular_grids": [
+    {
+      "day": "2026-11-02",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-03",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-04",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-05",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-06",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-09",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-10",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-11",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-12",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-13",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-16",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-17",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-18",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-19",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-20",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-23",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-24",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    },
+    {
+      "day": "2026-11-25",
+      "expected": 1380,
+      "NQ_missing": 0,
+      "ES_missing": 0
+    }
+  ],
+  "regular_days": 18,
+  "common_complete_days": 18,
+  "gate_passed": true,
+  "Nov26_and27_not_scored": true,
+  "no_predictive_score": true,
+  "no_raw_data_copied": true,
+  "calendars": "ordinary_18NY_to17NY_on_Nov2_to25; not holiday/table supplier certification",
+  "receipt_caveat": true
+}

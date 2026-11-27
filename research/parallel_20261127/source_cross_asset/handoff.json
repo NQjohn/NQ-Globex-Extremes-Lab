@@ -1,0 +1,20 @@
+{
+  "status": "closed_negative_bounded_cross_asset_contrast",
+  "source_gate": "18_complete_nominal_NQZ2026_ESZ2026_minute_grids_not_received_at_certificate",
+  "dates": ["2026-11-02", "2026-11-25"],
+  "days": 18,
+  "B_signals": 3,
+  "D_signals": 1,
+  "B_point_correct": 0,
+  "D_point_correct": 0,
+  "B_zone_correct": 0,
+  "D_zone_correct": 0,
+  "gate_passed": false,
+  "tests": 3,
+  "audit": "PASS_independent_vectorized_source_candidates_first_signals_and_price_captures",
+  "important_source_correction": "lod_hod_final ES parquet timestamps are NY naive, not UTC naive",
+  "no_raw_data_copied": true,
+  "no_git_mutations": true,
+  "active_workers": [],
+  "next": "No variant of this hour/rejection/divergence threshold; sources available for a distinct preregistered hypothesis"
+}

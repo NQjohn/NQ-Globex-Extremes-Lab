@@ -1,0 +1,11 @@
+{
+  "status": "PASS_independent_vectorized_source_candidates_first_signals_and_price_captures",
+  "days": 18,
+  "candidates": 3,
+  "signals": 4,
+  "source_NQ_ES_grids_complete": 18,
+  "shared_summary_code": true,
+  "received_at_not_certified": true,
+  "no_fit": true,
+  "gate_passed": false
+}

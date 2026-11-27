@@ -13,3 +13,7 @@ docs/GITHUB_CI_REQUESTS_FIX_2026-11-26.md -text whitespace=cr-at-eol
 # Historical blank EOFs are part of these exact frozen source artifacts.
 research/kestrel/nq_n14_2026_cases.py -text whitespace=cr-at-eol,-blank-at-eof
 research/kestrel/nq_q01_cases.py -text whitespace=cr-at-eol,-blank-at-eof
+
+# Frozen parallel research: preserve hashes across Windows/Linux checkouts.
+research/parallel_20261127/** -text whitespace=cr-at-eol
+docs/PARALLEL*_20261127.md -text whitespace=cr-at-eol

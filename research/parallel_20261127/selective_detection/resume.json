@@ -1,0 +1,16 @@
+{
+  "status": "closed_failed_pre2026_gate",
+  "methods": 2,
+  "n": 775,
+  "TIME_signals": 357,
+  "TIME_correct10": 32,
+  "PATH_signals": 154,
+  "PATH_correct10": 8,
+  "PATH_correct20": 17,
+  "audit": "PASS",
+  "tests": 5,
+  "no2026_evaluation": true,
+  "active_workers": [],
+  "no_postscore_tuning": true,
+  "next": "do not retune this quantile or model; new information or explicitly separate decision hypothesis required"
+}

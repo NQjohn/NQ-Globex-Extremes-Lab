@@ -1,0 +1,30 @@
+{
+  "status": "before_first_parallel_envelope_score",
+  "registered_at": "2026-11-27T10:53:04.181069+00:00",
+  "sha256": {
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\extreme_false_turn\\run.py": "48c952b719908e4aa3a074598231bc80d58baf3843927764f674daf643f6b21d",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\extreme_false_turn\\remaining_envelope.py": "4a16590b7fa6d3f8e2c71139351c4e6d7685bef64e9fca8e047b3cbe151dbd07",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\extreme_false_turn\\test_remaining_envelope.py": "af64d7d7cb25ea29c1ef24ad881c8ffa9f7289de42ddc937baae304edb28b455",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\PARALLEL_EXTREME_FALSE_TURN_20261127.md": "d350cbdffdcf5d1584c5f0538ce6fb1b3961a9945895592f0fb758dbdceea8e0",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i05_2026\\selected_contract_1min_2020_2025.parquet": "e8e99b82a9d1de6d654e64d5be6b6e22f39ff26f4e6b82e45d46c4ca600ad758",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i04_2026\\selected_contract_1min_2026.parquet": "3ebaa7292d8c6f3586491b9e5de89b3b62cecbd3c3b8b083abfe1231cbd82abc",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\development_events.json": "7bf656eecd2ba8d53cccd2e8a30cecea5c687f341f5f2163189d9d23f2d56bc3",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_i02_2026\\events2026.json": "022067e69f1b2b84d2211f8005077ad80e7b84cbe19e510e793f549dcfbfd98c",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\kestrel\\nq_n14_2026_authorized\\calendar.csv": "a00194958182c809bca99316bbe266b5a26d13a1d2b4dc1484abe363edad1c9e"
+  },
+  "policies": [
+    "T",
+    "V"
+  ],
+  "pool": 60,
+  "min_pool": 40,
+  "threshold": 0.8,
+  "local_scale_window": 60,
+  "deadline_minutes_before_close": 30,
+  "new_fits": 0,
+  "tolerances": [
+    10,
+    20
+  ],
+  "source_2026_reused": true
+}

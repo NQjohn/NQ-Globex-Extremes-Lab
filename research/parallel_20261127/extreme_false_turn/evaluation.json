@@ -1,0 +1,576 @@
+{
+  "policies": {
+    "T": {
+      "n": 155,
+      "signals": 0,
+      "signal_days": 0,
+      "no_signal_days": 155,
+      "weeks": 32,
+      "weeks_without_signal": 32,
+      "weekly": {
+        "2025-12-29/2026-01-04": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-05/2026-01-11": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-12/2026-01-18": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-19/2026-01-25": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-26/2026-02-01": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-02/2026-02-08": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-09/2026-02-15": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-16/2026-02-22": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-23/2026-03-01": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-02/2026-03-08": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-09/2026-03-15": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-16/2026-03-22": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-23/2026-03-29": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-30/2026-04-05": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-06/2026-04-12": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-13/2026-04-19": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-20/2026-04-26": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-27/2026-05-03": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-04/2026-05-10": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-11/2026-05-17": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-18/2026-05-24": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-25/2026-05-31": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-01/2026-06-07": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-08/2026-06-14": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-15/2026-06-21": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-22/2026-06-28": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-29/2026-07-05": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-06/2026-07-12": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-13/2026-07-19": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-20/2026-07-26": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-27/2026-08-02": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-08-03/2026-08-09": {
+          "signals": 0,
+          "correct": 0
+        }
+      },
+      "counts": {
+        "point": {
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "correct": 0,
+          "false_or_unknown": 0,
+          "precision": null,
+          "precision_CI95": null,
+          "correct_per_week": 0.0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0
+        },
+        "zone": {
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "correct": 0,
+          "false_or_unknown": 0,
+          "precision": null,
+          "precision_CI95": null,
+          "correct_per_week": 0.0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0
+        }
+      },
+      "correct_timing": {
+        "strict_future": 0,
+        "boundary": 0,
+        "near_formation": 0,
+        "late_confirmation": 0,
+        "uncertified": 0
+      },
+      "abs_error_points": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "abs_error_ticks": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "abs_error_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "abs_error_local_sigma": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "minutes_to_close": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "current_price_distance": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      }
+    },
+    "V": {
+      "n": 155,
+      "signals": 0,
+      "signal_days": 0,
+      "no_signal_days": 155,
+      "weeks": 32,
+      "weeks_without_signal": 32,
+      "weekly": {
+        "2025-12-29/2026-01-04": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-05/2026-01-11": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-12/2026-01-18": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-19/2026-01-25": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-01-26/2026-02-01": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-02/2026-02-08": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-09/2026-02-15": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-16/2026-02-22": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-02-23/2026-03-01": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-02/2026-03-08": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-09/2026-03-15": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-16/2026-03-22": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-23/2026-03-29": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-03-30/2026-04-05": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-06/2026-04-12": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-13/2026-04-19": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-20/2026-04-26": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-04-27/2026-05-03": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-04/2026-05-10": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-11/2026-05-17": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-18/2026-05-24": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-05-25/2026-05-31": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-01/2026-06-07": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-08/2026-06-14": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-15/2026-06-21": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-22/2026-06-28": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-06-29/2026-07-05": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-06/2026-07-12": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-13/2026-07-19": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-20/2026-07-26": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-07-27/2026-08-02": {
+          "signals": 0,
+          "correct": 0
+        },
+        "2026-08-03/2026-08-09": {
+          "signals": 0,
+          "correct": 0
+        }
+      },
+      "counts": {
+        "point": {
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "correct": 0,
+          "false_or_unknown": 0,
+          "precision": null,
+          "precision_CI95": null,
+          "correct_per_week": 0.0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0
+        },
+        "zone": {
+          "H": 0,
+          "L": 0,
+          "joint": 0,
+          "union": 0,
+          "correct": 0,
+          "false_or_unknown": 0,
+          "precision": null,
+          "precision_CI95": null,
+          "correct_per_week": 0.0,
+          "strict_H": 0,
+          "strict_L": 0,
+          "strict_joint": 0,
+          "strict_union": 0
+        }
+      },
+      "correct_timing": {
+        "strict_future": 0,
+        "boundary": 0,
+        "near_formation": 0,
+        "late_confirmation": 0,
+        "uncertified": 0
+      },
+      "abs_error_points": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "abs_error_ticks": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "abs_error_bps": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "abs_error_local_sigma": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "minutes_to_close": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      },
+      "current_price_distance": {
+        "n": 0,
+        "mean": null,
+        "median": null
+      }
+    }
+  },
+  "diagnostic_by_phase": {
+    "18-00": {
+      "near_record_opportunities": 8815,
+      "true": 241,
+      "false": 8574,
+      "prevalence": 0.02733976176971072,
+      "score_true": {
+        "T": {
+          "n": 241,
+          "mean": 0.02883817427385892,
+          "median": 0.03333333333333333
+        },
+        "V": {
+          "n": 241,
+          "mean": 0.03326417704011064,
+          "median": 0.03333333333333333
+        }
+      },
+      "score_false": {
+        "T": {
+          "n": 8574,
+          "mean": 0.030345618536661224,
+          "median": 0.03333333333333333
+        },
+        "V": {
+          "n": 8574,
+          "mean": 0.03530052095482466,
+          "median": 0.03333333333333333
+        }
+      }
+    },
+    "00-08": {
+      "near_record_opportunities": 7676,
+      "true": 258,
+      "false": 7418,
+      "prevalence": 0.03361125586242835,
+      "score_true": {
+        "T": {
+          "n": 258,
+          "mean": 0.03171834625322997,
+          "median": 0.03333333333333333
+        },
+        "V": {
+          "n": 258,
+          "mean": 0.03617571059431524,
+          "median": 0.03333333333333333
+        }
+      },
+      "score_false": {
+        "T": {
+          "n": 7418,
+          "mean": 0.03191336388963782,
+          "median": 0.03333333333333333
+        },
+        "V": {
+          "n": 7418,
+          "mean": 0.03335355441718343,
+          "median": 0.03333333333333333
+        }
+      }
+    },
+    "08-12": {
+      "near_record_opportunities": 2695,
+      "true": 98,
+      "false": 2597,
+      "prevalence": 0.03636363636363636,
+      "score_true": {
+        "T": {
+          "n": 98,
+          "mean": 0.047789115646258505,
+          "median": 0.05
+        },
+        "V": {
+          "n": 98,
+          "mean": 0.04574829931972788,
+          "median": 0.05
+        }
+      },
+      "score_false": {
+        "T": {
+          "n": 2597,
+          "mean": 0.04518675394686176,
+          "median": 0.05
+        },
+        "V": {
+          "n": 2597,
+          "mean": 0.046964446155820815,
+          "median": 0.05
+        }
+      }
+    },
+    "12-17": {
+      "near_record_opportunities": 2578,
+      "true": 287,
+      "false": 2291,
+      "prevalence": 0.11132660977501939,
+      "score_true": {
+        "T": {
+          "n": 287,
+          "mean": 0.11991869918699188,
+          "median": 0.1
+        },
+        "V": {
+          "n": 287,
+          "mean": 0.15371660859465738,
+          "median": 0.11666666666666667
+        }
+      },
+      "score_false": {
+        "T": {
+          "n": 2291,
+          "mean": 0.0969081914738833,
+          "median": 0.08333333333333333
+        },
+        "V": {
+          "n": 2291,
+          "mean": 0.12513458460643095,
+          "median": 0.1
+        }
+      }
+    }
+  },
+  "weighted_scores": {
+    "T": {
+      "day_side_groups": 265,
+      "candidate_rows": 21764,
+      "brier": 0.10313082964939409,
+      "logloss": 0.4879075890730784
+    },
+    "V": {
+      "day_side_groups": 265,
+      "candidate_rows": 21764,
+      "brier": 0.10284310293827513,
+      "logloss": 0.500750526412975
+    }
+  },
+  "matched_exact_clock_score_separation": {
+    "T": {
+      "exact_NY_minute_side_groups_with_both_classes": 693,
+      "mean_true_minus_false_score": -0.0022684586055931356,
+      "constant_groups_not_used_in_this_statistic": 1851
+    },
+    "V": {
+      "exact_NY_minute_side_groups_with_both_classes": 693,
+      "mean_true_minus_false_score": -0.0025279930922632605,
+      "constant_groups_not_used_in_this_statistic": 1851
+    }
+  },
+  "exploratory_usable_gate": false,
+  "not_independent_validation": true,
+  "unknown_days": 5,
+  "candidate_unknown_rows": 492,
+  "freeze_sha256": "7818ce8b11a94dbe2326aaa1a357f0436ebdd534baf400a9ecbc32053469a9c3",
+  "source_date_range": [
+    "2026-01-02",
+    "2026-08-06"
+  ],
+  "candidate_rows": 22256
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_independent_sampled_source_scores_and_all_query_causality",
+  "all_queries": 22256,
+  "independent_source_queries": 163,
+  "sampling": "every137th_record_in_chronological_side_order_not_outcome_selected",
+  "source_donor_score_reconstruction_independent": true,
+  "all_signal_policies_verified_zero": true,
+  "summary_code_shared": true,
+  "complete_candidate_generation_not_independently_reenumerated": true,
+  "supplier_receipt_not_certified": true,
+  "private_inputs_copied": false
+}

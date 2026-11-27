@@ -1,0 +1,19 @@
+{
+  "status": "descriptive_no_decision_change",
+  "correct_point_signals": {
+    "TIME": {
+      "strict_future": 6,
+      "boundary": 1,
+      "near_positive_delay": 2,
+      "late": 19,
+      "uncertified": 4
+    },
+    "PATH": {
+      "strict_future": 1,
+      "boundary": 0,
+      "near_positive_delay": 0,
+      "late": 6,
+      "uncertified": 1
+    }
+  }
+}

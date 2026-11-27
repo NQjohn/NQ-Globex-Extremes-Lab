@@ -1,0 +1,65 @@
+{
+  "status": "PASS_closed_pools_day_weights_quantiles_first_crossings_current_prices_labels_and_cap",
+  "monthly_side_method_pools": 192,
+  "signals_reconstructed": 546,
+  "validation_counts": {
+    "TIME": {
+      "signals": 357,
+      "point": 32,
+      "zone": 56
+    },
+    "PATH": {
+      "signals": 154,
+      "point": 8,
+      "zone": 17
+    }
+  },
+  "boundary_annotation_all_signals": {
+    "TIME": {
+      "boundary": 2,
+      "near_positive_delay": 2,
+      "strict_future": 297,
+      "late": 19,
+      "uncertified": 37,
+      "first_candidate_emissions": 210
+    },
+    "PATH": {
+      "boundary": 0,
+      "near_positive_delay": 0,
+      "strict_future": 138,
+      "late": 6,
+      "uncertified": 10,
+      "first_candidate_emissions": 41
+    }
+  },
+  "years_descriptive_only": {
+    "2021": {
+      "TIME": {
+        "signals": 216,
+        "correct10": 18,
+        "correct20": 31
+      },
+      "PATH": {
+        "signals": 63,
+        "correct10": 7,
+        "correct20": 11
+      }
+    },
+    "2023": {
+      "PATH": {
+        "signals": 91,
+        "correct10": 1,
+        "correct20": 6
+      },
+      "TIME": {
+        "signals": 141,
+        "correct10": 14,
+        "correct20": 25
+      }
+    }
+  },
+  "HGB_fit_not_independently_refitted": true,
+  "source_feature_and_truth_construction_shared": true,
+  "no2026_evaluation": true,
+  "run_sha256": "38911b8b8e03d325e5cd7a8e4c12724772e5b49e8542e2ea8441cae8bee202fb"
+}

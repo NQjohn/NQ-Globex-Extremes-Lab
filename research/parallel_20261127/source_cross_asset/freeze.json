@@ -1,0 +1,31 @@
+{
+  "status": "before_first_cross_asset_policy_score",
+  "registered_at": "2026-11-27T10:51:34.999498+00:00",
+  "sha256": {
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\source_cross_asset\\run.py": "b419311ae759474caad16476f75487a29c38af183fff95c08f04002b5a1dab84",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\source_cross_asset\\policy.py": "292441b1a9f89d55e25c7e92163e11b72ff10347acc9fd7f0aa0a84134c880a7",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\source_cross_asset\\test_policy.py": "c6b0cbc6e75122062db9f0e88c46d9390cfcc2989f5e49f6f88ebb85fe8866b4",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\source_cross_asset\\audit_local.py": "084c941f8a1c6919f4de966d24b54e1d1edd101f3133920417a85a47e33e6bba",
+    "D:\\Projets\\nq_globex_extreme_lab\\research\\parallel_20261127\\source_cross_asset\\source_audit.json": "ddc2b69f90fe7f3ea0ddd8d3fce738b6318fb5fe6ff9cc2215fe327a8fe460f5",
+    "D:\\Projets\\nq_globex_extreme_lab\\docs\\PARALLEL_SOURCE_CROSS_ASSET_20261127.md": "d2a6c5bb609363d8793fb38e1ecdee93461a0bffed6c5e85ed574cd2dd43266c",
+    "D:\\Projets\\Kestrel\\source\\data\\databento\\nq_source_access_20261127\\CME_MINI_NQZ2026, 1 (1).csv": "307d864d384cbb31e1d9cdf4bcd6a9e65e2b7188c2b69073465a44f9588feb3b",
+    "D:\\Projets\\nq_globex_extreme_lab\\data\\databento\\parallel_20261127\\es_contract_source\\ESZ2026_1m_20261127.csv": "ebbced4fc8d659dfa22dbc20c18d5322be0337662c573fd383f9204fd60ca0d1"
+  },
+  "methods": [
+    "B",
+    "D"
+  ],
+  "n_sessions": 18,
+  "window_NY": [
+    "10:00",
+    "12:00"
+  ],
+  "halfwidths": [
+    10,
+    20
+  ],
+  "new_fits": 0,
+  "availability": "bar_start_plus60_seconds_not_extra_lag_not_received_at",
+  "gate": "D_precision>=.60 AND D_correct>=4 AND D_precision>B_precision",
+  "development_reused": true
+}
